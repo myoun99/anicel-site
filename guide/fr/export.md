@@ -69,7 +69,7 @@ L'emplacement est demandé **quand vous appuyez sur Exporter**. Quelle fenêtre 
 | Appareil | Un fichier<br>(image · vidéo · PDF de conte …) | Plusieurs fichiers · dossiers<br>(cellulos · séquence · images de pages de conte …) |
 |---|---|---|
 | **Windows · Mac · Linux** | D'abord une **fenêtre d'enregistrement** → export | D'abord une **fenêtre de dossier** → export |
-| **iPad · iPhone** | Export → puis la **fenêtre de partage** | Export → puis la **fenêtre de partage** (tout le dossier) |
+| **iPad · iPhone** | Export → puis la **fenêtre de partage** | D'abord une **fenêtre de dossier** → export |
 | **Android** | Export → puis une **fenêtre d'enregistrement** | D'abord une **fenêtre de dossier** → export |
 
 - Une **fenêtre de dossier** est la fenêtre du système qui choisit un dossier plutôt qu'un fichier.
@@ -83,7 +83,7 @@ L'emplacement est demandé **quand vous appuyez sur Exporter**. Quelle fenêtre 
 |---|---|---|
 | **Windows · Mac** | Oui — choisissez le dossier Drive que l'application de bureau Google Drive a créé sur le PC (sous Windows, en général le lecteur **G:**) | Oui — le même dossier |
 | **Linux** | Choisissez le dossier Drive créé par un outil de synchronisation | Pareil |
-| **iPad · iPhone** | Oui — Drive dans la fenêtre de partage | Oui — Drive dans la fenêtre de partage (tout le dossier) |
+| **iPad · iPhone** | Oui — Drive dans la fenêtre de partage | **Non** — la fenêtre de dossier ne peut pas choisir Drive. Exportez vers iCloud Drive, Dropbox ou un dossier de cet appareil |
 | **Android** | Oui — Drive dans la fenêtre d'enregistrement | **Non** — la fenêtre de dossier n'a pas Drive. Exportez dans un dossier de cet appareil, puis synchronisez-le avec une application de synchronisation (Autosync, etc.) |
 
 ## Juste une image, vite

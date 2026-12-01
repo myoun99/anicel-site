@@ -69,7 +69,7 @@ Where to save is asked **when you press Export**. Which window opens, and when, 
 | Device | One file<br>(image · video · conte PDF …) | Several files · folders<br>(cels · sequence · conte page images …) |
 |---|---|---|
 | **Windows · Mac · Linux** | First a **save window** → export | First a **folder window** → export |
-| **iPad · iPhone** | Export → then the **export window** | Export → then the **export window** (the whole folder) |
+| **iPad · iPhone** | Export → then the **export window** | First a **folder window** → export |
 | **Android** | Export → then a **save window** | First a **folder window** → export |
 
 - A **folder window** is the OS window that picks one folder rather than a file.
@@ -83,7 +83,7 @@ Where to save is asked **when you press Export**. Which window opens, and when, 
 |---|---|---|
 | **Windows · Mac** | Yes — pick the Drive folder the Google Drive desktop app made on the PC (on Windows usually the **G:** drive) | Yes — the same folder |
 | **Linux** | Pick the Drive folder a sync tool made | The same |
-| **iPad · iPhone** | Yes — Drive in the export window | Yes — Drive in the export window (the whole folder) |
+| **iPad · iPhone** | Yes — Drive in the export window | **No** — the folder window cannot pick Drive. Export to iCloud Drive, Dropbox or a folder on this device |
 | **Android** | Yes — Drive in the save window | **No** — the folder window has no Drive. Export to a folder on this device, then sync it with a sync app (Autosync and the like) |
 
 ## Just one picture, quickly
