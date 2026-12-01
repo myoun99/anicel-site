@@ -10,7 +10,8 @@
 
 - **Roue chromatique** — l'anneau choisit la teinte, le triangle la saturation et la luminosité. Les 10 couleurs **récentes** et la **palette par défaut** sont en dessous.
 - Appuyez sur la valeur hexadécimale ou sur les nombres R · G · B de la rangée du bas pour les saisir.
-- **Palette** — appuyez sur une case pour prendre sa couleur ; **appuyez sur une case vide et la couleur courante s'y place**. Faites glisser une case pour la déplacer. **−** retire la couleur courante ; **⋯** contient **Définir par défaut** (la palette sous les onglets roue et RVB) · **Dupliquer** · **Exporter** · **Supprimer**.
+- **Palette** — appuyez sur une case pour prendre sa couleur ; **appuyez sur une case vide et la couleur courante s'y place**. Faites glisser une case pour la déplacer. **−** retire la couleur courante ; **⋯** contient **Renommer** · **Définir par défaut** (la palette sous les onglets roue et RVB) · **Dupliquer** · **Exporter** · **Supprimer**.
+- Appuyez sur le nom d'une palette pour la replier ou la déplier ; faites glisser le nom pour changer l'ordre des palettes. Activez le cadenas à gauche de **−** (**Verrouiller la palette**) : un appui ne fait plus que prendre une couleur (ni ajout, ni déplacement, ni retrait), et une rangée sans couleur ne prend plus de place.
 - **Récentes** — les couleurs utilisées par vos traits, la plus récente en premier.
 
 ## Prendre une couleur ailleurs
@@ -29,3 +30,5 @@ Utilisez **Édition couleur** dans la pilule commune de la timeline pour changer
 | Effacer les pixels | Vide le dessin |
 | Binariser | Retire les bords semi-transparents — au-dessus du seuil devient opaque, en dessous transparent (les couleurs restent) |
 | Couper les pixels · Copier les pixels · Coller les pixels dessus · Coller les pixels dessous | Déplacer des pixels dessin par dessin |
+
+Sur les lignes Binariser · Supprimer la couleur · Conserver la couleur, activez **Aperçu** à droite de la barre de valeur pour voir le résultat sur le canevas avant de l'exécuter. Un seul aperçu à la fois, et fermer le menu l'éteint.

@@ -103,6 +103,7 @@ Quand vous choisissez un outil, la **Bibliothèque d'outils** (ses types) et les
 
 - Fermez un polygone en appuyant sur son premier point ou sur <span data-k="edit-confirm"></span>. Un simple appui sans glisser efface la sélection.
 - La sélection reste quand vous passez à une autre case ou à un autre calque.
+- Une sélection terminée reçoit en dessous une pilule avec **Désélectionner** · **Inverser la sélection dans le canevas** · **Inverser la sélection au-delà du canevas** · **Anticrénelage**.
 
 ## Transformation
 
@@ -118,6 +119,7 @@ Quand vous choisissez un outil, la **Bibliothèque d'outils** (ses types) et les
 - Faites glisser à l'intérieur de la boîte pour déplacer, à l'extérieur pour pivoter, un coin pour mettre à l'échelle (<kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> = depuis le coin opposé), le milieu d'un côté pour étirer dans un sens.
 - Sans sélection, tout le dessin est transformé.
 - Transformez avec **plusieurs cases et calques** sélectionnés dans la timeline, et chaque dessin de cette plage reçoit la même transformation (les calques masqués et les cases vides sont ignorés).
+- Avec l'outil transformation, une pilule sous la boîte porte **Anticrénelage** · **Miroir horizontal** · **Miroir vertical** · ✓ (**Appliquer**) · ✕ (**Annuler**).
 
 ## Découpe
 
@@ -126,7 +128,7 @@ Quand vous choisissez un outil, la **Bibliothèque d'outils** (ses types) et les
 | ![](img/tool-cut-library.png ':class=panel') | ![](img/tool-cut-settings.png ':class=panel') |
 
 - Soulève la partie que vous entourez pour pouvoir la déplacer. Désactivez **Supprimer l'original** pour copier à la place. **Référence** choisit ce qu'il lit : **Affichage** / **Calque**.
-- **Tampon** — appuyez pour tamponner une fois ce que vous tenez, faites glisser pour le tamponner encore et encore. **Enregistrer comme pointe** en fait une pointe de pinceau.
+- **Tampon** — appuyez pour tamponner une fois ce que vous tenez, faites glisser pour le tamponner encore et encore. L'écart entre les tampons d'un glissé se règle avec **Espacement** dans les réglages de l'outil (un % de la taille du dessin tenu ; 100 % au départ). **Enregistrer comme pointe** en fait une pointe de pinceau.
 
 ## Valider et annuler
 

@@ -32,6 +32,8 @@ Select a layer and add effects from the timeline's **Fx** button. On the [Conte 
 - They apply in order from the top. You can change the order freely.
 - The **fx** cell on a layer row bypasses / applies all of that layer's effects at once.
 - To remove one, select its head row and press **Delete**.
+- The button right of **fx** on a head row (**Rasterize**) bakes that effect into the drawing just as it shows, together with the effects that are on above it. On the transform's head row it bakes every effect that is on plus the transform; it can't be pressed when it would change nothing.
+- Open an FX plugin file (`.anifx`) with **Project** → **Open File** or drop it onto the window, and the **Install FX plugin** window appears; press **Install** and the plugin is listed under **Plugins on this device** in the **Fx** button's menu. To remove it, use that row's bin button (**Delete plugin**).
 - To put one on every layer below, use an [adjustment layer](/en/adjustment-layers).
 - Camera and transition rows have none. [Attach layers](/en/attach-layers) follow the base layer's transform and effects (attach layers on a storyboard layer have their own).
 - **Layer FX** in [Export](/en/export): FX on / Basic only / FX off.

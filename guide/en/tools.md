@@ -103,6 +103,7 @@ When you pick a tool, the **Tool library** (its kinds) and **Tool settings** (it
 
 - Close a polygon by pressing its first point or <span data-k="edit-confirm"></span>. A single press without dragging clears the selection.
 - The selection stays when you move to another cell or layer.
+- A finished selection gets a pill below it with **Deselect** · **Invert Selection in Canvas** · **Invert Selection Beyond Canvas** · **Anti-alias**.
 
 ## Transform
 
@@ -118,6 +119,7 @@ When you pick a tool, the **Tool library** (its kinds) and **Tool settings** (it
 - Drag inside the box to move, outside to rotate, a corner to scale (<kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> = from the opposite corner), the middle of a side to scale one way.
 - With no selection, the whole drawing transforms.
 - Transform with **many cells and layers** selected on the timeline, and every drawing in that range gets the same transform (hidden layers and empty cells are skipped).
+- With the transform tool, a pill below the box holds **Anti-alias** · **Flip Horizontal** · **Flip Vertical** · ✓ (**Apply**) · ✕ (**Cancel**).
 
 ## Cut
 
@@ -126,7 +128,7 @@ When you pick a tool, the **Tool library** (its kinds) and **Tool settings** (it
 | ![](img/tool-cut-library.png ':class=panel') | ![](img/tool-cut-settings.png ':class=panel') |
 
 - Lifts the part you circle so you can move it. Turn off **Delete original** to copy instead. **Reference** picks what it reads: **Display** / **Layer**.
-- **Stamp** — press to stamp what you hold once, drag to stamp it again and again. **Register as Tip** makes it a brush tip.
+- **Stamp** — press to stamp what you hold once, drag to stamp it again and again. How far apart a drag stamps is **Spacing** in the tool settings (a % of the held drawing's size; 100% at first). **Register as Tip** makes it a brush tip.
 
 ## Confirm and cancel
 

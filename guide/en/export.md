@@ -39,8 +39,9 @@ Exports one drawing as one file. The timesheet and cut envelope are exported her
 | Item | Contents |
 |---|---|
 | Cel format | PNG · JPG … |
-| Timesheet format | PNG · JPG · XDTS |
+| Timesheet format | PNG · JPG · XDTS. XDTS comes out as two files a cut, key (the ACTION column) and inbetween (the CELL column); pick which go out with **KEY** · **IB** under **Target** (both at first) |
 | Cut envelope format · Size | Cut size / Real sheet |
+| Video format · Size | One movie a cut: MP4 · MOV · GIF (the same codecs as the Sequence tab) / **Camera** (at first) · **Canvas** |
 | Kinds to export | Cels · Storyboard · Art · Direction · Timesheet · Cut envelope · Video |
 | Label | Pick by [color label](/en/layer-labels) and take (Latest / Take n) — e.g. only the latest take of the key drawings |
 | Layers | **Base** (base layers) · **Attach** · **Sheet only** (rows put on the timesheet) · Custom |

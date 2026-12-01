@@ -6,6 +6,7 @@ Le panneau des calques et du temps du plan courant. **Une ligne = un calque ; l'
 
 - Un bloc = un dessin. Le grand nombre est le nom du dessin ; le petit nombre au bout du bloc est sa durée (en images).
 - Les onglets en bas du panneau passent de la **Timeline** au [panneau Conte](/fr/storyboard).
+- Le bouton au bout gauche de la règle (la ligne numérotée du haut) choisit comment elle compte — **Images** · **Secondes+images** · **Pages** (la numérotation repart à chaque page, et le changement de page s'inscrit comme p2). Double-cliquez sur la règle pour ouvrir la fenêtre **Nouveau marqueur** (**Modifier le marqueur** sur un marqueur, avec **Supprimer** aussi) et régler son **Texte** · sa **Couleur** · sa **Durée** ; faites glisser un marqueur posé pour le déplacer.
 
 ## La barre de commandes du haut
 
@@ -22,6 +23,7 @@ Les blocs, les cases, les calques, les clés et les blocs de plan du [panneau Co
 
 - **Le premier glissement sélectionne** (un ou plusieurs, sur plusieurs lignes aussi).
 - **Faites glisser de nouveau la sélection pour la déplacer.** Une sélection sur plusieurs lignes bouge d'un bloc, quelle que soit la ligne que vous saisissez.
+- Faites glisser vers l'arrière le bord avant d'un bloc : le bloc collé devant lui s'allonge avec lui ; au-delà de la fin du bloc, les blocs dépassés sont supprimés. Avec plusieurs blocs sélectionnés, tirer un bord avant vers l'arrière les éclaircit en sautant autant de blocs que d'images tirées (une image garde 1, 3, 5, 7… ; deux gardent 1, 4, 7…).
 - Si un dessin déplacé tombe sur un dessin du même nom sur sa ligne, l'application demande s'il faut les lier.
 - **Double-cliquez** sur un bloc pour ouvrir sa fenêtre de modification (voir « Modifier » ci-dessous).
 
@@ -115,4 +117,5 @@ Appuyez sur **⇄** (Afficher en feuille d'exposition) tout à droite : la timel
 ## Zoom
 
 - Faites glisser le nombre de zoom à droite vers la gauche et la droite pour changer la largeur des cases. **Ajuster la timeline à la vue** fait tenir tout le plan dans le panneau.
+- Tournez la molette en maintenant Alt pour zoomer autour du curseur (dans la feuille d'exposition et le [panneau Conte](/fr/storyboard) aussi). Écarter ou pincer deux doigts sur la zone des images zoome aussi, autour du point entre eux (quand **Glissement à 2 doigts** de [Tactile et stylet](/fr/touch-pen) est sur **Écran (déplacer · zoomer · pivoter)**).
 - Activez [Préférences](/fr/preferences) → **Display** → **Frame lines inside blocks** : un trait vertical est tracé pour chaque image, à l'intérieur des blocs aussi.

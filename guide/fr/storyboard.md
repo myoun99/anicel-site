@@ -19,6 +19,7 @@ La timeline du panneau Conte et la [feuille de conte](/fr/sheets) sont entièrem
 ## Travailler les plans
 
 - Sur la ligne **Cut**, sélectionnez des plans, faites-les glisser pour changer l'ordre, et faites glisser leurs bouts pour changer leur durée.
+- Faites glisser le bord avant d'un plan au-delà de sa fin pour supprimer le plan.
 - Un nouveau plan, c'est le **＋** de la pilule **Plan** ; dupliquer et supprimer, c'est **Dupliquer** · **Supprimer** dans la pilule commune.
 - Double-cliquez sur un plan (ou utilisez **Modifier**) pour le renommer.
 - Les [plans liés](/fr/linked-cuts) ont 🔗 à côté du nom du plan.

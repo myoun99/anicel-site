@@ -39,8 +39,9 @@ Exporte un dessin par fichier. La feuille de temps et l'enveloppe de plan s'expo
 | Élément | Contenu |
 |---|---|
 | Format des cellulos | PNG · JPG … |
-| Format de la feuille de temps | PNG · JPG · XDTS |
+| Format de la feuille de temps | PNG · JPG · XDTS. Le XDTS sort en deux fichiers par plan, animation clé (colonne ACTION) et intervalles (colonne CELL) ; choisissez lesquels sortent avec **KEY** · **IB** sous **Cible** (les deux au départ) |
 | Format de l'enveloppe de plan · Taille | Taille du plan / Feuille réelle |
+| Format vidéo · Taille | Une vidéo par plan : MP4 · MOV · GIF (les mêmes codecs que l'onglet Séquence) / **Caméra** (au départ) · **Canevas** |
 | Types à exporter | Cellulos · Storyboard · Décor · Direction · Feuille de temps · Enveloppe de plan · Vidéo |
 | Étiquette | Choix par [étiquette de couleur](/fr/layer-labels) et par prise (Dernière / Prise n) — par ex. seulement la dernière prise de l'animation clé |
 | Calques | **Base** (calques de base) · **Attaches** · **Feuille seule** (lignes mises sur la feuille de temps) · Personnalisé |

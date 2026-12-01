@@ -41,6 +41,8 @@ The attach layers of one base layer can be gathered into folders — for instanc
 - Cut a base layer and its attach layers go with it; paste it and they come back above or below, synced or free, as they were.
 - Cut one attach layer alone and the base stays.
 - Paste a frame block onto a synced row and the block stays; only its picture changes. A linked paste skips synced rows.
+- **Cut** or **Delete** a block that holds a picture on a synced row and the block stays; only its picture is emptied.
+- Drag a selected block on a synced row onto another block and the blocks stay; the block you hold and the block under the cursor trade pictures. Dragging a block from another row onto a synced row's block does the same.
 
 ## Detaching
 

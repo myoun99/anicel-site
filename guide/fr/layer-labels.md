@@ -35,5 +35,6 @@ La case à droite de l'étiquette est la **Prise** (T1–T9, T1 au départ). Aug
 ## Où servent les étiquettes
 
 - **Solo par couleur** : la case étiquette de couleur de la ligne du haut de l'en-tête → ne garde que les lignes de l'étape choisie (annulez avec **Effacer le filtre de repères**).
+- **Solo par prise** : la case prise de la ligne du haut de l'en-tête → ne garde que les lignes de la prise choisie (annulez avec **Effacer le solo de prise**).
 - **Export** : dans [Export](/fr/export) → **Cellulos**, choisissez les lignes à exporter par étiquette et par prise (Dernière / Prise n).
 - **Équipe** : dans **Paramètres** → **Réglages de l’œuvre**, et dans les **Réglages du plan** d'un plan, écrivez qui est responsable de chaque étape. → [Feuille de temps, feuille de conte, enveloppe de plan](/fr/sheets)

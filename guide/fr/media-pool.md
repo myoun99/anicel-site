@@ -16,6 +16,7 @@ Déposez des fichiers sur la fenêtre, ou utilisez **Projet** → **Ouvrir un fi
 | **Fichier** | **Intégrer** (le garde dans le fichier du projet) / **Lier** (pointe vers le fichier extérieur) |
 | **Ajuster** | Taille d’origine · Ajuster, proportions gardées · Étirer, proportions ignorées |
 | **Options** | PSD : Garder les calques / Fusionner les calques · vidéo : Image + son / Image seule / Son seul |
+| L'[étiquette de couleur](/fr/layer-labels) à gauche du nom | L'étiquette d'une ligne qui entre comme calque, choisie en appuyant dessus comme dans la timeline. Elle part de l'étape du nom du dossier et de la marque de correction du nom du fichier (`_BG` · `_BOOK` reçoivent Décors › LO), sinon **Aucune étiquette**. Elle est désactivée sur les lignes qui ne font pas de calque, comme le son ou Médias |
 
 - Dans l'aperçu à droite, réglez l'**IN / OUT** (la plage à utiliser) d'une vidéo ou d'images numérotées. Une ligne qui regroupe des images numérotées affiche sa plage dans la colonne du nom, comme « B1–B5 (5) ».
 - En cas de problème, **n avertissements** s'affiche en bas (par exemple ce qui n'a pas pu être apporté, comme les verrouillages d'un PSD).

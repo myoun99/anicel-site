@@ -48,7 +48,7 @@ La gauche d'une ligne (l'en-tête) contient ces cases, de gauche à droite. Une 
 | **Prise** | T1–T9 |
 | **▸** | Ouvre les pistes (transformation · effets …). → [Effets et transformation](/fr/effects) |
 | **Flèche de feuille** | Si ce calque va sur la [feuille de temps](/fr/sheets) ou en sort |
-| **Icône du type · nom** | **Double-cliquez** sur le nom pour le changer. De petits boutons comme le lien 🔗, le graphique et le repli peuvent se trouver à côté du nom |
+| **Icône du type · nom** | Sur une ligne animation, storyboard ou image (sauf un calque attaché), appuyez sur l'icône du type pour la faire passer à **Image**, **Animation** ou **Storyboard**. Un type que la ligne ne peut pas prendre est grisé (un seul storyboard par plan ; image seulement pour une ligne d'un bloc au plus). **Double-cliquez** sur le nom pour le changer. De petits boutons comme le lien 🔗, le graphique et le repli peuvent se trouver à côté du nom |
 | **Écrêtage** | Masque d’écrêtage sur le calque inférieur (n'apparaît qu'à l'intérieur du dessin du calque en dessous) |
 | **FX** | Contourne / applique d'un coup tous les effets de ce calque |
 | **Pelure d'oignon** | La pelure d'oignon de ce calque. → [Pelure d'oignon](/fr/onion-skin) |
@@ -67,6 +67,7 @@ Appuyez sur une case de la ligne du haut de l'en-tête pour ouvrir le menu de ce
 | Section | Afficher les lignes SE · Afficher les lignes caméra |
 | Feuille | Tout mettre sur la feuille / Tout retirer de la feuille · Solo des lignes sur la feuille |
 | Étiquette de couleur | Solo par couleur · Effacer le filtre de repères |
+| Prise | Solo par prise · Effacer le solo de prise |
 | Type | Solo par type |
 | Écrêtage | Libérer tous les masques d’écrêtage · Solo des calques écrêtés |
 | FX | Appliquer tous les FX / Contourner tous les FX · Solo des lignes avec FX |

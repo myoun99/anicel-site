@@ -32,6 +32,8 @@ Sélectionnez un calque et ajoutez des effets depuis le bouton **Fx** de la time
 - Ils s'appliquent dans l'ordre depuis le haut. Vous pouvez changer l'ordre librement.
 - La case **fx** d'une ligne de calque contourne / applique d'un coup tous les effets de ce calque.
 - Pour en retirer un, sélectionnez sa ligne de tête et appuyez sur **Supprimer**.
+- Le bouton à droite de **fx** sur une ligne de tête (**Pixelliser**) fige cet effet dans le dessin tel qu'il s'affiche, avec les effets activés au-dessus de lui. Sur la ligne de tête de la transformation, il fige tous les effets activés et la transformation ; il est grisé quand il ne changerait rien.
+- Ouvrez un fichier de plug-in FX (`.anifx`) avec **Projet** → **Ouvrir un fichier** ou déposez-le sur la fenêtre : la fenêtre **Installer le plug-in FX** s'ouvre, et **Installer** l'ajoute sous **Plug-ins de cet appareil** dans le menu du bouton **Fx**. Pour le retirer, utilisez le bouton corbeille de sa ligne (**Supprimer le plug-in**).
 - Pour en mettre un sur tous les calques en dessous, utilisez un [calque de réglage](/fr/adjustment-layers).
 - Les lignes caméra et transition n'en ont pas. Les [calques attachés](/fr/attach-layers) suivent la transformation et les effets du calque de base (les calques attachés à un calque storyboard ont les leurs).
 - **FX de calque** dans [Export](/fr/export) : FX activés / Base seule / FX désactivés.

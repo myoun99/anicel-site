@@ -24,6 +24,7 @@ Tout se fait depuis le menu **Projet** (icône de dossier) en haut à gauche.
 - **Ouvrir un dossier** : ouvre les fichiers d'un dossier dans la fenêtre d'import, comme si vous les aviez tous choisis d'un coup.
 - **Projets récents** : les fichiers ouverts récemment. Pour un fichier déplacé qui est introuvable, indiquez son nouvel emplacement avec **Reconnecter**.
 - Déposez un fichier sur une [visionneuse](/fr/screen) et il s'affiche dans cette visionneuse au lieu de s'ouvrir comme projet.
+- Ouvrez un fichier `.anicel` depuis l'app Fichiers sur iPad ou depuis le Finder sur Mac : il s'ouvre dans Anicel, comme si vous l'aviez déposé sur la fenêtre.
 
 ### Fichiers TVPaint et CLIP STUDIO
 
@@ -55,6 +56,7 @@ Quand un autre programme utilise le fichier, que le fichier est en lecture seule
 - Pour la garder, enregistrez-la où vous voulez avec **Projet** → **Sauvegarder la copie d'échec**, ou utilisez **Enregistrer sous**.
 - Une fois la cause réglée, enregistrez de nouveau : cela va dans le fichier d'origine.
 - Si le fichier d'un projet ouvert est supprimé ou déplacé, l'application vous le signale. S'il est dans la corbeille, restaurez-le alors.
+- Si l'application se ferme au milieu d'un **Enregistrer sous** et laisse le fichier derrière elle, le lancement suivant demande dans **Projet non enregistré** s'il faut l'ouvrir. **Oui** l'ouvre dans un nouvel onglet sans emplacement (le prochain **Enregistrer** demande donc d'abord où), **Non** jette le fichier.
 
 ## Cloud et tablettes
 

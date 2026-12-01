@@ -10,7 +10,8 @@
 
 - **Colour wheel** — the ring picks the hue, the triangle saturation and brightness. The **recent** 10 colors and the **default palette** sit under it.
 - Press the hex or R · G · B number on the bottom row to type it.
-- **Palette** — press a slot for its color; **press an empty slot and the current color goes into it**. Drag a slot to move it. **−** removes the current colour; **⋯** holds **Make default** (the palette under the wheel and RGB tabs) · **Duplicate** · **Export** · **Delete**.
+- **Palette** — press a slot for its color; **press an empty slot and the current color goes into it**. Drag a slot to move it. **−** removes the current colour; **⋯** holds **Rename** · **Make default** (the palette under the wheel and RGB tabs) · **Duplicate** · **Export** · **Delete**.
+- Press a palette's name to fold or unfold it; drag the name to change the order of the palettes. Turn on the lock left of **−** (**Lock the palette**) and a press only picks a colour (no putting in, moving or removing), and a row with no colour takes no room.
 - **Recent** — the colors your strokes used, newest first.
 
 ## Picking up a color from elsewhere
@@ -29,3 +30,5 @@ Use **Color Edit** in the timeline's Shared pill to change the drawings of the s
 | Clear Pixels | Empties the drawing |
 | Binarize | Removes semi-transparent edges — at or above the threshold becomes opaque, below it transparent (colors stay) |
 | Cut Pixels · Copy Pixels · Paste Pixels Above · Paste Pixels Below | Moving pixels drawing by drawing |
+
+On the Binarize · Delete Color · Keep Color rows, turn on **Preview** right of the value bar to see the result on the canvas before you run it. Only one preview is on at a time, and closing the menu turns it off.

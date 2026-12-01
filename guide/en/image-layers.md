@@ -33,5 +33,6 @@ Choose **Rasterize** when you import.
 ## Good to know
 
 - An image layer covers the whole cut with one picture. You can empty the picture, but you don't split it into cells.
+- Drag a block from another row onto an image layer's block (not a reference one) and the blocks stay; they trade pictures — as on a [synced attach row](/en/attach-layers).
 - It has no onion skin. Clipping, blend, effects and transform work.
 - Between [linked cuts](/en/linked-cuts), image layers with **the same name** are linked.

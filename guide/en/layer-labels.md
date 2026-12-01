@@ -35,5 +35,6 @@ The cell to the right of the label is the **Take** (T1–T9, T1 at first). Raise
 ## Where labels are used
 
 - **Solo color**: the color label cell on the rail's head row → keeps only the rows of the stage you pick (undo it with **Clear mark filter**).
+- **Solo take**: the take cell on the rail's head row → keeps only the rows on the take you pick (undo it with **Clear take solo**).
 - **Export**: in [Export](/en/export) → **Cels**, choose which rows to export by label and take (Latest / Take n).
 - **Staff**: in **Settings** → **Work settings**, and in a cut's **Cut settings**, write who is in charge of each stage. → [Timesheet, conte sheet, cut envelope](/en/sheets)

@@ -39,7 +39,7 @@ Le panneau **Réglages de l'outil** n'affiche que les réglages que vous avez ch
 | **Pointe** | Forme de la pointe (on peut ajouter une pointe depuis une image) · Méthode de répétition · Dureté · Anticrénelage · Rondeur · Angle (Sens du trait · Sens du stylet · Rotation du stylet · Aléatoire) · Espacement |
 | **Mélange** | Mélanger au fond / Flouter · Quantité de peinture · Densité de peinture · Étirement de la couleur |
 | **Dispersion** | Dispersion % · Nombre (1–16) · Deux axes |
-| **Texture** | Pointe double (Échelle · Densité · Dual blend) · Texture (Échelle · Densité · Produit/Hauteur · Invert · Brightness · Contrast) |
+| **Texture** | Pointe double (Échelle · Densité · Fusion double · pour le second trait : Rondeur · Angle · Espacement · Dispersion · Nombre · Deux axes) · Texture (Échelle · Densité · Produit/Hauteur · Inverser · Luminosité · Contraste) |
 | **Début et fin** | Début · Fin · Taille aux extrémités · Débit aux extrémités |
 | **Correction** | Angles vifs · Stabilisateur (0–100, Selon la vitesse) · Lissage après tracé (0–100, ajusté selon la vitesse et le zoom) · Courbe de Bézier |
 

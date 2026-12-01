@@ -41,6 +41,8 @@ Les calques attachés à une même base peuvent être rangés dans des dossiers 
 - Coupez un calque de base et ses calques attachés partent avec lui ; collez-le et ils reviennent au-dessus ou en dessous, synchronisés ou libres, comme avant.
 - Coupez un seul calque attaché et la base reste.
 - Collez un bloc de frame sur une ligne synchronisée : le bloc reste, seule son image change. Un collage lié saute les lignes synchronisées.
+- Sur une ligne synchronisée, **Couper** ou **Supprimer** un bloc qui a une image : le bloc reste, seule son image est vidée.
+- Faites glisser un bloc sélectionné d'une ligne synchronisée sur un autre bloc : les blocs restent, le bloc saisi et le bloc sous le curseur échangent leurs images. Faire glisser un bloc d'une autre ligne sur un bloc d'une ligne synchronisée fait de même.
 
 ## Détacher
 

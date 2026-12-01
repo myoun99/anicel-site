@@ -24,6 +24,7 @@ You do this from the **Project** (folder icon) menu at the top left.
 - **Open Folder**: opens the files in a folder in the import window, the same as picking them all at once.
 - **Recent projects**: files you opened recently. For a file that moved and can't be found, tell the app its new place with **Reconnect**.
 - Drop a file onto a [viewer](/en/screen) and it shows in that viewer instead of opening as a project.
+- Open a `.anicel` file from the Files app on an iPad or from the Finder on a Mac and it opens in Anicel, the same as dropping it onto the window.
 
 ### TVPaint and CLIP STUDIO files
 
@@ -55,6 +56,7 @@ When another program is using the file, the file is read-only, there isn't enoug
 - To keep it, save it where you want with **Project** → **Back up failed copy**, or use **Save as**.
 - Once the cause is gone, save again and it goes to the original file.
 - If the file of an open project is deleted or moved, the app tells you. If it is in the trash, restore it then.
+- If the app closes partway through **Save as** and leaves the file behind, the next launch asks in **Project not saved** whether to open it. **Yes** opens it in a new tab with no place to save to (so the next **Save** asks where first); **No** throws the file away.
 
 ## On cloud storage and tablets
 

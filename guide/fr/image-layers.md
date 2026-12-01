@@ -33,5 +33,6 @@ Choisissez **Pixelliser** à l'import.
 ## Bon à savoir
 
 - Un calque image couvre tout le plan avec une seule image. Vous pouvez vider l'image, mais pas la découper en cases.
+- Faites glisser un bloc d'une autre ligne sur le bloc d'un calque image (pas de référence) : les blocs restent et échangent leurs images — comme sur une [ligne attachée synchronisée](/fr/attach-layers).
 - Il n'a pas de pelure d'oignon. Écrêtage, fusion, effets et transformation fonctionnent.
 - Entre [plans liés](/fr/linked-cuts), les calques image qui portent **le même nom** sont liés.

@@ -39,7 +39,7 @@ The **Tool settings** panel shows only the settings you chose from the current b
 | **Brush tip** | Tip shape (you can add a tip from an image) · Repeat Method · Hardness · Anti-alias · Roundness · Angle (Line Direction · Pen Direction · Barrel Rotation · Random) · Spacing |
 | **Mixing** | Mix with ground / Blur · Paint amount · Paint density · Colour stretch |
 | **Scattering** | Scatter % · Count (1–16) · Both Axes |
-| **Texture** | Dual Tip (Scale · Density · Blend) · Texture (Scale · Density · Multiply/Height · Invert · Brightness · Contrast) |
+| **Texture** | Dual Tip (Scale · Density · Blend · the second stroke's Roundness · Angle · Spacing · Scatter · Count · Both Axes) · Texture (Scale · Density · Multiply/Height · Invert · Brightness · Contrast) |
 | **Start and end** | Start · End · Size at the ends · Flow at the ends |
 | **Correction** | Sharpen corners · Stabilizer (0–100, By speed) · Post-correction (0–100, adjusted by speed and zoom) · Bezier curve |
 

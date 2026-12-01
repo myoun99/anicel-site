@@ -22,6 +22,7 @@ La timeline et la feuille de temps sont entièrement synchronisées. Vous travai
 | **SE** | Créer des blocs portant le nom et les dialogues d'un [SE](/fr/sound-layers) | Noms et dialogues dans la colonne SE |
 | **CAM** | Modifier la caméra et les indications de prise de vue | Dans la colonne CAM : les noms et mouvements des clés caméra (PAN · T.U · T.B), et les lignes de [direction](/fr/camera-section) et de [transition](/fr/camera-section) |
 
+- Les lignes d'images se lisent par leur [étiquette de couleur](/fr/layer-labels), pas par leur type de calque. Une ligne étiquetée **Décors** devient un BOOK : avec une seule image, elle s'écrit entre les colonnes de cellulos, sous le nom de la ligne suivi du numéro de l'image (par ex. BOOK1) ; avec plusieurs, elle a sa propre colonne côté ACTION, mais ne compte dans aucune étape (ni dans les nombres de l'enveloppe de plan).
 - Les mouvements et changements de scène de la section CAM vont aussi dans la **colonne mémo** en texte fixe : les mêmes lignes que la feuille de conte, sans les durées. La colonne mémo a deux côtés ; quand la gauche est pleine, elle continue en haut de la droite.
 - Les lignes qui vont sur la feuille se règlent avec la flèche de feuille de chaque ligne de calque. → [Les calques en bref](/fr/layers)
 - Vous pouvez passer d'un affichage à l'autre : **Feuille de notation** (abrégée avec des mots comme répétition et maintien — *tome*, 止め) / **Feuille de données** (une case à la fois, exactement comme à l'export).

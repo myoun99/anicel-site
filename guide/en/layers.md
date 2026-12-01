@@ -48,7 +48,7 @@ The left of a row (the rail) has these cells, from the left. A cell that doesn't
 | **Take** | T1–T9 |
 | **▸** | Opens the lanes (transform · effects …). → [Effects and transform](/en/effects) |
 | **Sheet arrow** | Whether this layer goes on the [timesheet](/en/sheets) or comes off it |
-| **Kind icon · name** | **Double-click** the name to change it. Small buttons such as link 🔗, graph and fold may sit beside the name |
+| **Kind icon · name** | On an animation, storyboard or image row (not an attach row), press the kind icon to switch it between **Image** · **Animation** · **Storyboard**. A kind it can't become is grayed out (one storyboard per cut; image only for a row of one block or none). **Double-click** the name to change it. Small buttons such as link 🔗, graph and fold may sit beside the name |
 | **Clipping** | Clip to layer below (shows only inside the drawing of the layer below) |
 | **FX** | Bypasses / applies all of this layer's effects at once |
 | **Onion skin** | This layer's onion skin. → [Onion skin](/en/onion-skin) |
@@ -67,6 +67,7 @@ Press a cell in the top row of the rail to open a menu for that cell.
 | Section | Show SE rows · Show camera rows |
 | Sheet | All on timesheet / All off timesheet · Solo sheet-on rows |
 | Color label | Solo color · Clear mark filter |
+| Take | Solo take · Clear take solo |
 | Kind | Solo kind |
 | Clipping | Release all clipping · Solo clipped layers |
 | FX | Apply all fx / Bypass all fx · Solo fx-on rows |

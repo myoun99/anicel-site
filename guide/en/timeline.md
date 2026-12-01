@@ -6,6 +6,7 @@ The panel for the current cut's layers and time. **One row is one layer; across 
 
 - One block is one drawing. The big number is the drawing's name; the small number at the block's end is its length (in frames).
 - The tabs at the bottom of the panel switch between the **Timeline** and the [Conte panel](/en/storyboard).
+- The button at the left end of the ruler (the numbered row at the top) picks how it counts — **Frames** · **Seconds+frames** · **Pages** (the numbers restart on each page, and a page's turn reads like p2). Double-click the ruler to open the **New Marker** window (**Edit Marker** over a marker, with **Delete** there too) and set its **Text** · **Color** · **Length**; drag a placed marker to move it.
 
 ## The command bar at the top
 
@@ -22,6 +23,7 @@ Blocks, cells, layers, keys and the cut blocks of the [Conte panel](/en/storyboa
 
 - **The first drag selects** (one or several, across several rows too).
 - **Drag the selection again to move it.** A selection across several rows moves together, whichever row you grab.
+- Drag a block's front edge backward and the block glued in front of it stretches along; past the block's end, the blocks it passes are deleted. With several blocks selected, dragging a front edge backward thins them out, skipping as many blocks as the frames you pulled (one frame keeps 1, 3, 5, 7…; two keep 1, 4, 7…).
 - If a moved drawing lands on a drawing of the same name on its row, you are asked whether to link them.
 - **Double-click** a block to open its edit window (see "Edit" below).
 
@@ -115,4 +117,5 @@ Press **⇄** (Show X-sheet) at the right end, and the timeline turns **vertical
 ## Zoom
 
 - Drag the zoom number on the right left and right to change the cell width. **Timeline Zoom to Fit** fits the whole cut in the panel.
+- Turn the wheel with Alt held to zoom around the cursor (on the X-sheet and the [Conte panel](/en/storyboard) too). Spreading or pinching two fingers on the frame area zooms as well, around the point between them (when **2-finger drag** in [Touch and pen](/en/touch-pen) is **Screen (pan · zoom · rotate)**).
 - Turn on [Preferences](/en/preferences) → **Display** → **Frame lines inside blocks**, and a vertical line is drawn for every frame inside blocks too.

@@ -6,13 +6,13 @@ Des plans qui utilisent ensemble les mêmes dessins. Corrigez un dessin dans un 
 
 ![](img/menu-cut.png ':size=820')
 
-- Appuyez sur **Plan** en haut de la timeline → **Créer un plan lié** : crée juste après le plan courant un nouveau plan qui partage ses dessins. Son timing et ses clés caméra sont vides au départ ; il reprend les repères, l'étiquette de couleur du plan, la longueur de feuille et les noms de l'équipe.
+- Appuyez sur **Plan** en haut de la timeline → **Créer un plan lié** : crée juste après le plan courant un nouveau plan qui partage ses dessins. Son timing et ses clés caméra sont vides au départ ; il reprend les repères, l'étiquette de couleur du plan, la longueur de feuille et les noms de l'équipe. Sa fenêtre ne demande que le **Nom** ; la taille du canevas est fixée sur celle du plan courant.
 - Appuyez sur **Plan** en haut de la timeline → **Convertir en plan lié** : lie un plan existant au plan courant (l'origine).
   - Les calques de même nom deviennent un seul dessin partagé, et les dessins de même nom sont remplacés par ceux de l'origine. Un calque qui n'existe que d'un côté est créé de l'autre côté avec un timing vide.
   - Si l'origine est déjà liée à d'autres plans, ces plans sont liés aussi. Si le plan choisi est lié à d'autres plans liés, les deux groupes n'en font plus qu'un.
   - Si les tailles de canevas diffèrent, elles sont alignées sur la taille de l'origine.
   - Une seule annulation rétablit tous les plans touchés par la conversion.
-- Pour commencer aussi avec le même timing, dupliquez le plan puis convertissez-le en plan lié.
+- Pour commencer aussi avec le même timing, dupliquez le plan puis convertissez-le en plan lié. Dans le [panneau Conte](/fr/storyboard), **Copier** un bloc de plan puis **Coller lié** dans la même timeline le fait en une fois — un plan lié tel quel, durée, timing, clés caméra et conte compris.
 
 ## Partagé, et propre à chaque plan
 

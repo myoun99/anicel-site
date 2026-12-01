@@ -16,6 +16,7 @@ Drop files onto the window, or use **Project** → **Open File** / **Open Folder
 | **File** | **Keep** (holds it inside the project file) / **Link** (points at the outside file) |
 | **Fit** | Original size · Fit, keep ratio · Stretch, ignore ratio |
 | **Options** | PSD: Keep layers / Merge layers · movie: Picture + sound / Picture only / Sound only |
+| The [color label](/en/layer-labels) left of the name | The label of a row that comes in as a layer, picked by pressing it as on the timeline. It starts from the stage in the folder's name and the revision mark in the file's name (`_BG` · `_BOOK` get Art LO), and is **No label** otherwise. It is off on rows that make no layer, such as sound or Media |
 
 - In the preview on the right, set the **IN / OUT** (the range to use) of a movie or numbered pictures. A row that gathers numbered pictures shows its range in the name column, as in "B1–B5 (5)".
 - If something is wrong, **n warnings** appear at the bottom (for example, things that couldn't be brought in, such as a PSD's locks).

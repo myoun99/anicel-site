@@ -19,6 +19,7 @@ The Conte panel's timeline and the [conte sheet](/en/sheets) are fully in sync. 
 ## Working with cuts
 
 - On the **Cut** row, select cuts, drag them to change the order, and drag their ends to change their length.
+- Drag a cut's front edge past the cut's end to delete the cut.
 - A new cut is the **＋** of the **Cut** pill; duplicate and delete are **Duplicate** · **Delete** in the **Shared** pill.
 - Double-click a cut (or use **Edit**) to rename it.
 - [Linked cuts](/en/linked-cuts) have 🔗 beside the cut name.

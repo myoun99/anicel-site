@@ -6,13 +6,13 @@ Cuts that use the same drawings together. Fix a drawing in one cut and the fix s
 
 ![](img/menu-cut.png ':size=820')
 
-- Press **Cut** at the top of the timeline → **Create linked cut**: makes a new cut right after the current one that shares its drawings. Its timing and camera keys start empty; it takes over the guides, the cut's color label, the sheet length and the staff names.
+- Press **Cut** at the top of the timeline → **Create linked cut**: makes a new cut right after the current one that shares its drawings. Its timing and camera keys start empty; it takes over the guides, the cut's color label, the sheet length and the staff names. Its window asks only for the **Name**; the canvas size is fixed to the current cut's.
 - Press **Cut** at the top of the timeline → **Convert to linked cut**: links an existing cut with the current cut (the origin).
   - Layers with the same name become one shared picture, and drawings with the same name are replaced by the origin's. A layer that only one side has is made on the other side with empty timing.
   - If the origin is already linked with other cuts, those cuts are linked too. If the cut you picked is linked with other linked cuts, the two groups merge into one.
   - If the canvas sizes differ, they are matched to the origin's size.
   - One undo brings back every cut the conversion touched.
-- To start with the same timing too, duplicate the cut and then convert it to a linked cut.
+- To start with the same timing too, duplicate the cut and then convert it to a linked cut. On the [Conte panel](/en/storyboard), **Copy** a cut block and **Paste linked** within the same timeline to do it in one go — a linked cut as the copy stands, length, timing, camera keys and conte included.
 
 ## Shared, and each cut's own
 
