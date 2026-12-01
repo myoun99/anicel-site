@@ -68,9 +68,11 @@
       </p>
     </div>
 
-    <!-- The app's own screens, as the guide's shot generator draws them in
-         each language (test/guide_shots in the app): one picture per step
-         below, in the order a cut goes through them. -->
+    <!-- The app's own screens on あるふぁYOU's cuts, as the store pictures
+         are shot in each language (test/store_shots in the app) — the ten
+         the Microsoft Store shows, in their order, under the store's own
+         captions (user 2026-12-02). They live in shots/<language>/, apart
+         from the guide's pictures, which its pages name. -->
     <div class="shots">
       <div class="shots-nav">
         <button type="button" data-shots="-1" aria-label="Previous">←</button>
@@ -78,32 +80,44 @@
       </div>
       <div class="shots-track">
         <figure class="shot" style="--ar:1.778">
-          <img data-shot="overview-conte" width="1920" height="1080" alt="">
-          <figcaption><span data-lang="ja">コンテの作業画面 — コンテパネルとコンテ用紙が同期します</span><span data-lang="ko">콘티 작업 화면 — 콘티 패널과 콘티 용지가 동기화됩니다</span><span data-lang="en">The storyboard workspace — the Conte panel and the conte sheet in sync</span><span data-lang="fr">L'espace de travail du storyboard — le panneau Conte et la feuille de conte synchronisés</span><span data-lang="zhHans">分镜工作界面 — 分镜面板与分镜用纸同步</span></figcaption>
-        </figure>
-        <figure class="shot" style="--ar:0.884">
-          <img data-shot="conte-paper" width="1358" height="1536" alt="" loading="lazy">
-          <figcaption><span data-lang="ja">コンテ用紙 — セリフは SE ブロックからそのまま</span><span data-lang="ko">콘티 용지 — 대사는 SE 블록에서 그대로</span><span data-lang="en">The conte sheet — dialogue comes straight from the SE blocks</span><span data-lang="fr">La feuille de conte — les dialogues viennent tout droit des blocs SE</span><span data-lang="zhHans">分镜用纸 — 台词直接来自 SE 区块</span></figcaption>
-        </figure>
-        <figure class="shot" style="--ar:3.062">
-          <img data-shot="sound" width="2376" height="776" alt="" loading="lazy">
-          <figcaption><span data-lang="ja">セリフ・効果音を波形を見ながら絵に合わせる</span><span data-lang="ko">대사 · 효과음을 파형을 보며 그림에 맞춥니다</span><span data-lang="en">Time dialogue and sound effects to the drawings by their waveform</span><span data-lang="fr">Calez dialogues et bruitages sur les dessins grâce à leur forme d'onde</span><span data-lang="zhHans">对着波形，让台词和音效与画面对上时间</span></figcaption>
+          <img data-shot="1-finish" width="1920" height="1080" alt="">
+          <figcaption><span data-lang="ja">作画の作業画面 — タイムラインとタイムシートが同期します</span><span data-lang="ko">작화 작업 화면 — 타임라인과 타임시트가 동기화됩니다</span><span data-lang="en">The drawing workspace — the timeline and the timesheet in sync</span><span data-lang="fr">L'espace de dessin — la timeline et la feuille de temps synchronisées</span><span data-lang="zhHans">作画工作界面 — 时间轴与摄影表同步</span></figcaption>
         </figure>
         <figure class="shot" style="--ar:1.778">
-          <img data-shot="overview" width="1920" height="1080" alt="" loading="lazy">
-          <figcaption><span data-lang="ja">原画の作業画面 — タイムラインとタイムシートが同期します</span><span data-lang="ko">원화 작업 화면 — 타임라인과 타임시트가 동기화됩니다</span><span data-lang="en">The key animation workspace — the timeline and the timesheet in sync</span><span data-lang="fr">L'espace de travail de l'animation clé — la timeline et la feuille de temps synchronisées</span><span data-lang="zhHans">原画工作界面 — 时间轴与摄影表同步</span></figcaption>
+          <img data-shot="2-cuts" width="1920" height="1080" alt="" loading="lazy">
+          <figcaption><span data-lang="ja">複数のカットをひとつのプロジェクトで — コンテパネルにカットが順に並びます</span><span data-lang="ko">컷 여러 개를 한 프로젝트에서 — 콘티 패널에 컷이 순서대로 늘어섭니다</span><span data-lang="en">Many cuts in one project — lined up in order in the Conte panel</span><span data-lang="fr">Plusieurs plans dans un même projet — alignés dans l'ordre dans le panneau Conte</span><span data-lang="zhHans">多个镜头在同一个项目里 — 在分镜面板中按顺序排列</span></figcaption>
         </figure>
-        <figure class="shot" style="--ar:0.884">
-          <img data-shot="timesheet" width="1358" height="1536" alt="" loading="lazy">
-          <figcaption><span data-lang="ja">タイムシート — 変えたことがその場で記入される</span><span data-lang="ko">타임시트 — 바꾼 것이 그 자리에서 찍힙니다</span><span data-lang="en">The timesheet — what you change is written on the spot</span><span data-lang="fr">La feuille de temps — ce que vous changez s'y écrit aussitôt</span><span data-lang="zhHans">摄影表 — 改动当场写上</span></figcaption>
+        <figure class="shot" style="--ar:1.778">
+          <img data-shot="3-conte" width="1920" height="1080" alt="" loading="lazy">
+          <figcaption><span data-lang="ja">絵コンテ — コンテパネルで絵コンテレイヤーを作って描くと、コンテ用紙の画面欄にそのまま入ります</span><span data-lang="ko">콘티 — 콘티 패널에서 콘티 레이어를 만들어 그리면, 콘티 용지의 화면 칸에 그대로 들어갑니다</span><span data-lang="en">Storyboarding — make a storyboard layer in the Conte panel and draw: it goes straight into the picture column of the conte sheet</span><span data-lang="fr">Le storyboard — créez un calque storyboard dans le panneau Conte et dessinez : il entre directement dans la colonne image de la feuille de conte</span><span data-lang="zhHans">分镜 — 在分镜面板中建立分镜图层来画，画直接进入分镜纸的画面栏</span></figcaption>
         </figure>
-        <figure class="shot" style="--ar:2.135">
-          <img data-shot="labels" width="1640" height="768" alt="" loading="lazy">
-          <figcaption><span data-lang="ja">工程ラベル — ラフ原・原画・動画・仕上げ</span><span data-lang="ko">공정 라벨 — 러프원화 · 원화 · 동화 · 시아게</span><span data-lang="en">Process labels — Rough Key, Key, Inbetween, Finish</span><span data-lang="fr">Étiquettes d'étape — Clé brute, Animation clé, Intervalles, Finition</span><span data-lang="zhHans">工序标签 — Rough Key · Key · Inbetween · Finish</span></figcaption>
+        <figure class="shot" style="--ar:1.778">
+          <img data-shot="5-inbetween" width="1920" height="1080" alt="" loading="lazy">
+          <figcaption><span data-lang="ja">線・塗り・影はアタッチで本体セルのタイミングに付いていく</span><span data-lang="ko">선 · 칠 · 그림자는 어태치로 본체 셀의 타이밍을 따라갑니다</span><span data-lang="en">Line, fill and shadow layers follow their cel's timing as attach layers</span><span data-lang="fr">Traits, aplats et ombres suivent le timing de leur cellulo en attaches</span><span data-lang="zhHans">线、色、影作为附属图层跟随本体赛璐珞的时间</span></figcaption>
         </figure>
-        <figure class="shot" style="--ar:2.302">
-          <img data-shot="lane-graph" width="2376" height="1032" alt="" loading="lazy">
-          <figcaption><span data-lang="ja">エフェクトとキーフレーム、値・速度グラフ</span><span data-lang="ko">이펙트와 키프레임, 값 · 속도 그래프</span><span data-lang="en">Effects, keyframes, and value and speed graphs</span><span data-lang="fr">Effets, clés, et graphes de valeur et de vitesse</span><span data-lang="zhHans">效果、关键帧，以及数值和速度曲线</span></figcaption>
+        <figure class="shot" style="--ar:1.778">
+          <img data-shot="6-timesheet" width="1920" height="1080" alt="" loading="lazy">
+          <figcaption><span data-lang="ja">タイムシート — セルもカメラワーク(T.B)も、変えたことがその場で記入される</span><span data-lang="ko">타임시트 — 셀도 카메라워크(T.B)도, 바꾼 것이 그 자리에서 찍힙니다</span><span data-lang="en">The timesheet — cels and camera moves (T.B) alike, written on the spot as you change them</span><span data-lang="fr">La feuille de temps — cellulos et mouvements de caméra (T.B) s'y écrivent dès que vous les changez</span><span data-lang="zhHans">摄影表 — 赛璐珞和镜头运动（T.B）都随改动当场写上</span></figcaption>
+        </figure>
+        <figure class="shot" style="--ar:1.778">
+          <img data-shot="7-camera" width="1920" height="1080" alt="" loading="lazy">
+          <figcaption><span data-lang="ja">カメラパスを空間で — キーごとのフレームと中心の軌跡</span><span data-lang="ko">카메라 경로를 공간으로 — 키마다의 프레임과 중심이 지나는 선</span><span data-lang="en">The camera path in space — every key's frame and the line its center walks</span><span data-lang="fr">La trajectoire de la caméra dans l'espace — le cadre de chaque clé et la ligne de son centre</span><span data-lang="zhHans">在空间中查看摄影机路径 — 每个关键帧的取景框与中心轨迹</span></figcaption>
+        </figure>
+        <figure class="shot" style="--ar:1.778">
+          <img data-shot="10-export-cels" width="1920" height="1080" alt="" loading="lazy">
+          <figcaption><span data-lang="ja">セル出力 — 工程ラベルを選ぶと、その工程のセル・タイムシート・カット袋をまとめて書き出せます</span><span data-lang="ko">셀 출력 — 공정 라벨을 고르면 그 공정의 셀 · 타임시트 · 컷 봉투를 한 번에 내보냅니다</span><span data-lang="en">Cel export — pick a process label and export that stage's cels, timesheet and cut envelope in one go</span><span data-lang="fr">L'export des cellulos — choisissez une étiquette d'étape et exportez d'un coup ses cellulos, la feuille de temps et l'enveloppe de plan</span><span data-lang="zhHans">赛璐珞导出 — 选择工序标签，一次导出该工序的赛璐珞、摄影表和卡袋</span></figcaption>
+        </figure>
+        <figure class="shot" style="--ar:1.778">
+          <img data-shot="11-export-conte" width="1920" height="1080" alt="" loading="lazy">
+          <figcaption><span data-lang="ja">コンテ出力 — コンテ用紙を、見えているとおりに PDF や画像で書き出します</span><span data-lang="ko">콘티 출력 — 콘티 용지를 보이는 그대로 PDF나 그림으로 내보냅니다</span><span data-lang="en">Conte export — the conte sheet, exactly as you see it, as a PDF or as images</span><span data-lang="fr">L'export du conte — la feuille de conte telle que vous la voyez, en PDF ou en images</span><span data-lang="zhHans">分镜导出 — 分镜用纸按所见原样导出为 PDF 或图片</span></figcaption>
+        </figure>
+        <figure class="shot" style="--ar:1.778">
+          <img data-shot="12-viewer" width="1920" height="1080" alt="" loading="lazy">
+          <figcaption><span data-lang="ja">サブビューア — 設定やコンテを横に開いて、見ながら描けます</span><span data-lang="ko">서브 뷰어 — 설정이나 콘티를 옆에 띄워 놓고 보면서 그릴 수 있습니다</span><span data-lang="en">Sub Viewer — keep the character sheets or the conte open beside the drawing as you work</span><span data-lang="fr">La visionneuse secondaire — gardez les fiches de personnages ou le conte ouverts à côté du dessin</span><span data-lang="zhHans">副查看器 — 把设定或分镜开在旁边，边看边画</span></figcaption>
+        </figure>
+        <figure class="shot" style="--ar:1.778">
+          <img data-shot="13-media-pool" width="1920" height="1080" alt="" loading="lazy">
+          <figcaption><span data-lang="ja">メディアパネル — コンテ・設定・音楽を入れておけば、いつでもビューアで開いたり、タイムラインに配置したりできます</span><span data-lang="ko">미디어 패널 — 콘티 · 설정 · 음악을 넣어 두면 언제든 뷰어로 열거나 타임라인에 배치할 수 있습니다</span><span data-lang="en">Media panel — add the conte, the character sheets and the music; open them in the viewer any time, or place them on the timeline</span><span data-lang="fr">Le panneau Médias — ajoutez conte, fiches de personnages et musique : ouvrez-les à tout moment dans la visionneuse ou placez-les sur la timeline</span><span data-lang="zhHans">媒体面板 — 放入分镜、设定和音乐，随时在查看器中打开，或放到时间轴上</span></figcaption>
         </figure>
       </div>
     </div>
@@ -186,6 +200,8 @@
               <li>シートにも紙のように直接書き込めます。</li>
               <li>中割りマーク(○・●)をコマごとに、または n コマおきにまとめて付けます。</li>
               <li>レイヤーにラフ原・原画・作画監督修正などの工程ラベルを付けて分けます。</li>
+              <li><b>サブビューア</b> — 設定やコンテを開いて、見ながら描けます。</li>
+              <li><b>メディアパネル</b> — コンテ・設定・音楽を入れておけば、いつでもビューアで開いたり、タイムラインに配置したりできます。</li>
               <li>カットごとにカンバスサイズを別々に決められます。長い PAN の背景が必要なカットだけを広くする、といった使い方です。</li>
               <li>兼用カットは絵をひとつの素材として共有します。あるカットで直すとつながったカットにも反映され、タイミングはカットごとに決めます。</li>
             </ul>
@@ -197,6 +213,8 @@
               <li>시트에도 종이처럼 바로 써넣습니다.</li>
               <li>중간나누기 마크(○ · ●)를 칸마다, 또는 n코마 간격으로 한 번에 찍습니다.</li>
               <li>레이어에 러프원화 · 원화 · 작화감독 수정 같은 공정 라벨을 붙여 나눕니다.</li>
+              <li><b>서브 뷰어</b> — 설정이나 콘티를 띄워 놓고 보면서 그립니다.</li>
+              <li><b>미디어 패널</b> — 콘티 · 설정 · 음악을 넣어 두고, 언제든 뷰어로 열거나 타임라인에 배치합니다.</li>
               <li>컷마다 캔버스 크기를 따로 정합니다. 긴 PAN 배경이 필요한 컷만 넓게 만드는 식입니다.</li>
               <li>겸용컷은 그림을 하나의 소재로 같이 씁니다. 한 컷에서 고치면 이어진 컷에도 반영되고, 타이밍은 컷마다 따로 정합니다.</li>
             </ul>
@@ -208,6 +226,8 @@
               <li>Write on the sheet itself, as on paper.</li>
               <li>Put in-between marks (○ · ●) cell by cell, or every n frames in one go.</li>
               <li>Split layers by process with labels such as Rough Key, Key and Animation Director corrections.</li>
+              <li><b>Sub Viewer</b> — keep the character sheets or the conte open as you draw.</li>
+              <li><b>Media panel</b> — add the conte, the character sheets and the music; open them in the viewer any time, or place them on the timeline.</li>
               <li>Give each cut its own canvas size — make only the cut that needs a long PAN background wider.</li>
               <li>Linked cuts share their drawings as one source: fix a drawing in one cut and the fix shows in the cuts linked to it, while each cut keeps its own timing.</li>
             </ul>
@@ -219,6 +239,8 @@
               <li>Écrivez directement sur la feuille, comme sur du papier.</li>
               <li>Posez des repères d'intervalle (○ · ●) case par case, ou toutes les n images d'un coup.</li>
               <li>Séparez les calques par étape avec des étiquettes comme Clé brute, Animation clé ou corrections du directeur d'animation.</li>
+              <li><b>Visionneuse secondaire</b> — gardez les fiches de personnages ou le conte ouverts pendant que vous dessinez.</li>
+              <li><b>Panneau Médias</b> — ajoutez conte, fiches de personnages et musique : ouvrez-les à tout moment dans la visionneuse ou placez-les sur la timeline.</li>
               <li>Donnez à chaque plan sa propre taille de canevas — n'élargissez que le plan qui a besoin d'un long décor de PAN.</li>
               <li>Les plans liés partagent leurs dessins comme une seule source : corrigez un dessin dans un plan et la correction apparaît dans les plans liés, chaque plan gardant son propre timing.</li>
             </ul>
@@ -230,6 +252,8 @@
               <li>也可以像在纸上一样，直接在摄影表上书写。</li>
               <li>中间画标记（○ · ●）可以逐格加，也可以每隔 n 格一次加好。</li>
               <li>给图层加上 Rough Key、Key、作画监督修正等工序标签来区分。</li>
+              <li><b>副查看器</b> — 打开设定或分镜，边看边画。</li>
+              <li><b>媒体面板</b> — 放入分镜、设定和音乐，随时在查看器中打开，或放到时间轴上。</li>
               <li>每个镜头可以有自己的画布尺寸，比如只把需要长 PAN 背景的镜头加宽。</li>
               <li>链接镜头把画稿作为同一份素材共用：在一个镜头里修改，与它链接的镜头也会反映，时间则由各个镜头分别设定。</li>
             </ul>
@@ -243,26 +267,31 @@
           <div>
             <ul class="feats" data-lang="ja">
               <li>原画と同じ道具で描き、カラーラベルを動画にすると、タイムシートの CELL 欄とカット袋の動画枚数に入ります。</li>
+              <li>線・塗り・影のレイヤーはアタッチで本体セルのタイミングに付いていきます。</li>
               <li>オニオンスキンで前後 8 枚まで、1 枚ごとの濃さと前・後の色を決めて透かして見ます。</li>
               <li>ブラシのアンチエイリアスを「なし」にすると、2 値の線で描けます。</li>
             </ul>
             <ul class="feats" data-lang="ko">
               <li>원화와 같은 도구로 그리고, 색 라벨을 동화로 붙이면 타임시트의 CELL 칸과 컷 봉투의 동화 매수에 들어갑니다.</li>
+              <li>선 · 칠 · 그림자 레이어는 어태치로 본체 셀의 타이밍을 따라갑니다.</li>
               <li>어니언 스킨으로 앞뒤 8장까지, 장마다 진하기와 앞 · 뒤 색을 정해 비춰 봅니다.</li>
               <li>브러시의 안티앨리어스를 「없음」으로 두면 2치 선으로 그립니다.</li>
             </ul>
             <ul class="feats" data-lang="en">
               <li>Draw with the same tools as the keys; label a layer Inbetween and it goes into the timesheet's CELL column and the cut envelope's in-between count.</li>
+              <li>Line, fill and shadow layers follow their cel's timing as attach layers.</li>
               <li>See up to 8 drawings before and after through onion skin, each with its own strength, before and after in their own colors.</li>
               <li>Set a brush's anti-aliasing to None to draw binary lines.</li>
             </ul>
             <ul class="feats" data-lang="fr">
               <li>Dessinez avec les mêmes outils que les clés ; étiquetez un calque Intervalles et il va dans la colonne CELL de la feuille de temps et dans le nombre d'intervalles de l'enveloppe de plan.</li>
+              <li>Les calques de trait, d'aplat et d'ombre suivent le timing de leur cellulo en attaches.</li>
               <li>Voyez jusqu'à 8 dessins avant et après en pelure d'oignon, chacun avec sa propre intensité, avant et après dans leurs propres couleurs.</li>
               <li>Réglez l'anticrénelage d'un pinceau sur Aucun pour tracer des traits binaires.</li>
             </ul>
             <ul class="feats" data-lang="zhHans">
               <li>用与原画相同的工具绘制；把颜色标签设为 Inbetween，就会进入摄影表的 CELL 栏和卡袋的动画张数。</li>
+              <li>线、色、影图层作为附属图层跟随本体赛璐珞的时间。</li>
               <li>用洋葱皮透看前后最多 8 张，每张的浓淡和前后的颜色都可以设定。</li>
               <li>把画笔的抗锯齿设为「无」，就能画二值线条。</li>
             </ul>
@@ -316,30 +345,35 @@
               <li>レイヤーごとにエフェクトを重ねます:輝度＆コントラスト・色相/彩度・ブラー(ガウス・放射状・方向・カメラレンズ)・カラーキー・セル番号。調整レイヤーで下のすべてにかけます。</li>
               <li>すべての値にキーフレーム — イージング(ゆっくり・急に・なめらか・ホールド)と値・速度グラフ。</li>
               <li>カメラは位置・比率・回転のキーとベジェの経路で動かし、T.U・T.B・PAN はタイムシートの CAM 欄に自動で記入されます。</li>
+              <li>カメラパスを空間で — キーごとのフレームと中心の軌跡が見えます。</li>
               <li>描画モード・クリッピング・トランジション(FI・FO)。</li>
             </ul>
             <ul class="feats" data-lang="ko">
               <li>레이어마다 이펙트를 쌓습니다: 명도 및 대비 · 색조/채도 · 흐림(가우시안 · 방사형 · 방향 · 카메라 렌즈) · 색상 키 · 셀 번호. 조정 레이어로 아래 전체에 겁니다.</li>
               <li>모든 값에 키프레임 — 이징(천천히 · 급하게 · 부드럽게 · 홀드)과 값 · 속도 그래프.</li>
               <li>카메라는 위치 · 비율 · 회전 키와 베지어 경로로 움직이고, T.U · T.B · PAN 은 타임시트의 CAM 칸에 저절로 적힙니다.</li>
+              <li>카메라 경로를 공간으로 — 키마다의 프레임과 중심이 지나는 선을 봅니다.</li>
               <li>블렌드 모드 · 클리핑 · 트랜지션(FI · FO).</li>
             </ul>
             <ul class="feats" data-lang="en">
               <li>Stack effects on each layer: Brightness &amp; Contrast, Hue/Saturation, blurs (Gaussian, radial, directional, camera lens), Color Key, Cel Number. Adjustment layers apply them to everything below.</li>
               <li>Keyframes on every value — easing (slow, fast, smooth, hold) and value and speed graphs.</li>
               <li>Move the camera with position, scale and rotation keys along Bezier paths; T.U, T.B and PAN are written into the timesheet's CAM column for you.</li>
+              <li>The camera path in space — every key's frame and the line its center walks.</li>
               <li>Blend modes, clipping and transitions (FI · FO).</li>
             </ul>
             <ul class="feats" data-lang="fr">
               <li>Empilez des effets sur chaque calque : Luminosité/Contraste, Teinte/Saturation, flous (gaussien, radial, directionnel, objectif), Masquage par couleur, Numéro de cellulo. Les calques de réglage les appliquent à tout ce qui est dessous.</li>
               <li>Des clés sur chaque valeur — lissage (lent, rapide, doux, maintien) et graphes de valeur et de vitesse.</li>
               <li>Animez la caméra par clés de position, d'échelle et de rotation sur des trajectoires de Bézier ; T.U, T.B et PAN s'écrivent seuls dans la colonne CAM de la feuille de temps.</li>
+              <li>La trajectoire de la caméra dans l'espace — le cadre de chaque clé et la ligne de son centre.</li>
               <li>Modes de fusion, masques d'écrêtage et transitions (FI · FO).</li>
             </ul>
             <ul class="feats" data-lang="zhHans">
               <li>每个图层都可以叠加效果：亮度和对比度、色相/饱和度、模糊（高斯、径向、定向、相机镜头）、颜色键、赛璐珞编号。用调整图层作用于下方全部。</li>
               <li>所有数值都能打关键帧 — 缓动（慢、快、平滑、保持）以及数值和速度曲线。</li>
               <li>摄影机用位置、比例、旋转关键帧和贝塞尔路径来移动，T.U、T.B、PAN 会自动写进摄影表的 CAM 栏。</li>
+              <li>在空间中查看摄影机路径 — 每个关键帧的取景框与中心轨迹。</li>
               <li>混合模式、剪贴和转场（FI · FO）。</li>
             </ul>
             <p class="aside">
@@ -375,7 +409,7 @@
         <dt><span data-lang="ja">読み込み</span><span data-lang="ko">가져오기</span><span data-lang="en">Import</span><span data-lang="fr">Import</span><span data-lang="zhHans">导入</span></dt>
         <dd><span data-lang="ja">TVPaint（.tvpp）・CLIP STUDIO（.clip）のファイルをプロジェクトとして開き、Photoshop（.abr）・CLIP STUDIO（.sut）のブラシを読み込めます。</span><span data-lang="ko">TVPaint(.tvpp) · CLIP STUDIO(.clip) 파일을 프로젝트로 열고, Photoshop(.abr) · CLIP STUDIO(.sut) 브러시를 가져옵니다.</span><span data-lang="en">Open TVPaint (.tvpp) and CLIP STUDIO (.clip) files as projects, and bring in Photoshop (.abr) and CLIP STUDIO (.sut) brushes.</span><span data-lang="fr">Ouvrez des fichiers TVPaint (.tvpp) et CLIP STUDIO (.clip) comme projets, et importez des pinceaux Photoshop (.abr) et CLIP STUDIO (.sut).</span><span data-lang="zhHans">可将 TVPaint（.tvpp）和 CLIP STUDIO（.clip）文件作为项目打开，并导入 Photoshop（.abr）和 CLIP STUDIO（.sut）画笔。</span></dd>
         <dt><span data-lang="ja">書き出し</span><span data-lang="ko">출력</span><span data-lang="en">Export</span><span data-lang="fr">Export</span><span data-lang="zhHans">导出</span></dt>
-        <dd><span data-lang="ja">動画（MP4・MOV）、連番画像、セル、タイムシートとコンテ用紙（PDF）。</span><span data-lang="ko">동영상(MP4 · MOV), 연번 그림, 셀, 타임시트와 콘티 용지(PDF).</span><span data-lang="en">Video (MP4, MOV), image sequences, cels, and timesheets and conte sheets as PDF.</span><span data-lang="fr">Vidéo (MP4, MOV), séquences d'images, cellulos, feuilles de temps et feuilles de conte en PDF.</span><span data-lang="zhHans">视频（MP4、MOV）、序列图像、赛璐珞，以及摄影表和分镜用纸（PDF）。</span></dd>
+        <dd><span data-lang="ja">動画（MP4・MOV）と連番画像。<b>セル出力</b>は工程ラベルを選ぶと、その工程のセル・タイムシート・カット袋をまとめて書き出し、<b>コンテ出力</b>はコンテ用紙を見えているとおりに PDF や画像で書き出します。</span><span data-lang="ko">동영상(MP4 · MOV)과 연번 그림. <b>셀 출력</b>은 공정 라벨을 고르면 그 공정의 셀 · 타임시트 · 컷 봉투를 한 번에 내보내고, <b>콘티 출력</b>은 콘티 용지를 보이는 그대로 PDF나 그림으로 내보냅니다.</span><span data-lang="en">Video (MP4, MOV) and image sequences. <b>Cel export</b> takes a process label and exports that stage's cels, timesheet and cut envelope in one go; <b>Conte export</b> writes the conte sheet, exactly as you see it, as a PDF or as images.</span><span data-lang="fr">Vidéo (MP4, MOV) et séquences d'images. <b>L'export des cellulos</b> : choisissez une étiquette d'étape et exportez d'un coup ses cellulos, la feuille de temps et l'enveloppe de plan. <b>L'export du conte</b> : la feuille de conte telle que vous la voyez, en PDF ou en images.</span><span data-lang="zhHans">视频（MP4、MOV）和序列图像。<b>赛璐珞导出</b>：选择工序标签，一次导出该工序的赛璐珞、摄影表和卡袋；<b>分镜导出</b>：分镜用纸按所见原样导出为 PDF 或图片。</span></dd>
         <dt><span data-lang="ja">端末</span><span data-lang="ko">기기</span><span data-lang="en">Devices</span><span data-lang="fr">Appareils</span><span data-lang="zhHans">设备</span></dt>
         <dd><span data-lang="ja">Windows・macOS・iPad・iPhone・Android・Linux で同じファイルを開けます。</span><span data-lang="ko">Windows · macOS · iPad · iPhone · Android · Linux 에서 같은 파일을 엽니다.</span><span data-lang="en">The same file opens on Windows, macOS, iPad, iPhone, Android and Linux.</span><span data-lang="fr">Le même fichier s'ouvre sur Windows, macOS, iPad, iPhone, Android et Linux.</span><span data-lang="zhHans">同一个文件可在 Windows、macOS、iPad、iPhone、Android 和 Linux 上打开。</span></dd>
       </dl>
@@ -532,7 +566,7 @@
     document.documentElement.lang = tagOf(lang);
     buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.setLang === lang)));
     shots.forEach((img) => {
-      img.src = `guide/${lang}/img/${img.dataset.shot}.png`;
+      img.src = `shots/${lang}/${img.dataset.shot}.webp`;
       img.alt = img.closest('figure').querySelector(`[data-lang="${lang}"]`).textContent;
     });
     try { localStorage.setItem('anicel-lang', lang); } catch (_) {}
