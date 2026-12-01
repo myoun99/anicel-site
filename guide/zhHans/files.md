@@ -19,7 +19,10 @@
 | 图片 · 视频 · 声音 · PDF | [导入窗口](/zhHans/media-pool) |
 | `.abr` · `.sut` · `.sutg` · `.tvpx` · `.anibrush` | [画笔](/zhHans/brushes) 库 |
 | `.ttf` · `.otf` · `.ttc` | 字体（[文字工具](/zhHans/tools)） |
-| 其他应用的快捷键文件 | [快捷键](/zhHans/shortcuts) 预设 |
+| 其他应用的快捷键文件 · `.anishortcut` | [快捷键](/zhHans/shortcuts) 预设 |
+| `.anipalette` | [颜色](/zhHans/color) 的色板 |
+| `.anisettings` | [导入窗口](/zhHans/media-pool)（文件里的设置作为行） |
+| `.anifx` | **安装 FX 插件** 窗口（[效果](/zhHans/effects)） |
 
 - **打开文件夹**：在导入窗口里打开文件夹里的文件，和一次选中它们一样。
 - **最近的项目**：最近打开过的文件。文件被移动而找不到时，用 **重新连接** 告诉应用它的新位置。

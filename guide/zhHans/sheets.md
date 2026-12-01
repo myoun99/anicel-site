@@ -18,7 +18,7 @@
 
 | 时间轴的栏 | 在这里做什么 | 写到摄影表上的内容 |
 |---|---|---|
-| **ACTION** | 画画 | ACTION 栏（[颜色标签](/zhHans/layer-labels) 为 Inbetween 的行进入 CELL 栏） |
+| **ACTION** | 画画 | ACTION 栏（[颜色标签](/zhHans/layer-labels) 为中割 · 上色的行进入 CELL 栏） |
 | **SE** | 制作写有 [SE](/zhHans/sound-layers) 名称和台词的块 | SE 栏写入名称和台词 |
 | **CAM** | 编辑摄影机和摄影指示 | CAM 栏写入摄影机关键帧的名称和运动（PAN · T.U · T.B），以及 [Direction](/zhHans/camera-section) 和 [Transition](/zhHans/camera-section) 行 |
 

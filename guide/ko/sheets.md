@@ -18,7 +18,7 @@
 
 | 타임라인의 란 | 하는 일 | 타임시트에 찍히는 것 |
 |---|---|---|
-| **ACTION** | 그림을 그립니다 | ACTION 란([색 라벨](/ko/layer-labels)이 동화인 줄은 CELL 란) |
+| **ACTION** | 그림을 그립니다 | ACTION 란([색 라벨](/ko/layer-labels)이 동화 · 시아게인 줄은 CELL 란) |
 | **SE** | [SE](/ko/sound-layers)의 이름 · 대사를 정한 블록을 만듭니다 | SE 란에 이름 · 대사 |
 | **CAM** | 카메라와 촬영 지시를 편집합니다 | CAM 란에 카메라 키 이름과 움직임(PAN · T.U · T.B), [디렉션](/ko/camera-section) · [트랜지션](/ko/camera-section) |
 

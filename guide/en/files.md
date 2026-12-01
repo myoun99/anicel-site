@@ -19,7 +19,10 @@ You do this from the **Project** (folder icon) menu at the top left.
 | Pictures · movies · sound · PDF | The [import window](/en/media-pool) |
 | `.abr` · `.sut` · `.sutg` · `.tvpx` · `.anibrush` | The [brush](/en/brushes) library |
 | `.ttf` · `.otf` · `.ttc` | Fonts (the [Text tool](/en/tools)) |
-| Another app's shortcut file | A [shortcut](/en/shortcuts) preset |
+| Another app's shortcut file · `.anishortcut` | A [shortcut](/en/shortcuts) preset |
+| `.anipalette` | The palettes ([Color](/en/color)) |
+| `.anisettings` | The [import window](/en/media-pool) (its settings as rows) |
+| `.anifx` | The **Install FX plugin** window ([effects](/en/effects)) |
 
 - **Open Folder**: opens the files in a folder in the import window, the same as picking them all at once.
 - **Recent projects**: files you opened recently. For a file that moved and can't be found, tell the app its new place with **Reconnect**.

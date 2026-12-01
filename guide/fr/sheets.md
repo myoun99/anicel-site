@@ -18,7 +18,7 @@ La timeline et la feuille de temps sont entièrement synchronisées. Vous travai
 
 | Section de la timeline | Ce que vous y faites | Ce qui va sur la feuille de temps |
 |---|---|---|
-| **ACTION** | Dessiner | La colonne ACTION (la colonne CELL pour les lignes dont l'[étiquette de couleur](/fr/layer-labels) est Intervalles) |
+| **ACTION** | Dessiner | La colonne ACTION (la colonne CELL pour les lignes dont l'[étiquette de couleur](/fr/layer-labels) est Intervalles ou Finition) |
 | **SE** | Créer des blocs portant le nom et les dialogues d'un [SE](/fr/sound-layers) | Noms et dialogues dans la colonne SE |
 | **CAM** | Modifier la caméra et les indications de prise de vue | Dans la colonne CAM : les noms et mouvements des clés caméra (PAN · T.U · T.B), et les lignes de [direction](/fr/camera-section) et de [transition](/fr/camera-section) |
 

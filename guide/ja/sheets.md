@@ -18,7 +18,7 @@
 
 | タイムラインの欄 | すること | タイムシートに記入されるもの |
 |---|---|---|
-| **ACTION** | 絵を描きます | ACTION 欄([カラーラベル](/ja/layer-labels)が動画の行は CELL 欄) |
+| **ACTION** | 絵を描きます | ACTION 欄([カラーラベル](/ja/layer-labels)が動画・仕上げの行は CELL 欄) |
 | **SE** | [SE](/ja/sound-layers)の名前・セリフを決めたブロックを作ります | SE 欄に名前・セリフ |
 | **CAM** | カメラと撮影指示を編集します | CAM 欄にカメラのキー名と動き(PAN・T.U・T.B)、[ディレクション](/ja/camera-section)・[トランジション](/ja/camera-section) |
 

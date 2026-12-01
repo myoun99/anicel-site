@@ -9,8 +9,8 @@ Tout cela se change dans [Préférences](/fr/preferences) → **Saisie**.
 | Doigts | Par défaut | Choix possibles |
 |---|---|---|
 | Glissement à 1 doigt | **Feuilleter** — gauche et droite pour le dessin précédent et suivant, haut et bas pour le calque au-dessus et en dessous | Feuilleter (images / calques) · Écran (déplacer · zoomer · pivoter) · Taille du pinceau · Dessin au toucher · Aucun |
-| Glissement à 2 doigts | **Écran** — déplacer · zoomer · pivoter | |
-| Glissement à 3 doigts | **Taille du pinceau** — glisser vers le haut et le bas | |
+| Glissement à 2 doigts | **Écran** — déplacer · zoomer · pivoter | Feuilleter (images / calques) · Écran (déplacer · zoomer · pivoter) · Taille du pinceau · Aucun |
+| Glissement à 3 doigts | **Taille du pinceau** — glisser vers le haut et le bas | Feuilleter (images / calques) · Écran (déplacer · zoomer · pivoter) · Taille du pinceau · Aucun |
 
 - **Posez un doigt de plus** pendant un glissement et il devient plus fin d'un cran : Feuilleter avance d'une case à la fois, Écran aligne le zoom et la rotation sur des crans, et Taille du pinceau s'aligne sur [Taille de l'outil](/fr/brushes?id=taille-de-loutil) (**Modificateur au doigt supplémentaire**, activé par défaut).
 - **Dessin au toucher** ne peut aller qu'à un seul doigt. Utilisez-le pour dessiner au doigt sur un appareil sans stylet.

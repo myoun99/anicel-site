@@ -19,7 +19,10 @@ Tout se fait depuis le menu **Projet** (icône de dossier) en haut à gauche.
 | Images · vidéos · son · PDF | La [fenêtre d'import](/fr/media-pool) |
 | `.abr` · `.sut` · `.sutg` · `.tvpx` · `.anibrush` | La bibliothèque de [pinceaux](/fr/brushes) |
 | `.ttf` · `.otf` · `.ttc` | Polices (l'[outil texte](/fr/tools)) |
-| Le fichier de raccourcis d'une autre application | Un préréglage de [raccourcis](/fr/shortcuts) |
+| Le fichier de raccourcis d'une autre application · `.anishortcut` | Un préréglage de [raccourcis](/fr/shortcuts) |
+| `.anipalette` | Les palettes ([Couleur](/fr/color)) |
+| `.anisettings` | La [fenêtre d'import](/fr/media-pool) (ses réglages en lignes) |
+| `.anifx` | La fenêtre **Installer le plug-in FX** ([effets](/fr/effects)) |
 
 - **Ouvrir un dossier** : ouvre les fichiers d'un dossier dans la fenêtre d'import, comme si vous les aviez tous choisis d'un coup.
 - **Projets récents** : les fichiers ouverts récemment. Pour un fichier déplacé qui est introuvable, indiquez son nouvel emplacement avec **Reconnecter**.

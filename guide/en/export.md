@@ -40,13 +40,15 @@ Exports one drawing as one file. The timesheet and cut envelope are exported her
 |---|---|
 | Cel format | PNG · JPG … |
 | Timesheet format | PNG · JPG · XDTS. XDTS comes out as two files a cut, key (the ACTION column) and inbetween (the CELL column); pick which go out with **KEY** · **IB** under **Target** (both at first) |
-| Cut envelope format · Size | Cut size / Real sheet |
+| Cut envelope format | Image: PNG · JPG … / Paper: **Cut size** · **Real sheet** |
 | Video format · Size | One movie a cut: MP4 · MOV · GIF (the same codecs as the Sequence tab) / **Camera** (at first) · **Canvas** |
+| Cel size | **Camera** · **Canvas** (at first) |
 | Kinds to export | Cels · Storyboard · Art · Direction · Timesheet · Cut envelope · Video |
 | Label | Pick by [color label](/en/layer-labels) and take (Latest / Take n) — e.g. only the latest take of the key drawings |
 | Layers | **Base** (base layers) · **Attach** · **Sheet only** (rows put on the timesheet) · Custom |
 | Naming | Folders (Project / Cut / Layer) · Prefix · Digits · Suffix |
 | Scope | Pick cuts (switch them on and off in the cut grid) |
+| Options · Layer FX | FX on / Basic only / FX off |
 
 - In the list under the preview, switch rows and drawings off and on one by one.
 - On the strip above the list, overlay direction, camera path and guides on the drawings when they are exported.

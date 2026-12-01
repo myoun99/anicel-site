@@ -23,7 +23,7 @@
 
 - 一个项目里放多个镜头，每个镜头有自己的画布尺寸 — [各镜头的画布尺寸](/zhHans/canvas-size)
 - 图层：动画、分镜、图像、文件夹、调整、SE、Direction、Camera、Transition，以及附在主图层上的附属图层 — [图层一览](/zhHans/layers)
-- 给图层和镜头加上颜色标签和 Take — [颜色标签与 Take](/zhHans/layer-labels)
+- 给图层和镜头加上颜色标签和镜次 — [颜色标签与镜次](/zhHans/layer-labels)
 - 一边工作一边查看摄影表、分镜用纸和卡袋，并导出它们 — [摄影表 · 分镜用纸 · 卡袋](/zhHans/sheets)
 - 把声音文件放到 SE 图层上，也可以用麦克风录音 — [声音（SE）图层](/zhHans/sound-layers) · [播放与录音](/zhHans/playback)
 - 导入 CLIP STUDIO（.sut）和 Photoshop（.abr）画笔 — [画笔](/zhHans/brushes)

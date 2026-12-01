@@ -40,13 +40,15 @@ Exporte un dessin par fichier. La feuille de temps et l'enveloppe de plan s'expo
 |---|---|
 | Format des cellulos | PNG · JPG … |
 | Format de la feuille de temps | PNG · JPG · XDTS. Le XDTS sort en deux fichiers par plan, animation clé (colonne ACTION) et intervalles (colonne CELL) ; choisissez lesquels sortent avec **KEY** · **IB** sous **Cible** (les deux au départ) |
-| Format de l'enveloppe de plan · Taille | Taille du plan / Feuille réelle |
+| Format de l'enveloppe de plan | Image : PNG · JPG … / Papier : **Taille du plan** · **Feuille réelle** |
 | Format vidéo · Taille | Une vidéo par plan : MP4 · MOV · GIF (les mêmes codecs que l'onglet Séquence) / **Caméra** (au départ) · **Canevas** |
-| Types à exporter | Cellulos · Storyboard · Décor · Direction · Feuille de temps · Enveloppe de plan · Vidéo |
+| Taille des cellulos | **Caméra** · **Canevas** (au départ) |
+| Types à exporter | Cellulos · Storyboard · Décors · Direction · Feuille de temps · Enveloppe de plan · Vidéo |
 | Étiquette | Choix par [étiquette de couleur](/fr/layer-labels) et par prise (Dernière / Prise n) — par ex. seulement la dernière prise de l'animation clé |
 | Calques | **Base** (calques de base) · **Attaches** · **Feuille seule** (lignes mises sur la feuille de temps) · Personnalisé |
 | Nommage | Dossiers (Projet / Plan / Calque) · Préfixe · Chiffres · Suffixe |
 | Portée | Choix des plans (activez-les et désactivez-les dans la grille des plans) |
+| Options · FX de calque | FX activés / Base seule / FX désactivés |
 
 - Dans la liste sous l'aperçu, activez et désactivez les lignes et les dessins un par un.
 - Sur la bande au-dessus de la liste, superposez direction, trajectoire de la caméra et repères aux dessins à l'export.

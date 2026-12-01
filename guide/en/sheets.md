@@ -18,7 +18,7 @@ The timeline and the timesheet are fully in sync. You work with the timesheet li
 
 | Timeline section | What you do there | What goes on the timesheet |
 |---|---|---|
-| **ACTION** | Draw | The ACTION column (the CELL column for rows whose [color label](/en/layer-labels) is Inbetween) |
+| **ACTION** | Draw | The ACTION column (the CELL column for rows whose [color label](/en/layer-labels) is Inbetween or Finish) |
 | **SE** | Make blocks with an [SE](/en/sound-layers)'s name and dialogue | Names and dialogue in the SE column |
 | **CAM** | Edit the camera and shooting directions | In the CAM column: the camera keys' names and moves (PAN · T.U · T.B), and the [direction](/en/camera-section) and [transition](/en/camera-section) rows |
 

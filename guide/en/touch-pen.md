@@ -9,8 +9,8 @@ All of this is changed in [Preferences](/en/preferences) → **Input**.
 | Fingers | Default | What you can choose |
 |---|---|---|
 | 1-finger drag | **Flip** — left and right for the previous and next drawing, up and down for the layer above and below | Flip (frames / layers) · Screen (pan · zoom · rotate) · Brush size · Touch drawing · None |
-| 2 fingers | **Screen** — pan · zoom · rotate | |
-| 3 fingers | **Brush size** — drag up and down | |
+| 2-finger drag | **Screen** — pan · zoom · rotate | Flip (frames / layers) · Screen (pan · zoom · rotate) · Brush size · None |
+| 3-finger drag | **Brush size** — drag up and down | Flip (frames / layers) · Screen (pan · zoom · rotate) · Brush size · None |
 
 - **Put down one more finger** during a drag and it gets one step finer: Flip moves one cell at a time, Screen snaps zoom and rotation to steps, and Brush size snaps to [Tool size](/en/brushes?id=tool-size) (**Extra-finger modifier**, on by default).
 - **Touch drawing** can only go to one finger. Use it to draw with a finger on a device without a pen.

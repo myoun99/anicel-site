@@ -18,7 +18,7 @@
   - [声音（SE）图层](/zhHans/sound-layers)
   - [Camera · Direction · Transition](/zhHans/camera-section)
   - [效果与变换](/zhHans/effects)
-  - [颜色标签与 Take](/zhHans/layer-labels)
+  - [颜色标签与镜次](/zhHans/layer-labels)
   - [洋葱皮](/zhHans/onion-skin)
 - **时间轴与镜头**
   - [时间轴](/zhHans/timeline)

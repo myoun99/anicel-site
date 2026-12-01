@@ -29,13 +29,13 @@ Chaque élément est expliqué dans [Tactile et stylet](/fr/touch-pen).
 
 La **Langue de notation** est celle qui s'imprime sur ce que vous rendez, comme la feuille de temps. Vous pouvez utiliser l'application en coréen et rendre quand même les feuilles en japonais.
 
-## Display
+## Affichage
 
 ![](img/prefs-display.png ':size=720')
 
 - **Apparence** : Sombre / Clair.
-- **Cursor** : Brush / Pen / Crosshair. Brush montre la forme de la pointe du pinceau.
-- **Mark of an unnamed block** : le repère que reçoit un dessin sans nom (○ Repère d'intervalle 1 / ● Repère d'intervalle 2).
+- **Curseur** : Brosse / Stylo / Réticule. Brosse montre la forme de la pointe du pinceau.
+- **Marque d'un bloc sans nom** : le repère que reçoit un dessin sans nom (○ Repère d'intervalle 1 / ● Repère d'intervalle 2).
 
 ## Système
 

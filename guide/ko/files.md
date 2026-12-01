@@ -19,7 +19,10 @@
 | 이미지 · 동영상 · 소리 · PDF | [임포트 창](/ko/media-pool) |
 | `.abr` · `.sut` · `.sutg` · `.tvpx` · `.anibrush` | [브러시](/ko/brushes) 라이브러리 |
 | `.ttf` · `.otf` · `.ttc` | 글꼴([텍스트 도구](/ko/tools)) |
-| 다른 앱의 단축키 파일 | [단축키](/ko/shortcuts) 프리셋 |
+| 다른 앱의 단축키 파일 · `.anishortcut` | [단축키](/ko/shortcuts) 프리셋 |
+| `.anipalette` | [색](/ko/color)의 팔레트 |
+| `.anisettings` | [임포트 창](/ko/media-pool)(그 파일의 설정이 행으로) |
+| `.anifx` | **FX 플러그인 설치** 창([이펙트](/ko/effects)) |
 
 - **폴더 열기**: 폴더 안의 파일을 한꺼번에 고른 것과 같게 임포트 창으로 엽니다.
 - **최근 프로젝트**: 최근에 연 파일. 옮겨져서 못 찾는 파일은 **다시 연결** 로 새 위치를 알려 줍니다.
