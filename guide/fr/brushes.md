@@ -31,7 +31,7 @@ Le panneau **Taille de l'outil** de la bande de droite est une étagère de 40 t
 
 ![](img/tool-brush-settings.png ':size=328')
 
-Le panneau **Réglages de l'outil** n'affiche que les réglages que vous avez choisis parmi les valeurs du pinceau courant. Le bouton clé à molette du panneau ouvre la fenêtre **Détails de la brosse**, qui contient toutes les valeurs ; le bouton œil de chaque réglage choisit s'il apparaît dans le panneau. Le trait d'aperçu en haut change quand vous changez les valeurs. Les champs qui ne concernent pas ce pinceau sont masqués.
+Le panneau **Réglages de l'outil** n'affiche que les réglages que vous avez choisis parmi les valeurs du pinceau courant. Le bouton clé à molette du panneau ouvre la fenêtre **Détails du pinceau**, qui contient toutes les valeurs ; le bouton œil de chaque réglage choisit s'il apparaît dans le panneau. Le trait d'aperçu en haut change quand vous changez les valeurs. Les champs qui ne concernent pas ce pinceau sont masqués.
 
 | Groupe | Principaux éléments |
 |---|---|
@@ -48,7 +48,7 @@ Chaque pinceau garde les valeurs que vous changez, et elles le suivent quand vou
 ## Créer ses propres pinceaux
 
 - **＋** (Enregistrer les réglages comme préréglage) en haut de la liste — enregistre les valeurs courantes comme nouveau pinceau.
-- Le menu **⋯** : Nouveau groupe · Renommer le groupe · Supprimer le groupe · Renommer le pinceau sélectionné · Supprimer · Exporter la brosse · Exporter le groupe · Réinitialiser la bibliothèque. L'affichage (Icône de pointe · Aperçu du tracé · Nom) se change ici aussi.
+- Le menu **⋯** : Nouveau groupe · Renommer le groupe · Supprimer le groupe · Renommer le pinceau sélectionné · Supprimer · Exporter le pinceau · Exporter le groupe · Réinitialiser la bibliothèque. L'affichage (Icône de pointe · Aperçu du tracé · Nom) se change ici aussi.
 - Utilisez **Enregistrer comme pointe** dans le Tampon de l'[outil découpe](/fr/tools?id=découpe) : le dessin que vous tenez devient une pointe de pinceau.
 
 ## Importer des pinceaux d'autres applications

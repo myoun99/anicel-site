@@ -34,7 +34,7 @@ La **Langue de notation** est celle qui s'imprime sur ce que vous rendez, comme 
 ![](img/prefs-display.png ':size=720')
 
 - **Apparence** : Sombre / Clair.
-- **Curseur** : Brosse / Stylo / Réticule. Brosse montre la forme de la pointe du pinceau.
+- **Curseur** : Pinceau / Stylo / Réticule. Pinceau montre la forme de la pointe du pinceau.
 - **Marque d'un bloc sans nom** : le repère que reçoit un dessin sans nom (○ Repère d'intervalle 1 / ● Repère d'intervalle 2).
 
 ## Système
