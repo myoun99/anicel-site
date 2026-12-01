@@ -20,7 +20,7 @@ Make a block (**Frame ＋**) and open its window with **Edit** <span data-k="edi
 | Name | The speaker's name and so on. Leave it blank and the name tag box on the canvas is hidden |
 | Type | **ON** (on screen) · **OFF** (off screen) · **MONO** (monologue) |
 | Dialogue | The text written in the SE column of the sheet |
-| Linked audio | The sound file this block plays |
+| Linked audio | The sound file this block plays. For each sound, drag its waveform strip to slide where it starts inside the block, and set its level with **Gain** |
 
 ## Bringing in sound
 

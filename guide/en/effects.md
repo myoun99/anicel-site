@@ -25,7 +25,7 @@ Select a layer and add effects from the timeline's **Fx** button. On the [Conte 
 | **Gaussian Blur** | Blurriness · Blur Dimensions (Horizontal and Vertical / Horizontal / Vertical) · **Repeat Edge Pixels** (on, the canvas edges stay solid instead of turning transparent) |
 | **Radial Blur** | Amount · Type (**Spin** / **Zoom**) · Center (drag the cross on the canvas) · Antialiasing (Best / Draft) |
 | **Directional Blur** | Direction (angle) · Blur Length |
-| **Camera Lens Blur** | Blur Radius (0–500) · Shape (Triangle – Decagon; Square at first) · Roundness · Aspect Ratio · Rotation · Diffraction Fringe (a ring bright only at its edge) · Repeat Edge Pixels |
+| **Camera Lens Blur** | Blur Radius (0–500) · Shape (Triangle – Decagon; Square at first) · Roundness · Aspect Ratio · Rotation · Diffraction Fringe (a ring bright only at its edge) · Repeat Edge Pixels · Blur Map Layer |
 | **Color Key** | Key Operation (**Key Colors**: erases the chosen color / **Keep Colors**: brings back the chosen color from what the key just before it erased) · key color · Tolerance · Amount |
 | **Cel Number** | Stamps a cel number (A1 …) on the drawing · Position · Scale · Ink (animation · storyboard · image only) |
 
@@ -66,6 +66,6 @@ The **Graph** button on a head row or a lane opens it under the lane.
 
 - **Value / Speed**: switch between the value curve and the speed curve.
 - Drag keys to move their value and time; use the handles to adjust the easing.
-- **Pen** (when on, press on a curve to add a key — even when it's off, <kbd class="k-pc">Ctrl</kbd><kbd class="k-mac">⌘</kbd>+click) · **Transform box** (moves and stretches the selected keys with a box) · **Enlarge**.
+- **Pen** (when on, press on a curve to add a key — even when it's off, <kbd class="k-pc">Ctrl</kbd><kbd class="k-mac">⌘</kbd>+click) · **Transform box** (moves and stretches the selected keys with a box) · **Snap** · **Enlarge**.
 - Drag an empty part to select the keys inside the box.
 - **Pin to every graph**: keeps that lane overlaid while you look at other graphs.

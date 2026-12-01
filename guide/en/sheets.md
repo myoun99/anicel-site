@@ -31,8 +31,10 @@ The timeline and the timesheet are fully in sync. You work with the timesheet li
 | Item | Contents |
 |---|---|
 | Sheet length | 3 sec / 6 sec per sheet |
+| XDTS Viewer sheet | An XDTS Viewer sheet (A3 · B4 and more) instead of a sheet length. 24fps projects only |
 | Visible boxes | Which of the head's Title · Episode · Scene · Cut · Time · Name · Sheet boxes show |
 | Stretch line · ACTION / CELL | On / Off + N — when the same drawing (*tome*) or × runs for N commas or more, draws a line from the (N+1)th comma |
+| Book names · repeats left out | On / Off |
 | Empty SE stretches | Grayed / Blank |
 | Fixed text | On / off, set overall and for the current cut |
 

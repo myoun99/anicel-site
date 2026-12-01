@@ -57,6 +57,8 @@ Quand vous choisissez un outil, la **Bibliothèque d'outils** (ses types) et les
 - **Déplier** — élargit la zone remplie pour remplir sous le trait.
 - **Colmatage** — considère comme fermé un trait avec de petites coupures.
 - **Remplir au-delà du canevas** — désactivé, une zone ouverte sur le bord du papier n'est pas remplie.
+- **Remplissage continu** — appuyez et faites glisser pour remplir toutes les zones traversées.
+- **Dégradé** — activé, remplit la zone avec un dégradé.
 
 ## Texte
 
@@ -123,7 +125,7 @@ Quand vous choisissez un outil, la **Bibliothèque d'outils** (ses types) et les
 |---|---|
 | ![](img/tool-cut-library.png ':class=panel') | ![](img/tool-cut-settings.png ':class=panel') |
 
-- Soulève la partie que vous entourez pour pouvoir la déplacer. Désactivez **Supprimer l'original** pour copier à la place.
+- Soulève la partie que vous entourez pour pouvoir la déplacer. Désactivez **Supprimer l'original** pour copier à la place. **Référence** choisit ce qu'il lit : **Affichage** / **Calque**.
 - **Tampon** — appuyez pour tamponner une fois ce que vous tenez, faites glisser pour le tamponner encore et encore. **Enregistrer comme pointe** en fait une pointe de pinceau.
 
 ## Valider et annuler

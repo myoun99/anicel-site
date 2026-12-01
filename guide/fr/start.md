@@ -6,7 +6,7 @@ Pas à pas : ouvrir un nouveau projet, faire quelques dessins, les lire et enreg
 
 ## 1. Un nouveau projet
 
-- Au démarrage de l'application, un nouveau projet nommé **Sans titre 1** s'ouvre. Pour un autre nouveau projet, utilisez **Projet** (icône de dossier) en haut à gauche → **Nouveau projet**.
+- Au démarrage de l'application, un nouveau projet nommé **Sans titre 1** s'ouvre. Pour un autre nouveau projet, utilisez **Projet** (icône de dossier) en haut à gauche → **Nouveau projet**. Au tout premier démarrage, une fenêtre **Premiers réglages** s'affiche d'abord, où vous choisissez la langue, l'apparence, l'échelle de l'écran, etc. (modifiables ensuite dans les Préférences).
 - Un nouveau projet contient déjà un plan, un calque de dessin **A** et un dessin dans sa première case : vous pouvez dessiner tout de suite.
 - Le milieu de l'écran est le **Canevas**, le bas est la **Timeline**, et la bande verticale à gauche contient les **Outils**. Le nom de chaque partie est dans [Écran et panneaux](/fr/screen).
 

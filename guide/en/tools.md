@@ -57,6 +57,8 @@ When you pick a tool, the **Tool library** (its kinds) and **Tool settings** (it
 - **Expand** — widens the filled area to fill under the line.
 - **Gap Close** — treats a line with small breaks as closed.
 - **Fill Beyond Canvas** — when off, an area open to the edge of the paper is not filled.
+- **Continuous Fill** — press and drag to fill every area you pass through.
+- **Gradient** — when on, fills the area with a gradient.
 
 ## Text
 
@@ -123,7 +125,7 @@ When you pick a tool, the **Tool library** (its kinds) and **Tool settings** (it
 |---|---|
 | ![](img/tool-cut-library.png ':class=panel') | ![](img/tool-cut-settings.png ':class=panel') |
 
-- Lifts the part you circle so you can move it. Turn off **Delete original** to copy instead.
+- Lifts the part you circle so you can move it. Turn off **Delete original** to copy instead. **Reference** picks what it reads: **Display** / **Layer**.
 - **Stamp** — press to stamp what you hold once, drag to stamp it again and again. **Register as Tip** makes it a brush tip.
 
 ## Confirm and cancel

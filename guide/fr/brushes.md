@@ -40,6 +40,7 @@ Le panneau **Réglages de l'outil** n'affiche que les réglages que vous avez ch
 | **Mélange** | Mélanger au fond / Flouter · Quantité de peinture · Densité de peinture · Étirement de la couleur |
 | **Dispersion** | Dispersion % · Nombre (1–16) · Deux axes |
 | **Texture** | Pointe double (Échelle · Densité · Dual blend) · Texture (Échelle · Densité · Produit/Hauteur · Invert · Brightness · Contrast) |
+| **Début et fin** | Début · Fin · Taille aux extrémités · Débit aux extrémités |
 | **Correction** | Angles vifs · Stabilisateur (0–100, Selon la vitesse) · Lissage après tracé (0–100, ajusté selon la vitesse et le zoom) · Courbe de Bézier |
 
 Chaque pinceau garde les valeurs que vous changez, et elles le suivent quand vous exportez le pinceau.
@@ -58,6 +59,7 @@ Choisissez les fichiers avec le bouton **Importer des pinceaux**, ou déposez-le
 |---|---|
 | `.abr` | Photoshop (versions 6 · 7 · 10. Les très anciennes 1 et 2 ne sont pas lisibles) |
 | `.sut` · `.sutg` | CLIP STUDIO PAINT |
+| `.tvpx` | TVPaint (les pinceaux personnalisés d'un panneau personnalisé) |
 | `.anibrush` | Anicel (un pinceau exporté) |
 
 ## Pression du stylet

@@ -31,8 +31,10 @@ La timeline et la feuille de temps sont entièrement synchronisées. Vous travai
 | Élément | Contenu |
 |---|---|
 | Longueur de feuille | 3 s / 6 s par feuille |
+| Feuille XDTS Viewer | Une feuille XDTS Viewer (A3 · B4, etc.) à la place d'une longueur de feuille. Projets à 24 fps seulement |
 | Cases visibles | Lesquelles des cases d'en-tête Titre · Épisode · Scène · Plan · Durée · Animateur · Feuille s'affichent |
 | Trait d'extension · ACTION / CELL | Oui / Non + N — quand le même dessin (*tome*) ou un × dure N commas ou plus, trace un trait à partir du (N+1)e comma |
+| Noms de BOOK · sans répétition | Oui / Non |
 | Plages sans dialogue | Grisées / Vides |
 | Texte fixe | Activé / désactivé, réglé pour toute l'œuvre et pour le plan actuel |
 

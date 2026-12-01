@@ -33,12 +33,13 @@ La **Langue de notation** est celle qui s'imprime sur ce que vous rendez, comme 
 
 ![](img/prefs-display.png ':size=720')
 
+- **Apparence** : Sombre / Clair.
 - **Cursor** : Brush / Pen / Crosshair. Brush montre la forme de la pointe du pinceau.
 - **Mark of an unnamed block** : le repère que reçoit un dessin sans nom (○ Repère d'intervalle 1 / ● Repère d'intervalle 2).
 
 ## Système
 
-Indique comment chaque partie de l'application tourne en ce moment. Quand quelque chose tourne sur une solution de repli, ça marche, mais c'est en général plus lent.
+Indique comment chaque partie de l'application tourne en ce moment. Quand quelque chose tourne sur une solution de repli, ça marche, mais c'est en général plus lent. Le choix du **GPU**, **Envoyer des statistiques d'utilisation** et **Limite de travail des plug-ins FX externes** se trouvent aussi dans cet onglet.
 
 ## Mémoire
 

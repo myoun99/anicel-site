@@ -8,17 +8,18 @@ Export everything from one window: **Project** (folder icon) at the top left →
 
 | Tab | What it exports |
 |---|---|
-| **Sequence** | A movie (MP4 · MOV) or numbered pictures |
+| **Sequence** | A movie (MP4 · MOV · GIF) or numbered pictures |
 | **Image** | The current frame alone (PNG · JPG · PSD · BMP · TGA · TIFF · WEBP) |
 | **Cels** | One drawing = one file, plus the timesheet and cut envelope |
 | **Conte Sheet** | The conte sheet as PDF (vector) or PNG · JPG |
+| **AE Script** | The cels, plus a script (.jsx) that lays them out in After Effects |
 
 ## Sequence (movies)
 
 | Item | Contents |
 |---|---|
 | Name | The file name (for numbered pictures, the naming rule) |
-| Format | Numbered pictures · **MP4** (H.264 · H.265) · **MOV** (H.264 · ProRes Proxy · LT · 422 · HQ · 4444) |
+| Format | Numbered pictures · **MP4** (H.264 · H.265) · **MOV** (H.264 · ProRes Proxy · LT · 422 · HQ · 4444) · **GIF** (no sound) |
 | Codec settings | Bitrate · Quality · Channels · BG (White / Black and so on) |
 | Scope | **Cut** (the current cut) / **Project** (every cut) |
 | Size | **Camera** (the camera frame) / **Canvas** / **Canvas (per cut)** |
@@ -40,7 +41,7 @@ Exports one drawing as one file. The timesheet and cut envelope are exported her
 | Cel format | PNG · JPG … |
 | Timesheet format | PNG · JPG · XDTS |
 | Cut envelope format · Size | Cut size / Real sheet |
-| Kinds to export | Cels · Storyboard · Art · Direction · Timesheet · Cut envelope |
+| Kinds to export | Cels · Storyboard · Art · Direction · Timesheet · Cut envelope · Video |
 | Label | Pick by [color label](/en/layer-labels) and take (Latest / Take n) — e.g. only the latest take of the key drawings |
 | Layers | **Base** (base layers) · **Attach** · **Sheet only** (rows put on the timesheet) · Custom |
 | Naming | Folders (Project / Cut / Layer) · Prefix · Digits · Suffix |

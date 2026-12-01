@@ -53,7 +53,7 @@ The left of a row (the rail) has these cells, from the left. A cell that doesn't
 | **FX** | Bypasses / applies all of this layer's effects at once |
 | **Onion skin** | This layer's onion skin. → [Onion skin](/en/onion-skin) |
 | **Eye** | Hide / show |
-| **Opacity** | Drag the bar, 0–100% |
+| **Opacity** | Drag the bar, 0–100%. Double-click to type a number |
 | **Blend** | The blend mode (Normal · Multiply · Screen · Overlay …). Folders default to **Pass Through** |
 
 - For on/off cells such as the eye, onion skin, clipping, FX and sheet, **press and sweep up or down**, and every row you pass gets the same state.
@@ -74,7 +74,7 @@ Press a cell in the top row of the rail to open a menu for that cell.
 | Eye | Show all / Hide all |
 | Opacity · Blend | For every displayed layer |
 
-**Solo** keeps only the rows that match and hides the rest for now. Press it again to undo it.
+**Solo** keeps only the rows that match and hides the rest for now. Press it again to undo it. Switching an eye by hand ends the solo, keeping what was showing.
 
 ## Selecting, moving, deleting
 

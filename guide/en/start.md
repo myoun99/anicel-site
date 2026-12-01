@@ -6,7 +6,7 @@ Step by step: open a new project, draw a few drawings, play them and save.
 
 ## 1. A new project
 
-- When the app starts, a new project called **Untitled 1** opens. For another new project, use **Project** (folder icon) at the top left → **New project**.
+- When the app starts, a new project called **Untitled 1** opens. For another new project, use **Project** (folder icon) at the top left → **New project**. The very first time, a **Getting started** window comes up first, where you pick the language, appearance, screen scale and so on (you can change them later in Preferences).
 - A new project already holds one cut, a drawing layer **A** and a drawing in its first cell, so you can start drawing right away.
 - The middle of the screen is the **Canvas**, the bottom is the **Timeline**, and the vertical strip on the left holds the **Tools**. The name of each part is in [Screen and panels](/en/screen).
 

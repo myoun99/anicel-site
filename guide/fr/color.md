@@ -10,7 +10,7 @@
 
 - **Roue chromatique** — l'anneau choisit la teinte, le triangle la saturation et la luminosité. Les 10 couleurs **récentes** et la **palette par défaut** sont en dessous.
 - Appuyez sur la valeur hexadécimale ou sur les nombres R · G · B de la rangée du bas pour les saisir.
-- **Palette** — appuyez sur une case pour prendre sa couleur ; **appuyez sur une case vide et la couleur courante s'y place**. Faites glisser une case pour la déplacer. **−** retire la couleur courante ; **⋯** contient **Définir par défaut** (la palette sous les onglets roue et RVB) · **Dupliquer** · **Supprimer**.
+- **Palette** — appuyez sur une case pour prendre sa couleur ; **appuyez sur une case vide et la couleur courante s'y place**. Faites glisser une case pour la déplacer. **−** retire la couleur courante ; **⋯** contient **Définir par défaut** (la palette sous les onglets roue et RVB) · **Dupliquer** · **Exporter** · **Supprimer**.
 - **Récentes** — les couleurs utilisées par vos traits, la plus récente en premier.
 
 ## Prendre une couleur ailleurs

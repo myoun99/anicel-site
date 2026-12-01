@@ -11,7 +11,7 @@ Drop files onto the window, or use **Project** → **Open File** / **Open Folder
 
 | Column | What you pick |
 |---|---|
-| **Into** | New layer · New cut · SE row · Media (only registers it in the panel) · Excluded · "row · frame n" (that cell of an existing row) |
+| **Into** | New layer · New cut · New project · SE row · Media (only registers it in the panel) · Excluded · "row · frame n" (that cell of an existing row) |
 | **Rasterize** | On (bakes it into a canvas picture) / off (a [reference image](/en/image-layers) that points at the file) |
 | **File** | **Keep** (holds it inside the project file) / **Link** (points at the outside file) |
 | **Fit** | Original size · Fit, keep ratio · Stretch, ignore ratio |
@@ -30,7 +30,8 @@ Open it with the **Media** button on the right strip of the screen.
 
 - Each row shows an **In the project / Linked** mark and an in-use mark. Press the in-use mark to open a window listing **Where it is used**, with **Sync to preset**.
 - **Place**: **⋮ → Place** on a row, or drag the row onto the timeline, the canvas, the [Conte panel](/en/storyboard) or a viewer. Drop a picture on a cell of the [timesheet or conte sheet](/en/sheets) and it goes in as a photo.
-- The **⋮** menu: Open in Viewer · Open in Sub Viewer · Place · Rename media · Relink · Keep inside the project file · Export as WAV (sound) · Delete media.
+- Buttons on the panel's top row: **Preset view** (on / off) · **Icon view** / **List view**.
+- The **⋮** menu: Open in Viewer · Open in Sub Viewer · Place · Placement preset · Rename media · Relink · Keep inside the project file · Export as WAV (sound) · Delete media.
 - If you delete media that is in use, you are asked first, since what you placed from it is deleted too.
 
 ## When linked files go missing

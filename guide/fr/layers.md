@@ -53,7 +53,7 @@ La gauche d'une ligne (l'en-tête) contient ces cases, de gauche à droite. Une 
 | **FX** | Contourne / applique d'un coup tous les effets de ce calque |
 | **Pelure d'oignon** | La pelure d'oignon de ce calque. → [Pelure d'oignon](/fr/onion-skin) |
 | **Œil** | Masquer / afficher |
-| **Opacité** | Faites glisser la barre, 0–100 % |
+| **Opacité** | Faites glisser la barre, 0–100 %. Double-cliquez pour saisir un nombre |
 | **Fusion** | Le mode de fusion (Normal · Produit · Superposition · Incrustation …). Les dossiers sont en **Transfert** par défaut |
 
 - Pour les cases marche/arrêt comme l'œil, la pelure d'oignon, l'écrêtage, FX et la feuille, **appuyez et balayez vers le haut ou le bas** : chaque ligne traversée prend le même état.
@@ -74,7 +74,7 @@ Appuyez sur une case de la ligne du haut de l'en-tête pour ouvrir le menu de ce
 | Œil | Tout afficher / Tout masquer |
 | Opacité · Fusion | Pour chaque calque affiché |
 
-**Solo** ne garde que les lignes qui correspondent et masque les autres pour le moment. Appuyez de nouveau pour l'annuler.
+**Solo** ne garde que les lignes qui correspondent et masque les autres pour le moment. Appuyez de nouveau pour l'annuler. Basculer un œil à la main met fin au solo, en gardant ce qui était affiché.
 
 ## Sélectionner, déplacer, supprimer
 

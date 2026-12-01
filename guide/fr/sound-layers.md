@@ -20,7 +20,7 @@ Créez un bloc (**Image ＋**) et ouvrez sa fenêtre avec **Modifier** <span dat
 | Nom | Le nom du locuteur, etc. Laissez-le vide et le cadre d'étiquette sur le canevas est masqué |
 | Type | **ON** (à l'écran) · **OFF** (hors écran) · **MONO** (monologue) |
 | Dialogue | Le texte écrit dans la colonne SE de la feuille |
-| Audio lié | Le fichier son que ce bloc joue |
+| Audio lié | Le fichier son que ce bloc joue. Pour chaque son, faites glisser sa bande de forme d'onde pour décaler son début dans le bloc, et réglez son niveau avec **Gain** |
 
 ## Apporter du son
 

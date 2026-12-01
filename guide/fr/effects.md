@@ -25,7 +25,7 @@ Sélectionnez un calque et ajoutez des effets depuis le bouton **Fx** de la time
 | **Flou gaussien** | Flou · Dimensions du flou (Horizontale et verticale / Horizontale / Verticale) · **Répéter les pixels du contour** (activé, les bords du canevas restent pleins au lieu de devenir transparents) |
 | **Flou radial** | Quantité · Type (**Rotation** / **Zoom**) · Centre (faites glisser la croix sur le canevas) · Anticrénelage (Optimal / Brouillon) |
 | **Flou directionnel** | Direction (angle) · Longueur du flou |
-| **Flou d'objectif** | Rayon du flou (0–500) · Forme (Triangle – Décagone ; Carré au départ) · Arrondi · Format · Rotation · Frange de diffraction (un anneau lumineux seulement sur son bord) · Répéter les pixels du contour |
+| **Flou d'objectif** | Rayon du flou (0–500) · Forme (Triangle – Décagone ; Carré au départ) · Arrondi · Format · Rotation · Frange de diffraction (un anneau lumineux seulement sur son bord) · Répéter les pixels du contour · Calque de la carte de flou |
 | **Masquage par couleur** | Opération (**Masquer** : efface la couleur choisie / **Conserver** : ramène la couleur choisie parmi ce que la clé juste avant a effacé) · Couleur de la clé · Tolérance · Quantité |
 | **Numéro de cellulo** | Imprime un numéro de cellulo (A1 …) sur le dessin · Position · Échelle · Encre (animation · storyboard · image seulement) |
 
@@ -66,6 +66,6 @@ Le bouton **Graphique** d'une ligne de tête ou d'une piste l'ouvre sous la pist
 
 - **Valeur / Vitesse** : passe de la courbe de valeur à la courbe de vitesse.
 - Faites glisser les clés pour déplacer leur valeur et leur temps ; utilisez les poignées pour régler l'accélération.
-- **Plume** (activée, appuyez sur une courbe pour ajouter une clé — même désactivée, <kbd class="k-pc">Ctrl</kbd><kbd class="k-mac">⌘</kbd>+clic) · **Boîte de transformation** (déplace et étire les clés sélectionnées avec une boîte) · **Agrandir**.
+- **Plume** (activée, appuyez sur une courbe pour ajouter une clé — même désactivée, <kbd class="k-pc">Ctrl</kbd><kbd class="k-mac">⌘</kbd>+clic) · **Boîte de transformation** (déplace et étire les clés sélectionnées avec une boîte) · **Magnétisme** · **Agrandir**.
 - Faites glisser dans une zone vide pour sélectionner les clés dans la boîte.
 - **Épingler à tous les graphiques** : garde cette piste superposée pendant que vous regardez d'autres graphiques.

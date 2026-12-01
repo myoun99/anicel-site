@@ -17,7 +17,7 @@ You do this from the **Project** (folder icon) menu at the top left.
 |---|---|
 | `.anicel` · `.tvpp` (TVPaint) · `.clip` (CLIP STUDIO PAINT) | A new project tab |
 | Pictures · movies · sound · PDF | The [import window](/en/media-pool) |
-| `.abr` · `.sut` · `.sutg` · `.anibrush` | The [brush](/en/brushes) library |
+| `.abr` · `.sut` · `.sutg` · `.tvpx` · `.anibrush` | The [brush](/en/brushes) library |
 | `.ttf` · `.otf` · `.ttc` | Fonts (the [Text tool](/en/tools)) |
 | Another app's shortcut file | A [shortcut](/en/shortcuts) preset |
 

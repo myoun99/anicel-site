@@ -41,5 +41,6 @@ Appuyez sur **▶** dans le panneau Conte pour lire **tous les plans à la suite
 ## Bon à savoir
 
 - Il y a une seule ligne **Cut**.
+- Le bouton en haut de l'en-tête porte le nom de la timeline ouverte ; appuyez dessus pour choisir une timeline dans la liste, créer une **Nouvelle timeline**, ou en renommer, dupliquer et supprimer une.
 - Faites glisser les lignes dans l'en-tête pour changer leur ordre (l'ordre de la section CAM est fixe).
 - Les menus solo et d'affichage sont les mêmes que dans la timeline. → [Les calques en bref](/fr/layers)

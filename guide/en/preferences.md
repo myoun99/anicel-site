@@ -33,12 +33,13 @@ The **Notation language** is the one printed on what you hand in, such as the ti
 
 ![](img/prefs-display.png ':size=720')
 
+- **Appearance**: Dark / Light.
 - **Cursor**: Brush / Pen / Crosshair. Brush shows the brush tip's shape.
 - **Mark of an unnamed block**: the mark an unnamed drawing gets (○ In-between Mark 1 / ● In-between Mark 2).
 
 ## System
 
-Shows how each part of the app is running right now. When something runs on a fallback, it works but is usually slower.
+Shows how each part of the app is running right now. When something runs on a fallback, it works but is usually slower. The **GPU** choice, **Send usage statistics** and **External FX plugin work limit** are on this tab too.
 
 ## Memory
 

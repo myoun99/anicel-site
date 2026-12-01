@@ -11,7 +11,7 @@ Déposez des fichiers sur la fenêtre, ou utilisez **Projet** → **Ouvrir un fi
 
 | Colonne | Ce que vous choisissez |
 |---|---|
-| **Vers** | Nouveau calque · Nouveau plan · Ligne SE · Médias (l'enregistre seulement dans le panneau) · Exclu · « ligne · image n » (cette case d'une ligne existante) |
+| **Vers** | Nouveau calque · Nouveau plan · Nouveau projet · Ligne SE · Médias (l'enregistre seulement dans le panneau) · Exclu · « ligne · image n » (cette case d'une ligne existante) |
 | **Pixelliser** | Activé (cuit en image du canevas) / désactivé (une [image de référence](/fr/image-layers) qui pointe vers le fichier) |
 | **Fichier** | **Intégrer** (le garde dans le fichier du projet) / **Lier** (pointe vers le fichier extérieur) |
 | **Ajuster** | Taille d’origine · Ajuster, proportions gardées · Étirer, proportions ignorées |
@@ -30,7 +30,8 @@ Ouvrez-le avec le bouton **Médias** de la bande de droite de l'écran.
 
 - Chaque ligne affiche une marque **Dans le projet / Lié** et une marque d'utilisation. Appuyez sur la marque d'utilisation pour ouvrir une fenêtre qui liste les **Utilisations**, avec **Synchroniser au préréglage**.
 - **Placer** : **⋮ → Placer** sur une ligne, ou faites glisser la ligne sur la timeline, le canevas, le [panneau Conte](/fr/storyboard) ou une visionneuse. Déposez une image sur une case de la [feuille de temps ou de la feuille de conte](/fr/sheets) et elle y entre comme photo.
-- Le menu **⋮** : Ouvrir dans la visionneuse · Ouvrir dans la visionneuse secondaire · Placer · Renommer le média · Relier · Conserver dans le fichier de projet · Exporter en WAV (son) · Supprimer le média.
+- Boutons de la rangée du haut du panneau : **Vue des préréglages** (activée / désactivée) · **Vue en icônes** / **Vue en liste**.
+- Le menu **⋮** : Ouvrir dans la visionneuse · Ouvrir dans la visionneuse secondaire · Placer · Préréglage de placement · Renommer le média · Relier · Conserver dans le fichier de projet · Exporter en WAV (son) · Supprimer le média.
 - Si vous supprimez un média utilisé, l'application demande d'abord, car ce que vous avez placé à partir de lui est supprimé aussi.
 
 ## Quand des fichiers liés manquent

@@ -10,7 +10,7 @@
 
 - **Colour wheel** — the ring picks the hue, the triangle saturation and brightness. The **recent** 10 colors and the **default palette** sit under it.
 - Press the hex or R · G · B number on the bottom row to type it.
-- **Palette** — press a slot for its color; **press an empty slot and the current color goes into it**. Drag a slot to move it. **−** removes the current colour; **⋯** holds **Make default** (the palette under the wheel and RGB tabs) · **Duplicate** · **Delete**.
+- **Palette** — press a slot for its color; **press an empty slot and the current color goes into it**. Drag a slot to move it. **−** removes the current colour; **⋯** holds **Make default** (the palette under the wheel and RGB tabs) · **Duplicate** · **Export** · **Delete**.
 - **Recent** — the colors your strokes used, newest first.
 
 ## Picking up a color from elsewhere

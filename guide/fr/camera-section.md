@@ -15,7 +15,7 @@ Une ligne que chaque plan a d'office, une par plan (nommée **Camera**). Sélect
 - Les clés ne se placent qu'à l'intérieur des images de ce plan. Raccourcissez un plan et sa fin pousse chaque clé qu'elle rencontre ; elle s'arrête quand il reste autant d'images que de clés.
 - La vitesse d'une clé (Entrée · Sortie : Linéaire · Lissage · Vite · Fluide · Maintien) et l'**Influence**, ainsi que la **Trajectoire** d'une clé de position (Linéaire · Bézier · Bézier continue · Bézier auto) et l'**Itinérance**, se règlent dans la fenêtre de modification de clé. → [Effets et transformation](/fr/effects?id=fenêtre-de-modification-de-clé)
 - Courbez une trajectoire de Bézier avec ses poignées sur le canevas.
-- Le bouton **Graphique** de la ligne caméra affiche les graphiques **Valeur · Vitesse**.
+- Le bouton **Graphique** dans la case Fusion de la ligne caméra affiche les graphiques **Valeur · Vitesse**.
 
 ### Les indications écrites pour vous
 
@@ -24,7 +24,7 @@ Entre deux clés, si la caméra grossit, **T.U** s'écrit sur la ligne caméra ;
 ### Vue caméra et trajectoire de la caméra
 
 - L'**œil** de la ligne caméra = la vue caméra (la même que **Vue caméra** à côté du bouton de lecture). Activez-le pour assombrir tout ce qui est hors du cadre caméra ; l'**opacité** à côté règle le degré d'assombrissement.
-- Le bouton **Trajectoire de la caméra** au bout du nom dessine le trajet de la caméra sur le canevas.
+- Le bouton **Trajectoire de la caméra** dans la case Fusion de la ligne caméra dessine le trajet de la caméra sur le canevas.
 
 | Élément | Contenu |
 |---|---|

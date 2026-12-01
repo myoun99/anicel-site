@@ -17,7 +17,7 @@
 |---|---|
 | `.anicel` · `.tvpp`(TVPaint) · `.clip`(CLIP STUDIO PAINT) | 새 프로젝트 탭 |
 | 이미지 · 동영상 · 소리 · PDF | [임포트 창](/ko/media-pool) |
-| `.abr` · `.sut` · `.sutg` · `.anibrush` | [브러시](/ko/brushes) 라이브러리 |
+| `.abr` · `.sut` · `.sutg` · `.tvpx` · `.anibrush` | [브러시](/ko/brushes) 라이브러리 |
 | `.ttf` · `.otf` · `.ttc` | 글꼴([텍스트 도구](/ko/tools)) |
 | 다른 앱의 단축키 파일 | [단축키](/ko/shortcuts) 프리셋 |
 

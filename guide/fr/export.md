@@ -8,17 +8,18 @@ Tout s'exporte depuis une seule fenêtre : **Projet** (icône de dossier) en hau
 
 | Onglet | Ce qu'il exporte |
 |---|---|
-| **Séquence** | Une vidéo (MP4 · MOV) ou des images numérotées |
+| **Séquence** | Une vidéo (MP4 · MOV · GIF) ou des images numérotées |
 | **Image** | L'image courante seule (PNG · JPG · PSD · BMP · TGA · TIFF · WEBP) |
 | **Cellulos** | Un dessin = un fichier, plus la feuille de temps et l'enveloppe de plan |
 | **Feuille de conte** | La feuille de conte en PDF (vectoriel) ou en PNG · JPG |
+| **Script AE** | Les cellulos, plus un script (.jsx) qui les dispose dans After Effects |
 
 ## Séquence (vidéos)
 
 | Élément | Contenu |
 |---|---|
 | Nom | Le nom du fichier (pour des images numérotées, la règle de nommage) |
-| Format | Images numérotées · **MP4** (H.264 · H.265) · **MOV** (H.264 · ProRes Proxy · LT · 422 · HQ · 4444) |
+| Format | Images numérotées · **MP4** (H.264 · H.265) · **MOV** (H.264 · ProRes Proxy · LT · 422 · HQ · 4444) · **GIF** (sans son) |
 | Codec | Débit · Qualité · Canaux · Fond (Blanc / Noir, etc.) |
 | Portée | **Plan** (le plan courant) / **Projet** (tous les plans) |
 | Taille | **Caméra** (le cadre caméra) / **Canevas** / **Canevas (par plan)** |
@@ -40,7 +41,7 @@ Exporte un dessin par fichier. La feuille de temps et l'enveloppe de plan s'expo
 | Format des cellulos | PNG · JPG … |
 | Format de la feuille de temps | PNG · JPG · XDTS |
 | Format de l'enveloppe de plan · Taille | Taille du plan / Feuille réelle |
-| Types à exporter | Cellulos · Storyboard · Décor · Direction · Feuille de temps · Enveloppe de plan |
+| Types à exporter | Cellulos · Storyboard · Décor · Direction · Feuille de temps · Enveloppe de plan · Vidéo |
 | Étiquette | Choix par [étiquette de couleur](/fr/layer-labels) et par prise (Dernière / Prise n) — par ex. seulement la dernière prise de l'animation clé |
 | Calques | **Base** (calques de base) · **Attaches** · **Feuille seule** (lignes mises sur la feuille de temps) · Personnalisé |
 | Nommage | Dossiers (Projet / Plan / Calque) · Préfixe · Chiffres · Suffixe |

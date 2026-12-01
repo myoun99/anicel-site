@@ -15,7 +15,7 @@ A row that every cut has by itself, one each (named **Camera**). Select the came
 - Keys are placed only inside that cut's frames. Shorten a cut and its end pushes each key it meets; it stops when only as many frames as keys are left.
 - A key's speed (In · Out: Linear · Ease · Fast · Smooth · Hold) and **Influence**, and a position key's **Path** (Linear · Bezier · Continuous Bezier · Auto Bezier) and **Roving**, are set in the key edit window. → [Effects and transform](/en/effects?id=key-edit-window)
 - Bend a Bezier path with its handles on the canvas.
-- The camera row's **Graph** button shows the **Value · Speed** graphs.
+- The **Graph** button in the camera row's Blend cell shows the **Value · Speed** graphs.
 
 ### Instructions written for you
 
@@ -24,7 +24,7 @@ Between two keys, if the camera gets bigger, **T.U** is written on the camera ro
 ### Camera view and camera path
 
 - The camera row's **eye** = camera view (the same as **Camera view** next to the play button). Turn it on to darken everything outside the camera frame; the **opacity** beside it is how dark.
-- The **Camera path** button at the end of the name draws the camera's route on the canvas.
+- The **Camera path** button in the camera row's Blend cell draws the camera's route on the canvas.
 
 | Item | Contents |
 |---|---|

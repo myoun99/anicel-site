@@ -17,7 +17,7 @@
 |---|---|
 | `.anicel`・`.tvpp`(TVPaint)・`.clip`(CLIP STUDIO PAINT) | 新しいプロジェクトのタブ |
 | 画像・動画・音・PDF | [インポート画面](/ja/media-pool) |
-| `.abr`・`.sut`・`.sutg`・`.anibrush` | [ブラシ](/ja/brushes)ライブラリ |
+| `.abr`・`.sut`・`.sutg`・`.tvpx`・`.anibrush` | [ブラシ](/ja/brushes)ライブラリ |
 | `.ttf`・`.otf`・`.ttc` | フォント([テキストツール](/ja/tools)) |
 | ほかのアプリのショートカットファイル | [ショートカット](/ja/shortcuts)のプリセット |
 

@@ -17,7 +17,7 @@
 |---|---|
 | `.anicel` · `.tvpp`（TVPaint） · `.clip`（CLIP STUDIO PAINT） | 新的项目标签页 |
 | 图片 · 视频 · 声音 · PDF | [导入窗口](/zhHans/media-pool) |
-| `.abr` · `.sut` · `.sutg` · `.anibrush` | [画笔](/zhHans/brushes) 库 |
+| `.abr` · `.sut` · `.sutg` · `.tvpx` · `.anibrush` | [画笔](/zhHans/brushes) 库 |
 | `.ttf` · `.otf` · `.ttc` | 字体（[文字工具](/zhHans/tools)） |
 | 其他应用的快捷键文件 | [快捷键](/zhHans/shortcuts) 预设 |
 

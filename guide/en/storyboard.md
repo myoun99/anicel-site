@@ -41,5 +41,6 @@ Press **▶** on the Conte panel to play **all the cuts in a row** (on the timel
 ## Good to know
 
 - There is one **Cut** row.
+- The button heading the rail names the open timeline; press it to pick a timeline from the list, make a **New timeline**, or rename, duplicate and delete one.
 - Drag rows on the rail to change their order (the CAM section's order is fixed).
 - The solo and show menus are the same as on the timeline. → [Layers at a glance](/en/layers)
