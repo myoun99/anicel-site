@@ -46,7 +46,7 @@ Rename a cut on the [Conte panel](/en/storyboard): select its cut block and use 
 |---|---|---|---|
 | ![](img/icon-timeline-toolbar-add-layer-button.png ':class=icon :no-zoom') | New Layer | <span data-k="layer-add"></span> | Pick the kind with the ▾ beside it → [Layers at a glance](/en/layers) |
 
-Press **Layer** for its menu — **Detach from base** · **Rasterize layer** · **Storyboard layer** (animation ⇄ storyboard).
+Press **Layer** for its menu — **Rename layer** · **Detach from base**.
 
 ![](img/menu-layer.png ':size=240')
 
@@ -88,7 +88,7 @@ Whatever you selected (blocks · layers · keys · cuts), the same buttons answe
 | ![](img/icon-shared-delete-button.png ':class=icon :no-zoom') | Delete | <span data-k="edit-delete"></span> | Deletes what you selected (the larger of cut > layer > cell) |
 | ![](img/icon-shared-colour-edit-button.png ':class=icon :no-zoom') | Color Edit |  | Changes or erases the colors of the selected drawings → [Color](/en/color) |
 
-**Merge** — makes the selected layers (two or more, or one folder) one layer — baked as they looked, becoming the topmost layer (one undo). If how it looks may change, it asks first. Merging a layer with attaches keeps the attaches you did not select attached to the result. Skipped for now: linked-cut, conte and reference-image layers, layers with a block that carries an instruction, attaches selected without their base, and a base that is not the topmost when it has attaches you did not select.
+**Merge** — makes the selected layers (two or more, or one folder) one layer — baked as they looked, becoming the topmost layer (one undo). If how it looks may change, it asks first. Merging a layer with attaches keeps the attaches you did not select attached to the result. A linked cut's layers merge in the cuts it is linked with too, and reference-image layers and attaches selected without their base are baked as they looked. A conte layer and its attaches merge only among themselves. Skipped for now: layers with a block that carries an instruction, and, in linked cuts, layers that have attaches or are attaches.
 
 When the frame selection holds two or more blocks of one row, **Merge** makes them **one block**, row by row — from where the leftmost block starts to where the last one ends (covering the empty cells between), named after the leftmost block, with the leftmost block's drawing on top where they overlap (one undo).
 

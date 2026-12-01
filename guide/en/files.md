@@ -21,7 +21,7 @@ You do this from the **Project** (folder icon) menu at the top left.
 | `.ttf` · `.otf` · `.ttc` | Fonts (the [Text tool](/en/tools)) |
 | Another app's shortcut file | A [shortcut](/en/shortcuts) preset |
 
-- **Open Folder**: opens a whole cut folder (a folder holding picture files) in the import window.
+- **Open Folder**: opens the files in a folder in the import window, the same as picking them all at once.
 - **Recent projects**: files you opened recently. For a file that moved and can't be found, tell the app its new place with **Reconnect**.
 - Drop a file onto a [viewer](/en/screen) and it shows in that viewer instead of opening as a project.
 
@@ -66,5 +66,5 @@ A file opens in one tab only. Nothing is saved over a file that is open in anoth
 | **Google Drive in a folder window** | Pickable (the desktop app's Drive folder) | **Not pickable** — Open does not respond. Use iCloud Drive, Dropbox or this device | **Not pickable** — it is not listed. Use a folder on this device |
 | **Permission** | None needed | Only the file or folder you pick, at that moment | **All files access** has to be on before any file or folder is picked |
 
-- Where a **folder window** opens: **Open Folder** · **cut folder** in the import window · **Find in folder** in the media panel · exporting several files on Android.
+- Where a **folder window** opens: **Open Folder** · **Add folder** in the import window · **Find in folder** in the media panel · exporting several files.
 - Exporting to Drive → [Export › Exporting straight to Google Drive](/en/export?id=exporting-straight-to-google-drive)

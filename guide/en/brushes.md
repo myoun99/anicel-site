@@ -31,7 +31,7 @@ The **Tool size** panel on the right strip is a shelf of 40 sizes you use often 
 
 ![](img/tool-brush-settings.png ':size=328')
 
-The **Tool settings** panel holds every value of the current brush. The preview stroke at the top changes as you change the values. Fields that don't apply to that brush are hidden.
+The **Tool settings** panel shows only the settings you chose from the current brush's values. The panel's wrench button opens the **Brush Details** window, which holds every value; each setting's eye button picks whether the panel shows it. The preview stroke at the top changes as you change the values. Fields that don't apply to that brush are hidden.
 
 | Group | Main items |
 |---|---|

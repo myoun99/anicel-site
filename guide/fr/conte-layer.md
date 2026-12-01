@@ -8,7 +8,7 @@ Le calque sur lequel on dessine le conte d'un plan. Chaque plan en a **un** (nom
 
 - **Calque ＋ ▾ → Storyboard** dans la timeline.
 - Dans le [panneau Conte](/fr/storyboard), appuyez sur **＋** dans la ligne **Conte** au-dessus d'un plan qui n'a pas de calque storyboard.
-- Pour transformer en calque storyboard un calque d'animation déjà dessiné : sélectionnez ce calque et cochez **Calque storyboard** dans le menu de la pilule **Calque**. Décochez et il redevient un calque d'animation (en tant que calque storyboard, ses cases vides sont remplies).
+- Pour transformer en calque storyboard un calque d'animation déjà dessiné : appuyez sur l'**icône du type** de la ligne de ce calque et choisissez **Storyboard**. Choisissez **Animation** avec le même bouton et il redevient un calque d'animation (en tant que calque storyboard, ses cases vides sont remplies).
 - Si le plan a déjà un calque storyboard, vous ne pouvez pas en créer un autre.
 
 ## Découper en vignettes

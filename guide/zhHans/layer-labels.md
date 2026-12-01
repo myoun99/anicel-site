@@ -10,7 +10,7 @@
 
 | 工序 | 标签上显示 | 可选的修改 |
 |---|---|---|
-| Paper | PAP | （无） |
+| Paper | PAP | 它是哪个工序或哪项修改的用纸 — 所有工序（从 LO 起），然后是所有修改 |
 | Storyboard | SB | Director · Chief Director |
 | Art | ART | Direction · Animation Director · Chief Animation Director · Director · Chief Director · Action Animation Director |
 | Layout | LO | 〃 |
@@ -21,7 +21,7 @@
 
 - 选择工序后，旁边会展开它的 **Material**（该工序的工作稿）和 **修改** 各步骤。标签上把两者合在一起显示，如“LO AD”。
 - 用 **No label** 清除。
-- 新图层按种类自带标签：动画 = Layout Material，分镜 = Storyboard Material，图像 = Art Material。
+- 新图层按种类自带标签：动画 = Layout Material，分镜 = Storyboard Material，图像 = 美术LO。
 - [附属图层](/zhHans/attach-layers) 继承主图层的标签。
 
 ## 镜头标签

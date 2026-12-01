@@ -19,7 +19,7 @@ A row that every cut has by itself, one each (named **Camera**). Select the came
 
 ### Instructions written for you
 
-Between two keys, if the camera gets bigger, **T.U** is written on the camera row; if it gets smaller, **T.B**; if it otherwise moves or turns, **PAN** — and they go on the timesheet too. Nothing is written where it doesn't move.
+Between two keys, if the camera gets bigger, **T.U** is written on the camera row; if it gets smaller, **T.B**; if only its position moves, **PAN**; if it only turns, **回転** — and they go on the timesheet too (a move that also turns is written after 回転, as in "回転 T.B"). Nothing is written where it doesn't move.
 
 ### Camera view and camera path
 

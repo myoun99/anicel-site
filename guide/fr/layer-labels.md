@@ -10,7 +10,7 @@ Appuyez sur la case **étiquette de couleur** tout à gauche d'une ligne et choi
 
 | Étape | Sur la puce | Corrections possibles |
 |---|---|---|
-| Papier | PAP | (aucune) |
+| Papier | PAP | L'étape ou la correction dont c'est le papier — toutes les étapes (LO en premier), puis toutes les corrections |
 | Storyboard | SB | Réalisateur · Réalisateur en chef |
 | Décors | ART | Mise en scène · Directeur d'animation · Directeur d'animation en chef · Réalisateur · Réalisateur en chef · Directeur d'animation action |
 | Layout | LO | 〃 |
@@ -21,7 +21,7 @@ Appuyez sur la case **étiquette de couleur** tout à gauche d'une ligne et choi
 
 - Quand vous choisissez une étape, son **Matériel** (la version de travail de cette étape) et ses étapes de **correction** s'ouvrent à côté. La puce affiche les deux ensemble, comme « LO AD ».
 - Effacez-la avec **Aucune étiquette**.
-- Les nouveaux calques naissent avec une étiquette selon leur type : animation = Layout › Matériel, storyboard = Storyboard › Matériel, image = Décors › Matériel.
+- Les nouveaux calques naissent avec une étiquette selon leur type : animation = Layout › Matériel, storyboard = Storyboard › Matériel, image = Décors › LO.
 - Les [calques attachés](/fr/attach-layers) héritent de l'étiquette du calque de base.
 
 ## Étiquettes de plan

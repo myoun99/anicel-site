@@ -10,7 +10,7 @@ Press the **color label** cell at the far left of a row and pick a stage.
 
 | Stage | On the chip | Revisions you can pick |
 |---|---|---|
-| Paper | PAP | (none) |
+| Paper | PAP | Which stage or revision it is the paper of — every stage (LO first), then every revision |
 | Storyboard | SB | Director · Chief Director |
 | Art | ART | Direction · Animation Director · Chief Animation Director · Director · Chief Director · Action Animation Director |
 | Layout | LO | 〃 |
@@ -21,7 +21,7 @@ Press the **color label** cell at the far left of a row and pick a stage.
 
 - When you pick a stage, its **Material** (that stage's working version) and **revision** steps open beside it. The chip shows the two together, as in "LO AD".
 - Clear it with **No label**.
-- New layers are born with a label by kind: animation = Layout Material, storyboard = Storyboard Material, image = Art Material.
+- New layers are born with a label by kind: animation = Layout Material, storyboard = Storyboard Material, image = Art LO.
 - [Attach layers](/en/attach-layers) inherit the base layer's label.
 
 ## Cut labels

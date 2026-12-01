@@ -8,7 +8,7 @@ The layer you draw a cut's conte on. Each cut has **one** (named **Conte**; its 
 
 - **Layer ＋ ▾ → Storyboard** on the timeline.
 - On the [Conte panel](/en/storyboard), press **＋** in the **Conte** row over a cut that has no storyboard layer.
-- To turn an animation layer you already drew into a storyboard layer: select that layer and check **Storyboard layer** in the **Layer** pill's menu. Uncheck it and it becomes an animation layer again (as a storyboard layer, its empty cells get filled in).
+- To turn an animation layer you already drew into a storyboard layer: press the **kind icon** on that layer's row and pick **Storyboard**. Pick **Animation** from the same button and it becomes an animation layer again (as a storyboard layer, its empty cells get filled in).
 - If the cut already has a storyboard layer, you can't make another.
 
 ## Splitting into panels

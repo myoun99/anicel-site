@@ -64,7 +64,7 @@ Exporte un dessin par fichier. La feuille de temps et l'enveloppe de plan s'expo
 
 ## Où c'est enregistré
 
-L'emplacement est demandé **quand vous appuyez sur Exporter**. Quelle fenêtre s'ouvre, et quand, dépend de l'**appareil** et du **nombre de fichiers produits**. La ligne à gauche d'Exporter (« Choisit l’emplacement, puis exporte » / « Exporte, puis choisit l’emplacement ») indique l'ordre de cet appareil.
+L'emplacement est demandé **quand vous appuyez sur Exporter**. Quelle fenêtre s'ouvre, et quand, dépend de l'**appareil** et du **nombre de fichiers produits**. La ligne à gauche d'Exporter indique l'ordre pour ce que vous allez exporter : « Choisit l’emplacement, puis exporte » / « Exporte, puis choisit l’emplacement ». Pour plusieurs fichiers · dossiers sur iPad · iPhone · Android, elle indique « Choisit l’emplacement, puis exporte · Google Drive ne peut pas être choisi ».
 
 | Appareil | Un fichier<br>(image · vidéo · PDF de conte …) | Plusieurs fichiers · dossiers<br>(cellulos · séquence · images de pages de conte …) |
 |---|---|---|
@@ -75,7 +75,7 @@ L'emplacement est demandé **quand vous appuyez sur Exporter**. Quelle fenêtre 
 - Une **fenêtre de dossier** est la fenêtre du système qui choisit un dossier plutôt qu'un fichier.
 - Quand la règle de nommage crée un dossier par plan ou par calque, même un seul fichier compte comme « plusieurs · dossiers ».
 - Annulez la fenêtre qui s'ouvre après l'export et les résultats sont gardés : elle demande **[Choisir à nouveau] · [Abandonner]**.
-- **File d'attente** : les appareils qui demandent avant demandent au moment d'**Ajouter à la file** ; les appareils qui demandent après demandent une fois, quand **Tout rendre** a fini.
+- **File d'attente** : les réglages qui demandent avant demandent au moment d'**Ajouter à la file** ; les réglages qui demandent après (un fichier sur iPad · iPhone · Android) demandent une seule fois, ensemble, quand **Tout rendre** a fini.
 
 ### Exporter directement vers Google Drive
 

@@ -6,7 +6,7 @@ Regroupez plusieurs calques pour les afficher et les masquer ensemble, et pour l
 
 ## En créer un et y mettre des calques
 
-- Créez un dossier vide avec **Calque ＋ ▾ → Dossier** (nommé **Folder 1** …).
+- Créez un dossier avec **Calque ＋ ▾ → Dossier** (nommé **Folder 1** …). Créez-le avec plusieurs calques sélectionnés et ils entrent dans le dossier.
 - Faites glisser une ligne de calque et déposez-la sur une ligne de dossier : elle entre **dans ce dossier**. Faites-la glisser hors du dossier pour l'en sortir.
 - Les dossiers peuvent aller dans des dossiers.
 - Repliez et dépliez un dossier avec le bouton de repli au bout de son nom.

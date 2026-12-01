@@ -6,7 +6,7 @@ Appuyez sur **▸** sur une ligne de calque pour ouvrir les **pistes** de ce cal
 
 ## Transformation
 
-Les calques animation · storyboard · image · dossier · SE l'ont.
+Les calques animation · storyboard · image · dossier l'ont. Sur un calque SE, elle se trouve dans **Étiquette**.
 
 - **Rotation** a deux cases, tours et degrés (450° = **1x** · **+90.00°**). Tourner autour du cadran devant elles fait aussi tourner.
 - À droite de la ligne de tête : **Graphique** · **Réinitialiser** (les valeurs reviennent au départ ; les clés restent) · **fx** (contourner / appliquer).

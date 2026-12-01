@@ -19,7 +19,7 @@ Une ligne que chaque plan a d'office, une par plan (nommée **Camera**). Sélect
 
 ### Les indications écrites pour vous
 
-Entre deux clés, si la caméra grossit, **T.U** s'écrit sur la ligne caméra ; si elle rapetisse, **T.B** ; si elle se déplace ou tourne autrement, **PAN** — et cela va aussi sur la feuille de temps. Rien ne s'écrit là où elle ne bouge pas.
+Entre deux clés, si la caméra grossit, **T.U** s'écrit sur la ligne caméra ; si elle rapetisse, **T.B** ; si seule sa position change, **PAN** ; si elle ne fait que tourner, **回転** — et cela va aussi sur la feuille de temps (un mouvement qui tourne en même temps s'écrit après 回転, comme « 回転 T.B »). Rien ne s'écrit là où elle ne bouge pas.
 
 ### Vue caméra et trajectoire de la caméra
 

@@ -64,7 +64,7 @@ Exports one drawing as one file. The timesheet and cut envelope are exported her
 
 ## Where it is saved
 
-Where to save is asked **when you press Export**. Which window opens, and when, depends on the **device** and **how many files come out**. The line left of Export ("Asks where first, then exports" / "Exports first, then asks where") is this device's order.
+Where to save is asked **when you press Export**. Which window opens, and when, depends on the **device** and **how many files come out**. The line left of Export is the order for what you are about to export: "Asks where first, then exports" / "Exports first, then asks where". For several files · folders on iPad · iPhone · Android it reads "Asks where first, then exports · Google Drive cannot be chosen".
 
 | Device | One file<br>(image · video · conte PDF …) | Several files · folders<br>(cels · sequence · conte page images …) |
 |---|---|---|
@@ -75,7 +75,7 @@ Where to save is asked **when you press Export**. Which window opens, and when, 
 - A **folder window** is the OS window that picks one folder rather than a file.
 - When the naming rule makes a folder for each cut or layer, even one file counts as "several · folders".
 - Cancel the window that opens after the export and the results are kept: it asks **[Pick again] · [Discard]**.
-- **Queue**: devices that ask first ask when you **Add to queue**; devices that ask after ask once, when **Render All** has finished.
+- **Queue**: settings that ask first ask when you **Add to queue**; settings that ask after (one file on iPad · iPhone · Android) ask once, together, when **Render All** has finished.
 
 ### Exporting straight to Google Drive
 

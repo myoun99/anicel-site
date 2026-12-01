@@ -1,6 +1,6 @@
 # Image layers
 
-A layer that lays **one picture over the whole cut**, such as a background (BG) or a book. It is named **BG**, or **BOOK** if there already is a BG, and its color label starts as **Art Material**.
+A layer that lays **one picture over the whole cut**, such as a background (BG) or a book. It is named **BG**, or **BOOK** if there already is a BG, and its color label starts as **Art LO**.
 
 ![](img/overview-cut2.png)
 
@@ -21,7 +21,7 @@ Choose **Rasterize** when you import.
 | Where you place it | **Reference** at the top of the lanes (position · scale · rotation) | Like any drawing |
 | Media panel | It stays there | It doesn't stay |
 
-- A reference image layer has a file button beside its name. Press it to **Rasterize** (you can bake it later).
+- A reference image layer has a file button beside its name. To bake it, press **Rasterize Reference** on the **Reference** head row of its lanes (you can bake it later).
 - Grab a reference layer with the transform tool and a box appears on the canvas so you can move it by hand.
 
 ## Numbered pictures, PSD, movies

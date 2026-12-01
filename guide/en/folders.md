@@ -6,7 +6,7 @@ Group several layers to show and hide them together, and to give them opacity, b
 
 ## Making one and putting layers in
 
-- Make an empty folder with **Layer ＋ ▾ → Folder** (named **Folder 1** …).
+- Make a folder with **Layer ＋ ▾ → Folder** (named **Folder 1** …). Make it with several layers selected and they go into the folder.
 - Drag a layer row and drop it on a folder row, and it goes **inside that folder**. Drag it out of the folder to take it out.
 - Folders can go inside folders.
 - Fold and unfold a folder with the fold button at the end of its name.

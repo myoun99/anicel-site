@@ -46,7 +46,7 @@ Renommez un plan dans le [panneau Conte](/fr/storyboard) : sélectionnez son blo
 |---|---|---|---|
 | ![](img/icon-timeline-toolbar-add-layer-button.png ':class=icon :no-zoom') | Nouveau calque | <span data-k="layer-add"></span> | Choisissez le type avec le ▾ à côté → [Les calques en bref](/fr/layers) |
 
-Appuyez sur **Calque** pour son menu — **Détacher de la base** · **Pixelliser le calque** · **Calque storyboard** (animation ⇄ storyboard).
+Appuyez sur **Calque** pour son menu — **Renommer le calque** · **Détacher de la base**.
 
 ![](img/menu-layer.png ':size=240')
 
@@ -88,7 +88,7 @@ Quoi que vous ayez sélectionné (blocs · calques · clés · plans), ce sont l
 | ![](img/icon-shared-delete-button.png ':class=icon :no-zoom') | Supprimer | <span data-k="edit-delete"></span> | Supprime ce que vous avez sélectionné (le plus grand de plan > calque > case) |
 | ![](img/icon-shared-colour-edit-button.png ':class=icon :no-zoom') | Édition couleur |  | Change ou efface les couleurs des dessins sélectionnés → [Couleur](/fr/color) |
 
-**Fusionner** — fait des calques sélectionnés (deux ou plus, ou un dossier) un seul calque — cuit tel qu'il apparaissait, qui devient le calque le plus haut (une seule annulation). Si le rendu risque de changer, l'application demande d'abord. Fusionner un calque qui a des attaches garde attachées au résultat les attaches que vous n'avez pas sélectionnées. Ignorés pour l'instant : les calques de plan lié, de conte et d'image de référence, les calques ayant un bloc qui porte une indication, les attaches sélectionnées sans leur base, et une base qui n'est pas la plus haute quand elle a des attaches non sélectionnées.
+**Fusionner** — fait des calques sélectionnés (deux ou plus, ou un dossier) un seul calque — cuit tel qu'il apparaissait, qui devient le calque le plus haut (une seule annulation). Si le rendu risque de changer, l'application demande d'abord. Fusionner un calque qui a des attaches garde attachées au résultat les attaches que vous n'avez pas sélectionnées. Les calques d'un plan lié fusionnent aussi dans les plans auxquels il est lié, et les calques d'image de référence comme les attaches sélectionnées sans leur base sont cuits tels qu'ils apparaissaient. Un calque de conte et ses attaches ne fusionnent qu'entre eux. Ignorés pour l'instant : les calques ayant un bloc qui porte une indication et, dans les plans liés, les calques qui ont des attaches ou qui sont des attaches.
 
 Quand la sélection d'images contient deux blocs ou plus d'une même ligne, **Fusionner** en fait **un seul bloc**, ligne par ligne — du début du bloc le plus à gauche jusqu'à la fin du dernier (en couvrant les cases vides entre eux), au nom du bloc le plus à gauche, avec le dessin du bloc le plus à gauche par-dessus là où ils se chevauchent (une seule annulation).
 

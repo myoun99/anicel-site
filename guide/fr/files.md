@@ -21,7 +21,7 @@ Tout se fait depuis le menu **Projet** (icône de dossier) en haut à gauche.
 | `.ttf` · `.otf` · `.ttc` | Polices (l'[outil texte](/fr/tools)) |
 | Le fichier de raccourcis d'une autre application | Un préréglage de [raccourcis](/fr/shortcuts) |
 
-- **Ouvrir un dossier** : ouvre tout un dossier de plan (un dossier contenant des fichiers image) dans la fenêtre d'import.
+- **Ouvrir un dossier** : ouvre les fichiers d'un dossier dans la fenêtre d'import, comme si vous les aviez tous choisis d'un coup.
 - **Projets récents** : les fichiers ouverts récemment. Pour un fichier déplacé qui est introuvable, indiquez son nouvel emplacement avec **Reconnecter**.
 - Déposez un fichier sur une [visionneuse](/fr/screen) et il s'affiche dans cette visionneuse au lieu de s'ouvrir comme projet.
 
@@ -66,5 +66,5 @@ Un fichier ne s'ouvre que dans un seul onglet. Rien n'est enregistré par-dessus
 | **Google Drive dans une fenêtre de dossier** | Possible (le dossier Drive de l'application de bureau) | **Impossible** — Ouvrir ne réagit pas. Utilisez iCloud Drive, Dropbox ou cet appareil | **Impossible** — il n'est pas listé. Utilisez un dossier de cet appareil |
 | **Autorisation** | Aucune | Seulement le fichier ou le dossier choisi, à ce moment-là | **Accès à tous les fichiers** doit être activé avant de choisir un fichier ou un dossier |
 
-- Où s'ouvre une **fenêtre de dossier** : **Ouvrir un dossier** · **dossier de plan** dans la fenêtre d'import · **Chercher dans un dossier** dans le panneau Médias · export de plusieurs fichiers sur Android.
+- Où s'ouvre une **fenêtre de dossier** : **Ouvrir un dossier** · **Ajouter un dossier** dans la fenêtre d'import · **Chercher dans un dossier** dans le panneau Médias · export de plusieurs fichiers.
 - Exporter vers Drive → [Export › Exporter directement vers Google Drive](/fr/export?id=exporter-directement-vers-google-drive)

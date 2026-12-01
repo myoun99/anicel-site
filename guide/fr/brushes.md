@@ -31,7 +31,7 @@ Le panneau **Taille de l'outil** de la bande de droite est une étagère de 40 t
 
 ![](img/tool-brush-settings.png ':size=328')
 
-Le panneau **Réglages de l'outil** contient toutes les valeurs du pinceau courant. Le trait d'aperçu en haut change quand vous changez les valeurs. Les champs qui ne concernent pas ce pinceau sont masqués.
+Le panneau **Réglages de l'outil** n'affiche que les réglages que vous avez choisis parmi les valeurs du pinceau courant. Le bouton clé à molette du panneau ouvre la fenêtre **Détails de la brosse**, qui contient toutes les valeurs ; le bouton œil de chaque réglage choisit s'il apparaît dans le panneau. Le trait d'aperçu en haut change quand vous changez les valeurs. Les champs qui ne concernent pas ce pinceau sont masqués.
 
 | Groupe | Principaux éléments |
 |---|---|

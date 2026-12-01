@@ -1,6 +1,6 @@
 # Calques image
 
-Un calque qui pose **une seule image sur tout le plan**, comme un décor (BG) ou un BOOK. Il s'appelle **BG**, ou **BOOK** s'il y a déjà un BG, et son étiquette de couleur est au départ **Décors › Matériel**.
+Un calque qui pose **une seule image sur tout le plan**, comme un décor (BG) ou un BOOK. Il s'appelle **BG**, ou **BOOK** s'il y a déjà un BG, et son étiquette de couleur est au départ **Décors › LO**.
 
 ![](img/overview-cut2.png)
 
@@ -21,7 +21,7 @@ Choisissez **Pixelliser** à l'import.
 | Où la placer | **Référence** en haut des pistes (position · échelle · rotation) | Comme n'importe quel dessin |
 | Panneau Médias | Elle y reste | Elle n'y reste pas |
 
-- Un calque image de référence a un bouton fichier à côté de son nom. Appuyez dessus pour **Pixelliser** (vous pouvez cuire l'image plus tard).
+- Un calque image de référence a un bouton fichier à côté de son nom. Pour cuire l'image, appuyez sur **Pixelliser Référence** dans la ligne de tête **Référence** de ses pistes (vous pouvez la cuire plus tard).
 - Prenez un calque de référence avec l'outil transformation : une boîte apparaît sur le canevas pour le déplacer à la main.
 
 ## Images numérotées, PSD, vidéos

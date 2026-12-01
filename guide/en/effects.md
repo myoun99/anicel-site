@@ -6,7 +6,7 @@ Press **▸** on a layer row to open that layer's **lanes**. One lane is one val
 
 ## Transform
 
-Animation · storyboard · image · folder · SE layers have it.
+Animation · storyboard · image · folder layers have it. On an SE layer it sits inside **Name Tag**.
 
 - **Rotation** has two boxes, turns and degrees (450° = **1x** · **+90.00°**). Dragging round the dial in front of them turns it too.
 - On the right of the head row: **Graph** · **Reset** (values back to where they started; the keys stay) · **fx** (bypass / apply).

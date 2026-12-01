@@ -31,18 +31,18 @@ Make a block (**Frame ＋**) and open its window with **Edit** <span data-k="edi
 ## The waveform and the audio lane
 
 - The waveform always shows faintly on SE blocks.
-- In the **Audio** lane, opened with **▸**, slide the sound within the block to line it up, or drag its edges to fade it.
+- Under **Audio**, opened with **▸**, set keys on the **Volume** and **Pan** lanes to make fades and move the sound left and right.
 
 ## Volume and mute (Layer Audio)
 
-Press the **speaker** button beside an SE row's name to open that row's mixer: **Mute · Solo · Gain · Pan**.
+An SE row's Blend cell holds a **speaker** button and a bar for the row's overall volume. The speaker button (**Mute**) silences the row or lets it sound again, and the bar (0–200%) sets how loud the whole row is.
 
 ## Name tags
 
 A block's name also shows on the canvas as a **Name Tag**. The name tag keeps its place inside the camera frame.
 
 - **Name Tag** lane: Size · Tracking · Bold · Italic · Underline · Strikethrough · Name Ink · Box Colour · Dialogue Ink · Show Dialogue.
-- Name tags take **Transform**, blend and **Effects** like a layer.
+- A name tag's **Transform** lanes sit inside **Name Tag**. An SE row's **Fx** takes audio effects only (Equalizer · Compressor · Noise removal).
 
 ## Good to know
 

@@ -31,18 +31,18 @@ Créez un bloc (**Image ＋**) et ouvrez sa fenêtre avec **Modifier** <span dat
 ## La forme d'onde et la piste audio
 
 - La forme d'onde s'affiche toujours légèrement sur les blocs SE.
-- Dans la piste **Audio**, ouverte avec **▸**, faites glisser le son dans le bloc pour le caler, ou faites glisser ses bords pour faire un fondu.
+- Sous **Audio**, ouvert avec **▸**, posez des clés sur les pistes **Volume** et **Panoramique** pour faire des fondus et déplacer le son de gauche à droite.
 
 ## Volume et coupure (Audio du calque)
 
-Appuyez sur le bouton **haut-parleur** à côté du nom d'une ligne SE pour ouvrir le mixeur de cette ligne : **Muet · Solo · Gain · Panoramique**.
+La case Fusion d'une ligne SE contient un bouton **haut-parleur** et une barre pour le volume d'ensemble de la ligne. Le bouton haut-parleur (**Muet**) coupe le son de la ligne ou le rétablit, et la barre (0–200 %) règle le niveau de toute la ligne.
 
 ## Étiquettes
 
 Le nom d'un bloc s'affiche aussi sur le canevas comme **Étiquette**. L'étiquette garde sa place dans le cadre caméra.
 
 - Piste **Étiquette** : Taille · Interlettrage · Gras · Italique · Souligné · Barré · Encre du nom · Couleur de la boîte · Encre du dialogue · Afficher le dialogue.
-- Les étiquettes prennent la **Transformation**, la fusion et les **Effets** comme un calque.
+- Les pistes de **Transformation** d'une étiquette se trouvent dans **Étiquette**. Le bouton **Fx** d'une ligne SE ne prend que des effets audio (Égaliseur · Compresseur · Réduction du bruit).
 
 ## Bon à savoir
 
