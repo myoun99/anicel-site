@@ -139,7 +139,7 @@ Pick the shortcut file of the app you used with **Open File**, or drop it onto t
 | Set N Commas | <span data-k="timeline-comma-n"></span> |
 | New Frame | <span data-k="frame-new-drawing"></span> |
 
-### Timeline · Conte › Pills › Shared pill
+### Timeline · Conte › Pills › Shared buttons
 
 | Action | Key |
 |---|---|

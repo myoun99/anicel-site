@@ -139,7 +139,7 @@
 | Nコマに設定 | <span data-k="timeline-comma-n"></span> |
 | 新規フレーム | <span data-k="frame-new-drawing"></span> |
 
-### タイムライン・コンテ › ピル › 共用のピル
+### タイムライン・コンテ › ピル › 共用のボタン
 
 | 操作 | キー |
 |---|---|

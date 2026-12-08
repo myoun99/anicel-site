@@ -139,7 +139,7 @@ Choisissez le fichier de raccourcis de l'application que vous utilisiez avec **O
 | Régler sur N commas | <span data-k="timeline-comma-n"></span> |
 | Nouvelle image | <span data-k="frame-new-drawing"></span> |
 
-### Timeline · Conte › Pilules › Pilule commune
+### Timeline · Conte › Pilules › Boutons communs
 
 | Action | Touche |
 |---|---|

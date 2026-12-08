@@ -139,7 +139,7 @@
 | N코마로 설정 | <span data-k="timeline-comma-n"></span> |
 | 새 프레임 | <span data-k="frame-new-drawing"></span> |
 
-### 타임라인 · 콘티 › 알약 › 공용 알약
+### 타임라인 · 콘티 › 알약 › 공용 버튼
 
 | 동작 | 키 |
 |---|---|

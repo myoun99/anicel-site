@@ -139,7 +139,7 @@
 | 设为 N 格 | <span data-k="timeline-comma-n"></span> |
 | 新建帧 | <span data-k="frame-new-drawing"></span> |
 
-### 时间轴 · 分镜 › 胶囊 › 共用胶囊
+### 时间轴 · 分镜 › 胶囊 › 共用按钮
 
 | 操作 | 按键 |
 |---|---|
