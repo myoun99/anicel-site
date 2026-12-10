@@ -47,9 +47,10 @@
   html.keys-mac .markdown-section .k-pc { display: none; }
   .keys-bars { display: flex; flex-wrap: wrap; gap: .5em; margin: 0 0 1em; }
   .markdown-section kbd.k-none { border-style: dashed; color: #9aa5ae; }
-  /* A button's face in a table row: the picture is the button itself, at
-     the size it stands in the app. */
-  .markdown-section td img.icon { height: 34px; width: auto; vertical-align: middle; border-radius: 6px; }
+  /* A button's face in a table row or a workflow step's line: the picture
+     is the button itself, at the size it stands in the app. */
+  .markdown-section td img.icon,
+  .markdown-section p img.icon { height: 34px; width: auto; vertical-align: middle; border-radius: 6px; }
   /* Buttons that stand side by side in the app (1 2 3 4 N) stay in a row. */
   .markdown-section td:has(> img.icon) { white-space: nowrap; }
   /* Two panels side by side, each shot at twice its size: shown at its own

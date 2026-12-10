@@ -45,6 +45,7 @@ Exporte un dessin par fichier. La feuille de temps et l'enveloppe de plan s'expo
 | Taille des cellulos | **Caméra** · **Canevas** (au départ) |
 | Types à exporter | Cellulos · Storyboard · Décors · Direction · Feuille de temps · Enveloppe de plan · Vidéo |
 | Étiquette | Choix par [étiquette de couleur](/fr/layer-labels) et par prise (Dernière / Prise n) — par ex. seulement la dernière prise de l'animation clé |
+| Appliquer · Papier | Activé (au départ) : la ligne de [papier](/fr/layer-labels) de l'étape de l'étiquette est posée sous chaque cellulo — Papier-Animation clé pour Animation clé, Papier-Layout pour Layout, Papier-Directeur d'animation pour Directeur d'animation. Sans ligne de papier qui corresponde, rien n'est posé, et une ligne de papier ne sort jamais elle-même en cellulo |
 | Calques | **Base** (calques de base) · **Attaches** · **Feuille seule** (lignes mises sur la feuille de temps) · Personnalisé |
 | Nommage | Dossiers (Projet / Plan / Calque) · Préfixe · Chiffres · Suffixe |
 | Portée | Choix des plans (activez-les et désactivez-les dans la grille des plans) |
@@ -54,6 +55,7 @@ Exporte un dessin par fichier. La feuille de temps et l'enveloppe de plan s'expo
 - Sur la bande au-dessus de la liste, superposez direction, trajectoire de la caméra et repères aux dessins à l'export.
 - Le nom du fichier est le nom du calque suivi du numéro du dessin (par ex. `A1.png`).
 - Les [calques attachés](/fr/attach-layers) sortent fusionnés avec leur calque de base en une seule image.
+- Une ligne **Décors** (BOOK) ne sort qu'avec une étiquette Layout ou Clé brute, en Décors Layout, et avec une étiquette Directeur d'animation, en Décors Directeur d'animation — jamais avec Animation clé ni Intervalles.
 - Les [plans liés](/fr/linked-cuts) sont traités comme un seul plan. La feuille de temps sort pour chaque plan lié.
 
 ## Feuille de conte

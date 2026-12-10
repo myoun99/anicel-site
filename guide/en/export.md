@@ -45,6 +45,7 @@ Exports one drawing as one file. The timesheet and cut envelope are exported her
 | Cel size | **Camera** · **Canvas** (at first) |
 | Kinds to export | Cels · Storyboard · Art · Direction · Timesheet · Cut envelope · Video |
 | Label | Pick by [color label](/en/layer-labels) and take (Latest / Take n) — e.g. only the latest take of the key drawings |
+| Apply · Paper | On (at first): the [paper](/en/layer-labels) row of the label's stage is laid under every cel — Paper-Key for Key, Paper-Layout for Layout, Paper-Animation Director for Animation Director. With no such paper row nothing is laid, and a paper row never goes out as a cel itself |
 | Layers | **Base** (base layers) · **Attach** · **Sheet only** (rows put on the timesheet) · Custom |
 | Naming | Folders (Project / Cut / Layer) · Prefix · Digits · Suffix |
 | Scope | Pick cuts (switch them on and off in the cut grid) |
@@ -54,6 +55,7 @@ Exports one drawing as one file. The timesheet and cut envelope are exported her
 - On the strip above the list, overlay direction, camera path and guides on the drawings when they are exported.
 - The file name is the layer name plus the drawing number (e.g. `A1.png`).
 - [Attach layers](/en/attach-layers) come out merged with their base layer into one picture.
+- An **Art** (book) row goes out only with a Layout or Rough Key label, as Art Layout, and with an Animation Director label, as Art Animation Director — never with a Key or Inbetween label.
 - [Linked cuts](/en/linked-cuts) are handled as one cut. The timesheet comes out for each linked cut.
 
 ## Conte Sheet
