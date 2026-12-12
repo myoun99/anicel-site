@@ -70,7 +70,7 @@ Exports one drawing as one file. The timesheet and cut envelope are exported her
 
 ## Where it is saved
 
-Where to save is asked **when you press Export**. Which window opens, and when, depends on the **device** and **how many files come out**. The line left of Export is the order for what you are about to export: "Asks where first, then exports" / "Exports first, then asks where". For several files · folders on iPad · iPhone · Android it reads "Asks where first, then exports · Google Drive cannot be chosen".
+Where to save is asked **when you press Export**. Which window opens, and when, depends on the **device** and **how many files come out**. The line left of Export is the order for what you are about to export: "Asks where first, then exports" / "Exports first, then asks where". For several files · folders on iPad · iPhone it reads "Asks where first, then exports · Google Drive cannot be chosen".
 
 | Device | One file<br>(image · video · conte PDF …) | Several files · folders<br>(cels · sequence · conte page images …) |
 |---|---|---|
@@ -90,7 +90,7 @@ Where to save is asked **when you press Export**. Which window opens, and when, 
 | **Windows · Mac** | Yes — pick the Drive folder the Google Drive desktop app made on the PC (on Windows usually the **G:** drive) | Yes — the same folder |
 | **Linux** | Pick the Drive folder a sync tool made | The same |
 | **iPad · iPhone** | Yes — Drive in the export window | **No** — the folder window cannot pick Drive. Export to iCloud Drive, Dropbox or a folder on this device |
-| **Android** | Yes — Drive in the save window | **No** — the folder window has no Drive. Export to a folder on this device, then sync it with a sync app (Autosync and the like) |
+| **Android** | Yes — Drive in the save window | Yes — pick a folder inside My Drive in the folder window (the window turns down My Drive itself) |
 
 ## Just one picture, quickly
 

@@ -68,7 +68,7 @@ Un fichier ne s'ouvre que dans un seul onglet. Rien n'est enregistré par-dessus
 | | PC<br>(Windows · Mac · Linux) | iPad · iPhone | Android |
 |---|---|---|---|
 | **Ouvrir un fichier Drive ou Dropbox** | Depuis le dossier que l'application de bureau (sous Linux, un outil de synchronisation) a créé sur le PC | Depuis Drive · Dropbox · iCloud Drive dans l'app Fichiers — pendant le téléchargement, « Downloading from the cloud · Ns » | Depuis Drive · Dropbox dans la fenêtre de fichiers — il s'ouvre comme **copie de travail**, et chaque enregistrement renvoie tout le fichier |
-| **Google Drive dans une fenêtre de dossier** | Possible (le dossier Drive de l'application de bureau) | **Impossible** — Ouvrir ne réagit pas. Utilisez iCloud Drive, Dropbox ou cet appareil | **Impossible** — il n'est pas listé. Utilisez un dossier de cet appareil |
+| **Google Drive dans une fenêtre de dossier** | Possible (le dossier Drive de l'application de bureau) | **Impossible** — Ouvrir ne réagit pas. Utilisez iCloud Drive, Dropbox ou cet appareil | Possible (un dossier dans Mon Drive — la fenêtre refuse Mon Drive lui-même) |
 | **Autorisation** | Aucune | Seulement le fichier ou le dossier choisi, à ce moment-là | **Accès à tous les fichiers** doit être activé avant de choisir un fichier ou un dossier |
 
 - Où s'ouvre une **fenêtre de dossier** : **Ouvrir un dossier** · **Ajouter un dossier** dans la fenêtre d'import · **Chercher dans un dossier** dans le panneau Médias · export de plusieurs fichiers.

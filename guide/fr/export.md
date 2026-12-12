@@ -70,7 +70,7 @@ Exporte un dessin par fichier. La feuille de temps et l'enveloppe de plan s'expo
 
 ## Où c'est enregistré
 
-L'emplacement est demandé **quand vous appuyez sur Exporter**. Quelle fenêtre s'ouvre, et quand, dépend de l'**appareil** et du **nombre de fichiers produits**. La ligne à gauche d'Exporter indique l'ordre pour ce que vous allez exporter : « Choisit l’emplacement, puis exporte » / « Exporte, puis choisit l’emplacement ». Pour plusieurs fichiers · dossiers sur iPad · iPhone · Android, elle indique « Choisit l’emplacement, puis exporte · Google Drive ne peut pas être choisi ».
+L'emplacement est demandé **quand vous appuyez sur Exporter**. Quelle fenêtre s'ouvre, et quand, dépend de l'**appareil** et du **nombre de fichiers produits**. La ligne à gauche d'Exporter indique l'ordre pour ce que vous allez exporter : « Choisit l’emplacement, puis exporte » / « Exporte, puis choisit l’emplacement ». Pour plusieurs fichiers · dossiers sur iPad · iPhone, elle indique « Choisit l’emplacement, puis exporte · Google Drive ne peut pas être choisi ».
 
 | Appareil | Un fichier<br>(image · vidéo · PDF de conte …) | Plusieurs fichiers · dossiers<br>(cellulos · séquence · images de pages de conte …) |
 |---|---|---|
@@ -90,7 +90,7 @@ L'emplacement est demandé **quand vous appuyez sur Exporter**. Quelle fenêtre 
 | **Windows · Mac** | Oui — choisissez le dossier Drive que l'application de bureau Google Drive a créé sur le PC (sous Windows, en général le lecteur **G:**) | Oui — le même dossier |
 | **Linux** | Choisissez le dossier Drive créé par un outil de synchronisation | Pareil |
 | **iPad · iPhone** | Oui — Drive dans la fenêtre de partage | **Non** — la fenêtre de dossier ne peut pas choisir Drive. Exportez vers iCloud Drive, Dropbox ou un dossier de cet appareil |
-| **Android** | Oui — Drive dans la fenêtre d'enregistrement | **Non** — la fenêtre de dossier n'a pas Drive. Exportez dans un dossier de cet appareil, puis synchronisez-le avec une application de synchronisation (Autosync, etc.) |
+| **Android** | Oui — Drive dans la fenêtre d'enregistrement | Oui — choisissez un dossier dans Mon Drive dans la fenêtre de dossier (la fenêtre refuse Mon Drive lui-même) |
 
 ## Juste une image, vite
 

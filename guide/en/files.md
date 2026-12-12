@@ -68,7 +68,7 @@ A file opens in one tab only. Nothing is saved over a file that is open in anoth
 | | PC<br>(Windows · Mac · Linux) | iPad · iPhone | Android |
 |---|---|---|---|
 | **Opening a Drive or Dropbox file** | From the folder the desktop app (on Linux, a sync tool) made on the PC | From Drive · Dropbox · iCloud Drive in the Files app — while it downloads, "Downloading from the cloud · Ns" | From Drive · Dropbox in the file window — it opens as a **working copy**, and every save uploads the whole file again |
-| **Google Drive in a folder window** | Pickable (the desktop app's Drive folder) | **Not pickable** — Open does not respond. Use iCloud Drive, Dropbox or this device | **Not pickable** — it is not listed. Use a folder on this device |
+| **Google Drive in a folder window** | Pickable (the desktop app's Drive folder) | **Not pickable** — Open does not respond. Use iCloud Drive, Dropbox or this device | Pickable (a folder inside My Drive — the window turns down My Drive itself) |
 | **Permission** | None needed | Only the file or folder you pick, at that moment | **All files access** has to be on before any file or folder is picked |
 
 - Where a **folder window** opens: **Open Folder** · **Add folder** in the import window · **Find in folder** in the media panel · exporting several files.
