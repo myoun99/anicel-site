@@ -8,19 +8,31 @@ Du calque storyboard à la feuille de conte exportée.
 ![](img/icon-timeline-mode-storyboard-button.png ':class=icon :no-zoom') **Conte** · **Conte** › **＋** → [Calque storyboard](/fr/conte-layer)
 <!-- /step -->
 
-## 2. Une caméra par plan
+## 2. Dessiner sur le calque storyboard
+
+<!-- step:conte-draw -->
+![](img/icon-tool-brush-button.png ':class=icon :no-zoom') **Conte** › **Conte** · **Outil pinceau** → [Calque storyboard](/fr/conte-layer)
+<!-- /step -->
+
+## 3. Régler la caméra
 
 <!-- step:cut-camera -->
-![](img/icon-timeline-layer-type-button-default-cut-1-camera.png ':class=icon :no-zoom') **Conte** › **Camera** → [Caméra, direction, transition](/fr/camera-section)
+![](img/icon-timeline-layer-type-button-default-cut-1-camera.png ':class=icon :no-zoom') **Conte** › **Camera** → [La caméra dans le panneau Conte](/fr/camera-section?id=storyboard-camera)
 <!-- /step -->
 
-## 3. Dessiner sur la feuille de conte
+## 4. Placer SE et dialogues
 
-<!-- step:conte-paper -->
-![](img/icon-timeline-mode-conte-button.png ':class=icon :no-zoom') **Feuille de conte** · **Autoriser le pinceau** → [Feuille de temps, feuille de conte, enveloppe de plan](/fr/sheets)
+<!-- step:conte-se -->
+![](img/icon-add-layer-kind-se.png ':class=icon :no-zoom') **Conte** › **Nouveau calque** · **Nouvelle image** · **Modifier** › **Dialogue** → [Calques son (SE)](/fr/sound-layers)
 <!-- /step -->
 
-## 4. Export
+## 5. Vérifier la feuille de conte, remplir ACTION
+
+<!-- step:conte-sheet -->
+![](img/icon-timeline-mode-conte-button.png ':class=icon :no-zoom') **Feuille de conte** › **ACTION** → [Feuille de temps, feuille de conte, enveloppe de plan](/fr/sheets)
+<!-- /step -->
+
+## 6. Export
 
 <!-- step:conte-export -->
 ![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **Projet** › **Exporter** › **Feuille de conte** → [Export](/fr/export)

@@ -36,6 +36,18 @@ Between two keys, if the camera gets bigger, **T.U** is written on the camera ro
 - Turn off the camera row's **FX** cell, and export and playback skip the camerawork (the camera frame stays put).
 - The camera frame's size is set in **Settings** (⚙) → **Project settings** → **Camera** (shared by the whole project). → [Project settings](/en/settings)
 
+### The camera on the conte panel :id=storyboard-camera
+
+The **Camera** row of the [conte panel](/en/storyboard) lays the cameras of every cut of the track along the film's time, in one row (the timeline shows only the cut you stand on).
+
+- Each cut is drawn only within its own frames (and the overlap an O.L needs); keys outside them are not drawn. The dotted line between cuts is where each is cut off.
+- Press the row and that cut's camera is picked, and the playhead moves to that frame. Move it with the camera frame on the canvas — drag inside to move, a corner to zoom, outside to turn — and the key lands on that frame.
+- Double-click works as on the timeline: an empty cell makes a key, a key opens.
+- Select a range of keys and drag it. It moves only inside the cut where you started and never crosses into the next.
+- The lanes (position · size · rotation …) open here too; their values are the cut you stand on.
+- The instructions written (**PAN** · **T.U** · **T.B** · **回転**) are the timeline's.
+- During an O.L the row splits in two: the outgoing cut above, the incoming one below, and the key line bends between the two.
+
 ## Transition
 
 A row with **one per track** (named **Transition**). It puts scene changes between cuts.

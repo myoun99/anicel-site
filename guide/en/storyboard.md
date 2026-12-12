@@ -10,7 +10,7 @@ The Conte panel's timeline and the [conte sheet](/en/sheets) are fully in sync. 
 
 | Row | Contents |
 |---|---|
-| **Camera** (the camera row) | Each cut's camera keys and moves (PAN · T.U · T.B) |
+| **Camera** (the camera row) | Each cut's camera keys and moves (PAN · T.U · T.B) → [The camera on the conte panel](/en/camera-section?id=storyboard-camera) |
 | **Transition** (the transition row) | Scene changes such as FI · FO · O.L |
 | **Cut** (the cut row) | One block is **one cut** |
 | **Conte** (the storyboard) | Each cut's [storyboard layer](/en/conte-layer). One cell is one panel of the [conte sheet](/en/sheets) |

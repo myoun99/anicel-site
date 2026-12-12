@@ -36,6 +36,18 @@ Entre deux clés, si la caméra grossit, **T.U** s'écrit sur la ligne caméra ;
 - Désactivez la case **FX** de la ligne caméra, et l'export et la lecture ignorent le mouvement de caméra (le cadre caméra reste en place).
 - La taille du cadre caméra se règle dans **Paramètres** (⚙) → **Réglages du projet** → **Caméra** (commune à tout le projet). → [Réglages du projet](/fr/settings)
 
+### La caméra dans le panneau Conte :id=storyboard-camera
+
+La ligne **Camera** du [panneau Conte](/fr/storyboard) aligne les caméras de tous les plans de la piste sur le temps du film, en une seule ligne (la timeline ne montre que le plan où vous êtes).
+
+- Chaque plan n'est dessiné que dans ses propres images (plus le chevauchement qu'exige un O.L) ; les clés hors de ces images ne sont pas dessinées. Le pointillé entre deux plans marque la coupe.
+- Appuyez sur la ligne : la caméra de ce plan est choisie, et la tête de lecture va à cette image. Déplacez-la avec le cadre caméra sur le canevas — glisser à l'intérieur pour déplacer, un coin pour zoomer, l'extérieur pour tourner — et la clé se pose sur cette image.
+- Le double-clic fait comme dans la timeline : une case vide crée une clé, une clé s'ouvre.
+- Sélectionnez une plage de clés et faites-la glisser. Elle ne bouge qu'à l'intérieur du plan où vous avez commencé et ne passe jamais dans le suivant.
+- Les pistes de valeurs (position · taille · rotation …) se déplient ici aussi ; leurs valeurs sont celles du plan où vous êtes.
+- Les indications écrites (**PAN** · **T.U** · **T.B** · **回転**) sont celles de la timeline.
+- Pendant un O.L, la ligne se dédouble : le plan sortant en haut, le plan entrant en bas, et la ligne des clés se coude entre les deux.
+
 ## Transition
 
 Une ligne avec **une par piste** (nommée **Transition**). Elle pose les changements de scène entre les plans.

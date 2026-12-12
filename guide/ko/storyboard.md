@@ -10,7 +10,7 @@
 
 | 줄 | 내용 |
 |---|---|
-| **Camera**(카메라) | 컷마다의 카메라 키와 움직임(PAN · T.U · T.B) |
+| **Camera**(카메라) | 컷마다의 카메라 키와 움직임(PAN · T.U · T.B) → [콘티 패널의 카메라](/ko/camera-section?id=storyboard-camera) |
 | **Transition**(트랜지션) | FI · FO · O.L 같은 화면 전환 |
 | **Cut**(컷) | 블록 하나가 **컷 하나** |
 | **Conte**(콘티) | 컷마다의 [콘티 레이어](/ko/conte-layer). 칸 하나가 [콘티 용지](/ko/sheets)의 한 칸 |

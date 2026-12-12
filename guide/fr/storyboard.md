@@ -10,7 +10,7 @@ La timeline du panneau Conte et la [feuille de conte](/fr/sheets) sont entièrem
 
 | Ligne | Contenu |
 |---|---|
-| **Camera** (la ligne caméra) | Les clés et les mouvements caméra de chaque plan (PAN · T.U · T.B) |
+| **Camera** (la ligne caméra) | Les clés et les mouvements caméra de chaque plan (PAN · T.U · T.B) → [La caméra dans le panneau Conte](/fr/camera-section?id=storyboard-camera) |
 | **Transition** (la ligne transition) | Les changements de scène comme FI · FO · O.L |
 | **Cut** (la ligne des plans) | Un bloc = **un plan** |
 | **Conte** (le storyboard) | Le [calque storyboard](/fr/conte-layer) de chaque plan. Une case = une vignette de la [feuille de conte](/fr/sheets) |

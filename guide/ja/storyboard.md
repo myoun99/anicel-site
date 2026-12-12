@@ -10,7 +10,7 @@
 
 | 行 | 内容 |
 |---|---|
-| **Camera**(カメラ) | カットごとのカメラのキーと動き(PAN・T.U・T.B) |
+| **Camera**(カメラ) | カットごとのカメラのキーと動き(PAN・T.U・T.B) → [コンテパネルのカメラ](/ja/camera-section?id=storyboard-camera) |
 | **Transition**(トランジション) | FI・FO・O.L のような画面転換 |
 | **Cut**(カット) | ブロックひとつが **カットひとつ** |
 | **Conte**(絵コンテ) | カットごとの[絵コンテレイヤー](/ja/conte-layer)。コマひとつが[コンテ用紙](/ja/sheets)の1コマ |
