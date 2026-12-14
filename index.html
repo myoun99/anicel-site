@@ -429,7 +429,20 @@
         <tr>
           <td class="os">Windows</td>
           <td><a data-get="windows"><span data-lang="ja">ダウンロード</span><span data-lang="ko">다운로드</span><span data-lang="en">Download</span><span data-lang="fr">Télécharger</span><span data-lang="zhHans">下载</span></a></td>
-          <td>.zip</td>
+          <td><button class="fold" type="button" aria-expanded="false" aria-controls="windows-how"><span data-lang="ja">「PC が保護されました」と出たら</span><span data-lang="ko">「PC 보호」가 뜨면</span><span data-lang="en">If “Windows protected your PC” appears</span><span data-lang="fr">Si « Windows a protégé votre ordinateur » s'affiche</span><span data-lang="zhHans">如果出现“Windows 已保护你的电脑”</span></button></td>
+        </tr>
+        <tr class="fold-body" id="windows-how" hidden>
+          <td colspan="3">
+            <div class="note">
+              <p>
+                <span data-lang="ja">Windows 版の .zip の Anicel.exe にはまだコード署名がないため、初めて開くときに「Windows によって PC が保護されました」と出ることがあります。「詳細情報」を押してから「実行」を押すと開きます。</span>
+                <span data-lang="ko">Windows 판 .zip 의 Anicel.exe 는 아직 코드 서명이 없어서, 처음 열 때 「Windows의 PC 보호」가 뜰 수 있습니다. 「추가 정보」를 누른 뒤 「실행」을 누르면 열립니다.</span>
+                <span data-lang="en">Anicel.exe in the Windows .zip isn't code-signed yet, so the first time you open it Windows may show “Windows protected your PC”. Click “More info”, then “Run anyway”.</span>
+                <span data-lang="fr">Anicel.exe dans le .zip Windows n'est pas encore signé : à la première ouverture, Windows peut afficher « Windows a protégé votre ordinateur ». Cliquez sur « Informations complémentaires », puis sur « Exécuter quand même ».</span>
+                <span data-lang="zhHans">Windows 版 .zip 中的 Anicel.exe 尚未进行代码签名，首次打开时 Windows 可能会显示“Windows 已保护你的电脑”。点击“更多信息”，再点击“仍要运行”。</span>
+              </p>
+            </div>
+          </td>
         </tr>
         <tr>
           <td class="os">Windows ARM64</td>
