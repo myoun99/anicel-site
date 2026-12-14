@@ -151,6 +151,10 @@
     [
      "Alt+]",
      "⌥]"
+    ],
+    [
+     "↑",
+     "↑"
     ]
    ],
    "tvpaint": [
@@ -175,6 +179,10 @@
     [
      "Alt+[",
      "⌥["
+    ],
+    [
+     "↓",
+     "↓"
     ]
    ],
    "tvpaint": [
@@ -367,10 +375,6 @@
     [
      "Ctrl+X",
      "⌘X"
-    ],
-    [
-     "Delete",
-     "⌦"
     ]
    ]
   },
@@ -400,6 +404,18 @@
   },
   "edit-paste-linked": {
    "anicel": [
+    [
+     "Ctrl+B",
+     "⌘B"
+    ]
+   ],
+   "clipStudio": [
+    [
+     "Ctrl+B",
+     "⌘B"
+    ]
+   ],
+   "tvpaint": [
     [
      "Ctrl+B",
      "⌘B"
@@ -439,11 +455,19 @@
    ],
    "clipStudio": [
     [
+     "Delete",
+     "⌦"
+    ],
+    [
      "Shift+F5",
      "⇧F5"
     ]
    ],
    "tvpaint": [
+    [
+     "Delete",
+     "⌦"
+    ],
     [
      "Shift+F5",
      "⇧F5"
@@ -488,10 +512,6 @@
     ]
    ],
    "clipStudio": [
-    [
-     "Delete",
-     "⌦"
-    ],
     [
      "Backspace",
      "⌫"
