@@ -18,6 +18,15 @@ Send bugs, features you want and anything you notice while working, straight fro
 - Only images and videos can be attached.
 - No other device details, such as the computer's name or your user name, are filled in.
 
+## When you report a bug
+
+Right after a bug happens, open **Settings** (⚙) → **Debug** → **Debug Window**. Take a screenshot of the whole screen and send it **With screenshots / videos** — it is the best clue to what went wrong.
+
+- To send without signing in, copy the window's contents as text with the copy button at its top and paste them into the **Text only** form.
+- The debug window shows figures — speed, memory, GPU, pen and touch input (position, pressure) — and the kind of device and GPU. It does not show your account.
+- Its **CAUGHT** row, however, shows the first line of an error the app caught. For a file error that line can include where the file is (folder names — on Windows these can include your user name). If you would rather not share it, cover that part before sending.
+- A screenshot also shows the picture on your canvas.
+
 ## When an earlier file does not open
 
 If a newer version cannot open one of your earlier files, upload it to a file transfer service such as GigaFile, then write **its link** and **the email address the converted file should go to** in **Send Feedback**. We will convert it to the new format and send it back.
