@@ -17,7 +17,7 @@ D'un plan d'animation clé à ses cellulos, dans l'ordre du travail.
 ## 3. Blocs SE et dialogue
 
 <!-- step:se-line -->
-![](img/icon-add-layer-kind-se.png ':class=icon :no-zoom') **Nouveau calque** › **SE** · **Nouvelle image** · **Modifier** › **Dialogue** → [Calques son (SE)](/fr/sound-layers)
+![](img/icon-add-layer-kind-se.png ':class=icon :no-zoom') **Nouveau calque** › **SE** · **Nouvelle image** · **Modifier** › **Dialogue (original)** → [Calques son (SE)](/fr/sound-layers)
 <!-- /step -->
 
 ## 4. Calque d'animation (étiquette LO)

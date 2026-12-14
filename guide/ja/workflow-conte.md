@@ -23,7 +23,7 @@
 ## 4. SE・セリフを置く
 
 <!-- step:conte-se -->
-![](img/icon-add-layer-kind-se.png ':class=icon :no-zoom') **コンテ** › **新規レイヤー** · **新規フレーム** · **編集** › **セリフ** → [サウンド(SE)レイヤー](/ja/sound-layers)
+![](img/icon-add-layer-kind-se.png ':class=icon :no-zoom') **コンテ** › **新規レイヤー** · **新規フレーム** · **編集** › **セリフ（原文）** → [サウンド(SE)レイヤー](/ja/sound-layers)
 <!-- /step -->
 
 ## 5. コンテ用紙の確認・内容欄の入力

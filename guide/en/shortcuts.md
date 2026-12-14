@@ -90,7 +90,6 @@ Pick the shortcut file of the app you used with **Open File**, or drop it onto t
 |---|---|
 | Pan (hold) | <span data-k="canvas-pan-hold"></span> |
 | Rotate (hold) | <span data-k="canvas-rotate-hold"></span> |
-| Toggle Onion Skin | <span data-k="onion-skin-toggle"></span> |
 | Rotate Canvas View Left | <span data-k="canvas-rotate-ccw"></span> |
 | Rotate Canvas View Right | <span data-k="canvas-rotate-cw"></span> |
 | Flip Canvas View Horizontal | <span data-k="canvas-flip-horizontal"></span> |
@@ -100,7 +99,6 @@ Pick the shortcut file of the app you used with **Open File**, or drop it onto t
 | Reset Canvas Zoom (100%) | <span data-k="canvas-reset-view"></span> |
 | Zoom In | <span data-k="canvas-zoom-in"></span> |
 | Zoom Out | <span data-k="canvas-zoom-out"></span> |
-| Solo active layer | <span data-k="layer-visibility-solo"></span> |
 
 ### Timeline · Conte › Navigation
 
@@ -121,14 +119,14 @@ Pick the shortcut file of the app you used with **Open File**, or drop it onto t
 | To Start | <span data-k="playback-to-start"></span> |
 | Record Voice (start/stop) | <span data-k="voice-record-toggle"></span> |
 
-### Timeline · Conte › Pills › Layer pill
+### Timeline · Conte › Layer
 
 | Action | Key |
 |---|---|
 | New Layer | <span data-k="layer-add"></span> |
 | New Layer: Folder | <span data-k="layer-add-folder"></span> |
 
-### Timeline · Conte › Pills › Frame pill
+### Timeline · Conte › Frame
 
 | Action | Key |
 |---|---|
@@ -139,7 +137,13 @@ Pick the shortcut file of the app you used with **Open File**, or drop it onto t
 | Set N Commas | <span data-k="timeline-comma-n"></span> |
 | New Frame | <span data-k="frame-new-drawing"></span> |
 
-### Timeline · Conte › Pills › Shared buttons
+### Timeline · Conte › Effects
+
+| Action | Key |
+|---|---|
+| Add Hue/Saturation | <span data-k="effect-add-hueSaturation"></span> |
+
+### Timeline · Conte › Shared edit
 
 | Action | Key |
 |---|---|
@@ -148,15 +152,23 @@ Pick the shortcut file of the app you used with **Open File**, or drop it onto t
 | Paste linked | <span data-k="edit-paste-linked"></span> |
 | Paste independent | <span data-k="edit-paste-independent"></span> |
 | Delete | <span data-k="edit-delete"></span> |
+| Merge | <span data-k="edit-merge"></span> |
 | Edit | <span data-k="edit-instance"></span> |
 
-### Timeline · Conte › Pills › Color Edit
+### Timeline · Conte › Color Edit
 
 | Action | Key |
 |---|---|
 | Clear Pixels | <span data-k="edit-clear-pixels"></span> |
 | Copy Pixels | <span data-k="edit-copy-pixels"></span> |
 | Paste Pixels Above | <span data-k="edit-paste-pixels-above"></span> |
+
+### Timeline · Conte › Layer Header
+
+| Action | Key |
+|---|---|
+| Toggle Onion Skin | <span data-k="onion-skin-toggle"></span> |
+| Solo active layer | <span data-k="layer-visibility-solo"></span> |
 
 ### Top strip › File
 

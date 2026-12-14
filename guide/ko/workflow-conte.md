@@ -23,7 +23,7 @@
 ## 4. SE · 대사 배치
 
 <!-- step:conte-se -->
-![](img/icon-add-layer-kind-se.png ':class=icon :no-zoom') **콘티** › **새 레이어** · **새 프레임** · **편집** › **대사** → [사운드(SE) 레이어](/ko/sound-layers)
+![](img/icon-add-layer-kind-se.png ':class=icon :no-zoom') **콘티** › **새 레이어** · **새 프레임** · **편집** › **대사(원본)** → [사운드(SE) 레이어](/ko/sound-layers)
 <!-- /step -->
 
 ## 5. 콘티 용지 확인 · 내용 칸 입력

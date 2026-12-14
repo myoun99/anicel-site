@@ -17,7 +17,7 @@
 ## 3. SE・台词帧
 
 <!-- step:se-line -->
-![](img/icon-add-layer-kind-se.png ':class=icon :no-zoom') **新建图层** › **SE** · **新建帧** · **编辑** › **台词** → [声音（SE）图层](/zhHans/sound-layers)
+![](img/icon-add-layer-kind-se.png ':class=icon :no-zoom') **新建图层** › **SE** · **新建帧** · **编辑** › **台词（原文）** → [声音（SE）图层](/zhHans/sound-layers)
 <!-- /step -->
 
 ## 4. 动画图层(LO 标签)

@@ -90,7 +90,6 @@
 |---|---|
 | 이동(누르는 동안) | <span data-k="canvas-pan-hold"></span> |
 | 회전(누르는 동안) | <span data-k="canvas-rotate-hold"></span> |
-| 어니언 스킨 켜기/끄기 | <span data-k="onion-skin-toggle"></span> |
 | 캔버스 보기 왼쪽 회전 | <span data-k="canvas-rotate-ccw"></span> |
 | 캔버스 보기 오른쪽 회전 | <span data-k="canvas-rotate-cw"></span> |
 | 캔버스 보기 좌우 반전 | <span data-k="canvas-flip-horizontal"></span> |
@@ -100,7 +99,6 @@
 | 캔버스 줌 초기화 (100%) | <span data-k="canvas-reset-view"></span> |
 | 확대 | <span data-k="canvas-zoom-in"></span> |
 | 축소 | <span data-k="canvas-zoom-out"></span> |
-| 활성 레이어 솔로 | <span data-k="layer-visibility-solo"></span> |
 
 ### 타임라인 · 콘티 › 이동
 
@@ -121,14 +119,14 @@
 | 처음으로 | <span data-k="playback-to-start"></span> |
 | 음성 녹음 (시작/정지) | <span data-k="voice-record-toggle"></span> |
 
-### 타임라인 · 콘티 › 알약 › 레이어 알약
+### 타임라인 · 콘티 › 레이어
 
 | 동작 | 키 |
 |---|---|
 | 새 레이어 | <span data-k="layer-add"></span> |
 | 새 레이어: 폴더 | <span data-k="layer-add-folder"></span> |
 
-### 타임라인 · 콘티 › 알약 › 프레임 알약
+### 타임라인 · 콘티 › 프레임
 
 | 동작 | 키 |
 |---|---|
@@ -139,7 +137,13 @@
 | N코마로 설정 | <span data-k="timeline-comma-n"></span> |
 | 새 프레임 | <span data-k="frame-new-drawing"></span> |
 
-### 타임라인 · 콘티 › 알약 › 공용 버튼
+### 타임라인 · 콘티 › 이펙트
+
+| 동작 | 키 |
+|---|---|
+| 색조/채도 추가 | <span data-k="effect-add-hueSaturation"></span> |
+
+### 타임라인 · 콘티 › 공용 편집
 
 | 동작 | 키 |
 |---|---|
@@ -148,15 +152,23 @@
 | 링크 붙여넣기 | <span data-k="edit-paste-linked"></span> |
 | 독립 붙여넣기 | <span data-k="edit-paste-independent"></span> |
 | 삭제 | <span data-k="edit-delete"></span> |
+| 병합 | <span data-k="edit-merge"></span> |
 | 편집 | <span data-k="edit-instance"></span> |
 
-### 타임라인 · 콘티 › 알약 › 색 편집
+### 타임라인 · 콘티 › 색 편집
 
 | 동작 | 키 |
 |---|---|
 | 픽셀 비우기 | <span data-k="edit-clear-pixels"></span> |
 | 픽셀 복사 | <span data-k="edit-copy-pixels"></span> |
 | 픽셀 위 붙여넣기 | <span data-k="edit-paste-pixels-above"></span> |
+
+### 타임라인 · 콘티 › 레이어 머리
+
+| 동작 | 키 |
+|---|---|
+| 어니언 스킨 켜기/끄기 | <span data-k="onion-skin-toggle"></span> |
+| 활성 레이어 솔로 | <span data-k="layer-visibility-solo"></span> |
 
 ### 맨 위 띠 › 파일
 

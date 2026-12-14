@@ -23,7 +23,7 @@ Du calque storyboard à la feuille de conte exportée.
 ## 4. Placer SE et dialogues
 
 <!-- step:conte-se -->
-![](img/icon-add-layer-kind-se.png ':class=icon :no-zoom') **Conte** › **Nouveau calque** · **Nouvelle image** · **Modifier** › **Dialogue** → [Calques son (SE)](/fr/sound-layers)
+![](img/icon-add-layer-kind-se.png ':class=icon :no-zoom') **Conte** › **Nouveau calque** · **Nouvelle image** · **Modifier** › **Dialogue (original)** → [Calques son (SE)](/fr/sound-layers)
 <!-- /step -->
 
 ## 5. Vérifier la feuille de conte, remplir ACTION

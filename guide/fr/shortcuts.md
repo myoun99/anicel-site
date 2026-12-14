@@ -90,7 +90,6 @@ Choisissez le fichier de raccourcis de l'application que vous utilisiez avec **O
 |---|---|
 | Déplacer (maintenir) | <span data-k="canvas-pan-hold"></span> |
 | Pivoter (maintenir) | <span data-k="canvas-rotate-hold"></span> |
-| Activer/désactiver la pelure d'oignon | <span data-k="onion-skin-toggle"></span> |
 | Pivoter la vue à gauche | <span data-k="canvas-rotate-ccw"></span> |
 | Pivoter la vue à droite | <span data-k="canvas-rotate-cw"></span> |
 | Miroir horizontal de la vue | <span data-k="canvas-flip-horizontal"></span> |
@@ -100,7 +99,6 @@ Choisissez le fichier de raccourcis de l'application que vous utilisiez avec **O
 | Réinitialiser le zoom (100 %) | <span data-k="canvas-reset-view"></span> |
 | Zoom avant | <span data-k="canvas-zoom-in"></span> |
 | Zoom arrière | <span data-k="canvas-zoom-out"></span> |
-| Solo du calque actif | <span data-k="layer-visibility-solo"></span> |
 
 ### Timeline · Conte › Navigation
 
@@ -121,14 +119,14 @@ Choisissez le fichier de raccourcis de l'application que vous utilisiez avec **O
 | Au début | <span data-k="playback-to-start"></span> |
 | Enregistrer la voix (démarrer/arrêter) | <span data-k="voice-record-toggle"></span> |
 
-### Timeline · Conte › Pilules › Pilule Calque
+### Timeline · Conte › Calque
 
 | Action | Touche |
 |---|---|
 | Nouveau calque | <span data-k="layer-add"></span> |
 | Nouveau calque: Dossier | <span data-k="layer-add-folder"></span> |
 
-### Timeline · Conte › Pilules › Pilule Image
+### Timeline · Conte › Image
 
 | Action | Touche |
 |---|---|
@@ -139,7 +137,13 @@ Choisissez le fichier de raccourcis de l'application que vous utilisiez avec **O
 | Régler sur N commas | <span data-k="timeline-comma-n"></span> |
 | Nouvelle image | <span data-k="frame-new-drawing"></span> |
 
-### Timeline · Conte › Pilules › Boutons communs
+### Timeline · Conte › Effets
+
+| Action | Touche |
+|---|---|
+| Ajouter Teinte/Saturation | <span data-k="effect-add-hueSaturation"></span> |
+
+### Timeline · Conte › Édition commune
 
 | Action | Touche |
 |---|---|
@@ -148,15 +152,23 @@ Choisissez le fichier de raccourcis de l'application que vous utilisiez avec **O
 | Coller lié | <span data-k="edit-paste-linked"></span> |
 | Coller indépendant | <span data-k="edit-paste-independent"></span> |
 | Supprimer | <span data-k="edit-delete"></span> |
+| Fusionner | <span data-k="edit-merge"></span> |
 | Modifier | <span data-k="edit-instance"></span> |
 
-### Timeline · Conte › Pilules › Édition couleur
+### Timeline · Conte › Édition couleur
 
 | Action | Touche |
 |---|---|
 | Effacer les pixels | <span data-k="edit-clear-pixels"></span> |
 | Copier les pixels | <span data-k="edit-copy-pixels"></span> |
 | Coller les pixels dessus | <span data-k="edit-paste-pixels-above"></span> |
+
+### Timeline · Conte › En-tête des calques
+
+| Action | Touche |
+|---|---|
+| Activer/désactiver la pelure d'oignon | <span data-k="onion-skin-toggle"></span> |
+| Solo du calque actif | <span data-k="layer-visibility-solo"></span> |
 
 ### Bandeau du haut › Fichier
 

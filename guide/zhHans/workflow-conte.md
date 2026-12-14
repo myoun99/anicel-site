@@ -23,7 +23,7 @@
 ## 4. 放置 SE・台词
 
 <!-- step:conte-se -->
-![](img/icon-add-layer-kind-se.png ':class=icon :no-zoom') **分镜** › **新建图层** · **新建帧** · **编辑** › **台词** → [声音（SE）图层](/zhHans/sound-layers)
+![](img/icon-add-layer-kind-se.png ':class=icon :no-zoom') **分镜** › **新建图层** · **新建帧** · **编辑** › **台词（原文）** → [声音（SE）图层](/zhHans/sound-layers)
 <!-- /step -->
 
 ## 5. 确认分镜用纸・填写内容栏

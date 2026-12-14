@@ -17,7 +17,7 @@ From one cut of key drawings to its cels, in the order the work goes.
 ## 3. SE and dialogue blocks
 
 <!-- step:se-line -->
-![](img/icon-add-layer-kind-se.png ':class=icon :no-zoom') **New Layer** › **SE** · **New Frame** · **Edit** › **Dialogue** → [Sound (SE) layers](/en/sound-layers)
+![](img/icon-add-layer-kind-se.png ':class=icon :no-zoom') **New Layer** › **SE** · **New Frame** · **Edit** › **Dialogue (original)** → [Sound (SE) layers](/en/sound-layers)
 <!-- /step -->
 
 ## 4. Animation layer (LO label)

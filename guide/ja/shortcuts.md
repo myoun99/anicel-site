@@ -90,7 +90,6 @@
 |---|---|
 | 移動（押している間） | <span data-k="canvas-pan-hold"></span> |
 | 回転（押している間） | <span data-k="canvas-rotate-hold"></span> |
-| オニオンスキンの切り替え | <span data-k="onion-skin-toggle"></span> |
 | カンバス表示を左に回転 | <span data-k="canvas-rotate-ccw"></span> |
 | カンバス表示を右に回転 | <span data-k="canvas-rotate-cw"></span> |
 | カンバス表示を左右反転 | <span data-k="canvas-flip-horizontal"></span> |
@@ -100,7 +99,6 @@
 | カンバスのズームをリセット（100%） | <span data-k="canvas-reset-view"></span> |
 | ズームイン | <span data-k="canvas-zoom-in"></span> |
 | ズームアウト | <span data-k="canvas-zoom-out"></span> |
-| アクティブレイヤーをソロ | <span data-k="layer-visibility-solo"></span> |
 
 ### タイムライン・コンテ › ナビゲーション
 
@@ -121,14 +119,14 @@
 | 先頭へ | <span data-k="playback-to-start"></span> |
 | 音声収録（開始/停止） | <span data-k="voice-record-toggle"></span> |
 
-### タイムライン・コンテ › ピル › レイヤーのピル
+### タイムライン・コンテ › レイヤー
 
 | 操作 | キー |
 |---|---|
 | 新規レイヤー | <span data-k="layer-add"></span> |
 | 新規レイヤー: フォルダー | <span data-k="layer-add-folder"></span> |
 
-### タイムライン・コンテ › ピル › フレームのピル
+### タイムライン・コンテ › フレーム
 
 | 操作 | キー |
 |---|---|
@@ -139,7 +137,13 @@
 | Nコマに設定 | <span data-k="timeline-comma-n"></span> |
 | 新規フレーム | <span data-k="frame-new-drawing"></span> |
 
-### タイムライン・コンテ › ピル › 共用のボタン
+### タイムライン・コンテ › エフェクト
+
+| 操作 | キー |
+|---|---|
+| 色相/彩度を追加 | <span data-k="effect-add-hueSaturation"></span> |
+
+### タイムライン・コンテ › 共用の編集
 
 | 操作 | キー |
 |---|---|
@@ -148,15 +152,23 @@
 | リンクして貼り付け | <span data-k="edit-paste-linked"></span> |
 | 独立して貼り付け | <span data-k="edit-paste-independent"></span> |
 | 削除 | <span data-k="edit-delete"></span> |
+| 結合 | <span data-k="edit-merge"></span> |
 | 編集 | <span data-k="edit-instance"></span> |
 
-### タイムライン・コンテ › ピル › 色編集
+### タイムライン・コンテ › 色編集
 
 | 操作 | キー |
 |---|---|
 | ピクセル消去 | <span data-k="edit-clear-pixels"></span> |
 | ピクセルコピー | <span data-k="edit-copy-pixels"></span> |
 | ピクセルを上に貼り付け | <span data-k="edit-paste-pixels-above"></span> |
+
+### タイムライン・コンテ › レイヤーヘッダー
+
+| 操作 | キー |
+|---|---|
+| オニオンスキンの切り替え | <span data-k="onion-skin-toggle"></span> |
+| アクティブレイヤーをソロ | <span data-k="layer-visibility-solo"></span> |
 
 ### 上部のバー › ファイル
 

@@ -17,7 +17,7 @@
 ## 3. SE · 대사 프레임
 
 <!-- step:se-line -->
-![](img/icon-add-layer-kind-se.png ':class=icon :no-zoom') **새 레이어** › **SE** · **새 프레임** · **편집** › **대사** → [사운드(SE) 레이어](/ko/sound-layers)
+![](img/icon-add-layer-kind-se.png ':class=icon :no-zoom') **새 레이어** › **SE** · **새 프레임** · **편집** › **대사(원본)** → [사운드(SE) 레이어](/ko/sound-layers)
 <!-- /step -->
 
 ## 4. 애니메이션 레이어(LO 라벨)

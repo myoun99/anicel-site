@@ -17,7 +17,7 @@
 ## 3. SE・セリフのフレーム
 
 <!-- step:se-line -->
-![](img/icon-add-layer-kind-se.png ':class=icon :no-zoom') **新規レイヤー** › **SE** · **新規フレーム** · **編集** › **セリフ** → [サウンド(SE)レイヤー](/ja/sound-layers)
+![](img/icon-add-layer-kind-se.png ':class=icon :no-zoom') **新規レイヤー** › **SE** · **新規フレーム** · **編集** › **セリフ（原文）** → [サウンド(SE)レイヤー](/ja/sound-layers)
 <!-- /step -->
 
 ## 4. アニメーションレイヤー(LO ラベル)

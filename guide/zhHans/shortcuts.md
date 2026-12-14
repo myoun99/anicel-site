@@ -90,7 +90,6 @@
 |---|---|
 | 移动（按住） | <span data-k="canvas-pan-hold"></span> |
 | 旋转（按住） | <span data-k="canvas-rotate-hold"></span> |
-| 切换洋葱皮 | <span data-k="onion-skin-toggle"></span> |
 | 画布视图向左旋转 | <span data-k="canvas-rotate-ccw"></span> |
 | 画布视图向右旋转 | <span data-k="canvas-rotate-cw"></span> |
 | 画布视图水平翻转 | <span data-k="canvas-flip-horizontal"></span> |
@@ -100,7 +99,6 @@
 | 重置画布缩放（100%） | <span data-k="canvas-reset-view"></span> |
 | 放大 | <span data-k="canvas-zoom-in"></span> |
 | 缩小 | <span data-k="canvas-zoom-out"></span> |
-| 独奏当前图层 | <span data-k="layer-visibility-solo"></span> |
 
 ### 时间轴 · 分镜 › 导航
 
@@ -121,14 +119,14 @@
 | 回到开头 | <span data-k="playback-to-start"></span> |
 | 录音（开始/停止） | <span data-k="voice-record-toggle"></span> |
 
-### 时间轴 · 分镜 › 胶囊 › 图层胶囊
+### 时间轴 · 分镜 › 图层
 
 | 操作 | 按键 |
 |---|---|
 | 新建图层 | <span data-k="layer-add"></span> |
 | 新建图层: 文件夹 | <span data-k="layer-add-folder"></span> |
 
-### 时间轴 · 分镜 › 胶囊 › 帧胶囊
+### 时间轴 · 分镜 › 帧
 
 | 操作 | 按键 |
 |---|---|
@@ -139,7 +137,13 @@
 | 设为 N 格 | <span data-k="timeline-comma-n"></span> |
 | 新建帧 | <span data-k="frame-new-drawing"></span> |
 
-### 时间轴 · 分镜 › 胶囊 › 共用按钮
+### 时间轴 · 分镜 › 效果
+
+| 操作 | 按键 |
+|---|---|
+| 添加色相/饱和度 | <span data-k="effect-add-hueSaturation"></span> |
+
+### 时间轴 · 分镜 › 共用编辑
 
 | 操作 | 按键 |
 |---|---|
@@ -148,15 +152,23 @@
 | 粘贴链接 | <span data-k="edit-paste-linked"></span> |
 | 粘贴独立 | <span data-k="edit-paste-independent"></span> |
 | 删除 | <span data-k="edit-delete"></span> |
+| 合并 | <span data-k="edit-merge"></span> |
 | 编辑 | <span data-k="edit-instance"></span> |
 
-### 时间轴 · 分镜 › 胶囊 › 颜色编辑
+### 时间轴 · 分镜 › 颜色编辑
 
 | 操作 | 按键 |
 |---|---|
 | 清空像素 | <span data-k="edit-clear-pixels"></span> |
 | 复制像素 | <span data-k="edit-copy-pixels"></span> |
 | 粘贴像素到上方 | <span data-k="edit-paste-pixels-above"></span> |
+
+### 时间轴 · 分镜 › 图层表头
+
+| 操作 | 按键 |
+|---|---|
+| 切换洋葱皮 | <span data-k="onion-skin-toggle"></span> |
+| 独奏当前图层 | <span data-k="layer-visibility-solo"></span> |
 
 ### 顶部栏 › 文件
 

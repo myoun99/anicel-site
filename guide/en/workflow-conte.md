@@ -23,7 +23,7 @@ From the storyboard layer to the conte sheet, exported.
 ## 4. Place SE and dialogue
 
 <!-- step:conte-se -->
-![](img/icon-add-layer-kind-se.png ':class=icon :no-zoom') **Conte** › **New Layer** · **New Frame** · **Edit** › **Dialogue** → [Sound (SE) layers](/en/sound-layers)
+![](img/icon-add-layer-kind-se.png ':class=icon :no-zoom') **Conte** › **New Layer** · **New Frame** · **Edit** › **Dialogue (original)** → [Sound (SE) layers](/en/sound-layers)
 <!-- /step -->
 
 ## 5. Check the conte sheet, fill in ACTION

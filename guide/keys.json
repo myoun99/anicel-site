@@ -450,6 +450,28 @@
     ]
    ]
   },
+  "edit-merge": {
+   "clipStudio": [
+    [
+     "Alt+Shift+E",
+     "⌥⇧E"
+    ],
+    [
+     "Ctrl+E",
+     "⌘E"
+    ]
+   ],
+   "tvpaint": [
+    [
+     "Alt+Shift+E",
+     "⌥⇧E"
+    ],
+    [
+     "Ctrl+E",
+     "⌘E"
+    ]
+   ]
+  },
   "edit-instance": {
    "anicel": [
     [
@@ -1457,6 +1479,20 @@
     [
      "Ctrl+G",
      "⌘G"
+    ]
+   ]
+  },
+  "effect-add-hueSaturation": {
+   "clipStudio": [
+    [
+     "Ctrl+U",
+     "⌘U"
+    ]
+   ],
+   "tvpaint": [
+    [
+     "Ctrl+U",
+     "⌘U"
     ]
    ]
   },
