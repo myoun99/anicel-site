@@ -494,9 +494,11 @@ footer .copy{margin-left:auto}
     playstore: 'https://play.google.com/store/apps/details?id=com.myoun.anicel',
     // Each platform's main way in (유저 12-14 「플랫폼별로 대표 다운로드방식이
     // 거기에 존재하도록」): the store's own page, set as each listing goes live;
-    // until then its badge keeps its place without a link.
-    appstore: null,
-    macappstore: null,
+    // until then its badge keeps its place without a link. iOS and macOS are
+    // one App Store Connect record, so one Apple ID serves both badges (유저
+    // 12-15); the Mac badge asks the web page for the Mac listing.
+    appstore: 'https://apps.apple.com/app/id6795492947',
+    macappstore: 'https://apps.apple.com/app/id6795492947?platform=mac',
     msstore: 'https://apps.microsoft.com/detail/9N23RV5H7F6S',
   };
   const link = () => document.querySelectorAll('[data-get]').forEach((a) => {
