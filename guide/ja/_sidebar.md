@@ -41,3 +41,5 @@
     - [ショートカット](/ja/shortcuts)
     - [よくある質問](/ja/faq)
     - [フィードバックを送る](/ja/feedback)
+- **開発者向け**
+  - [FX プラグインを作る](/ja/fx-plugins)

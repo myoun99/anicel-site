@@ -26,7 +26,3 @@ Juste après un bug, ouvrez **Paramètres** (⚙) → **Débogage** → **Fenêt
 - La fenêtre de débogage affiche des chiffres (vitesse, mémoire, GPU, entrées du stylet et du toucher : position, pression) et le type d'appareil et de GPU. Elle n'affiche pas votre compte.
 - Sa ligne **CAUGHT** affiche toutefois la première ligne d'une erreur que l'application a interceptée. Pour une erreur de fichier, cette ligne peut indiquer l'emplacement du fichier (noms de dossiers ; sous Windows, ils peuvent contenir votre nom d'utilisateur). Si vous préférez ne pas le partager, masquez cette partie avant l'envoi.
 - La capture montre aussi le dessin sur votre canevas.
-
-## Quand un ancien fichier ne s'ouvre pas
-
-Si une version plus récente n'ouvre pas l'un de vos anciens fichiers, déposez-le sur un service de transfert de fichiers comme GigaFile, puis indiquez dans **Envoyer un avis** **le lien** et **l'adresse e-mail où recevoir le fichier converti**. Nous le convertirons au nouveau format et vous le renverrons.

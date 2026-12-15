@@ -41,3 +41,5 @@
     - [快捷键](/zhHans/shortcuts)
     - [常见问题](/zhHans/faq)
     - [发送反馈](/zhHans/feedback)
+- **开发者**
+  - [制作 FX 插件](/zhHans/fx-plugins)

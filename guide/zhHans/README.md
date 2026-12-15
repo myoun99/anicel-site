@@ -3,8 +3,6 @@
 用于制作手绘动画的应用。一个项目就是一个文件。
 同一个文件可以在 Windows、macOS、iPad、Android 和 Linux 上打开。
 
-[](../../launch/latest/zhHans/notice.md ':include')
-
 ## 能做什么
 
 <div class="pipeline">
@@ -19,7 +17,7 @@
   <p class="pipeline-legend"><span><i></i>可以使用</span><span><i class="growing"></i>可以使用 · 功能扩充中</span></p>
 </div>
 
-从分镜到摄影，同一个镜头可以在一个项目文件中连续完成。不过在当前版本中，**动画、上色和摄影**的功能还不足以完全取代专用软件，功能会随着每次更新不断增加。如果您有想要的功能或任何意见，请通过[**发送反馈**](/zhHans/feedback)（⚙ 设置菜单）告诉我们，我们会认真考虑。
+从分镜到摄影，同一个镜头可以在一个项目文件中连续完成。摄影 FX 会随每次更新陆续增加，也可以自己用插件制作并添加（[制作 FX 插件](/zhHans/fx-plugins)）。如果您有想要的功能或任何意见，请通过[**发送反馈**](/zhHans/feedback)（⚙ 设置菜单）告诉我们，我们会认真考虑。
 
 - 一个项目里放多个镜头，每个镜头有自己的画布尺寸 — [各镜头的画布尺寸](/zhHans/canvas-size)
 - 图层：动画、分镜、图像、文件夹、调整、SE、Direction、Camera、Transition，以及附在主图层上的附属图层 — [图层一览](/zhHans/layers)

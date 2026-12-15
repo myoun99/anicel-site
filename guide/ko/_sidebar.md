@@ -41,3 +41,5 @@
     - [단축키](/ko/shortcuts)
     - [자주 묻는 것](/ko/faq)
     - [의견 보내기](/ko/feedback)
+- **개발자용**
+  - [FX 플러그인 만들기](/ko/fx-plugins)

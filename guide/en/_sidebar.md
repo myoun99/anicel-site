@@ -41,3 +41,5 @@
     - [Shortcuts](/en/shortcuts)
     - [FAQ](/en/faq)
     - [Send Feedback](/en/feedback)
+- **For developers**
+  - [Making FX plugins](/en/fx-plugins)

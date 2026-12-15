@@ -3,8 +3,6 @@
 Une application pour faire de l'animation dessinée à la main. Un projet = un fichier.
 Le même fichier s'ouvre sur Windows, macOS, iPad, Android et Linux.
 
-[](../../launch/latest/fr/notice.md ':include')
-
 ## Ce qu'elle fait
 
 <div class="pipeline">
@@ -19,7 +17,7 @@ Le même fichier s'ouvre sur Windows, macOS, iPad, Android et Linux.
   <p class="pipeline-legend"><span><i></i>Prêt</span><span><i class="growing"></i>Utilisable, en cours d'enrichissement</span></p>
 </div>
 
-Du storyboard au compositing, un plan se travaille dans un seul fichier de projet. Dans cette version, **les intervalles, la finition et le compositing** n'ont pas encore tout ce qu'il faut pour remplacer complètement des logiciels dédiés ; les fonctions s'étoffent à chaque mise à jour. Si vous souhaitez une fonction ou avez un avis, envoyez-le avec [**Envoyer un avis**](/fr/feedback) (menu ⚙ Paramètres) : nous l'étudierons attentivement.
+Du storyboard au compositing, un plan se travaille dans un seul fichier de projet. De nouveaux effets de compositing arrivent à chaque mise à jour, et vous pouvez créer les vôtres en plug-in ([Créer des plug-ins FX](/fr/fx-plugins)). Si vous souhaitez une fonction ou avez un avis, envoyez-le avec [**Envoyer un avis**](/fr/feedback) (menu ⚙ Paramètres) : nous l'étudierons attentivement.
 
 - Garder plusieurs plans dans un projet, chacun avec sa propre taille de canevas — [Taille du canevas par plan](/fr/canvas-size)
 - Calques : animation, storyboard, image, dossier, réglage, SE, direction, caméra et transition, plus les attaches qui suivent un calque de base — [Les calques en bref](/fr/layers)

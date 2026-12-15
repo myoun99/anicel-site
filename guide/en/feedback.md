@@ -26,7 +26,3 @@ Right after a bug happens, open **Settings** (⚙) → **Debug** → **Debug Win
 - The debug window shows figures — speed, memory, GPU, pen and touch input (position, pressure) — and the kind of device and GPU. It does not show your account.
 - Its **CAUGHT** row, however, shows the first line of an error the app caught. For a file error that line can include where the file is (folder names — on Windows these can include your user name). If you would rather not share it, cover that part before sending.
 - A screenshot also shows the picture on your canvas.
-
-## When an earlier file does not open
-
-If a newer version cannot open one of your earlier files, upload it to a file transfer service such as GigaFile, then write **its link** and **the email address the converted file should go to** in **Send Feedback**. We will convert it to the new format and send it back.
