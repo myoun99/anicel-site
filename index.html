@@ -5,435 +5,279 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Anicel — 手描きアニメーションの制作ツール</title>
 <meta name="description" content="手描きアニメーションを、コンテから撮影まで一つのファイルで。Windows・macOS・iPad・iPhone・Android・Linux。">
-<meta name="theme-color" content="#ffffff">
 <meta property="og:title" content="Anicel">
 <meta property="og:description" content="手描きアニメーションの制作ツール">
 <meta property="og:type" content="website">
-<link rel="stylesheet" href="style.css">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23ffffff'/><rect x='6.5' y='8.5' width='19' height='15' rx='1' fill='none' stroke='%231f1f1f' stroke-width='2'/><circle cx='22' cy='12' r='2.5' fill='%23c0392b'/></svg>">
+<meta name="theme-color" content="#0d1112">
+<link rel="icon" href="media/icon.png">
+<link rel="apple-touch-icon" href="media/icon.png">
+<link rel="preload" as="image" href="media/hero.webp" fetchpriority="high" media="(min-width: 701px)">
+<script>
+{
+  // The reader's language, set before the page draws so no other language
+  // shows first. The rules are the switch's own: a choice the reader saved,
+  // else the browser's language — every Chinese reads 简体, as in the app
+  // (AppLanguage.languageCode, F-157) — else English, Japanese first.
+  let first = 'ja';
+  try {
+    const saved = localStorage.getItem('anicel-lang');
+    const reader = navigator.language;
+    if (saved) first = saved;
+    else if (reader.startsWith('ko')) first = 'ko';
+    else if (reader.startsWith('fr')) first = 'fr';
+    else if (reader.startsWith('zh')) first = 'zhHans';
+    else if (!reader.startsWith('ja')) first = 'en';
+  } catch (_) {}
+  document.documentElement.lang = first === 'zhHans' ? 'zh-Hans' : first;
+  // That language's letters, asked for at once rather than when the text
+  // that needs them is laid out.
+  const FONTS = {"ja":["biz-ja-400.woff2","biz-ja-700.woff2"],"ko":["biz-ko-400.woff2","nanum-ko-400.woff2","biz-ko-700.woff2","nanum-ko-700.woff2"],"en":["biz-en-400.woff2","biz-en-700.woff2"],"fr":["biz-fr-400.woff2","biz-fr-700.woff2"],"zhHans":["noto-zhHans-400.woff2","noto-zhHans-700.woff2"]};
+  for (const file of FONTS[first] || []) {
+    const link = document.createElement('link');
+    link.rel = 'preload';
+    link.as = 'font';
+    link.type = 'font/woff2';
+    link.crossOrigin = '';
+    link.href = `fonts/${file}`;
+    document.head.append(link);
+  }
+}
+</script>
+<style>
+@font-face{font-family:"AW ja";font-weight:400;font-display:swap;src:url(fonts/biz-ja-400.woff2) format("woff2")}
+@font-face{font-family:"AW ja";font-weight:700;font-display:swap;src:url(fonts/biz-ja-700.woff2) format("woff2")}
+@font-face{font-family:"AW ko";font-weight:400;font-display:swap;src:url(fonts/biz-ko-400.woff2) format("woff2")}
+@font-face{font-family:"AW ko";font-weight:400;font-display:swap;src:url(fonts/nanum-ko-400.woff2) format("woff2");unicode-range:U+1100-11FF,U+3130-318F,U+AC00-D7AF}
+@font-face{font-family:"AW ko";font-weight:700;font-display:swap;src:url(fonts/biz-ko-700.woff2) format("woff2")}
+@font-face{font-family:"AW ko";font-weight:700;font-display:swap;src:url(fonts/nanum-ko-700.woff2) format("woff2");unicode-range:U+1100-11FF,U+3130-318F,U+AC00-D7AF}
+@font-face{font-family:"AW en";font-weight:400;font-display:swap;src:url(fonts/biz-en-400.woff2) format("woff2")}
+@font-face{font-family:"AW en";font-weight:700;font-display:swap;src:url(fonts/biz-en-700.woff2) format("woff2")}
+@font-face{font-family:"AW fr";font-weight:400;font-display:swap;src:url(fonts/biz-fr-400.woff2) format("woff2")}
+@font-face{font-family:"AW fr";font-weight:700;font-display:swap;src:url(fonts/biz-fr-700.woff2) format("woff2")}
+@font-face{font-family:"AW zhHans";font-weight:400;font-display:swap;src:url(fonts/noto-zhHans-400.woff2) format("woff2")}
+@font-face{font-family:"AW zhHans";font-weight:700;font-display:swap;src:url(fonts/noto-zhHans-700.woff2) format("woff2")}
+:root{color-scheme:dark;--bg:#0d1112;--band:#141a1b;--card:#1a2122;--ink:#eef3f2;--mute:#9aa7a5;--line:#2a3334;--teal:#49a69e;--teal2:#7fd3c9;--face:system-ui,sans-serif}
+/* The app's faces, cut to this page per language (fonts/), in the app's order. */
+html[lang="ja"]{--face:"AW ja",system-ui,sans-serif}
+html[lang="ko"]{--face:"AW ko",system-ui,sans-serif}
+html[lang="en"]{--face:"AW en",system-ui,sans-serif}
+html[lang="fr"]{--face:"AW fr",system-ui,sans-serif}
+html[lang="zh-Hans"]{--face:"AW zhHans",system-ui,sans-serif}
+/* The language switch: every language ships in the markup, and only one is
+   ever shown. No round trip, no second page to keep in step. */
+html[lang="ja"] [data-lang]:not([data-lang="ja"]),
+html[lang="ko"] [data-lang]:not([data-lang="ko"]),
+html[lang="en"] [data-lang]:not([data-lang="en"]),
+html[lang="fr"] [data-lang]:not([data-lang="fr"]),
+html[lang="zh-Hans"] [data-lang]:not([data-lang="zhHans"]){display:none}
+/* A jump to #… stops below the sticky bar, not under it. */
+html{scroll-padding-top:76px}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+.more>span[aria-hidden]{display:inline-block;transition:transform .2s}.more[aria-expanded=true]>span[aria-hidden]{transform:rotate(180deg)}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--face);overflow-x:clip;-webkit-text-size-adjust:100%}
+/* Korean breaks between words, not inside one; a word longer than its line
+   may still break anywhere rather than overflow. */
+html[lang="ko"] body{word-break:keep-all;overflow-wrap:anywhere}
+a{color:inherit}
+h1,h2,h3,h4,b,strong{font-weight:700}
+.w{max-width:1200px;margin:0 auto;padding:0 clamp(16px,4vw,32px)}
+/* An opaque bar: a blur behind a sticky bar is drawn again on every frame
+   of a scroll, and of the video under it. */
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header .w{display:flex;align-items:center;gap:24px;height:60px}
+.brand{display:flex;align-items:center;gap:10px}
+.brand a{display:flex;align-items:center;gap:10px;text-decoration:none}
+.brand img{display:block;border-radius:7px}
+.brand .maker{font-size:12px;letter-spacing:.04em;color:var(--mute)}
+.brand b{font-size:20px}
+nav{display:flex;align-items:center;gap:20px;margin-left:auto;font-size:14px}
+nav a{text-decoration:none;color:var(--mute)}nav a:hover{color:var(--ink)}
+nav svg,.btn svg,footer svg{width:20px;height:20px;display:block}
+/* The switch names each language in its own letters: drawn in the OS's face,
+   so the five names never mix two faces. */
+.lang{display:flex;gap:2px;font:12px/1.6 system-ui,sans-serif}
+.lang button{all:unset;cursor:pointer;padding:4px 7px;border-radius:6px;color:var(--mute)}
+.lang button[aria-pressed=true]{background:var(--card);color:var(--ink)}
+.lang button:focus-visible{outline:2px solid var(--teal2)}
+@media(max-width:820px){nav{display:none}.lang{margin-left:auto}}
+
+.hero{padding-top:clamp(44px,8vw,92px);text-align:center}
+.app{display:inline-flex;align-items:center;gap:12px;margin-bottom:clamp(22px,3vw,30px);font-size:22px;font-weight:700}
+.app img{display:block;border-radius:12px}
+.hero h1{font-size:clamp(30px,4.6vw,50px);line-height:1.15;margin:0 auto;max-width:18em;letter-spacing:-.01em}
+.hero .sub{opacity:.82;margin:18px auto 30px;max-width:36em;font-size:clamp(16px,1.6vw,18px);line-height:1.65}
+.hero .meta{color:var(--mute);font-size:13px;margin:16px 0 0;line-height:1.7}
+/* The build line comes from build.json a moment later: its line is kept. */
+.latest{display:block;min-height:1.7em}
+.stage{margin:clamp(40px,6vw,64px) auto 0;max-width:1100px;border-radius:18px;overflow:hidden;background:var(--teal);box-shadow:0 40px 120px -40px rgba(73,166,158,.55)}
+.stage video{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover}
+
+.badges{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+/* Our own buttons (the site's APK and tar.gz) stand beside the stores' badges
+   in the badges' own height, black, grey rim and corner. */
+.badge{display:flex;align-items:center;gap:10px;height:52px;padding:0 18px 0 14px;border-radius:9px;background:#000;color:#fff;text-decoration:none;border:1px solid #a6a6a6;white-space:nowrap}
+.store{display:block;line-height:0;border-radius:9px}
+.store img{display:block;height:52px;width:auto}
+.store:focus-visible,.badge:focus-visible{outline:2px solid var(--teal2);outline-offset:3px}
+.badge svg{width:26px;height:26px;flex:none}
+.badge>span{display:flex;flex-direction:column;line-height:1.1;text-align:left}
+.badge small{font-size:11px;opacity:.8}.badge b{font-size:17px}
+.badge[href]:hover{border-color:#fff}
+
+/* section.w, not section: .w's margin and padding shorthands would zero the room above. */
+section.w{margin-top:clamp(88px,11vw,144px)}
+/* A section off the screen is not laid out until it nears it: switching the
+   language then lays out only what is on the screen (first switch 35~70 ms
+   → 11~24 ms on the main PC, 12-14). auto keeps the size it last had. */
+section.w{content-visibility:auto;contain-intrinsic-size:auto 900px}
+h2{font-size:clamp(26px,3.4vw,38px);line-height:1.2;margin:0 0 12px}
+.lead{color:var(--mute);margin:0 0 clamp(28px,3.5vw,40px);max-width:46em}
+
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:24px}
+.tabs button{all:unset;cursor:pointer;padding:10px 18px;border-radius:999px;border:1px solid var(--line);font-weight:700;font-size:15px}
+.tabs button[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.tabs button:focus-visible,.chips button:focus-visible{outline:2px solid var(--teal2);outline-offset:2px}
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.1fr);gap:clamp(20px,3vw,40px);align-items:start}
+.feat h3{font-size:24px;margin:4px 0 8px}
+.feat p{color:var(--mute);margin:0 0 18px}
+.chips{display:flex;flex-direction:column;gap:6px}
+.chips button{all:unset;cursor:pointer;padding:12px 14px;border-radius:10px;border:1px solid var(--line);font-size:15px;line-height:1.4}
+.chips button[aria-pressed=true]{border-color:var(--teal);background:color-mix(in srgb,var(--teal) 16%,transparent)}
+.screen{border-radius:14px;overflow:hidden;background:var(--teal)}
+.screen video{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover}
+@media(max-width:820px){.feat{grid-template-columns:minmax(0,1fr)}.feat .screen{order:-1}}
+
+.more{all:unset;cursor:pointer;margin-top:14px;display:inline-flex;gap:6px;align-items:center;color:var(--mute);font-size:14px;border-bottom:1px solid var(--line);padding-bottom:2px}
+.more:hover,.more[aria-expanded=true]{color:var(--ink)}
+.more:focus-visible{outline:2px solid var(--teal2);outline-offset:3px}
+.section-more{margin-top:22px}
+.points{margin-top:16px;padding:20px 24px;background:var(--band);border:1px solid var(--line);border-radius:14px}
+.points>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:8px 36px}
+.points h4{margin:4px 0 6px;font-size:15px;color:var(--teal2)}
+.points ul{margin:0;padding:0;list-style:none}
+.points .one ul{columns:2 300px;column-gap:36px}
+.points li{padding:9px 0;border-top:1px solid var(--line);font-size:15px;line-height:1.55;color:var(--mute);break-inside:avoid}
+.points li:first-child{border-top:0}
+.points b{color:var(--ink)}
+.aside,.points .note{grid-column:1/-1;margin:10px 0 0;font-size:14px;color:var(--mute)}
+.points .note{padding-top:12px;border-top:1px solid var(--line)}
+.facts{margin:0;display:grid;grid-template-columns:max-content 1fr;gap:12px 24px;font-size:15px;color:var(--mute)}
+.facts dt{color:var(--ink);font-weight:700}.facts dd{margin:0}
+@media(max-width:600px){.facts{grid-template-columns:1fr;gap:4px}.facts dd{margin-bottom:12px}}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:10px}
+.tile{display:flex;align-items:center;gap:12px;padding:16px;border-radius:12px;background:var(--band);border:1px solid var(--line);font-size:15px;font-weight:700;line-height:1.3}
+.tile svg{width:26px;height:26px;flex:none;color:var(--teal2)}
+
+.reel{position:relative;border-radius:18px;overflow:hidden;background:#000}
+.reel video{display:block;width:100%;height:auto;aspect-ratio:16/9}
+.reel button{all:unset;cursor:pointer;position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(transparent 40%,rgba(0,0,0,.55))}
+.reel button[hidden]{display:none}
+.reel button i{display:grid;place-items:center;width:84px;height:84px;border-radius:50%;background:var(--ink);color:var(--bg)}
+.reel button i svg{width:30px;height:30px;margin-left:5px}
+.reel button em{position:absolute;left:24px;bottom:20px;font-style:normal;font-weight:700}
+.reel button:focus-visible i{outline:3px solid var(--teal2);outline-offset:4px}
+
+.other{text-align:left;margin:20px auto 0;max-width:680px;background:var(--band);border:1px solid var(--line);border-radius:14px;padding:6px 18px}
+.other table{width:100%;border-collapse:collapse;font-size:15px}
+.other td{padding:12px 6px;border-top:1px solid var(--line);vertical-align:middle}
+.other tr:first-child td{border-top:0}
+.other .os{white-space:nowrap}
+.other td a{color:var(--teal2);font-weight:700}
+.other td:last-child{text-align:right}
+.play-join{display:inline-flex;flex-wrap:wrap;gap:4px 12px}
+.other .fold{all:unset;cursor:pointer;color:var(--mute);font-size:13px;border-bottom:1px dotted var(--mute)}
+.other .fold:hover,.other .fold[aria-expanded=true]{color:var(--ink)}
+.other .fold:focus-visible{outline:2px solid var(--teal2);outline-offset:2px}
+.other .fold-body td{border-top:0;padding-top:0;text-align:left}
+.other .note{font-size:14px;color:var(--mute);background:var(--card);border-radius:10px;padding:12px 16px}
+.other .note p{margin:0 0 8px}.other .note p:last-child{margin:0}
+.other .note ol{margin:0 0 8px;padding-left:20px}
+@media(min-width:601px){.other .fold{white-space:nowrap}}
+@media(max-width:600px){.other tr:not(.fold-body){display:grid;grid-template-columns:minmax(0,1fr);border-top:1px solid var(--line)}.other tr:first-child{border-top:0}.other tr:not(.fold-body) td{border-top:0;padding:3px 6px;text-align:left}.other tr:not(.fold-body) td:first-child{padding-top:12px}.other tr:not(.fold-body) td:last-child{padding-bottom:12px}.other td:empty{display:none}}
+
+.about{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}
+.card{display:flex;flex-direction:column;background:var(--band);border:1px solid var(--line);border-radius:16px;padding:clamp(22px,3vw,32px)}
+.card h2{font-size:22px;margin:0 0 10px}
+.card p{color:var(--mute);margin:0 0 14px}
+.buttons{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:20px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);text-decoration:none;font-weight:700;font-size:15px}
+.btn:hover{border-color:var(--teal)}
+.btn.quiet{background:none;font-weight:400;color:var(--mute)}
+
+footer{margin-top:clamp(64px,10vw,120px);border-top:1px solid var(--line);padding:28px 0 40px;color:var(--mute);font-size:14px}
+footer .w{display:flex;gap:8px 20px;flex-wrap:wrap;align-items:center}
+footer a{text-decoration:none}footer a:hover{color:var(--ink)}
+footer .copy{margin-left:auto}
+.brand,.badge{white-space:nowrap}
+@media(max-width:600px){.hero .sub br{display:none}.brand .maker{display:none}.lang button{padding:4px 5px}.store img,.badge{height:44px}}
+</style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-sheet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="5" y="3" width="14" height="18" rx="1.5"/><path d="M9 3v18M5 8h14M5 13h14M5 18h14"/></symbol>
+    <symbol id="i-paper" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="3" width="16" height="18" rx="1.5"/><rect x="7" y="6" width="7" height="4.5"/><rect x="7" y="13" width="7" height="4.5"/><path d="M16 7h2M16 14h2"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
+    <symbol id="i-sizes" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="5" width="11" height="8" rx="1"/><rect x="9" y="10" width="12" height="9" rx="1"/></symbol>
+    <symbol id="i-clip" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 11.5 12 19.5a5 5 0 0 1-7-7l8.5-8.5a3.3 3.3 0 0 1 4.7 4.7L9.7 17.2a1.7 1.7 0 0 1-2.4-2.4L15 7"/></symbol>
+    <symbol id="i-onion" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="m12 4 8 4-8 4-8-4 8-4Z"/><path d="m4 12 8 4 8-4M4 16l8 4 8-4" opacity=".6"/></symbol>
+    <symbol id="i-xform" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="5" y="5" width="14" height="14" stroke-dasharray="2.5 2"/><rect x="3" y="3" width="4" height="4" fill="currentColor"/><rect x="17" y="3" width="4" height="4" fill="currentColor"/><rect x="3" y="17" width="4" height="4" fill="currentColor"/><rect x="17" y="17" width="4" height="4" fill="currentColor"/></symbol>
+    <symbol id="i-marks" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="7" cy="12" r="4"/><circle cx="17" cy="12" r="4" fill="currentColor"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 12V4h8l10 10-8 8L3 12Z"/><circle cx="7.5" cy="8.5" r="1.5"/></symbol>
+    <symbol id="i-cam" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="12" height="10" rx="1.5"/><path d="m15 11 6-3v8l-6-3"/></symbol>
+    <symbol id="i-graph" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 20h18M3 20V4"/><path d="M5 17c4 0 4-10 8-10s3 6 7 6"/><circle cx="13" cy="7" r="1.6" fill="currentColor"/></symbol>
+    <symbol id="i-fx" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M5 19l2-2M17 7l2-2"/></symbol>
+    <symbol id="i-export" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 15V3m-4 4 4-4 4 4"/><path d="M5 11v9h14v-9"/></symbol>
+    <symbol id="i-film" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="16" rx="1.5"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/></symbol>
+    <symbol id="i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7V5h7l2 2h9v3"/><path d="M3 7v12h16l3-9H6l-3 9"/></symbol>
+    <symbol id="i-devices" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="4" width="15" height="11" rx="1"/><path d="M6 19h7"/><rect x="16" y="9" width="6" height="11" rx="1.2"/></symbol>
+    <symbol id="i-offline" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7M3 3l18 18"/></symbol>
+    <symbol id="b-android" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></symbol>
+    <symbol id="b-linux" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="m7 10 3 2.5L7 15M12 15h5"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M6 3.5v17l14-8.5L6 3.5Z"/></symbol>
+    <symbol id="i-github" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></symbol>
+  </defs>
+</svg>
 
-<div class="wrap">
-  <header class="site-head">
-    <div class="brand">
-      <a class="maker" href="/">MYOUN</a>
-      <a class="wordmark" href="./">Anicel</a>
-    </div>
-    <nav class="site-nav">
+<header>
+  <div class="w">
+    <div class="brand"><a href="./"><img src="media/icon.png" alt="" width="26" height="26"><b>Anicel</b></a><a class="maker" href="/">MYOUN</a></div>
+    <nav>
+      <a href="#features"><span data-lang="ja">機能</span><span data-lang="ko">기능</span><span data-lang="en">Features</span><span data-lang="fr">Fonctions</span><span data-lang="zhHans">功能</span></a>
+      <a href="#reel"><span data-lang="ja">動画</span><span data-lang="ko">영상</span><span data-lang="en">Video</span><span data-lang="fr">Vidéo</span><span data-lang="zhHans">视频</span></a>
+      <a href="#download"><span data-lang="ja">ダウンロード</span><span data-lang="ko">다운로드</span><span data-lang="en">Download</span><span data-lang="fr">Téléchargement</span><span data-lang="zhHans">下载</span></a>
       <a href="guide/"><span data-lang="ja">使い方</span><span data-lang="ko">사용법</span><span data-lang="en">Guide</span><span data-lang="fr">Guide</span><span data-lang="zhHans">使用指南</span></a>
       <a href="updates.html"><span data-lang="ja">更新履歴</span><span data-lang="ko">업데이트 내역</span><span data-lang="en">Updates</span><span data-lang="fr">Mises à jour</span><span data-lang="zhHans">更新记录</span></a>
+      <a href="https://github.com/myoun99/anicel" aria-label="GitHub" title="GitHub"><svg aria-hidden="true"><use href="#i-github"/></svg></a>
     </nav>
-    <div class="lang-switch" role="group" aria-label="Language">
-      <button type="button" data-set-lang="ja" aria-pressed="true">日本語</button>
-      <button type="button" data-set-lang="ko" aria-pressed="false">한국어</button>
-      <button type="button" data-set-lang="en" aria-pressed="false">EN</button>
-      <button type="button" data-set-lang="fr" aria-pressed="false">FR</button>
-      <button type="button" data-set-lang="zhHans" aria-pressed="false">中文</button>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-set-lang="ja" aria-pressed="false">日本語</button><button type="button" data-set-lang="ko" aria-pressed="false">한국어</button><button type="button" data-set-lang="en" aria-pressed="false">EN</button><button type="button" data-set-lang="fr" aria-pressed="false">FR</button><button type="button" data-set-lang="zhHans" aria-pressed="false">中文</button>
     </div>
-  </header>
+  </div>
+</header>
 
-  <main>
-    <div class="intro">
-      <h1 data-home="name">Anicel</h1>
-      <p class="lede" data-home="blurb">
-        <span data-lang="ja">手描きアニメーションを、コンテから撮影まで一つのファイルで。</span>
-        <span data-lang="ko">손그림 애니메이션을, 콘티부터 촬영까지 파일 하나로.</span>
-        <span data-lang="en">Hand-drawn animation, from storyboard to compositing, in one file.</span>
-        <span data-lang="fr">L'animation dessinée à la main, du storyboard au compositing, dans un seul fichier.</span>
-        <span data-lang="zhHans">手绘动画，从分镜到摄影，一个文件完成。</span>
-      </p>
-      <p class="meta" data-home="meta">
-        <span data-lang="ja">開発中・正式リリース前</span>
-        <span data-lang="ko">개발 중 · 정식 출시 전</span>
-        <span data-lang="en">In development · before the official release</span>
-        <span data-lang="fr">En développement · avant la sortie officielle</span>
-        <span data-lang="zhHans">开发中 · 正式发布前</span>
-        <br>Windows · macOS · iPad · iPhone · Android · Linux
-      </p>
-      <p class="made">
-        <span data-lang="ja">タイムシートを手で書かず、カンバスサイズの違うカットをひとつのプロジェクトで作業し、コンテと原画をひとつのソフトで終わらせたくて作りました。</span>
-        <span data-lang="ko">타임시트를 손으로 쓰지 않고, 캔버스 크기가 다른 컷들을 한 프로젝트에서 작업하고, 콘티와 원화를 한 프로그램에서 끝내고 싶어서 만들었습니다.</span>
-        <span data-lang="en">Anicel was made to stop writing timesheets by hand, to work on cuts of different canvas sizes in one project, and to finish the storyboard and key animation in one program.</span>
-        <span data-lang="fr">Anicel a été créé pour ne plus écrire les feuilles de temps à la main, travailler dans un même projet sur des plans de tailles de canevas différentes, et terminer le storyboard et l'animation clé dans un seul logiciel.</span>
-        <span data-lang="zhHans">开发它，是因为不想再手写摄影表，想在一个项目里处理画布尺寸不同的镜头，想在一个软件里完成分镜和原画。</span>
-      </p>
-      <p class="made">
-        <span data-lang="ja">Anicel は、AI と対話しながらコードを書く「バイブコーディング」で作られています。開発者の MYOUN が 2026 年 9 月からメインのツールとして自ら使いながら、改善を続けています。</span>
-        <span data-lang="ko">Anicel 은 AI 와 대화하며 코드를 짜는 「바이브 코딩」으로 만들었습니다. 개발자인 MYOUN 이 2026년 9월부터 메인 작업 도구로 직접 쓰면서 계속 고쳐 나가고 있습니다.</span>
-        <span data-lang="en">Anicel is made by vibe coding — writing the code in conversation with an AI. Its developer, MYOUN, has used it as their main tool since September 2026, and keeps improving it along the way.</span>
-        <span data-lang="fr">Anicel est fait en « vibe coding » : le code s'écrit en dialoguant avec une IA. MYOUN, qui le développe, s'en sert comme outil principal depuis septembre 2026 et l'améliore au fil de l'usage.</span>
-        <span data-lang="zhHans">Anicel 以“氛围编程”（Vibe Coding，与 AI 对话来编写代码）制作。开发者 MYOUN 自 2026 年 9 月起亲自将它作为主要工具使用，并在使用中不断改进。</span>
-      </p>
-      <p class="more">
-        <a href="guide/"><span data-lang="ja">使い方</span><span data-lang="ko">사용법</span><span data-lang="en">Guide</span><span data-lang="fr">Guide</span><span data-lang="zhHans">使用指南</span></a>
-        <a href="updates.html"><span data-lang="ja">更新履歴</span><span data-lang="ko">업데이트 내역</span><span data-lang="en">Updates</span><span data-lang="fr">Mises à jour</span><span data-lang="zhHans">更新记录</span></a>
-      </p>
-    </div>
-
-    <!-- The app's own screens on the user's own animation cuts, as the store pictures
-         are shot in each language (test/store_shots in the app) — the nine
-         scenes the stores show, in the user's order (2026-12-03), under the
-         store's own captions (user 2026-12-02). They live in shots/<language>/, apart
-         from the guide's pictures, which its pages name. -->
-    <div class="shots">
-      <div class="shots-nav">
-        <button type="button" data-shots="-1" aria-label="Previous">←</button>
-        <button type="button" data-shots="1" aria-label="Next">→</button>
+<main>
+  <div class="hero w">
+    <div class="app"><img src="media/icon.png" alt="" width="52" height="52">Anicel</div>
+    <h1><span data-lang="ja">手描きアニメーションを、<br>コンテから撮影まで一つのファイルで。</span><span data-lang="ko">손그림 애니메이션을,<br>콘티부터 촬영까지 파일 하나로.</span><span data-lang="en">Hand-drawn animation,<br>from storyboard to compositing, in one file.</span><span data-lang="fr">L'animation dessinée à la main,<br>du storyboard au compositing, dans un seul fichier.</span><span data-lang="zhHans">手绘动画，<br>从分镜到摄影，一个文件完成。</span></h1>
+    <p class="sub"><span data-lang="ja">タイムシートは手で書かず、サイズの違うカットはひとつのプロジェクトで、<br>コンテと原画はひとつのソフトで。</span><span data-lang="ko">타임시트는 손으로 쓰지 않고, 크기가 다른 컷은 한 프로젝트에서, <br>콘티와 원화는 한 프로그램에서.</span><span data-lang="en">No more timesheets by hand. Cuts of different sizes in one project. <br>Storyboard and key animation in one program.</span><span data-lang="fr">Plus de feuilles de temps écrites à la main. Des plans de tailles différentes dans un même projet. <br>Le storyboard et l'animation clé dans un seul logiciel.</span><span data-lang="zhHans">摄影表不再手写，尺寸不同的镜头放在一个项目里，<br>分镜和原画在一个软件里完成。</span></p>
+    <div id="download">
+      <div class="badges">
+        <a class="store" data-get="appstore"><img data-lang="ja" src="badges/appstore-ja.svg" alt="App Store" width="142" height="52" loading="lazy" decoding="async"><img data-lang="ko" src="badges/appstore-ko.svg" alt="App Store" width="169" height="52" loading="lazy" decoding="async"><img data-lang="en" src="badges/appstore-en.svg" alt="App Store" width="156" height="52" loading="lazy" decoding="async"><img data-lang="fr" src="badges/appstore-fr.svg" alt="App Store" width="164" height="52" loading="lazy" decoding="async"><img data-lang="zhHans" src="badges/appstore-zhHans.svg" alt="App Store" width="142" height="52" loading="lazy" decoding="async"></a>
+        <a class="store" data-get="macappstore"><img data-lang="ja" src="badges/macappstore-ja.svg" alt="Mac App Store" width="182" height="52" loading="lazy" decoding="async"><img data-lang="ko" src="badges/macappstore-ko.svg" alt="Mac App Store" width="209" height="52" loading="lazy" decoding="async"><img data-lang="en" src="badges/macappstore-en.svg" alt="Mac App Store" width="203" height="52" loading="lazy" decoding="async"><img data-lang="fr" src="badges/macappstore-fr.svg" alt="Mac App Store" width="203" height="52" loading="lazy" decoding="async"><img data-lang="zhHans" src="badges/macappstore-zhHans.svg" alt="Mac App Store" width="182" height="52" loading="lazy" decoding="async"></a>
+        <a class="store" data-get="msstore"><img data-lang="ja" src="badges/msstore-ja.svg" alt="Microsoft Store" width="190" height="52" loading="lazy" decoding="async"><img data-lang="ko" src="badges/msstore-ko.svg" alt="Microsoft Store" width="190" height="52" loading="lazy" decoding="async"><img data-lang="en" src="badges/msstore-en.svg" alt="Microsoft Store" width="190" height="52" loading="lazy" decoding="async"><img data-lang="fr" src="badges/msstore-fr.svg" alt="Microsoft Store" width="190" height="52" loading="lazy" decoding="async"><img data-lang="zhHans" src="badges/msstore-zhHans.svg" alt="Microsoft Store" width="190" height="52" loading="lazy" decoding="async"></a>
+        <a class="badge" data-get="android"><svg aria-hidden="true"><use href="#b-android"/></svg><span><small><span data-lang="ja">ダウンロード</span><span data-lang="ko">다운로드</span><span data-lang="en">Download</span><span data-lang="fr">Télécharger</span><span data-lang="zhHans">下载</span> · APK</small><b>Android</b></span></a>
+        <a class="badge" data-get="linux"><svg aria-hidden="true"><use href="#b-linux"/></svg><span><small><span data-lang="ja">ダウンロード</span><span data-lang="ko">다운로드</span><span data-lang="en">Download</span><span data-lang="fr">Télécharger</span><span data-lang="zhHans">下载</span> · tar.gz</small><b>Linux</b></span></a>
       </div>
-      <div class="shots-track">
-        <figure class="shot" style="--ar:1.778">
-          <img data-shot="1-animation" width="1920" height="1080" alt="">
-          <figcaption><span data-lang="ja">アニメーション作業 — 線・塗り・影はアタッチでセルに付いていき、タイムラインとタイムシートがリアルタイムで同期します</span><span data-lang="ko">애니메이션 작업 — 선 · 칠 · 그림자는 어태치로 셀을 따라가고, 타임라인과 타임시트가 실시간으로 동기화됩니다</span><span data-lang="en">Animation — line, fill and shadow ride their cel as attach layers, and the timeline and the timesheet stay in sync as you work</span><span data-lang="fr">L'animation — traits, aplats et ombres suivent leur cellulo en attaches, et la timeline et la feuille de temps restent synchronisées en direct</span><span data-lang="zhHans">动画作业 — 线、色、影作为附属图层跟随赛璐珞，时间轴与摄影表实时同步</span></figcaption>
-        </figure>
-        <figure class="shot" style="--ar:1.778">
-          <img data-shot="2-conte" width="1920" height="1080" alt="" loading="lazy">
-          <figcaption><span data-lang="ja">絵コンテ — コンテパネルで絵コンテレイヤーを作って描くと、コンテ用紙の画面欄にそのまま入ります</span><span data-lang="ko">콘티 — 콘티 패널에서 콘티 레이어를 만들어 그리면, 콘티 용지의 화면 칸에 그대로 들어갑니다</span><span data-lang="en">Storyboarding — make a storyboard layer in the Conte panel and draw: it goes straight into the picture column of the conte sheet</span><span data-lang="fr">Le storyboard — créez un calque storyboard dans le panneau Conte et dessinez : il entre directement dans la colonne image de la feuille de conte</span><span data-lang="zhHans">分镜 — 在分镜面板中建立分镜图层来画，画直接进入分镜纸的画面栏</span></figcaption>
-        </figure>
-        <figure class="shot" style="--ar:1.778">
-          <img data-shot="3-cuts" width="1920" height="1080" alt="" loading="lazy">
-          <figcaption><span data-lang="ja">複数のカットをひとつのプロジェクトで — コンテパネルに並んだカットを行き来して原画作業</span><span data-lang="ko">여러 컷을 한 프로젝트에서 — 콘티 패널에 늘어선 컷을 오가며 원화 작업</span><span data-lang="en">Many cuts in one project — move between the cuts lined up in the Conte panel as you draw the keys</span><span data-lang="fr">Plusieurs plans dans un même projet — passez d'un plan à l'autre dans le panneau Conte pour dessiner les clés</span><span data-lang="zhHans">多个镜头在同一个项目里 — 在分镜面板中排列的镜头之间切换，进行原画作业</span></figcaption>
-        </figure>
-        <figure class="shot" style="--ar:1.778">
-          <img data-shot="4-compact" width="1920" height="1080" alt="" loading="lazy">
-          <figcaption><span data-lang="ja">コンパクト — パネルを畳めば、スマホや小さな画面でもキャンバスを広く使えます</span><span data-lang="ko">컴팩트 — 패널을 접으면 폰이나 작은 화면에서도 캔버스를 넓게 쓸 수 있습니다</span><span data-lang="en">Compact — fold the panels away and the canvas gets the room, even on a phone or a small screen</span><span data-lang="fr">Compact — repliez les panneaux et le canevas prend la place, même sur un téléphone ou un petit écran</span><span data-lang="zhHans">紧凑 — 收起面板，即使在手机或小屏幕上也能宽敞地使用画布</span></figcaption>
-        </figure>
-        <figure class="shot" style="--ar:1.778">
-          <img data-shot="5-camera" width="1920" height="1080" alt="" loading="lazy">
-          <figcaption><span data-lang="ja">カメラ — カメラレイヤーの動きが、キャンバスには軌道として、タイムシートには指示(T.B)として表れます</span><span data-lang="ko">카메라 — 카메라 레이어의 움직임이 캔버스엔 궤도로, 타임시트엔 지시(T.B)로 나타납니다</span><span data-lang="en">The camera — a camera layer's move shows as a path on the canvas and as directions (T.B) on the timesheet</span><span data-lang="fr">La caméra — le mouvement d'un calque caméra apparaît en trajectoire sur le canevas et en indications (T.B) sur la feuille de temps</span><span data-lang="zhHans">摄影机 — 摄影机图层的运动，在画布上显示为轨迹，在摄影表上显示为指示（T.B）</span></figcaption>
-        </figure>
-        <figure class="shot" style="--ar:1.778">
-          <img data-shot="6-export-cels" width="1920" height="1080" alt="" loading="lazy">
-          <figcaption><span data-lang="ja">セル出力 — 工程ラベルを選ぶと、その工程のセル・タイムシート・カット袋をまとめて書き出せます</span><span data-lang="ko">셀 출력 — 공정 라벨을 고르면 그 공정의 셀 · 타임시트 · 컷 봉투를 한 번에 내보냅니다</span><span data-lang="en">Cel export — pick a process label and export that stage's cels, timesheet and cut envelope in one go</span><span data-lang="fr">L'export des cellulos — choisissez une étiquette d'étape et exportez d'un coup ses cellulos, la feuille de temps et l'enveloppe de plan</span><span data-lang="zhHans">赛璐珞导出 — 选择工序标签，一次导出该工序的赛璐珞、摄影表和卡袋</span></figcaption>
-        </figure>
-        <figure class="shot" style="--ar:1.778">
-          <img data-shot="7-export-conte" width="1920" height="1080" alt="" loading="lazy">
-          <figcaption><span data-lang="ja">コンテ出力 — コンテ用紙を、見えているとおりに PDF や画像で書き出します</span><span data-lang="ko">콘티 출력 — 콘티 용지를 보이는 그대로 PDF나 그림으로 내보냅니다</span><span data-lang="en">Conte export — the conte sheet, exactly as you see it, as a PDF or as images</span><span data-lang="fr">L'export du conte — la feuille de conte telle que vous la voyez, en PDF ou en images</span><span data-lang="zhHans">分镜导出 — 分镜用纸按所见原样导出为 PDF 或图片</span></figcaption>
-        </figure>
-        <figure class="shot" style="--ar:1.778">
-          <img data-shot="8-viewer" width="1920" height="1080" alt="" loading="lazy">
-          <figcaption><span data-lang="ja">サブビューア — 設定やコンテを横に開いて、見ながら描けます</span><span data-lang="ko">서브 뷰어 — 설정이나 콘티를 옆에 띄워 놓고 보면서 그릴 수 있습니다</span><span data-lang="en">Sub Viewer — keep the character sheets or the conte open beside the drawing as you work</span><span data-lang="fr">La visionneuse secondaire — gardez les fiches de personnages ou le conte ouverts à côté du dessin</span><span data-lang="zhHans">副查看器 — 把设定或分镜开在旁边，边看边画</span></figcaption>
-        </figure>
-        <figure class="shot" style="--ar:1.778">
-          <img data-shot="9-media-pool" width="1920" height="1080" alt="" loading="lazy">
-          <figcaption><span data-lang="ja">メディアパネル — コンテ・設定・音楽を入れておけば、いつでもビューアで開いたり、タイムラインに配置したりできます</span><span data-lang="ko">미디어 패널 — 콘티 · 설정 · 음악을 넣어 두면 언제든 뷰어로 열거나 타임라인에 배치할 수 있습니다</span><span data-lang="en">Media panel — add the conte, the character sheets and the music; open them in the viewer any time, or place them on the timeline</span><span data-lang="fr">Le panneau Médias — ajoutez conte, fiches de personnages et musique : ouvrez-les à tout moment dans la visionneuse ou placez-les sur la timeline</span><span data-lang="zhHans">媒体面板 — 放入分镜、设定和音乐，随时在查看器中打开，或放到时间轴上</span></figcaption>
-        </figure>
-      </div>
-    </div>
-
-    <section id="process">
-      <h2><span data-lang="ja">できること</span><span data-lang="ko">할 수 있는 것</span><span data-lang="en">What you can do</span><span data-lang="fr">Ce que vous pouvez faire</span><span data-lang="zhHans">能做什么</span></h2>
-      <p>
-        <span data-lang="ja">描いた絵・音・カメラが、タイムシートとコンテ用紙にその場で記入されます。出力されるそのままの姿を見ながら、ひとつのカットをコンテから撮影まで同じプロジェクトファイルで続けて作業できます。</span>
-        <span data-lang="ko">그린 그림 · 소리 · 카메라가 타임시트와 콘티 용지에 그 자리에서 찍힙니다. 출력될 모습 그대로 보면서, 한 컷을 콘티부터 촬영까지 같은 프로젝트 파일에서 이어서 작업합니다.</span>
-        <span data-lang="en">The drawings, sound and camera you lay down are written onto the timesheet and the conte sheet on the spot. You work while seeing exactly what will be exported, taking a cut from storyboard to compositing in the same project file.</span>
-        <span data-lang="fr">Les dessins, le son et la caméra s'écrivent aussitôt sur la feuille de temps et la feuille de conte. Vous travaillez en voyant exactement ce qui sera exporté, et un plan va du storyboard au compositing dans le même fichier de projet.</span>
-        <span data-lang="zhHans">画好的画稿、声音和摄影机会当场写到摄影表和分镜用纸上。一边看着导出后的样子一边工作，同一个镜头从分镜到摄影都在同一个项目文件中完成。</span>
-      </p>
-
-      <ol class="steps">
-        <li>
-          <div class="head">
-            <span class="name"><span data-lang="ja">コンテ</span><span data-lang="ko">콘티</span><span data-lang="en">Storyboard</span><span data-lang="fr">Storyboard</span><span data-lang="zhHans">分镜</span></span>
-            <span class="state"></span>
-          </div>
-          <div>
-            <ul class="feats" data-lang="ja">
-              <li>コンテパネルのタイムラインとコンテ用紙パネルは完全に同期します。出力されるそのままの用紙を見ながら作業します。</li>
-              <li><b>カット欄</b> — カットが順に並びます。順番と尺はここで変え、再生するとカットを続けて見せます。</li>
-              <li><b>絵コンテレイヤー</b> — タイムラインパネルへ移らず、コンテパネルで作業します。ブロックひとつがコンテ用紙の1コマで、用紙のコマに直接描くこともできます。</li>
-              <li><b>CAM 欄</b> — カメラと画面転換(FI・FO・O.L)を編集します。作業した内容はすべてコンテ用紙にリアルタイムで入ります。</li>
-              <li><b>SE 欄</b> — セリフをマイクでその場で録音するか、音声ファイルを置いて、絵とタイミングを合わせます。作ったセリフはコンテ用紙のセリフ欄にそのまま記入されます。</li>
-              <li>カットごとにカンバスサイズを別々に決められます。長い PAN の背景が必要なカットだけを広くする、といった使い方です。</li>
-              <li>兼用カットは絵をひとつの素材として共有します。あるカットで直すとつながったカットにも反映され、タイミングはカットごとに決めます。</li>
-            </ul>
-            <ul class="feats" data-lang="ko">
-              <li>콘티 패널의 타임라인과 콘티 용지 패널은 완전히 동기화됩니다. 출력될 모습 그대로의 용지를 보면서 작업합니다.</li>
-              <li><b>컷 란</b> — 컷이 순서대로 늘어섭니다. 순서와 길이를 여기서 바꾸고, 재생하면 컷을 이어서 보여 줍니다.</li>
-              <li><b>콘티 레이어</b> — 타임라인 패널로 옮겨 가지 않고 콘티 패널에서 작업합니다. 블록 하나가 콘티 용지의 한 칸이고, 용지의 칸에 바로 그려도 됩니다.</li>
-              <li><b>CAM 란</b> — 카메라와 화면 전환(FI · FO · O.L)을 편집합니다. 작업한 내용이 전부 콘티 용지에 실시간으로 들어갑니다.</li>
-              <li><b>SE 란</b> — 대사를 마이크로 바로 녹음하거나 소리 파일을 놓아 그림과 타이밍을 맞춥니다. 만든 대사는 콘티 용지의 대사 칸에 그대로 찍힙니다.</li>
-              <li>컷마다 캔버스 크기를 따로 정합니다. 긴 PAN 배경이 필요한 컷만 넓게 만드는 식입니다.</li>
-              <li>겸용컷은 그림을 하나의 소재로 같이 씁니다. 한 컷에서 고치면 이어진 컷에도 반영되고, 타이밍은 컷마다 따로 정합니다.</li>
-            </ul>
-            <ul class="feats" data-lang="en">
-              <li>The Conte panel's timeline and the conte sheet panel are fully in sync. You work while seeing the sheet exactly as it will be exported.</li>
-              <li><b>Cut row</b> — the cuts line up in order. Change their order and length here; playback runs them one after another.</li>
-              <li><b>Storyboard layer</b> — work right in the Conte panel, with no trip to the timeline panel. One block is one panel of the conte sheet, and you can also draw right on the sheet.</li>
-              <li><b>CAM section</b> — edit the camera and scene changes (FI · FO · O.L). Everything you do here goes onto the conte sheet in real time.</li>
-              <li><b>SE section</b> — record dialogue with the microphone on the spot, or place sound files, and time them to the drawings. The dialogue you make is written straight into the conte sheet's dialogue column.</li>
-              <li>Give each cut its own canvas size — make only the cut that needs a long PAN background wider.</li>
-              <li>Linked cuts share their drawings as one source: fix a drawing in one cut and the fix shows in the cuts linked to it, while each cut keeps its own timing.</li>
-            </ul>
-            <ul class="feats" data-lang="fr">
-              <li>La timeline du panneau Conte et le panneau de la feuille de conte sont entièrement synchronisés. Vous travaillez en voyant la feuille exactement telle qu'elle sera exportée.</li>
-              <li><b>Ligne des plans</b> — les plans s'alignent dans l'ordre. Leur ordre et leur durée se changent ici, et la lecture les enchaîne.</li>
-              <li><b>Calque storyboard</b> — travaillez directement dans le panneau Conte, sans passer par le panneau timeline. Un bloc = une vignette de la feuille de conte, et vous pouvez aussi dessiner directement sur la feuille.</li>
-              <li><b>Section CAM</b> — modifiez la caméra et les changements de scène (FI · FO · O.L). Tout ce que vous y faites passe sur la feuille de conte en temps réel.</li>
-              <li><b>Section SE</b> — enregistrez les dialogues au micro sur-le-champ, ou placez des fichiers son, et calez-les sur les dessins. Les dialogues créés s'écrivent tels quels dans la colonne dialogues de la feuille de conte.</li>
-              <li>Donnez à chaque plan sa propre taille de canevas — n'élargissez que le plan qui a besoin d'un long décor de PAN.</li>
-              <li>Les plans liés partagent leurs dessins comme une seule source : corrigez un dessin dans un plan et la correction apparaît dans les plans liés, chaque plan gardant son propre timing.</li>
-            </ul>
-            <ul class="feats" data-lang="zhHans">
-              <li>分镜面板的时间轴与分镜用纸面板完全同步。一边看与导出一致的用纸一边工作。</li>
-              <li><b>镜头栏</b> — 镜头按顺序排列。在这里调整顺序和长度，播放时连续放映。</li>
-              <li><b>分镜图层</b> — 不用切换到时间轴面板，直接在分镜面板中工作。一个块就是分镜用纸上的一格，也可以直接画在用纸上。</li>
-              <li><b>CAM 栏</b> — 编辑摄影机和转场（FI · FO · O.L）。在这里做的一切都会实时进入分镜用纸。</li>
-              <li><b>SE 栏</b> — 台词可以用麦克风当场录音，也可以放入声音文件，与画面对上时间。做好的台词会直接写进分镜用纸的台词栏。</li>
-              <li>每个镜头可以有自己的画布尺寸，比如只把需要长 PAN 背景的镜头加宽。</li>
-              <li>链接镜头把画稿作为同一份素材共用：在一个镜头里修改，与它链接的镜头也会反映，时间则由各个镜头分别设定。</li>
-            </ul>
-          </div>
-        </li>
-        <li>
-          <div class="head">
-            <span class="name"><span data-lang="ja">原画</span><span data-lang="ko">원화</span><span data-lang="en">Key animation</span><span data-lang="fr">Animation clé</span><span data-lang="zhHans">原画</span></span>
-            <span class="state"></span>
-          </div>
-          <div>
-            <ul class="feats" data-lang="ja">
-              <li>タイムラインとタイムシートは完全に同期します。タイムシートをリアルタイムで見ながら作業します。</li>
-              <li><b>ACTION 欄</b> — 絵を描きます。絵を変えると、タイムシートの ACTION 欄にそのまま記入されます。</li>
-              <li><b>SE 欄</b> — SE の名前とセリフを決めたブロックを作り、波形を見ながらタイミングを合わせます。タイムシートの SE 欄にそのまま記入されます。</li>
-              <li><b>CAM 欄</b> — カメラと撮影指示を編集します。タイムシートの CAM 欄にそのまま記入されます。</li>
-              <li>シートにも紙のように直接書き込めます。</li>
-              <li>中割りマーク(○・●)をコマごとに、または n コマおきにまとめて付けます。</li>
-              <li>レイヤーにラフ原・原画・作画監督修正などの工程ラベルを付けて分けます。</li>
-              <li><b>サブビューア</b> — 設定やコンテを開いて、見ながら描けます。</li>
-              <li><b>メディアパネル</b> — コンテ・設定・音楽を入れておけば、いつでもビューアで開いたり、タイムラインに配置したりできます。</li>
-              <li>カットごとにカンバスサイズを別々に決められます。長い PAN の背景が必要なカットだけを広くする、といった使い方です。</li>
-              <li>兼用カットは絵をひとつの素材として共有します。あるカットで直すとつながったカットにも反映され、タイミングはカットごとに決めます。</li>
-            </ul>
-            <ul class="feats" data-lang="ko">
-              <li>타임라인과 타임시트는 완전히 동기화됩니다. 타임시트를 실시간으로 보면서 작업합니다.</li>
-              <li><b>ACTION 란</b> — 그림을 그립니다. 그림을 바꾸면 타임시트의 ACTION 란에 그대로 찍힙니다.</li>
-              <li><b>SE 란</b> — SE 의 이름과 대사를 정한 블록을 만들고 파형을 보며 타이밍을 맞춥니다. 타임시트의 SE 란에 그대로 찍힙니다.</li>
-              <li><b>CAM 란</b> — 카메라와 촬영 지시를 편집합니다. 타임시트의 CAM 란에 그대로 찍힙니다.</li>
-              <li>시트에도 종이처럼 바로 써넣습니다.</li>
-              <li>중간나누기 마크(○ · ●)를 칸마다, 또는 n코마 간격으로 한 번에 찍습니다.</li>
-              <li>레이어에 러프원화 · 원화 · 작화감독 수정 같은 공정 라벨을 붙여 나눕니다.</li>
-              <li><b>서브 뷰어</b> — 설정이나 콘티를 띄워 놓고 보면서 그립니다.</li>
-              <li><b>미디어 패널</b> — 콘티 · 설정 · 음악을 넣어 두고, 언제든 뷰어로 열거나 타임라인에 배치합니다.</li>
-              <li>컷마다 캔버스 크기를 따로 정합니다. 긴 PAN 배경이 필요한 컷만 넓게 만드는 식입니다.</li>
-              <li>겸용컷은 그림을 하나의 소재로 같이 씁니다. 한 컷에서 고치면 이어진 컷에도 반영되고, 타이밍은 컷마다 따로 정합니다.</li>
-            </ul>
-            <ul class="feats" data-lang="en">
-              <li>The timeline and the timesheet are fully in sync. You work with the timesheet live in front of you.</li>
-              <li><b>ACTION section</b> — draw here. Change a drawing and it goes straight into the timesheet's ACTION column.</li>
-              <li><b>SE section</b> — make blocks that carry an SE's name and dialogue, and time them by the waveform. They go straight into the timesheet's SE column.</li>
-              <li><b>CAM section</b> — edit the camera and shooting directions. They go straight into the timesheet's CAM column.</li>
-              <li>Write on the sheet itself, as on paper.</li>
-              <li>Put in-between marks (○ · ●) cell by cell, or every n frames in one go.</li>
-              <li>Split layers by process with labels such as Rough Key, Key and Animation Director corrections.</li>
-              <li><b>Sub Viewer</b> — keep the character sheets or the conte open as you draw.</li>
-              <li><b>Media panel</b> — add the conte, the character sheets and the music; open them in the viewer any time, or place them on the timeline.</li>
-              <li>Give each cut its own canvas size — make only the cut that needs a long PAN background wider.</li>
-              <li>Linked cuts share their drawings as one source: fix a drawing in one cut and the fix shows in the cuts linked to it, while each cut keeps its own timing.</li>
-            </ul>
-            <ul class="feats" data-lang="fr">
-              <li>La timeline et la feuille de temps sont entièrement synchronisées. Vous travaillez en suivant la feuille de temps en direct.</li>
-              <li><b>Section ACTION</b> — dessinez. Changez un dessin et il s'écrit tel quel dans la colonne ACTION de la feuille de temps.</li>
-              <li><b>Section SE</b> — créez des blocs portant le nom d'un SE et ses dialogues, et calez-les sur la forme d'onde. Ils s'écrivent tels quels dans la colonne SE de la feuille de temps.</li>
-              <li><b>Section CAM</b> — modifiez la caméra et les indications de prise de vue. Elles s'écrivent telles quelles dans la colonne CAM de la feuille de temps.</li>
-              <li>Écrivez directement sur la feuille, comme sur du papier.</li>
-              <li>Posez des repères d'intervalle (○ · ●) case par case, ou toutes les n images d'un coup.</li>
-              <li>Séparez les calques par étape avec des étiquettes comme Clé brute, Animation clé ou corrections du directeur d'animation.</li>
-              <li><b>Visionneuse secondaire</b> — gardez les fiches de personnages ou le conte ouverts pendant que vous dessinez.</li>
-              <li><b>Panneau Médias</b> — ajoutez conte, fiches de personnages et musique : ouvrez-les à tout moment dans la visionneuse ou placez-les sur la timeline.</li>
-              <li>Donnez à chaque plan sa propre taille de canevas — n'élargissez que le plan qui a besoin d'un long décor de PAN.</li>
-              <li>Les plans liés partagent leurs dessins comme une seule source : corrigez un dessin dans un plan et la correction apparaît dans les plans liés, chaque plan gardant son propre timing.</li>
-            </ul>
-            <ul class="feats" data-lang="zhHans">
-              <li>时间轴与摄影表完全同步。一边实时查看摄影表一边工作。</li>
-              <li><b>ACTION 栏</b> — 在这里画画。改动画稿，会直接写进摄影表的 ACTION 栏。</li>
-              <li><b>SE 栏</b> — 制作写有 SE 名称和台词的块，对着波形对时间。会直接写进摄影表的 SE 栏。</li>
-              <li><b>CAM 栏</b> — 编辑摄影机和摄影指示。会直接写进摄影表的 CAM 栏。</li>
-              <li>也可以像在纸上一样，直接在摄影表上书写。</li>
-              <li>中间画标记（○ · ●）可以逐格加，也可以每隔 n 格一次加好。</li>
-              <li>给图层加上 Rough Key、Key、作画监督修正等工序标签来区分。</li>
-              <li><b>副查看器</b> — 打开设定或分镜，边看边画。</li>
-              <li><b>媒体面板</b> — 放入分镜、设定和音乐，随时在查看器中打开，或放到时间轴上。</li>
-              <li>每个镜头可以有自己的画布尺寸，比如只把需要长 PAN 背景的镜头加宽。</li>
-              <li>链接镜头把画稿作为同一份素材共用：在一个镜头里修改，与它链接的镜头也会反映，时间则由各个镜头分别设定。</li>
-            </ul>
-          </div>
-        </li>
-        <li class="growing">
-          <div class="head">
-            <span class="name"><span data-lang="ja">動画</span><span data-lang="ko">동화</span><span data-lang="en">In-betweening</span><span data-lang="fr">Intervalles</span><span data-lang="zhHans">动画</span></span>
-            <span class="state"><span data-lang="ja">機能拡充中</span><span data-lang="ko">기능 확장 중</span><span data-lang="en">Growing</span><span data-lang="fr">En cours</span><span data-lang="zhHans">功能扩充中</span></span>
-          </div>
-          <div>
-            <ul class="feats" data-lang="ja">
-              <li>原画と同じ道具で描き、カラーラベルを動画にすると、タイムシートの CELL 欄とカット袋の動画枚数に入ります。</li>
-              <li>線・塗り・影のレイヤーはアタッチで本体セルのタイミングに付いていきます。</li>
-              <li>オニオンスキンで前後 8 枚まで、1 枚ごとの濃さと前・後の色を決めて透かして見ます。</li>
-              <li>ブラシのアンチエイリアスを「なし」にすると、2 値の線で描けます。</li>
-            </ul>
-            <ul class="feats" data-lang="ko">
-              <li>원화와 같은 도구로 그리고, 색 라벨을 동화로 붙이면 타임시트의 CELL 칸과 컷 봉투의 동화 매수에 들어갑니다.</li>
-              <li>선 · 칠 · 그림자 레이어는 어태치로 본체 셀의 타이밍을 따라갑니다.</li>
-              <li>어니언 스킨으로 앞뒤 8장까지, 장마다 진하기와 앞 · 뒤 색을 정해 비춰 봅니다.</li>
-              <li>브러시의 안티앨리어스를 「없음」으로 두면 2치 선으로 그립니다.</li>
-            </ul>
-            <ul class="feats" data-lang="en">
-              <li>Draw with the same tools as the keys; label a layer Inbetween and it goes into the timesheet's CELL column and the cut envelope's in-between count.</li>
-              <li>Line, fill and shadow layers follow their cel's timing as attach layers.</li>
-              <li>See up to 8 drawings before and after through onion skin, each with its own strength, before and after in their own colors.</li>
-              <li>Set a brush's anti-aliasing to None to draw binary lines.</li>
-            </ul>
-            <ul class="feats" data-lang="fr">
-              <li>Dessinez avec les mêmes outils que les clés ; étiquetez un calque Intervalles et il va dans la colonne CELL de la feuille de temps et dans le nombre d'intervalles de l'enveloppe de plan.</li>
-              <li>Les calques de trait, d'aplat et d'ombre suivent le timing de leur cellulo en attaches.</li>
-              <li>Voyez jusqu'à 8 dessins avant et après en pelure d'oignon, chacun avec sa propre intensité, avant et après dans leurs propres couleurs.</li>
-              <li>Réglez l'anticrénelage d'un pinceau sur Aucun pour tracer des traits binaires.</li>
-            </ul>
-            <ul class="feats" data-lang="zhHans">
-              <li>用与原画相同的工具绘制；把颜色标签设为 Inbetween，就会进入摄影表的 CELL 栏和卡袋的动画张数。</li>
-              <li>线、色、影图层作为附属图层跟随本体赛璐珞的时间。</li>
-              <li>用洋葱皮透看前后最多 8 张，每张的浓淡和前后的颜色都可以设定。</li>
-              <li>把画笔的抗锯齿设为「无」，就能画二值线条。</li>
-            </ul>
-          </div>
-        </li>
-        <li class="growing">
-          <div class="head">
-            <span class="name"><span data-lang="ja">仕上げ</span><span data-lang="ko">시아게</span><span data-lang="en">Finish</span><span data-lang="fr">Finition</span><span data-lang="zhHans">上色</span></span>
-            <span class="state"><span data-lang="ja">機能拡充中</span><span data-lang="ko">기능 확장 중</span><span data-lang="en">Growing</span><span data-lang="fr">En cours</span><span data-lang="zhHans">功能扩充中</span></span>
-          </div>
-          <div>
-            <ul class="feats" data-lang="ja">
-              <li>2 値化 — 半透明の縁をしきい値でなくします。</li>
-              <li>塗りつぶしの隙間閉じ(少し切れた線も閉じているとみなす)と展開(線の下まで埋める)。</li>
-              <li>色変換で線の色を変え(色トレス線)、色削除・色残しで選んだ色だけを消したり残したりします。</li>
-              <li>名前・並び順・ロックのあるパレットと、仕上げラベルのセル検査修正。</li>
-            </ul>
-            <ul class="feats" data-lang="ko">
-              <li>2치화 — 반투명한 가장자리를 임계값으로 없앱니다.</li>
-              <li>채우기의 틈 메우기(조금 끊긴 선도 막힌 것으로)와 펼치기(선 밑까지 메우기).</li>
-              <li>색 변환으로 선 색을 바꾸고(색 트레스선), 색 삭제 · 색 남기기로 고른 색만 지우거나 남깁니다.</li>
-              <li>이름 · 순서 · 잠금이 있는 팔레트와, 시아게 라벨의 셀검사 수정.</li>
-            </ul>
-            <ul class="feats" data-lang="en">
-              <li>Binarize — remove semi-transparent edges by a threshold.</li>
-              <li>Fill with Gap Close (a line with small breaks counts as closed) and Expand (fill under the line).</li>
-              <li>Change line colors with Replace Color (color trace lines), and erase or keep only a chosen color with Delete Color · Keep Color.</li>
-              <li>Palettes you can name, reorder and lock, and Cell Check corrections on the Finish label.</li>
-            </ul>
-            <ul class="feats" data-lang="fr">
-              <li>Binariser — retire les bords semi-transparents selon un seuil.</li>
-              <li>Remplissage avec Colmatage (un trait un peu coupé compte comme fermé) et Déplier (remplir sous le trait).</li>
-              <li>Changez la couleur des traits avec Remplacer la couleur (traits de couleur), et effacez ou gardez une seule couleur avec Supprimer la couleur · Conserver la couleur.</li>
-              <li>Des palettes qu'on nomme, réordonne et verrouille, et les corrections Contrôle cellulos sur l'étiquette Finition.</li>
-            </ul>
-            <ul class="feats" data-lang="zhHans">
-              <li>二值化 — 按阈值去掉半透明的边缘。</li>
-              <li>填充的闭合缝隙（有小断口的线也当作闭合）和展开（填到线条下面）。</li>
-              <li>用替换颜色改线条颜色（色线），用删除颜色 · 保留颜色只擦掉或只留下选中的颜色。</li>
-              <li>可命名、排序、锁定的色板，以及 Finish 标签的 Cell Check 修正。</li>
-            </ul>
-          </div>
-        </li>
-        <li class="growing">
-          <div class="head">
-            <span class="name"><span data-lang="ja">撮影</span><span data-lang="ko">촬영</span><span data-lang="en">Compositing</span><span data-lang="fr">Compositing</span><span data-lang="zhHans">摄影</span></span>
-            <span class="state"><span data-lang="ja">機能拡充中</span><span data-lang="ko">기능 확장 중</span><span data-lang="en">Growing</span><span data-lang="fr">En cours</span><span data-lang="zhHans">功能扩充中</span></span>
-          </div>
-          <div>
-            <ul class="feats" data-lang="ja">
-              <li>レイヤーごとにエフェクトを重ねます:輝度＆コントラスト・色相/彩度・ブラー(ガウス・放射状・方向・カメラレンズ)・カラーキー・セル番号。調整レイヤーで下のすべてにかけます。</li>
-              <li>すべての値にキーフレーム — イージング(ゆっくり・急に・なめらか・ホールド)と値・速度グラフ。</li>
-              <li>カメラは位置・比率・回転のキーとベジェの経路で動かし、T.U・T.B・PAN はタイムシートの CAM 欄に自動で記入されます。</li>
-              <li>カメラパスを空間で — キーごとのフレームと中心の軌跡が見えます。</li>
-              <li>描画モード・クリッピング・トランジション(FI・FO)。</li>
-            </ul>
-            <ul class="feats" data-lang="ko">
-              <li>레이어마다 이펙트를 쌓습니다: 명도 및 대비 · 색조/채도 · 흐림(가우시안 · 방사형 · 방향 · 카메라 렌즈) · 색상 키 · 셀 번호. 조정 레이어로 아래 전체에 겁니다.</li>
-              <li>모든 값에 키프레임 — 이징(천천히 · 급하게 · 부드럽게 · 홀드)과 값 · 속도 그래프.</li>
-              <li>카메라는 위치 · 비율 · 회전 키와 베지어 경로로 움직이고, T.U · T.B · PAN 은 타임시트의 CAM 칸에 저절로 적힙니다.</li>
-              <li>카메라 경로를 공간으로 — 키마다의 프레임과 중심이 지나는 선을 봅니다.</li>
-              <li>블렌드 모드 · 클리핑 · 트랜지션(FI · FO).</li>
-            </ul>
-            <ul class="feats" data-lang="en">
-              <li>Stack effects on each layer: Brightness &amp; Contrast, Hue/Saturation, blurs (Gaussian, radial, directional, camera lens), Color Key, Cel Number. Adjustment layers apply them to everything below.</li>
-              <li>Keyframes on every value — easing (slow, fast, smooth, hold) and value and speed graphs.</li>
-              <li>Move the camera with position, scale and rotation keys along Bezier paths; T.U, T.B and PAN are written into the timesheet's CAM column for you.</li>
-              <li>The camera path in space — every key's frame and the line its center walks.</li>
-              <li>Blend modes, clipping and transitions (FI · FO).</li>
-            </ul>
-            <ul class="feats" data-lang="fr">
-              <li>Empilez des effets sur chaque calque : Luminosité/Contraste, Teinte/Saturation, flous (gaussien, radial, directionnel, objectif), Masquage par couleur, Numéro de cellulo. Les calques de réglage les appliquent à tout ce qui est dessous.</li>
-              <li>Des clés sur chaque valeur — lissage (lent, rapide, doux, maintien) et graphes de valeur et de vitesse.</li>
-              <li>Animez la caméra par clés de position, d'échelle et de rotation sur des trajectoires de Bézier ; T.U, T.B et PAN s'écrivent seuls dans la colonne CAM de la feuille de temps.</li>
-              <li>La trajectoire de la caméra dans l'espace — le cadre de chaque clé et la ligne de son centre.</li>
-              <li>Modes de fusion, masques d'écrêtage et transitions (FI · FO).</li>
-            </ul>
-            <ul class="feats" data-lang="zhHans">
-              <li>每个图层都可以叠加效果：亮度和对比度、色相/饱和度、模糊（高斯、径向、定向、相机镜头）、颜色键、赛璐珞编号。用调整图层作用于下方全部。</li>
-              <li>所有数值都能打关键帧 — 缓动（慢、快、平滑、保持）以及数值和速度曲线。</li>
-              <li>摄影机用位置、比例、旋转关键帧和贝塞尔路径来移动，T.U、T.B、PAN 会自动写进摄影表的 CAM 栏。</li>
-              <li>在空间中查看摄影机路径 — 每个关键帧的取景框与中心轨迹。</li>
-              <li>混合模式、剪贴和转场（FI · FO）。</li>
-            </ul>
-            <p class="aside">
-              <span data-lang="ja">After Effects と比べると、3D カメラ・パーティクル・モーショントラッキングはまだありません。</span>
-              <span data-lang="ko">After Effects 와 견주면 3D 카메라 · 파티클 · 모션 트래킹은 아직 없습니다.</span>
-              <span data-lang="en">Next to After Effects, there is no 3D camera, particles or motion tracking yet.</span>
-              <span data-lang="fr">Par rapport à After Effects, il n'y a pas encore de caméra 3D, de particules ni de suivi de mouvement.</span>
-              <span data-lang="zhHans">与 After Effects 相比，还没有 3D 摄影机、粒子和运动跟踪。</span>
-            </p>
-            <p class="aside">
-              <span data-lang="ja">エフェクトをプラグインで追加できる機能を導入予定です。</span>
-              <span data-lang="ko">이펙트를 플러그인으로 새로 추가하는 기능을 도입할 예정입니다.</span>
-              <span data-lang="en">Plug-ins that add new effects are planned.</span>
-              <span data-lang="fr">Des plug-ins pour ajouter de nouveaux effets sont prévus.</span>
-              <span data-lang="zhHans">计划支持用插件添加新的效果。</span>
-            </p>
-          </div>
-        </li>
-      </ol>
-
-      <p class="note">
-        <span data-lang="ja">動画・仕上げ・撮影は、今のバージョンでは専用ソフトを完全に置き換えるにはまだ機能が足りません。機能はアップデートごとに増えていきます。欲しい機能やご意見は、アプリの「フィードバックを送る」からお送りください。</span>
-        <span data-lang="ko">동화 · 시아게 · 촬영은 지금 버전으로는 전용 프로그램을 완전히 대신하기엔 아직 기능이 부족합니다. 기능은 업데이트마다 늘어납니다. 원하시는 기능이나 의견은 앱의 「의견 보내기」로 보내 주세요.</span>
-        <span data-lang="en">In this version, in-betweening, finish and compositing cannot yet fully replace dedicated software. Features grow with every update. If there is something you want, tell us through Send Feedback in the app.</span>
-        <span data-lang="fr">Dans cette version, les intervalles, la finition et le compositing ne remplacent pas encore complètement des logiciels dédiés. Les fonctions s'étoffent à chaque mise à jour. Si quelque chose vous manque, dites-le-nous avec « Envoyer un avis » dans l'application.</span>
-        <span data-lang="zhHans">在当前版本中，动画、上色和摄影还不足以完全取代专用软件。功能会随着每次更新增加。如有想要的功能或意见，请通过应用中的「发送反馈」告诉我们。</span>
-      </p>
-    </section>
-
-    <section id="also">
-      <h2><span data-lang="ja">そのほか</span><span data-lang="ko">그 밖에</span><span data-lang="en">Also</span><span data-lang="fr">Et aussi</span><span data-lang="zhHans">其他</span></h2>
-      <dl class="facts">
-        <dt><span data-lang="ja">読み込み</span><span data-lang="ko">가져오기</span><span data-lang="en">Import</span><span data-lang="fr">Import</span><span data-lang="zhHans">导入</span></dt>
-        <dd><span data-lang="ja">TVPaint（.tvpp）・CLIP STUDIO（.clip）のファイルをプロジェクトとして開き、Photoshop（.abr）・CLIP STUDIO（.sut、.sutg）・TVPaint（.tvpx）のブラシを読み込めます。</span><span data-lang="ko">TVPaint(.tvpp) · CLIP STUDIO(.clip) 파일을 프로젝트로 열고, Photoshop(.abr) · CLIP STUDIO(.sut, .sutg) · TVPaint(.tvpx) 브러시를 가져옵니다.</span><span data-lang="en">Open TVPaint (.tvpp) and CLIP STUDIO (.clip) files as projects, and bring in Photoshop (.abr), CLIP STUDIO (.sut, .sutg) and TVPaint (.tvpx) brushes.</span><span data-lang="fr">Ouvrez des fichiers TVPaint (.tvpp) et CLIP STUDIO (.clip) comme projets, et importez des pinceaux Photoshop (.abr), CLIP STUDIO (.sut, .sutg) et TVPaint (.tvpx).</span><span data-lang="zhHans">可将 TVPaint（.tvpp）和 CLIP STUDIO（.clip）文件作为项目打开，并导入 Photoshop（.abr）、CLIP STUDIO（.sut、.sutg）和 TVPaint（.tvpx）画笔。</span></dd>
-        <dt><span data-lang="ja">書き出し</span><span data-lang="ko">출력</span><span data-lang="en">Export</span><span data-lang="fr">Export</span><span data-lang="zhHans">导出</span></dt>
-        <dd><span data-lang="ja">動画（MP4・MOV）と連番画像。<b>セル出力</b>は工程ラベルを選ぶと、その工程のセル・タイムシート・カット袋をまとめて書き出し、<b>コンテ出力</b>はコンテ用紙を見えているとおりに PDF や画像で書き出します。</span><span data-lang="ko">동영상(MP4 · MOV)과 연번 그림. <b>셀 출력</b>은 공정 라벨을 고르면 그 공정의 셀 · 타임시트 · 컷 봉투를 한 번에 내보내고, <b>콘티 출력</b>은 콘티 용지를 보이는 그대로 PDF나 그림으로 내보냅니다.</span><span data-lang="en">Video (MP4, MOV) and image sequences. <b>Cel export</b> takes a process label and exports that stage's cels, timesheet and cut envelope in one go; <b>Conte export</b> writes the conte sheet, exactly as you see it, as a PDF or as images.</span><span data-lang="fr">Vidéo (MP4, MOV) et séquences d'images. <b>L'export des cellulos</b> : choisissez une étiquette d'étape et exportez d'un coup ses cellulos, la feuille de temps et l'enveloppe de plan. <b>L'export du conte</b> : la feuille de conte telle que vous la voyez, en PDF ou en images.</span><span data-lang="zhHans">视频（MP4、MOV）和序列图像。<b>赛璐珞导出</b>：选择工序标签，一次导出该工序的赛璐珞、摄影表和卡袋；<b>分镜导出</b>：分镜用纸按所见原样导出为 PDF 或图片。</span></dd>
-        <dt><span data-lang="ja">端末</span><span data-lang="ko">기기</span><span data-lang="en">Devices</span><span data-lang="fr">Appareils</span><span data-lang="zhHans">设备</span></dt>
-        <dd><span data-lang="ja">Windows・macOS・iPad・iPhone・Android・Linux で同じファイルを開けます。</span><span data-lang="ko">Windows · macOS · iPad · iPhone · Android · Linux 에서 같은 파일을 엽니다.</span><span data-lang="en">The same file opens on Windows, macOS, iPad, iPhone, Android and Linux.</span><span data-lang="fr">Le même fichier s'ouvre sur Windows, macOS, iPad, iPhone, Android et Linux.</span><span data-lang="zhHans">同一个文件可在 Windows、macOS、iPad、iPhone、Android 和 Linux 上打开。</span></dd>
-      </dl>
-    </section>
-
-    <section id="download">
-      <h2><span data-lang="ja">ダウンロード</span><span data-lang="ko">다운로드</span><span data-lang="en">Download</span><span data-lang="fr">Téléchargement</span><span data-lang="zhHans">下载</span></h2>
-      <p>
-        <span data-lang="ja">Windows・macOS・Linux・Android 版は下のリンクから直接ダウンロードできます。Android 版は Google Play のテストからも、iPad・iPhone 版は TestFlight から入手できます。ファイルはビルドのたびに新しくなります。</span>
-        <span data-lang="ko">Windows · macOS · Linux · Android 판은 아래 링크에서 바로 받습니다. Android 판은 Google Play 테스트로도, iPad · iPhone 판은 TestFlight 에서 받습니다. 파일은 빌드가 나올 때마다 새것으로 바뀝니다.</span>
-        <span data-lang="en">Download the Windows, macOS, Linux and Android versions straight from the links below; the Android version also comes through the Google Play test, and the iPad and iPhone version through TestFlight. The files are replaced with every build.</span>
-        <span data-lang="fr">Les versions Windows, macOS, Linux et Android se téléchargent directement depuis les liens ci-dessous ; la version Android s'obtient aussi via le test Google Play, et la version iPad et iPhone via TestFlight. Les fichiers sont remplacés à chaque build.</span>
-        <span data-lang="zhHans">Windows、macOS、Linux 和 Android 版可从下方链接直接下载；Android 版也可通过 Google Play 测试获取，iPad 和 iPhone 版通过 TestFlight 获取。每次出新版本时文件都会更新。</span>
-      </p>
-      <p class="latest" id="latest"></p>
-
-      <table class="platforms">
-        <tr>
-          <td class="os">Windows</td>
-          <td><a data-get="windows"><span data-lang="ja">ダウンロード</span><span data-lang="ko">다운로드</span><span data-lang="en">Download</span><span data-lang="fr">Télécharger</span><span data-lang="zhHans">下载</span></a></td>
-          <td><button class="fold" type="button" aria-expanded="false" aria-controls="windows-how"><span data-lang="ja">「PC が保護されました」と出たら</span><span data-lang="ko">「PC 보호」가 뜨면</span><span data-lang="en">If “Windows protected your PC” appears</span><span data-lang="fr">Si « Windows a protégé votre ordinateur » s'affiche</span><span data-lang="zhHans">如果出现“Windows 已保护你的电脑”</span></button></td>
-        </tr>
-        <tr class="fold-body" id="windows-how" hidden>
-          <td colspan="3">
-            <div class="note">
+      <p class="meta">Windows · macOS · iPad · iPhone · Android · Linux · <span data-lang="ja">無料</span><span data-lang="ko">무료</span><span data-lang="en">Free</span><span data-lang="fr">Gratuit</span><span data-lang="zhHans">免费</span><span class="latest" id="latest"></span></p>
+      <button type="button" class="more fold" aria-expanded="false" aria-controls="other"><span data-lang="ja">ほかの方法で入手</span><span data-lang="ko">다른 방법으로 받기</span><span data-lang="en">Other ways to get it</span><span data-lang="fr">Autres façons de l'obtenir</span><span data-lang="zhHans">其他获取方式</span> <span aria-hidden="true">▾</span></button>
+      <div class="other" id="other" hidden>
+        <table>
+          <tr><td class="os">Windows · .zip</td><td><a data-get="windows"><span data-lang="ja">ダウンロード</span><span data-lang="ko">다운로드</span><span data-lang="en">Download</span><span data-lang="fr">Télécharger</span><span data-lang="zhHans">下载</span></a></td><td><button class="fold" type="button" aria-expanded="false" aria-controls="windows-how"><span data-lang="ja">「PC が保護されました」と出たら</span><span data-lang="ko">「PC 보호」가 뜨면</span><span data-lang="en">If “Windows protected your PC” appears</span><span data-lang="fr">Si « Windows a protégé votre ordinateur » s'affiche</span><span data-lang="zhHans">如果出现“Windows 已保护你的电脑”</span></button></td></tr>
+          <tr class="fold-body" id="windows-how" hidden><td colspan="3"><div class="note">
               <p>
                 <span data-lang="ja">Windows 版の .zip の Anicel.exe にはまだコード署名がないため、初めて開くときに「Windows によって PC が保護されました」と出ることがあります。「詳細情報」を押してから「実行」を押すと開きます。</span>
                 <span data-lang="ko">Windows 판 .zip 의 Anicel.exe 는 아직 코드 서명이 없어서, 처음 열 때 「Windows의 PC 보호」가 뜰 수 있습니다. 「추가 정보」를 누른 뒤 「실행」을 누르면 열립니다.</span>
@@ -441,27 +285,11 @@
                 <span data-lang="fr">Anicel.exe dans le .zip Windows n'est pas encore signé : à la première ouverture, Windows peut afficher « Windows a protégé votre ordinateur ». Cliquez sur « Informations complémentaires », puis sur « Exécuter quand même ».</span>
                 <span data-lang="zhHans">Windows 版 .zip 中的 Anicel.exe 尚未进行代码签名，首次打开时 Windows 可能会显示“Windows 已保护你的电脑”。点击“更多信息”，再点击“仍要运行”。</span>
               </p>
-            </div>
-          </td>
-        </tr>
-        <tr>
-          <td class="os">Windows ARM64</td>
-          <td><a data-get="windowsArm64"><span data-lang="ja">ダウンロード</span><span data-lang="ko">다운로드</span><span data-lang="en">Download</span><span data-lang="fr">Télécharger</span><span data-lang="zhHans">下载</span></a></td>
-          <td>.zip</td>
-        </tr>
-        <tr>
-          <td class="os">macOS</td>
-          <td><a data-get="macOS"><span data-lang="ja">ダウンロード</span><span data-lang="ko">다운로드</span><span data-lang="en">Download</span><span data-lang="fr">Télécharger</span><span data-lang="zhHans">下载</span></a></td>
-          <td>.zip</td>
-        </tr>
-        <tr>
-          <td class="os">Android</td>
-          <td><a data-get="android"><span data-lang="ja">ダウンロード</span><span data-lang="ko">다운로드</span><span data-lang="en">Download</span><span data-lang="fr">Télécharger</span><span data-lang="zhHans">下载</span></a></td>
-          <td><button class="fold" type="button" aria-expanded="false" aria-controls="apk-how"><span data-lang="ja">.apk のインストールと更新</span><span data-lang="ko">.apk 설치 · 업데이트</span><span data-lang="en">Installing &amp; updating the .apk</span><span data-lang="fr">Installer et mettre à jour le .apk</span><span data-lang="zhHans">.apk 的安装与更新</span></button></td>
-        </tr>
-        <tr class="fold-body" id="apk-how" hidden>
-          <td colspan="3">
-            <div class="note">
+            </div></td></tr>
+          <tr><td class="os">Windows ARM64 · .zip</td><td><a data-get="windowsArm64"><span data-lang="ja">ダウンロード</span><span data-lang="ko">다운로드</span><span data-lang="en">Download</span><span data-lang="fr">Télécharger</span><span data-lang="zhHans">下载</span></a></td><td></td></tr>
+          <tr><td class="os">macOS · .zip</td><td><a data-get="macOS"><span data-lang="ja">ダウンロード</span><span data-lang="ko">다운로드</span><span data-lang="en">Download</span><span data-lang="fr">Télécharger</span><span data-lang="zhHans">下载</span></a></td><td></td></tr>
+          <tr><td class="os">Android · .apk</td><td></td><td><button class="fold" type="button" aria-expanded="false" aria-controls="apk-how"><span data-lang="ja">.apk のインストールと更新</span><span data-lang="ko">.apk 설치 · 업데이트</span><span data-lang="en">Installing &amp; updating the .apk</span><span data-lang="fr">Installer et mettre à jour le .apk</span><span data-lang="zhHans">.apk 的安装与更新</span></button></td></tr>
+          <tr class="fold-body" id="apk-how" hidden><td colspan="3"><div class="note">
               <p>
                 <span data-lang="ja">ダウンロードした .apk を開くと、ブラウザからのアプリのインストールを許可するか聞かれます。許可するとインストールできます。</span>
                 <span data-lang="ko">받은 .apk 를 열면 브라우저에서 앱 설치를 허용할지 묻습니다. 허용하면 설치됩니다.</span>
@@ -483,24 +311,9 @@
                 <span data-lang="fr">Un .apk proposé par ce site avant le build 1109 porte une autre signature et ne peut pas être remplacé. Supprimez d'abord cette application. La suppression efface aussi ce qui se trouve dans l'application : exportez votre travail avant.</span>
                 <span data-lang="zhHans">本站在版本 1109 之前提供的 .apk 签名不同，无法覆盖安装。请先卸载该应用。卸载会同时删除应用内的数据，请先导出您的作品。</span>
               </p>
-            </div>
-          </td>
-        </tr>
-        <tr>
-          <td class="os">Android</td>
-          <td>
-            <span class="play-join">
-              <span class="play-join-name">Google Play</span>
-              <a data-get="testers"><span data-lang="ja">1 グループに参加</span><span data-lang="ko">1 그룹 참가</span><span data-lang="en">1 Join the group</span><span data-lang="fr">1 Rejoindre le groupe</span><span data-lang="zhHans">1 加入群组</span></a>
-              <a data-get="playtest"><span data-lang="ja">2 テスターに参加</span><span data-lang="ko">2 테스터 참가</span><span data-lang="en">2 Become a tester</span><span data-lang="fr">2 Devenir testeur</span><span data-lang="zhHans">2 成为测试者</span></a>
-              <a data-get="playstore"><span data-lang="ja">3 ストアからインストール</span><span data-lang="ko">3 스토어에서 설치</span><span data-lang="en">3 Install from the store</span><span data-lang="fr">3 Installer depuis le store</span><span data-lang="zhHans">3 从商店安装</span></a>
-            </span>
-          </td>
-          <td><button class="fold" type="button" aria-expanded="false" aria-controls="play-test"><span data-lang="ja">インストールと更新</span><span data-lang="ko">설치 · 업데이트</span><span data-lang="en">Install &amp; update</span><span data-lang="fr">Installer et mettre à jour</span><span data-lang="zhHans">安装与更新</span></button></td>
-        </tr>
-        <tr class="fold-body" id="play-test" hidden>
-          <td colspan="3">
-            <div class="note">
+            </div></td></tr>
+          <tr><td class="os">Android · Google Play</td><td><span class="play-join"><a data-get="testers"><span data-lang="ja">1 グループに参加</span><span data-lang="ko">1 그룹 참가</span><span data-lang="en">1 Join the group</span><span data-lang="fr">1 Rejoindre le groupe</span><span data-lang="zhHans">1 加入群组</span></a><a data-get="playtest"><span data-lang="ja">2 テスターに参加</span><span data-lang="ko">2 테스터 참가</span><span data-lang="en">2 Become a tester</span><span data-lang="fr">2 Devenir testeur</span><span data-lang="zhHans">2 成为测试者</span></a><a data-get="playstore"><span data-lang="ja">3 ストアからインストール</span><span data-lang="ko">3 스토어에서 설치</span><span data-lang="en">3 Install from the store</span><span data-lang="fr">3 Installer depuis le store</span><span data-lang="zhHans">3 从商店安装</span></a></span></td><td><button class="fold" type="button" aria-expanded="false" aria-controls="play-test"><span data-lang="ja">インストールと更新</span><span data-lang="ko">설치 · 업데이트</span><span data-lang="en">Install &amp; update</span><span data-lang="fr">Installer et mettre à jour</span><span data-lang="zhHans">安装与更新</span></button></td></tr>
+          <tr class="fold-body" id="play-test" hidden><td colspan="3"><div class="note">
               <p>
                 <span data-lang="ja">Android 版を Google Play で公開するには、テスターが 12 人以上、14 日間続けて参加する必要があります。参加していただけると、Play での公開に直接つながります。</span>
                 <span data-lang="ko">안드로이드 판을 Google Play 에 올리려면 테스터 12명 이상이 14일 동안 이어서 참가해야 합니다. 참가해 주시면 Play 출시에 직접 도움이 됩니다.</span>
@@ -528,56 +341,139 @@
                 <span data-lang="fr">Le .apk de ce site et l'application Play portent la même signature : l'un s'installe par-dessus l'autre. En revanche, un appareil qui a un .apk proposé par ce site avant le build 1109 ne peut pas installer depuis Play : supprimez d'abord cette application. La suppression efface aussi ce qui se trouve dans l'application : exportez votre travail avant.</span>
                 <span data-lang="zhHans">本站的 .apk 与 Play 上的应用签名相同，可以互相覆盖安装。但装有本站在版本 1109 之前提供的 .apk 的设备无法从 Play 安装，请先卸载该应用。卸载会同时删除应用内的数据，请先导出您的作品。</span>
               </p>
-            </div>
-          </td>
-        </tr>
-        <tr>
-          <td class="os">Linux</td>
-          <td><a data-get="linux"><span data-lang="ja">ダウンロード</span><span data-lang="ko">다운로드</span><span data-lang="en">Download</span><span data-lang="fr">Télécharger</span><span data-lang="zhHans">下载</span></a></td>
-          <td>.tar.gz</td>
-        </tr>
-        <tr>
-          <td class="os">iPad · iPhone</td>
-          <td><a data-get="testflight">TestFlight</a></td>
-          <td><button class="fold" type="button" aria-expanded="false" aria-controls="testflight-how"><span data-lang="ja">インストール方法</span><span data-lang="ko">설치 방법</span><span data-lang="en">How to install</span><span data-lang="fr">Comment l'installer</span><span data-lang="zhHans">安装方法</span></button></td>
-        </tr>
-        <tr class="fold-body" id="testflight-how" hidden>
-          <td colspan="3">
-            <div class="note">
-              <ol>
-                <li><span data-lang="ja">App Store で TestFlight アプリをダウンロードします。</span><span data-lang="ko">App Store 에서 TestFlight 앱을 받습니다.</span><span data-lang="en">Get the TestFlight app from the App Store.</span><span data-lang="fr">Installez l'application TestFlight depuis l'App Store.</span><span data-lang="zhHans">在 App Store 下载 TestFlight 应用。</span></li>
-                <li><span data-lang="ja"><a data-get="testflight">TestFlight のリンク</a>を開いてテストに参加します。</span><span data-lang="ko"><a data-get="testflight">TestFlight 링크</a>를 열어 테스트에 참가합니다.</span><span data-lang="en">Open the <a data-get="testflight">TestFlight link</a> to join the test.</span><span data-lang="fr">Ouvrez le <a data-get="testflight">lien TestFlight</a> pour rejoindre le test.</span><span data-lang="zhHans">打开 <a data-get="testflight">TestFlight 链接</a>加入测试。</span></li>
-                <li><span data-lang="ja">TestFlight アプリで Anicel をダウンロードします。</span><span data-lang="ko">TestFlight 앱에서 Anicel 을 받습니다.</span><span data-lang="en">Download Anicel in the TestFlight app.</span><span data-lang="fr">Téléchargez Anicel dans l'application TestFlight.</span><span data-lang="zhHans">在 TestFlight 应用中下载 Anicel。</span></li>
-              </ol>
-            </div>
-          </td>
-        </tr>
-      </table>
+            </div></td></tr>
+        </table>
+      </div>
+    </div>
+    <div class="stage"><video id="hero" muted loop playsinline preload="none" poster="media/hero.webp" width="1600" height="800"><source src="media/hero-s.mp4" type="video/mp4" media="(max-width: 700px)"><source src="media/hero.mp4" type="video/mp4"></video></div>
+  </div>
 
-      <div class="note" id="pre-release"></div>
-    </section>
-  </main>
+  <section id="features" class="w">
+    <h2><span data-lang="ja">作業の順に</span><span data-lang="ko">작업 순서대로</span><span data-lang="en">In the order you work</span><span data-lang="fr">Dans l'ordre du travail</span><span data-lang="zhHans">按工作流程</span></h2>
+    <p class="lead"><span data-lang="ja">描いた絵・音・カメラが、タイムシートとコンテ用紙にその場で記入されます。出力されるそのままの姿を見ながら、ひとつのカットをコンテから撮影まで同じプロジェクトファイルで続けて作業できます。</span><span data-lang="ko">그린 그림 · 소리 · 카메라가 타임시트와 콘티 용지에 그 자리에서 찍힙니다. 출력될 모습 그대로 보면서, 한 컷을 콘티부터 촬영까지 같은 프로젝트 파일에서 이어서 작업합니다.</span><span data-lang="en">The drawings, sound and camera you lay down are written onto the timesheet and the conte sheet on the spot. You work while seeing exactly what will be exported, taking a cut from storyboard to compositing in the same project file.</span><span data-lang="fr">Les dessins, le son et la caméra s'écrivent aussitôt sur la feuille de temps et la feuille de conte. Vous travaillez en voyant exactement ce qui sera exporté, et un plan va du storyboard au compositing dans le même fichier de projet.</span><span data-lang="zhHans">画好的画稿、声音和摄影机会当场写到摄影表和分镜用纸上。一边看着导出后的样子一边工作，同一个镜头从分镜到摄影都在同一个项目文件中完成。</span></p>
+    <div class="tabs" role="tablist">
+      <button type="button" role="tab" id="tab-0" aria-controls="panel-0" aria-selected="false"><span data-lang="ja">コンテ</span><span data-lang="ko">콘티</span><span data-lang="en">Storyboard</span><span data-lang="fr">Storyboard</span><span data-lang="zhHans">分镜</span></button>
+      <button type="button" role="tab" id="tab-1" aria-controls="panel-1" aria-selected="false"><span data-lang="ja">アニメーション</span><span data-lang="ko">애니메이션</span><span data-lang="en">Animation</span><span data-lang="fr">Animation</span><span data-lang="zhHans">作画</span></button>
+      <button type="button" role="tab" id="tab-2" aria-controls="panel-2" aria-selected="false"><span data-lang="ja">撮影</span><span data-lang="ko">촬영</span><span data-lang="en">Compositing</span><span data-lang="fr">Compositing</span><span data-lang="zhHans">摄影</span></button>
+      <button type="button" role="tab" id="tab-3" aria-controls="panel-3" aria-selected="false"><span data-lang="ja">作業スペース</span><span data-lang="ko">작업 공간</span><span data-lang="en">Workspace</span><span data-lang="fr">Espace de travail</span><span data-lang="zhHans">工作区</span></button>
+    </div>
+    <div class="feat">
+      <div>
+        <div role="tabpanel" id="panel-0" aria-labelledby="tab-0">
+          <h3><span data-lang="ja">コンテ</span><span data-lang="ko">콘티</span><span data-lang="en">Storyboard</span><span data-lang="fr">Storyboard</span><span data-lang="zhHans">分镜</span></h3>
+          <p><span data-lang="ja">コンテパネルで描いたものが、そのままコンテ用紙に入ります。</span><span data-lang="ko">콘티 패널에서 그린 것이 콘티 용지에 그대로 들어갑니다.</span><span data-lang="en">What you draw in the Conte panel goes straight onto the conte sheet.</span><span data-lang="fr">Ce que vous dessinez dans le panneau Conte va directement sur la feuille de conte.</span><span data-lang="zhHans">在分镜面板中画的内容，会直接进入分镜用纸。</span></p>
+          <div class="chips"><button type="button" data-clip="05-2" aria-pressed="false"><span data-lang="ja">コンテパネルでコンテ作業、その場で書き出されるコンテを確認</span><span data-lang="ko">콘티 패널에서 콘티 작업, 내보낼 콘티를 그 자리에서 확인</span><span data-lang="en">Draw the conte in the Conte panel, check the export on the spot</span><span data-lang="fr">Travaillez le conte dans le panneau Conte, vérifiez l'export sur place</span><span data-lang="zhHans">在分镜面板中画分镜，当场确认导出的分镜稿</span></button><button type="button" data-clip="06-1" aria-pressed="false"><span data-lang="ja">セリフフレームを作り、シートとコンテに反映</span><span data-lang="ko">대사 프레임을 만들어 시트와 콘티에 반영</span><span data-lang="en">Make dialogue frames, shown on the sheet and the conte</span><span data-lang="fr">Créez des images de dialogue, reportées sur la feuille et le conte</span><span data-lang="zhHans">创建台词帧，反映到摄影表和分镜</span></button><button type="button" data-clip="A-3" aria-pressed="false"><span data-lang="ja">サイズの違うカットも一つのプロジェクトで</span><span data-lang="ko">크기가 다른 컷도 한 프로젝트에서</span><span data-lang="en">Cuts of different sizes in one project</span><span data-lang="fr">Des plans de tailles différentes dans un seul projet</span><span data-lang="zhHans">不同尺寸的镜头也能放在同一个项目中</span></button><button type="button" data-clip="07-1" aria-pressed="false"><span data-lang="ja">兼用カットを作成し、カット通し素材の共有</span><span data-lang="ko">겸용컷을 만들어 컷끼리 소재 공유</span><span data-lang="en">Create linked cuts and share material across cuts</span><span data-lang="fr">Créez des plans liés et partagez le matériel entre plans</span><span data-lang="zhHans">创建链接镜头，在镜头之间共享素材</span></button></div>
+        </div>
+        <div role="tabpanel" id="panel-1" aria-labelledby="tab-1" hidden>
+          <h3><span data-lang="ja">アニメーション</span><span data-lang="ko">애니메이션</span><span data-lang="en">Animation</span><span data-lang="fr">Animation</span><span data-lang="zhHans">作画</span></h3>
+          <p><span data-lang="ja">絵を変えると、その場でタイムシートに記入されます。</span><span data-lang="ko">그림을 바꾸면 타임시트에 그 자리에서 찍힙니다.</span><span data-lang="en">Change a drawing and the timesheet records it on the spot.</span><span data-lang="fr">Modifiez un dessin : la feuille de temps l'inscrit aussitôt.</span><span data-lang="zhHans">画稿一改，摄影表当场记录。</span></p>
+          <div class="chips"><button type="button" data-clip="01-3" aria-pressed="false"><span data-lang="ja">レイヤー関係なく選択したフレーム全てを一括変形</span><span data-lang="ko">레이어 상관없이 선택한 프레임 전부를 한 번에 변형</span><span data-lang="en">Transform every selected frame at once, whatever the layer</span><span data-lang="fr">Transformez d'un coup les images sélectionnées, tous calques confondus</span><span data-lang="zhHans">不分图层，一次变换所有选中的帧</span></button><button type="button" data-clip="03-1" aria-pressed="false"><span data-lang="ja">タイミングが同期されるアタッチレイヤー</span><span data-lang="ko">타이밍이 싱크되는 어태치 레이어</span><span data-lang="en">Attached layers that stay in sync with the timing</span><span data-lang="fr">Des calques attachés synchronisés avec le timing</span><span data-lang="zhHans">时间同步的附属图层</span></button><button type="button" data-clip="03-5" aria-pressed="false"><span data-lang="ja">修正は原画の上にアタッチで</span><span data-lang="ko">수정은 원화 위에 어태치로</span><span data-lang="en">Corrections attach on top of the key</span><span data-lang="fr">Les corrections s'attachent par-dessus l'animation clé</span><span data-lang="zhHans">修改以附属图层叠在原画上</span></button><button type="button" data-clip="02-1" aria-pressed="false"><span data-lang="ja">フレームはどこでも自由に移動</span><span data-lang="ko">프레임은 어디로든 자유롭게 이동</span><span data-lang="en">Move frames freely, anywhere</span><span data-lang="fr">Déplacez les images librement, où vous voulez</span><span data-lang="zhHans">帧可以自由移动到任何位置</span></button><button type="button" data-clip="04-1" aria-pressed="false"><span data-lang="ja">書き出されるタイムシートをその場で確認</span><span data-lang="ko">내보낼 타임시트를 그 자리에서 확인</span><span data-lang="en">Check the exported timesheet on the spot</span><span data-lang="fr">Vérifiez sur place la feuille de temps exportée</span><span data-lang="zhHans">当场确认导出的摄影表</span></button></div>
+        </div>
+        <div role="tabpanel" id="panel-2" aria-labelledby="tab-2" hidden>
+          <h3><span data-lang="ja">撮影</span><span data-lang="ko">촬영</span><span data-lang="en">Compositing</span><span data-lang="fr">Compositing</span><span data-lang="zhHans">摄影</span></h3>
+          <p><span data-lang="ja">カメラもエフェクトも、シートと一緒に動きます。</span><span data-lang="ko">카메라와 이펙트도 시트와 함께 움직입니다.</span><span data-lang="en">The camera and effects move with the sheet too.</span><span data-lang="fr">La caméra et les effets suivent aussi la feuille.</span><span data-lang="zhHans">摄影机和效果也随摄影表一起变化。</span></p>
+          <div class="chips"><button type="button" data-clip="04-4" aria-pressed="false"><span data-lang="ja">カメラを動かせばシートに反映</span><span data-lang="ko">카메라를 움직이면 시트에 반영</span><span data-lang="en">Move the camera and the sheet follows</span><span data-lang="fr">Déplacez la caméra, la feuille suit</span><span data-lang="zhHans">移动摄影机，即时反映到摄影表</span></button><button type="button" data-clip="C-1" aria-pressed="false"><span data-lang="ja">レイヤーにエフェクトをかける</span><span data-lang="ko">레이어에 이펙트 적용</span><span data-lang="en">Apply effects to layers</span><span data-lang="fr">Appliquez des effets aux calques</span><span data-lang="zhHans">为图层添加效果</span></button></div>
+        </div>
+        <div role="tabpanel" id="panel-3" aria-labelledby="tab-3" hidden>
+          <h3><span data-lang="ja">作業スペース</span><span data-lang="ko">작업 공간</span><span data-lang="en">Workspace</span><span data-lang="fr">Espace de travail</span><span data-lang="zhHans">工作区</span></h3>
+          <p><span data-lang="ja">パネルは伸ばして縮めて、畳んでキャンバスを広く。</span><span data-lang="ko">패널은 늘이고 줄이고, 접어서 캔버스를 넓게.</span><span data-lang="en">Stretch and shrink the panels, fold them away for a wider canvas.</span><span data-lang="fr">Agrandissez et réduisez les panneaux, repliez-les pour élargir le canevas.</span><span data-lang="zhHans">面板可伸可缩，收起后画布更宽。</span></p>
+          <div class="chips"><button type="button" data-clip="H-1" aria-pressed="false"><span data-lang="ja">パネルは自由に伸縮　全部畳んでコンパクトに</span><span data-lang="ko">패널은 자유롭게 늘이고 줄이고, 모두 접어 컴팩트하게</span><span data-lang="en">Resize panels freely, fold them all for a compact workspace</span><span data-lang="fr">Panneaux redimensionnables, repliez-les tous pour un espace compact</span><span data-lang="zhHans">面板可自由伸缩，全部收起更紧凑</span></button><button type="button" data-clip="F-1" aria-pressed="false"><span data-lang="ja">資料を横に開いたまま描く</span><span data-lang="ko">자료를 옆에 띄운 채로 그리기</span><span data-lang="en">Draw with your reference open alongside</span><span data-lang="fr">Dessinez avec vos références ouvertes à côté</span><span data-lang="zhHans">一边打开资料，一边绘画</span></button></div>
+        </div>
+      </div>
+      <div class="screen"><video id="f-video" muted loop playsinline preload="none" width="1280" height="640"></video></div>
+    </div>
+    <button type="button" class="more fold section-more" aria-expanded="false" aria-controls="points"><span data-lang="ja">詳しく</span><span data-lang="ko">자세히</span><span data-lang="en">More details</span><span data-lang="fr">En détail</span><span data-lang="zhHans">详细</span> <span aria-hidden="true">▾</span></button>
+    <div class="points" id="points" hidden>
+      <div data-tab="0" class="one"><div><ul data-lang="ja"><li>コンテパネルのタイムラインとコンテ用紙パネルは完全に同期します。出力されるそのままの用紙を見ながら作業します。</li><li><b>カット欄</b> — カットが順に並びます。順番と尺はここで変え、再生するとカットを続けて見せます。</li><li><b>絵コンテレイヤー</b> — タイムラインパネルへ移らず、コンテパネルで作業します。ブロックひとつがコンテ用紙の1コマで、用紙のコマに直接描くこともできます。</li><li><b>CAM 欄</b> — カメラと画面転換(FI・FO・O.L)を編集します。作業した内容はすべてコンテ用紙にリアルタイムで入ります。</li><li><b>SE 欄</b> — セリフをマイクでその場で録音するか、音声ファイルを置いて、絵とタイミングを合わせます。作ったセリフはコンテ用紙のセリフ欄にそのまま記入されます。</li><li>カットごとにカンバスサイズを別々に決められます。長い PAN の背景が必要なカットだけを広くする、といった使い方です。</li><li>兼用カットは絵をひとつの素材として共有します。あるカットで直すとつながったカットにも反映され、タイミングはカットごとに決めます。</li></ul><ul data-lang="ko"><li>콘티 패널의 타임라인과 콘티 용지 패널은 완전히 동기화됩니다. 출력될 모습 그대로의 용지를 보면서 작업합니다.</li><li><b>컷 란</b> — 컷이 순서대로 늘어섭니다. 순서와 길이를 여기서 바꾸고, 재생하면 컷을 이어서 보여 줍니다.</li><li><b>콘티 레이어</b> — 타임라인 패널로 옮겨 가지 않고 콘티 패널에서 작업합니다. 블록 하나가 콘티 용지의 한 칸이고, 용지의 칸에 바로 그려도 됩니다.</li><li><b>CAM 란</b> — 카메라와 화면 전환(FI · FO · O.L)을 편집합니다. 작업한 내용이 전부 콘티 용지에 실시간으로 들어갑니다.</li><li><b>SE 란</b> — 대사를 마이크로 바로 녹음하거나 소리 파일을 놓아 그림과 타이밍을 맞춥니다. 만든 대사는 콘티 용지의 대사 칸에 그대로 찍힙니다.</li><li>컷마다 캔버스 크기를 따로 정합니다. 긴 PAN 배경이 필요한 컷만 넓게 만드는 식입니다.</li><li>겸용컷은 그림을 하나의 소재로 같이 씁니다. 한 컷에서 고치면 이어진 컷에도 반영되고, 타이밍은 컷마다 따로 정합니다.</li></ul><ul data-lang="en"><li>The Conte panel's timeline and the conte sheet panel are fully in sync. You work while seeing the sheet exactly as it will be exported.</li><li><b>Cut row</b> — the cuts line up in order. Change their order and length here; playback runs them one after another.</li><li><b>Storyboard layer</b> — work right in the Conte panel, with no trip to the timeline panel. One block is one panel of the conte sheet, and you can also draw right on the sheet.</li><li><b>CAM section</b> — edit the camera and scene changes (FI · FO · O.L). Everything you do here goes onto the conte sheet in real time.</li><li><b>SE section</b> — record dialogue with the microphone on the spot, or place sound files, and time them to the drawings. The dialogue you make is written straight into the conte sheet's dialogue column.</li><li>Give each cut its own canvas size — make only the cut that needs a long PAN background wider.</li><li>Linked cuts share their drawings as one source: fix a drawing in one cut and the fix shows in the cuts linked to it, while each cut keeps its own timing.</li></ul><ul data-lang="fr"><li>La timeline du panneau Conte et le panneau de la feuille de conte sont entièrement synchronisés. Vous travaillez en voyant la feuille exactement telle qu'elle sera exportée.</li><li><b>Ligne des plans</b> — les plans s'alignent dans l'ordre. Leur ordre et leur durée se changent ici, et la lecture les enchaîne.</li><li><b>Calque storyboard</b> — travaillez directement dans le panneau Conte, sans passer par le panneau timeline. Un bloc = une vignette de la feuille de conte, et vous pouvez aussi dessiner directement sur la feuille.</li><li><b>Section CAM</b> — modifiez la caméra et les changements de scène (FI · FO · O.L). Tout ce que vous y faites passe sur la feuille de conte en temps réel.</li><li><b>Section SE</b> — enregistrez les dialogues au micro sur-le-champ, ou placez des fichiers son, et calez-les sur les dessins. Les dialogues créés s'écrivent tels quels dans la colonne dialogues de la feuille de conte.</li><li>Donnez à chaque plan sa propre taille de canevas — n'élargissez que le plan qui a besoin d'un long décor de PAN.</li><li>Les plans liés partagent leurs dessins comme une seule source : corrigez un dessin dans un plan et la correction apparaît dans les plans liés, chaque plan gardant son propre timing.</li></ul><ul data-lang="zhHans"><li>分镜面板的时间轴与分镜用纸面板完全同步。一边看与导出一致的用纸一边工作。</li><li><b>镜头栏</b> — 镜头按顺序排列。在这里调整顺序和长度，播放时连续放映。</li><li><b>分镜图层</b> — 不用切换到时间轴面板，直接在分镜面板中工作。一个块就是分镜用纸上的一格，也可以直接画在用纸上。</li><li><b>CAM 栏</b> — 编辑摄影机和转场（FI · FO · O.L）。在这里做的一切都会实时进入分镜用纸。</li><li><b>SE 栏</b> — 台词可以用麦克风当场录音，也可以放入声音文件，与画面对上时间。做好的台词会直接写进分镜用纸的台词栏。</li><li>每个镜头可以有自己的画布尺寸，比如只把需要长 PAN 背景的镜头加宽。</li><li>链接镜头把画稿作为同一份素材共用：在一个镜头里修改，与它链接的镜头也会反映，时间则由各个镜头分别设定。</li></ul></div></div>
+      <div data-tab="1" hidden><div><h4><span data-lang="ja">原画</span><span data-lang="ko">원화</span><span data-lang="en">Key animation</span><span data-lang="fr">Animation clé</span><span data-lang="zhHans">原画</span></h4><ul data-lang="ja"><li>タイムラインとタイムシートは完全に同期します。タイムシートをリアルタイムで見ながら作業します。</li><li><b>ACTION 欄</b> — 絵を描きます。絵を変えると、タイムシートの ACTION 欄にそのまま記入されます。</li><li><b>SE 欄</b> — SE の名前とセリフを決めたブロックを作り、波形を見ながらタイミングを合わせます。タイムシートの SE 欄にそのまま記入されます。</li><li><b>CAM 欄</b> — カメラと撮影指示を編集します。タイムシートの CAM 欄にそのまま記入されます。</li><li>シートにも紙のように直接書き込めます。</li><li>中割りマーク(○・●)をコマごとに、または n コマおきにまとめて付けます。</li><li>レイヤーにラフ原・原画・作画監督修正などの工程ラベルを付けて分けます。</li><li><b>サブビューア</b> — 設定やコンテを開いて、見ながら描けます。</li><li><b>メディアパネル</b> — コンテ・設定・音楽を入れておけば、いつでもビューアで開いたり、タイムラインに配置したりできます。</li><li>カットごとにカンバスサイズを別々に決められます。長い PAN の背景が必要なカットだけを広くする、といった使い方です。</li><li>兼用カットは絵をひとつの素材として共有します。あるカットで直すとつながったカットにも反映され、タイミングはカットごとに決めます。</li></ul><ul data-lang="ko"><li>타임라인과 타임시트는 완전히 동기화됩니다. 타임시트를 실시간으로 보면서 작업합니다.</li><li><b>ACTION 란</b> — 그림을 그립니다. 그림을 바꾸면 타임시트의 ACTION 란에 그대로 찍힙니다.</li><li><b>SE 란</b> — SE 의 이름과 대사를 정한 블록을 만들고 파형을 보며 타이밍을 맞춥니다. 타임시트의 SE 란에 그대로 찍힙니다.</li><li><b>CAM 란</b> — 카메라와 촬영 지시를 편집합니다. 타임시트의 CAM 란에 그대로 찍힙니다.</li><li>시트에도 종이처럼 바로 써넣습니다.</li><li>중간나누기 마크(○ · ●)를 칸마다, 또는 n코마 간격으로 한 번에 찍습니다.</li><li>레이어에 러프원화 · 원화 · 작화감독 수정 같은 공정 라벨을 붙여 나눕니다.</li><li><b>서브 뷰어</b> — 설정이나 콘티를 띄워 놓고 보면서 그립니다.</li><li><b>미디어 패널</b> — 콘티 · 설정 · 음악을 넣어 두고, 언제든 뷰어로 열거나 타임라인에 배치합니다.</li><li>컷마다 캔버스 크기를 따로 정합니다. 긴 PAN 배경이 필요한 컷만 넓게 만드는 식입니다.</li><li>겸용컷은 그림을 하나의 소재로 같이 씁니다. 한 컷에서 고치면 이어진 컷에도 반영되고, 타이밍은 컷마다 따로 정합니다.</li></ul><ul data-lang="en"><li>The timeline and the timesheet are fully in sync. You work with the timesheet live in front of you.</li><li><b>ACTION section</b> — draw here. Change a drawing and it goes straight into the timesheet's ACTION column.</li><li><b>SE section</b> — make blocks that carry an SE's name and dialogue, and time them by the waveform. They go straight into the timesheet's SE column.</li><li><b>CAM section</b> — edit the camera and shooting directions. They go straight into the timesheet's CAM column.</li><li>Write on the sheet itself, as on paper.</li><li>Put in-between marks (○ · ●) cell by cell, or every n frames in one go.</li><li>Split layers by process with labels such as Rough Key, Key and Animation Director corrections.</li><li><b>Sub Viewer</b> — keep the character sheets or the conte open as you draw.</li><li><b>Media panel</b> — add the conte, the character sheets and the music; open them in the viewer any time, or place them on the timeline.</li><li>Give each cut its own canvas size — make only the cut that needs a long PAN background wider.</li><li>Linked cuts share their drawings as one source: fix a drawing in one cut and the fix shows in the cuts linked to it, while each cut keeps its own timing.</li></ul><ul data-lang="fr"><li>La timeline et la feuille de temps sont entièrement synchronisées. Vous travaillez en suivant la feuille de temps en direct.</li><li><b>Section ACTION</b> — dessinez. Changez un dessin et il s'écrit tel quel dans la colonne ACTION de la feuille de temps.</li><li><b>Section SE</b> — créez des blocs portant le nom d'un SE et ses dialogues, et calez-les sur la forme d'onde. Ils s'écrivent tels quels dans la colonne SE de la feuille de temps.</li><li><b>Section CAM</b> — modifiez la caméra et les indications de prise de vue. Elles s'écrivent telles quelles dans la colonne CAM de la feuille de temps.</li><li>Écrivez directement sur la feuille, comme sur du papier.</li><li>Posez des repères d'intervalle (○ · ●) case par case, ou toutes les n images d'un coup.</li><li>Séparez les calques par étape avec des étiquettes comme Clé brute, Animation clé ou corrections du directeur d'animation.</li><li><b>Visionneuse secondaire</b> — gardez les fiches de personnages ou le conte ouverts pendant que vous dessinez.</li><li><b>Panneau Médias</b> — ajoutez conte, fiches de personnages et musique : ouvrez-les à tout moment dans la visionneuse ou placez-les sur la timeline.</li><li>Donnez à chaque plan sa propre taille de canevas — n'élargissez que le plan qui a besoin d'un long décor de PAN.</li><li>Les plans liés partagent leurs dessins comme une seule source : corrigez un dessin dans un plan et la correction apparaît dans les plans liés, chaque plan gardant son propre timing.</li></ul><ul data-lang="zhHans"><li>时间轴与摄影表完全同步。一边实时查看摄影表一边工作。</li><li><b>ACTION 栏</b> — 在这里画画。改动画稿，会直接写进摄影表的 ACTION 栏。</li><li><b>SE 栏</b> — 制作写有 SE 名称和台词的块，对着波形对时间。会直接写进摄影表的 SE 栏。</li><li><b>CAM 栏</b> — 编辑摄影机和摄影指示。会直接写进摄影表的 CAM 栏。</li><li>也可以像在纸上一样，直接在摄影表上书写。</li><li>中间画标记（○ · ●）可以逐格加，也可以每隔 n 格一次加好。</li><li>给图层加上 Rough Key、Key、作画监督修正等工序标签来区分。</li><li><b>副查看器</b> — 打开设定或分镜，边看边画。</li><li><b>媒体面板</b> — 放入分镜、设定和音乐，随时在查看器中打开，或放到时间轴上。</li><li>每个镜头可以有自己的画布尺寸，比如只把需要长 PAN 背景的镜头加宽。</li><li>链接镜头把画稿作为同一份素材共用：在一个镜头里修改，与它链接的镜头也会反映，时间则由各个镜头分别设定。</li></ul></div><div><h4><span data-lang="ja">動画</span><span data-lang="ko">동화</span><span data-lang="en">In-betweening</span><span data-lang="fr">Intervalles</span><span data-lang="zhHans">动画</span></h4><ul data-lang="ja"><li>原画と同じ道具で描き、カラーラベルを動画にすると、タイムシートの CELL 欄とカット袋の動画枚数に入ります。</li><li>線・塗り・影のレイヤーはアタッチで本体セルのタイミングに付いていきます。</li><li>オニオンスキンで前後 8 枚まで、1 枚ごとの濃さと前・後の色を決めて透かして見ます。</li><li>ブラシのアンチエイリアスを「なし」にすると、2 値の線で描けます。</li></ul><ul data-lang="ko"><li>원화와 같은 도구로 그리고, 색 라벨을 동화로 붙이면 타임시트의 CELL 칸과 컷 봉투의 동화 매수에 들어갑니다.</li><li>선 · 칠 · 그림자 레이어는 어태치로 본체 셀의 타이밍을 따라갑니다.</li><li>어니언 스킨으로 앞뒤 8장까지, 장마다 진하기와 앞 · 뒤 색을 정해 비춰 봅니다.</li><li>브러시의 안티앨리어스를 「없음」으로 두면 2치 선으로 그립니다.</li></ul><ul data-lang="en"><li>Draw with the same tools as the keys; label a layer Inbetween and it goes into the timesheet's CELL column and the cut envelope's in-between count.</li><li>Line, fill and shadow layers follow their cel's timing as attach layers.</li><li>See up to 8 drawings before and after through onion skin, each with its own strength, before and after in their own colors.</li><li>Set a brush's anti-aliasing to None to draw binary lines.</li></ul><ul data-lang="fr"><li>Dessinez avec les mêmes outils que les clés ; étiquetez un calque Intervalles et il va dans la colonne CELL de la feuille de temps et dans le nombre d'intervalles de l'enveloppe de plan.</li><li>Les calques de trait, d'aplat et d'ombre suivent le timing de leur cellulo en attaches.</li><li>Voyez jusqu'à 8 dessins avant et après en pelure d'oignon, chacun avec sa propre intensité, avant et après dans leurs propres couleurs.</li><li>Réglez l'anticrénelage d'un pinceau sur Aucun pour tracer des traits binaires.</li></ul><ul data-lang="zhHans"><li>用与原画相同的工具绘制；把颜色标签设为 Inbetween，就会进入摄影表的 CELL 栏和卡袋的动画张数。</li><li>线、色、影图层作为附属图层跟随本体赛璐珞的时间。</li><li>用洋葱皮透看前后最多 8 张，每张的浓淡和前后的颜色都可以设定。</li><li>把画笔的抗锯齿设为「无」，就能画二值线条。</li></ul></div><div><h4><span data-lang="ja">仕上げ</span><span data-lang="ko">시아게</span><span data-lang="en">Finish</span><span data-lang="fr">Finition</span><span data-lang="zhHans">上色</span></h4><ul data-lang="ja"><li>2 値化 — 半透明の縁をしきい値でなくします。</li><li>塗りつぶしの隙間閉じ(少し切れた線も閉じているとみなす)と展開(線の下まで埋める)。</li><li>色変換で線の色を変え(色トレス線)、色削除・色残しで選んだ色だけを消したり残したりします。</li><li>名前・並び順・ロックのあるパレットと、仕上げラベルのセル検査修正。</li></ul><ul data-lang="ko"><li>2치화 — 반투명한 가장자리를 임계값으로 없앱니다.</li><li>채우기의 틈 메우기(조금 끊긴 선도 막힌 것으로)와 펼치기(선 밑까지 메우기).</li><li>색 변환으로 선 색을 바꾸고(색 트레스선), 색 삭제 · 색 남기기로 고른 색만 지우거나 남깁니다.</li><li>이름 · 순서 · 잠금이 있는 팔레트와, 시아게 라벨의 셀검사 수정.</li></ul><ul data-lang="en"><li>Binarize — remove semi-transparent edges by a threshold.</li><li>Fill with Gap Close (a line with small breaks counts as closed) and Expand (fill under the line).</li><li>Change line colors with Replace Color (color trace lines), and erase or keep only a chosen color with Delete Color · Keep Color.</li><li>Palettes you can name, reorder and lock, and Cell Check corrections on the Finish label.</li></ul><ul data-lang="fr"><li>Binariser — retire les bords semi-transparents selon un seuil.</li><li>Remplissage avec Colmatage (un trait un peu coupé compte comme fermé) et Déplier (remplir sous le trait).</li><li>Changez la couleur des traits avec Remplacer la couleur (traits de couleur), et effacez ou gardez une seule couleur avec Supprimer la couleur · Conserver la couleur.</li><li>Des palettes qu'on nomme, réordonne et verrouille, et les corrections Contrôle cellulos sur l'étiquette Finition.</li></ul><ul data-lang="zhHans"><li>二值化 — 按阈值去掉半透明的边缘。</li><li>填充的闭合缝隙（有小断口的线也当作闭合）和展开（填到线条下面）。</li><li>用替换颜色改线条颜色（色线），用删除颜色 · 保留颜色只擦掉或只留下选中的颜色。</li><li>可命名、排序、锁定的色板，以及 Finish 标签的 Cell Check 修正。</li></ul></div></div>
+      <div data-tab="2" class="one" hidden><div><ul data-lang="ja"><li>レイヤーごとにエフェクトを重ねます:輝度＆コントラスト・色相/彩度・ブラー(ガウス・放射状・方向・カメラレンズ)・カラーキー・セル番号。調整レイヤーで下のすべてにかけます。</li><li>すべての値にキーフレーム — イージング(ゆっくり・急に・なめらか・ホールド)と値・速度グラフ。</li><li>カメラは位置・比率・回転のキーとベジェの経路で動かし、T.U・T.B・PAN はタイムシートの CAM 欄に自動で記入されます。</li><li>カメラパスを空間で — キーごとのフレームと中心の軌跡が見えます。</li><li>描画モード・クリッピング・トランジション(FI・FO)。</li></ul><ul data-lang="ko"><li>레이어마다 이펙트를 쌓습니다: 명도 및 대비 · 색조/채도 · 흐림(가우시안 · 방사형 · 방향 · 카메라 렌즈) · 색상 키 · 셀 번호. 조정 레이어로 아래 전체에 겁니다.</li><li>모든 값에 키프레임 — 이징(천천히 · 급하게 · 부드럽게 · 홀드)과 값 · 속도 그래프.</li><li>카메라는 위치 · 비율 · 회전 키와 베지어 경로로 움직이고, T.U · T.B · PAN 은 타임시트의 CAM 칸에 저절로 적힙니다.</li><li>카메라 경로를 공간으로 — 키마다의 프레임과 중심이 지나는 선을 봅니다.</li><li>블렌드 모드 · 클리핑 · 트랜지션(FI · FO).</li></ul><ul data-lang="en"><li>Stack effects on each layer: Brightness &amp; Contrast, Hue/Saturation, blurs (Gaussian, radial, directional, camera lens), Color Key, Cel Number. Adjustment layers apply them to everything below.</li><li>Keyframes on every value — easing (slow, fast, smooth, hold) and value and speed graphs.</li><li>Move the camera with position, scale and rotation keys along Bezier paths; T.U, T.B and PAN are written into the timesheet's CAM column for you.</li><li>The camera path in space — every key's frame and the line its center walks.</li><li>Blend modes, clipping and transitions (FI · FO).</li></ul><ul data-lang="fr"><li>Empilez des effets sur chaque calque : Luminosité/Contraste, Teinte/Saturation, flous (gaussien, radial, directionnel, objectif), Masquage par couleur, Numéro de cellulo. Les calques de réglage les appliquent à tout ce qui est dessous.</li><li>Des clés sur chaque valeur — lissage (lent, rapide, doux, maintien) et graphes de valeur et de vitesse.</li><li>Animez la caméra par clés de position, d'échelle et de rotation sur des trajectoires de Bézier ; T.U, T.B et PAN s'écrivent seuls dans la colonne CAM de la feuille de temps.</li><li>La trajectoire de la caméra dans l'espace — le cadre de chaque clé et la ligne de son centre.</li><li>Modes de fusion, masques d'écrêtage et transitions (FI · FO).</li></ul><ul data-lang="zhHans"><li>每个图层都可以叠加效果：亮度和对比度、色相/饱和度、模糊（高斯、径向、定向、相机镜头）、颜色键、赛璐珞编号。用调整图层作用于下方全部。</li><li>所有数值都能打关键帧 — 缓动（慢、快、平滑、保持）以及数值和速度曲线。</li><li>摄影机用位置、比例、旋转关键帧和贝塞尔路径来移动，T.U、T.B、PAN 会自动写进摄影表的 CAM 栏。</li><li>在空间中查看摄影机路径 — 每个关键帧的取景框与中心轨迹。</li><li>混合模式、剪贴和转场（FI · FO）。</li></ul><p class="aside"><span data-lang="ja">撮影の FX はアップデートごとに追加していきます。FX はプラグインでも作って追加できます — <a href="guide/#/ja/fx-plugins">作り方</a></span><span data-lang="ko">촬영 FX 는 업데이트마다 추가해 갑니다. FX 는 플러그인으로 직접 만들어 추가할 수도 있습니다 — <a href="guide/#/ko/fx-plugins">만드는 법</a></span><span data-lang="en">New compositing FX arrive with each update. You can also make your own as plug-ins — <a href="guide/#/en/fx-plugins">how to make one</a></span><span data-lang="fr">De nouveaux effets de compositing arrivent à chaque mise à jour. Vous pouvez aussi créer les vôtres en plug-in — <a href="guide/#/fr/fx-plugins">comment en créer un</a></span><span data-lang="zhHans">摄影 FX 会随每次更新陆续增加。也可以自己用插件制作并添加 FX — <a href="guide/#/zhHans/fx-plugins">制作方法</a></span></p></div></div>
+      <div data-tab="3" class="one" hidden><div><ul data-lang="ja"><li><b>サブビューア</b> — 設定やコンテを開いて、見ながら描けます。</li><li><b>メディアパネル</b> — コンテ・設定・音楽を入れておけば、いつでもビューアで開いたり、タイムラインに配置したりできます。</li></ul><ul data-lang="ko"><li><b>서브 뷰어</b> — 설정이나 콘티를 띄워 놓고 보면서 그립니다.</li><li><b>미디어 패널</b> — 콘티 · 설정 · 음악을 넣어 두고, 언제든 뷰어로 열거나 타임라인에 배치합니다.</li></ul><ul data-lang="en"><li><b>Sub Viewer</b> — keep the character sheets or the conte open as you draw.</li><li><b>Media panel</b> — add the conte, the character sheets and the music; open them in the viewer any time, or place them on the timeline.</li></ul><ul data-lang="fr"><li><b>Visionneuse secondaire</b> — gardez les fiches de personnages ou le conte ouverts pendant que vous dessinez.</li><li><b>Panneau Médias</b> — ajoutez conte, fiches de personnages et musique : ouvrez-les à tout moment dans la visionneuse ou placez-les sur la timeline.</li></ul><ul data-lang="zhHans"><li><b>副查看器</b> — 打开设定或分镜，边看边画。</li><li><b>媒体面板</b> — 放入分镜、设定和音乐，随时在查看器中打开，或放到时间轴上。</li></ul></div></div>
+    </div>
+  </section>
 
-  <footer class="site-foot">
-    <p style="margin:0">© MYOUN</p>
-    <nav>
-      <a href="privacy.html"><span data-lang="ja">プライバシーポリシー</span><span data-lang="ko">개인정보처리방침</span><span data-lang="en">Privacy</span><span data-lang="fr">Confidentialité</span><span data-lang="zhHans">隐私政策</span></a>
-    </nav>
-  </footer>
-</div>
+  <section class="w">
+    <h2><span data-lang="ja">ほかにも</span><span data-lang="ko">그 밖에도</span><span data-lang="en">And more</span><span data-lang="fr">Et aussi</span><span data-lang="zhHans">还有这些</span></h2>
+    <p class="lead"><span data-lang="ja">現場で使うものを、最初から。</span><span data-lang="ko">현장에서 쓰는 것들을 기본으로.</span><span data-lang="en">What the studio uses, built in.</span><span data-lang="fr">Ce dont un studio se sert, intégré.</span><span data-lang="zhHans">制作现场要用的，都已内置。</span></p>
+    <div class="grid">
+      <div class="tile"><svg aria-hidden="true"><use href="#i-sheet"/></svg><span data-lang="ja">タイムシート自動記入</span><span data-lang="ko">타임시트 자동 기입</span><span data-lang="en">Timesheet fills itself in</span><span data-lang="fr">Feuille de temps remplie seule</span><span data-lang="zhHans">摄影表自动填写</span></div>
+      <div class="tile"><svg aria-hidden="true"><use href="#i-paper"/></svg><span data-lang="ja">コンテ用紙をリアルタイムで</span><span data-lang="ko">콘티 용지 실시간</span><span data-lang="en">Live conte sheet</span><span data-lang="fr">Feuille de conte en direct</span><span data-lang="zhHans">分镜用纸实时更新</span></div>
+      <div class="tile"><svg aria-hidden="true"><use href="#i-mic"/></svg><span data-lang="ja">セリフをその場で録音</span><span data-lang="ko">대사 바로 녹음</span><span data-lang="en">Record dialogue on the spot</span><span data-lang="fr">Dialogues enregistrés sur place</span><span data-lang="zhHans">台词当场录音</span></div>
+      <div class="tile"><svg aria-hidden="true"><use href="#i-link"/></svg><span data-lang="ja">兼用カット</span><span data-lang="ko">겸용컷</span><span data-lang="en">Linked cuts</span><span data-lang="fr">Plans liés</span><span data-lang="zhHans">链接镜头</span></div>
+      <div class="tile"><svg aria-hidden="true"><use href="#i-sizes"/></svg><span data-lang="ja">サイズの違うカット</span><span data-lang="ko">크기 다른 컷</span><span data-lang="en">Cuts of different sizes</span><span data-lang="fr">Plans de tailles différentes</span><span data-lang="zhHans">不同尺寸的镜头</span></div>
+      <div class="tile"><svg aria-hidden="true"><use href="#i-clip"/></svg><span data-lang="ja">アタッチレイヤー</span><span data-lang="ko">어태치 레이어</span><span data-lang="en">Attached layers</span><span data-lang="fr">Calques attachés</span><span data-lang="zhHans">附属图层</span></div>
+      <div class="tile"><svg aria-hidden="true"><use href="#i-onion"/></svg><span data-lang="ja">オニオンスキン</span><span data-lang="ko">어니언 스킨</span><span data-lang="en">Onion skin</span><span data-lang="fr">Pelure d'oignon</span><span data-lang="zhHans">洋葱皮</span></div>
+      <div class="tile"><svg aria-hidden="true"><use href="#i-xform"/></svg><span data-lang="ja">フレーム一括変形</span><span data-lang="ko">프레임 일괄 변형</span><span data-lang="en">Transform frames at once</span><span data-lang="fr">Transformer des images d'un coup</span><span data-lang="zhHans">批量变换帧</span></div>
+      <div class="tile"><svg aria-hidden="true"><use href="#i-marks"/></svg><span data-lang="ja">中割りマーク</span><span data-lang="ko">중간 나누기 마크</span><span data-lang="en">In-between marks</span><span data-lang="fr">Repères d'intervalle</span><span data-lang="zhHans">中间画标记</span></div>
+      <div class="tile"><svg aria-hidden="true"><use href="#i-tag"/></svg><span data-lang="ja">工程ラベル</span><span data-lang="ko">공정 라벨</span><span data-lang="en">Process labels</span><span data-lang="fr">Étiquettes d'étape</span><span data-lang="zhHans">工序标签</span></div>
+      <div class="tile"><svg aria-hidden="true"><use href="#i-cam"/></svg><span data-lang="ja">T.U・T.B・PAN</span><span data-lang="ko">T.U · T.B · PAN</span><span data-lang="en">T.U · T.B · PAN</span><span data-lang="fr">T.U · T.B · PAN</span><span data-lang="zhHans">T.U · T.B · PAN</span></div>
+      <div class="tile"><svg aria-hidden="true"><use href="#i-graph"/></svg><span data-lang="ja">キーフレームグラフ</span><span data-lang="ko">키프레임 그래프</span><span data-lang="en">Keyframe graph</span><span data-lang="fr">Graphe des clés</span><span data-lang="zhHans">关键帧曲线</span></div>
+      <div class="tile"><svg aria-hidden="true"><use href="#i-fx"/></svg><span data-lang="ja">レイヤーエフェクト</span><span data-lang="ko">레이어 이펙트</span><span data-lang="en">Layer effects</span><span data-lang="fr">Effets de calque</span><span data-lang="zhHans">图层效果</span></div>
+      <div class="tile"><svg aria-hidden="true"><use href="#i-export"/></svg><span data-lang="ja">セル・コンテ出力</span><span data-lang="ko">셀 · 콘티 출력</span><span data-lang="en">Cel and conte export</span><span data-lang="fr">Export cellulos et conte</span><span data-lang="zhHans">赛璐珞 · 分镜导出</span></div>
+      <div class="tile"><svg aria-hidden="true"><use href="#i-film"/></svg><span data-lang="ja">MP4・MOV</span><span data-lang="ko">MP4 · MOV</span><span data-lang="en">MP4 · MOV</span><span data-lang="fr">MP4 · MOV</span><span data-lang="zhHans">MP4 · MOV</span></div>
+      <div class="tile"><svg aria-hidden="true"><use href="#i-open"/></svg><span data-lang="ja">.tvpp・.clip を開く</span><span data-lang="ko">.tvpp · .clip 열기</span><span data-lang="en">Opens .tvpp and .clip</span><span data-lang="fr">Ouvre .tvpp et .clip</span><span data-lang="zhHans">打开 .tvpp · .clip</span></div>
+      <div class="tile"><svg aria-hidden="true"><use href="#i-devices"/></svg><span data-lang="ja">6つの機器で同じファイル</span><span data-lang="ko">여섯 기기, 같은 파일</span><span data-lang="en">Six platforms, one file</span><span data-lang="fr">Six plateformes, un seul fichier</span><span data-lang="zhHans">六种设备，同一个文件</span></div>
+      <div class="tile"><svg aria-hidden="true"><use href="#i-offline"/></svg><span data-lang="ja">アカウント不要・オフライン</span><span data-lang="ko">계정 없이 오프라인</span><span data-lang="en">No account, works offline</span><span data-lang="fr">Sans compte, hors ligne</span><span data-lang="zhHans">无需账号，离线可用</span></div>
+    </div>
+    <button type="button" class="more fold section-more" aria-expanded="false" aria-controls="also"><span data-lang="ja">詳しく</span><span data-lang="ko">자세히</span><span data-lang="en">More details</span><span data-lang="fr">En détail</span><span data-lang="zhHans">详细</span> <span aria-hidden="true">▾</span></button>
+    <div class="points" id="also" hidden><dl class="facts">
+        <dt><span data-lang="ja">読み込み</span><span data-lang="ko">가져오기</span><span data-lang="en">Import</span><span data-lang="fr">Import</span><span data-lang="zhHans">导入</span></dt>
+        <dd><span data-lang="ja">TVPaint（.tvpp）・CLIP STUDIO（.clip）のファイルをプロジェクトとして開き、Photoshop（.abr）・CLIP STUDIO（.sut、.sutg）・TVPaint（.tvpx）のブラシを読み込めます。</span><span data-lang="ko">TVPaint(.tvpp) · CLIP STUDIO(.clip) 파일을 프로젝트로 열고, Photoshop(.abr) · CLIP STUDIO(.sut, .sutg) · TVPaint(.tvpx) 브러시를 가져옵니다.</span><span data-lang="en">Open TVPaint (.tvpp) and CLIP STUDIO (.clip) files as projects, and bring in Photoshop (.abr), CLIP STUDIO (.sut, .sutg) and TVPaint (.tvpx) brushes.</span><span data-lang="fr">Ouvrez des fichiers TVPaint (.tvpp) et CLIP STUDIO (.clip) comme projets, et importez des pinceaux Photoshop (.abr), CLIP STUDIO (.sut, .sutg) et TVPaint (.tvpx).</span><span data-lang="zhHans">可将 TVPaint（.tvpp）和 CLIP STUDIO（.clip）文件作为项目打开，并导入 Photoshop（.abr）、CLIP STUDIO（.sut、.sutg）和 TVPaint（.tvpx）画笔。</span></dd>
+        <dt><span data-lang="ja">書き出し</span><span data-lang="ko">출력</span><span data-lang="en">Export</span><span data-lang="fr">Export</span><span data-lang="zhHans">导出</span></dt>
+        <dd><span data-lang="ja">動画（MP4・MOV）と連番画像。<b>セル出力</b>は工程ラベルを選ぶと、その工程のセル・タイムシート・カット袋をまとめて書き出し、<b>コンテ出力</b>はコンテ用紙を見えているとおりに PDF や画像で書き出します。</span><span data-lang="ko">동영상(MP4 · MOV)과 연번 그림. <b>셀 출력</b>은 공정 라벨을 고르면 그 공정의 셀 · 타임시트 · 컷 봉투를 한 번에 내보내고, <b>콘티 출력</b>은 콘티 용지를 보이는 그대로 PDF나 그림으로 내보냅니다.</span><span data-lang="en">Video (MP4, MOV) and image sequences. <b>Cel export</b> takes a process label and exports that stage's cels, timesheet and cut envelope in one go; <b>Conte export</b> writes the conte sheet, exactly as you see it, as a PDF or as images.</span><span data-lang="fr">Vidéo (MP4, MOV) et séquences d'images. <b>L'export des cellulos</b> : choisissez une étiquette d'étape et exportez d'un coup ses cellulos, la feuille de temps et l'enveloppe de plan. <b>L'export du conte</b> : la feuille de conte telle que vous la voyez, en PDF ou en images.</span><span data-lang="zhHans">视频（MP4、MOV）和序列图像。<b>赛璐珞导出</b>：选择工序标签，一次导出该工序的赛璐珞、摄影表和卡袋；<b>分镜导出</b>：分镜用纸按所见原样导出为 PDF 或图片。</span></dd>
+        <dt><span data-lang="ja">端末</span><span data-lang="ko">기기</span><span data-lang="en">Devices</span><span data-lang="fr">Appareils</span><span data-lang="zhHans">设备</span></dt>
+        <dd><span data-lang="ja">Windows・macOS・iPad・iPhone・Android・Linux で同じファイルを開けます。</span><span data-lang="ko">Windows · macOS · iPad · iPhone · Android · Linux 에서 같은 파일을 엽니다.</span><span data-lang="en">The same file opens on Windows, macOS, iPad, iPhone, Android and Linux.</span><span data-lang="fr">Le même fichier s'ouvre sur Windows, macOS, iPad, iPhone, Android et Linux.</span><span data-lang="zhHans">同一个文件可在 Windows、macOS、iPad、iPhone、Android 和 Linux 上打开。</span></dd>
+      </dl></div>
+  </section>
+
+  <section id="reel" class="w">
+    <h2><span data-lang="ja">3分で見る</span><span data-lang="ko">3분으로 보기</span><span data-lang="en">Anicel in 3 minutes</span><span data-lang="fr">Anicel en 3 minutes</span><span data-lang="zhHans">3 分钟看 Anicel</span></h2>
+    <div class="reel">
+      <video id="reel-video" playsinline preload="none" width="1280" height="720"></video>
+      <button type="button" id="reel-play"><i><svg aria-hidden="true"><use href="#i-play"/></svg></i><em><span data-lang="ja">紹介動画・13シーン</span><span data-lang="ko">소개 영상 · 13장면</span><span data-lang="en">Intro video · 13 scenes</span><span data-lang="fr">Vidéo de présentation · 13 scènes</span><span data-lang="zhHans">介绍视频 · 13 个场景</span></em></button>
+    </div>
+  </section>
+
+  <section class="w about">
+    <div class="card" id="source">
+      <h2><span data-lang="ja">コード公開</span><span data-lang="ko">코드 공개</span><span data-lang="en">Source code</span><span data-lang="fr">Code source</span><span data-lang="zhHans">代码公开</span></h2>
+      <p><span data-lang="ja">Anicel のコードは GitHub で誰でも読めます。</span><span data-lang="ko">Anicel 의 코드는 GitHub 에서 누구나 볼 수 있습니다.</span><span data-lang="en">Anicel's code is on GitHub for anyone to read.</span><span data-lang="fr">Le code d'Anicel est sur GitHub, lisible par tous.</span><span data-lang="zhHans">Anicel 的代码公开在 GitHub 上，任何人都可以查看。</span></p>
+      <p><span data-lang="ja">Anicel は、AI と対話しながらコードを書く「バイブコーディング」で作られています。開発者の MYOUN が 2026 年 9 月からメインのツールとして自ら使いながら、改善を続けています。</span><span data-lang="ko">Anicel 은 AI 와 대화하며 코드를 짜는 「바이브 코딩」으로 만들었습니다. 개발자인 MYOUN 이 2026년 9월부터 메인 작업 도구로 직접 쓰면서 계속 고쳐 나가고 있습니다.</span><span data-lang="en">Anicel is made by vibe coding — writing the code in conversation with an AI. Its developer, MYOUN, has used it as their main tool since September 2026, and keeps improving it along the way.</span><span data-lang="fr">Anicel est fait en « vibe coding » : le code s'écrit en dialoguant avec une IA. MYOUN, qui le développe, s'en sert comme outil principal depuis septembre 2026 et l'améliore au fil de l'usage.</span><span data-lang="zhHans">Anicel 以“氛围编程”（Vibe Coding，与 AI 对话来编写代码）制作。开发者 MYOUN 自 2026 年 9 月起亲自将它作为主要工具使用，并在使用中不断改进。</span></p>
+      <div class="buttons">
+        <a class="btn" href="https://github.com/myoun99/anicel"><svg aria-hidden="true"><use href="#i-github"/></svg>myoun99/anicel</a>
+        <a class="btn quiet" href="https://github.com/myoun99/anicel/blob/master/LICENSE"><span data-lang="ja">ライセンス</span><span data-lang="ko">라이선스</span><span data-lang="en">Licence</span><span data-lang="fr">Licence</span><span data-lang="zhHans">许可</span></a>
+      </div>
+    </div>
+    <div class="card" id="feedback">
+      <h2><span data-lang="ja">フィードバックを送る</span><span data-lang="ko">의견 보내기</span><span data-lang="en">Send feedback</span><span data-lang="fr">Envoyer un avis</span><span data-lang="zhHans">发送反馈</span></h2>
+      <p><span data-lang="ja">欲しい機能や直してほしいところを教えてください。フォームは英語です。</span><span data-lang="ko">원하시는 기능이나 고칠 점을 알려 주세요. 설문은 영어로 되어 있습니다.</span><span data-lang="en">Tell us what you want added or fixed. The forms are in English.</span><span data-lang="fr">Dites-nous ce que vous aimeriez voir ajouté ou corrigé. Les formulaires sont en anglais.</span><span data-lang="zhHans">欢迎告诉我们想要的功能或需要修正的地方。表单为英文。</span></p>
+      <div class="buttons">
+        <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSejoVJHbqvP2ElNpebsf135aiNmMWImiAUmxT5DAGg5fyKz8Q/viewform"><span data-lang="ja">テキストのみ</span><span data-lang="ko">글만 보내기</span><span data-lang="en">Text only</span><span data-lang="fr">Texte seul</span><span data-lang="zhHans">仅文字</span></a>
+        <a class="btn quiet" href="https://docs.google.com/forms/d/e/1FAIpQLSeQ5kCUA1tkl4Ob04AVtvZ7ZIGg66b4vcaExpdDcTnQLcQhgA/viewform"><span data-lang="ja">スクリーンショット・動画つき（Google ログイン）</span><span data-lang="ko">사진·동영상 포함 (Google 로그인)</span><span data-lang="en">With screenshots / videos (Google sign-in)</span><span data-lang="fr">Avec captures / vidéos (connexion Google)</span><span data-lang="zhHans">附截图 / 视频（需登录 Google）</span></a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="w">
+    <a href="guide/"><span data-lang="ja">使い方</span><span data-lang="ko">사용법</span><span data-lang="en">Guide</span><span data-lang="fr">Guide</span><span data-lang="zhHans">使用指南</span></a>
+    <a href="updates.html"><span data-lang="ja">更新履歴</span><span data-lang="ko">업데이트 내역</span><span data-lang="en">Updates</span><span data-lang="fr">Mises à jour</span><span data-lang="zhHans">更新记录</span></a>
+    <a href="privacy.html"><span data-lang="ja">プライバシーポリシー</span><span data-lang="ko">개인정보처리방침</span><span data-lang="en">Privacy</span><span data-lang="fr">Confidentialité</span><span data-lang="zhHans">隐私政策</span></a>
+    <a href="https://github.com/myoun99/anicel">GitHub</a>
+    <a href="#feedback"><span data-lang="ja">フィードバックを送る</span><span data-lang="ko">의견 보내기</span><span data-lang="en">Send feedback</span><span data-lang="fr">Envoyer un avis</span><span data-lang="zhHans">发送反馈</span></a>
+    <span class="copy">© MYOUN</span>
+  </div>
+</footer>
 
 <script src="launch.js"></script>
-<script src="picture-view.js"></script>
 <script>
-  AnicelPictureView.watch('.shot img');
-
+{
   // Where the builds are. Each desktop and Android file is a GitHub Release
   // asset of this repository (I-70-Q1 「둘 다」: the release counts every
   // download, which the shared Drive folder never could); until build.json
   // names the round's files, a row opens the shared rel folder, as before.
-  // iPad · iPhone go through the public TestFlight invitation, beside the
-  // install note the user keeps in rel (유저 10-29 「테스트플라이트는
-  // 이거면 알기힘들어서」).
+  // iPad · iPhone come from the App Store from launch day, no longer
+  // TestFlight's public invitation (관제 12-15).
   const RELEASES = 'https://github.com/myoun99/anicel-site/releases';
   const DRIVE = 'https://drive.google.com/drive/folders/1B5DWZO5KVEDaS6vJA7UOp4mR7mVH4zZJ';
   const GET = {
@@ -590,13 +486,18 @@
     // app signing key, from round 1109 on. rel never held one, so until
     // build.json names it the row keeps its place without a link.
     android: null,
-    testflight: 'https://testflight.apple.com/join/3cpY9P1S',
     // Play's closed test (store-distribution-plan-Q4, 유저 10-30 「a로하자」):
     // joining the Google group makes a tester, the test page opts them in, and
     // the store page, which no search finds until release, installs the app.
     testers: 'https://groups.google.com/g/anicel-testers',
     playtest: 'https://play.google.com/apps/testing/com.myoun.anicel',
     playstore: 'https://play.google.com/store/apps/details?id=com.myoun.anicel',
+    // Each platform's main way in (유저 12-14 「플랫폼별로 대표 다운로드방식이
+    // 거기에 존재하도록」): the store's own page, set as each listing goes live;
+    // until then its badge keeps its place without a link.
+    appstore: null,
+    macappstore: null,
+    msstore: 'https://apps.microsoft.com/detail/9N23RV5H7F6S',
   };
   const link = () => document.querySelectorAll('[data-get]').forEach((a) => {
     const to = GET[a.dataset.get];
@@ -605,11 +506,109 @@
   });
   link();
 
-  const shots = document.querySelectorAll('[data-shot]');
+  // Motion only for a reader who has not asked the device for less of it or
+  // for less data; anything they press still plays.
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches ||
+    navigator.connection?.saveData === true;
+
+  // A video plays only near the screen, and stops when it leaves.
+  const whenNear = (el, near) => new IntersectionObserver(
+    ([e]) => near(e.isIntersecting), { rootMargin: '200px 0px' }).observe(el);
+  // Once the first screen is up and the page has nothing left to do, it
+  // fetches what a press may show next, so a switch shows at once (유저 12-14
+  // 「빠르게 바뀔거 바뀌고」).
+  const whenIdle = (f) => {
+    const go = () => (window.requestIdleCallback ? requestIdleCallback(f, { timeout: 2000 }) : setTimeout(f, 200));
+    if (document.readyState === 'complete') go();
+    else addEventListener('load', go, { once: true });
+  };
+
+  const hero = document.getElementById('hero');
+  whenNear(hero, (near) => (near && !still ? hero.play().catch(() => {}) : hero.pause()));
+
+  // The steps of the work: one tab at a time, its scenes on the one screen.
+  const screen = document.getElementById('f-video');
+  const clips = [...document.querySelectorAll('[data-clip]')];
+  let near = false;
+  let posters = false;
+  let wanted = null;
+  const load = () => {
+    if (screen.dataset.clip !== wanted) {
+      screen.dataset.clip = wanted;
+      screen.src = `media/clips/${wanted}.mp4`;
+    }
+    screen.play().catch(() => {});
+  };
+  const pick = (key, asked) => {
+    wanted = key;
+    clips.forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.clip === key)));
+    if (posters) screen.poster = `media/clips/${key}.webp`;
+    if (asked || (near && !still)) load();
+    else if (screen.dataset.clip && screen.dataset.clip !== key) {
+      screen.pause();
+      screen.removeAttribute('src');
+      delete screen.dataset.clip;
+      screen.load();
+    }
+  };
+  const showPosters = () => {
+    if (posters) return;
+    posters = true;
+    screen.poster = `media/clips/${wanted}.webp`;
+  };
+  whenNear(screen, (n) => {
+    near = n;
+    if (n) showPosters();
+    if (!near) screen.pause();
+    else if (!still || screen.dataset.clip === wanted) load();
+  });
+  clips.forEach((c) => c.addEventListener('click', () => pick(c.dataset.clip, true)));
+
+  const tabs = [...document.querySelectorAll('[role="tab"]')];
+  const choose = (i) => {
+    tabs.forEach((t, j) => {
+      t.setAttribute('aria-selected', String(i === j));
+      t.tabIndex = i === j ? 0 : -1;
+    });
+    document.querySelectorAll('[role="tabpanel"]').forEach((p, j) => { p.hidden = i !== j; });
+    document.querySelectorAll('#points > [data-tab]').forEach((p) => { p.hidden = Number(p.dataset.tab) !== i; });
+    pick(document.querySelector(`#panel-${i} [data-clip]`).dataset.clip, false);
+  };
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => choose(i));
+    t.addEventListener('keydown', (e) => {
+      const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+      if (!step) return;
+      const next = (i + step + tabs.length) % tabs.length;
+      choose(next);
+      tabs[next].focus();
+    });
+  });
+  choose(0);
+
+  // The three-minute film, in the reader's language, fetched only when asked.
+  const reel = document.getElementById('reel-video');
+  const reelPlay = document.getElementById('reel-play');
+  const codeOf = (tag) => (tag === 'zh-Hans' ? 'zhHans' : tag);
+  let reelPosters = false;
+  const reelPoster = () => {
+    if (reelPosters && !reelPlay.hidden) reel.poster = `media/reel-${codeOf(document.documentElement.lang)}.webp`;
+  };
+  const showReelPosters = () => {
+    reelPosters = true;
+    reelPoster();
+  };
+  whenNear(reel, (n) => n && showReelPosters());
+  reelPlay.addEventListener('click', () => {
+    reel.src = `media/reel-${codeOf(document.documentElement.lang)}.mp4`;
+    reel.controls = true;
+    reelPlay.hidden = true;
+    reel.play().catch(() => {});
+  });
 
   // The switch only flips an attribute; every language is already in the
   // page, so there is nothing to fetch and nothing to fall out of step —
-  // but the screens, which are pictures of the app in that language.
+  // but the film, which is the promo in that language.
   const buttons = document.querySelectorAll('[data-set-lang]');
   // A code is the app's own name for a language (AppLanguage.name, the
   // guide's folder names too); <html lang> takes its BCP 47 tag, which
@@ -618,32 +617,28 @@
   const apply = (lang) => {
     document.documentElement.lang = tagOf(lang);
     buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.setLang === lang)));
-    shots.forEach((img) => {
-      img.src = `shots/${lang}/${img.dataset.shot}.webp`;
-      img.alt = img.closest('figure').querySelector(`[data-lang="${lang}"]`).textContent;
-    });
+    reelPoster();
     try { localStorage.setItem('anicel-lang', lang); } catch (_) {}
   };
   buttons.forEach((b) => b.addEventListener('click', () => apply(b.dataset.setLang)));
-  let first = 'ja';
-  try {
-    const saved = localStorage.getItem('anicel-lang');
-    const reader = navigator.language;
-    if (saved) first = saved;
-    else if (reader.startsWith('ko')) first = 'ko';
-    else if (reader.startsWith('fr')) first = 'fr';
-    // Every Chinese reads 简体, as in the app (AppLanguage.languageCode, F-157).
-    else if (reader.startsWith('zh')) first = 'zhHans';
-    else if (!reader.startsWith('ja')) first = 'en';
-  } catch (_) {}
-  apply(first);
+  apply(codeOf(document.documentElement.lang));
 
-  // A step of the row per press, as a swipe would.
-  const track = document.querySelector('.shots-track');
-  document.querySelectorAll('[data-shots]').forEach((b) => b.addEventListener('click', () => {
-    const step = track.querySelector('.shot').getBoundingClientRect().width + 16;
-    track.scrollBy({ left: Number(b.dataset.shots) * step, behavior: 'smooth' });
-  }));
+  // What a press shows next: the other languages' letters, so a language
+  // never draws in a stand-in face first; every scene's and the film's
+  // poster; the stores' badges in every language.
+  whenIdle(() => {
+    document.fonts.forEach((face) => { if (face.status === 'unloaded') face.load().catch(() => {}); });
+    showPosters();
+    showReelPosters();
+    const warm = (src) => {
+      const img = new Image();
+      img.fetchPriority = 'low';
+      img.src = src;
+    };
+    clips.forEach((c) => warm(`media/clips/${c.dataset.clip}.webp`));
+    buttons.forEach((b) => warm(`media/reel-${b.dataset.setLang}.webp`));
+    document.querySelectorAll('.store img').forEach((img) => warm(img.getAttribute('src')));
+  });
 
   // The build in rel and its day, which the release round writes every
   // round (launch/latest/build.json): a number alone says nothing to a
@@ -669,10 +664,6 @@
     } catch (_) {}
   })();
 
-  // The pre-release notice is the app's own words (launch/latest/, the
-  // release round's copy of assets/launch/<language>/notice.md).
-  AnicelLaunch.fill(document.getElementById('pre-release'), (l) => `launch/latest/${l}/notice.md`);
-
   // A how-to opens under its row (유저 10-31: 「참가방법누르면 밑에 펼쳐지도록
   // 접기/펼치기로」); a link that names one opens it.
   document.querySelectorAll('button.fold').forEach((button) => {
@@ -682,9 +673,12 @@
       button.setAttribute('aria-expanded', open);
     };
     button.addEventListener('click', () => show(body.hidden));
-    if (location.hash === `#${body.id}`) show(true);
+    // A link that names a row inside a fold opens the fold around it too.
+    let named = null;
+    try { named = location.hash && body.querySelector(location.hash); } catch (_) {}
+    if (location.hash === `#${body.id}` || named) show(true);
   });
+}
 </script>
-
 </body>
 </html>
