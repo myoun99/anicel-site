@@ -112,6 +112,8 @@ nav svg,.btn svg,footer svg{width:20px;height:20px;display:block}
 .app img{display:block;border-radius:12px}
 .hero h1{font-size:clamp(30px,4.6vw,50px);line-height:1.15;margin:0 auto;max-width:18em;letter-spacing:-.01em}
 .hero .sub{opacity:.82;margin:18px auto 30px;max-width:36em;font-size:clamp(16px,1.6vw,18px);line-height:1.65}
+.hero .ask{font-size:14px;margin:18px auto 0;max-width:44em;line-height:1.65}
+.hero .ask a{color:var(--teal2);font-weight:700}
 .hero .meta{color:var(--mute);font-size:13px;margin:16px 0 0;line-height:1.7}
 /* The build line comes from build.json a moment later: its line is kept. */
 .latest{display:block;min-height:1.7em}
@@ -277,6 +279,7 @@ footer .copy{margin-left:auto}
         <a class="badge" data-get="android"><svg aria-hidden="true"><use href="#b-android"/></svg><span><small><span data-lang="ja">ダウンロード</span><span data-lang="ko">다운로드</span><span data-lang="en">Download</span><span data-lang="fr">Télécharger</span><span data-lang="zhHans">下载</span> · APK</small><b>Android</b></span></a>
         <a class="badge" data-get="linux"><svg aria-hidden="true"><use href="#b-linux"/></svg><span><small><span data-lang="ja">ダウンロード</span><span data-lang="ko">다운로드</span><span data-lang="en">Download</span><span data-lang="fr">Télécharger</span><span data-lang="zhHans">下载</span> · tar.gz</small><b>Linux</b></span></a>
       </div>
+      <p class="ask"><span data-lang="ja">Android 版は、Google Play の<a href="#play-test">テスターに参加</a>していただくと、Play での公開に直接つながります。</span><span data-lang="ko">안드로이드 판은 Google Play <a href="#play-test">테스터로 참가</a>해 주시면 Play 출시에 직접 도움이 됩니다.</span><span data-lang="en"><a href="#play-test">Join the Google Play test</a> and you directly help the Android version get onto Google Play.</span><span data-lang="fr"><a href="#play-test">Participez au test Google Play</a> : vous contribuez directement à la publication de la version Android sur Google Play.</span><span data-lang="zhHans"><a href="#play-test">参加 Google Play 测试</a>，会直接帮助 Android 版在 Google Play 上架。</span></p>
       <p class="meta" data-home="meta">Windows · macOS · iPad · iPhone · Android · Linux · <span data-lang="ja">無料</span><span data-lang="ko">무료</span><span data-lang="en">Free</span><span data-lang="fr">Gratuit</span><span data-lang="zhHans">免费</span><span class="latest" id="latest"></span></p>
       <button type="button" class="more fold" aria-expanded="false" aria-controls="other"><span data-lang="ja">ほかの方法で入手</span><span data-lang="ko">다른 방법으로 받기</span><span data-lang="en">Other ways to get it</span><span data-lang="fr">Autres façons de l'obtenir</span><span data-lang="zhHans">其他获取方式</span> <span aria-hidden="true">▾</span></button>
       <div class="other" id="other" hidden>
@@ -668,6 +671,11 @@ footer .copy{margin-left:auto}
 
   // A how-to opens under its row (유저 10-31: 「참가방법누르면 밑에 펼쳐지도록
   // 접기/펼치기로」); a link that names one opens it.
+  document.querySelectorAll('a[href="#play-test"]').forEach((a) => a.addEventListener('click', () => {
+    for (const id of ['other', 'play-test']) {
+      if (document.getElementById(id).hidden) document.querySelector(`button[aria-controls="${id}"]`).click();
+    }
+  }));
   document.querySelectorAll('button.fold').forEach((button) => {
     const body = document.getElementById(button.getAttribute('aria-controls'));
     const show = (open) => {
