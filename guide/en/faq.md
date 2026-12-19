@@ -32,6 +32,9 @@ That is the default. Change it in [Preferences](/en/preferences) → **Input** �
 **I can't see the previous drawing through.**
 Onion skin is turned on **per layer**. Use the onion skin cell on that layer's row, or **Toggle Onion Skin** <span data-k="onion-skin-toggle" data-k-paren></span>. → [Onion skin](/en/onion-skin)
 
+**I dragged a layer or a drawing block and it didn't move.**
+The first drag selects. Drag what you selected once more to move it. → [Getting started](/en/start)
+
 **Where are layer lock, the light table and text layers?**
 There is no layer lock. See drawings through with the [onion skin](/en/onion-skin), and put letters inside a drawing with the [Text tool](/en/tools?id=text).
 

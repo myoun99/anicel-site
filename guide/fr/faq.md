@@ -32,6 +32,9 @@ C'est le réglage par défaut. Changez-le dans [Préférences](/fr/preferences) 
 **Je ne vois pas le dessin précédent en transparence.**
 La pelure d'oignon s'active **par calque**. Utilisez la case pelure d'oignon de la ligne de ce calque, ou **Activer/désactiver la pelure d'oignon** <span data-k="onion-skin-toggle" data-k-paren></span>. → [Pelure d'oignon](/fr/onion-skin)
 
+**J'ai fait glisser un calque ou un bloc de dessin et il n'a pas bougé.**
+Le premier glissement sélectionne. Faites glisser encore une fois la sélection pour la déplacer. → [Premiers pas](/fr/start)
+
 **Où sont le verrouillage de calque, la table lumineuse et les calques texte ?**
 Il n'y a pas de verrouillage de calque. Voyez les dessins en transparence avec la [pelure d'oignon](/fr/onion-skin), et posez les lettres dans un dessin avec l'[outil texte](/fr/tools?id=texte).
 
