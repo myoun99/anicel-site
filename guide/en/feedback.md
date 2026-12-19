@@ -2,7 +2,14 @@
 
 Send bugs, features you want and anything you notice while working, straight from the app.
 
-## How to send
+## Send it from here
+
+- [**Text only**](https://docs.google.com/forms/d/e/1FAIpQLSejoVJHbqvP2ElNpebsf135aiNmMWImiAUmxT5DAGg5fyKz8Q/viewform)
+- [**With screenshots / videos (Google sign-in)**](https://docs.google.com/forms/d/e/1FAIpQLSeQ5kCUA1tkl4Ob04AVtvZ7ZIGg66b4vcaExpdDcTnQLcQhgA/viewform)
+
+Opened from here, the fields for the device, the OS and the app's build are empty. Fill in what you know. Opened from the app, they are already filled in.
+
+## How to send from the app
 
 1. At the bottom of the **Settings** (⚙) menu, under **About Anicel**, press **Send Feedback**.
 2. In the window, choose one of the two.

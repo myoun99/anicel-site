@@ -2,7 +2,14 @@
 
 버그 · 원하는 기능 · 쓰면서 느낀 점을 앱에서 바로 보냅니다.
 
-## 보내는 법
+## 여기서 바로 보내기
+
+- [**글만 보내기**](https://docs.google.com/forms/d/e/1FAIpQLSejoVJHbqvP2ElNpebsf135aiNmMWImiAUmxT5DAGg5fyKz8Q/viewform)
+- [**사진·동영상 포함 (Google 로그인)**](https://docs.google.com/forms/d/e/1FAIpQLSeQ5kCUA1tkl4Ob04AVtvZ7ZIGg66b4vcaExpdDcTnQLcQhgA/viewform)
+
+여기서 열면 기기 · OS · 앱 빌드 칸이 비어 있습니다. 아는 만큼 적어 주세요. 앱에서 열면 이 칸들이 미리 채워집니다.
+
+## 앱에서 보내는 법
 
 1. **설정**(⚙) 메뉴 맨 아래, **Anicel 정보** 밑의 **의견 보내기** 를 누릅니다.
 2. 창에서 둘 중 하나를 고릅니다.

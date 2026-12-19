@@ -2,7 +2,14 @@
 
 Envoyez un bug, une fonction souhaitée ou ce que vous remarquez en travaillant, directement depuis l'application.
 
-## Comment l'envoyer
+## Envoyer depuis cette page
+
+- [**Texte seul**](https://docs.google.com/forms/d/e/1FAIpQLSejoVJHbqvP2ElNpebsf135aiNmMWImiAUmxT5DAGg5fyKz8Q/viewform)
+- [**Avec captures / vidéos (connexion Google)**](https://docs.google.com/forms/d/e/1FAIpQLSeQ5kCUA1tkl4Ob04AVtvZ7ZIGg66b4vcaExpdDcTnQLcQhgA/viewform)
+
+Ouverts d'ici, les champs de l'appareil, du système et du build de l'application sont vides. Indiquez ce que vous savez. Depuis l'application, ils sont déjà remplis.
+
+## Comment l'envoyer depuis l'application
 
 1. Tout en bas du menu **Paramètres** (⚙), sous **À propos de Anicel**, appuyez sur **Envoyer un avis**.
 2. Dans la fenêtre, choisissez l'un des deux.

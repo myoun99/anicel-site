@@ -2,7 +2,14 @@
 
 不具合・欲しい機能・使ってみて感じたことを、アプリから直接送れます。
 
-## 送り方
+## ここから送る
+
+- [**テキストのみ**](https://docs.google.com/forms/d/e/1FAIpQLSejoVJHbqvP2ElNpebsf135aiNmMWImiAUmxT5DAGg5fyKz8Q/viewform)
+- [**スクリーンショット・動画つき（Google ログイン）**](https://docs.google.com/forms/d/e/1FAIpQLSeQ5kCUA1tkl4Ob04AVtvZ7ZIGg66b4vcaExpdDcTnQLcQhgA/viewform)
+
+ここから開くと、端末・OS・アプリのビルドの欄は空です。わかる範囲で書いてください。アプリから開くと、これらの欄はあらかじめ入力されています。
+
+## アプリからの送り方
 
 1. **設定**(⚙)メニューのいちばん下、**Anicel について** の下の **フィードバックを送る** を押します。
 2. ウィンドウでどちらかを選びます。

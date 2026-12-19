@@ -2,7 +2,14 @@
 
 问题、想要的功能、使用中的感受，都可以直接从应用里发送。
 
-## 发送方法
+## 从这里直接发送
+
+- [**仅文字**](https://docs.google.com/forms/d/e/1FAIpQLSejoVJHbqvP2ElNpebsf135aiNmMWImiAUmxT5DAGg5fyKz8Q/viewform)
+- [**附截图 / 视频（需登录 Google）**](https://docs.google.com/forms/d/e/1FAIpQLSeQ5kCUA1tkl4Ob04AVtvZ7ZIGg66b4vcaExpdDcTnQLcQhgA/viewform)
+
+从这里打开时，设备、系统和应用版本号的栏目是空的，请填写您知道的部分。从应用里打开时，这些栏目已预先填好。
+
+## 从应用里发送的方法
 
 1. 在 **设置**（⚙）菜单的最下面，**关于 Anicel** 的下方，点 **发送反馈**。
 2. 在窗口中二选一。
