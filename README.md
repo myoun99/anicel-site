@@ -6,7 +6,8 @@ in English, 日本語, 한국어, Français and 中文:
 
 - the home page (`index.html`),
 - the guide (`guide/`, one folder per language),
-- what's new, build by build (`updates.html`),
+- what's new, build by build, with every public version's downloads
+  (`updates.html`),
 - the privacy policy (`privacy.html`).
 
 Each build's desktop and Android files are this repository's

@@ -4,6 +4,7 @@
 //   AnicelLaunch.render(md)            the markdown, as HTML
 //   AnicelLaunch.fill(el, pathOf)      every language's file into el, one
 //                                      data-lang block each
+//   AnicelLaunch.fileUrl(build, name)  where a build's file is downloaded
 (function () {
   const LANGS = ['ja', 'ko', 'en', 'fr', 'zhHans'];
 
@@ -54,5 +55,15 @@
     el.innerHTML = LANGS.map((l, i) => (texts[i] ? `<div data-lang="${l}">${render(texts[i])}</div>` : '')).join('');
   };
 
-  window.AnicelLaunch = { LANGS, render, fetchText, fill };
+  // Where a build's file is: an asset of this repository's GitHub Release
+  // build-<n>, which counts every download (I-70-Q1 「둘 다」). `name` is as
+  // the release round writes it under `files` — a platform that followed
+  // later names its own build's release (build-<m>/<file>).
+  const RELEASES = 'https://github.com/myoun99/anicel-site/releases';
+  const fileUrl = (build, name) => {
+    const [tag, file] = name.includes('/') ? name.split('/') : [`build-${build.n}`, name];
+    return `${RELEASES}/download/${tag}/${encodeURIComponent(file)}`;
+  };
+
+  window.AnicelLaunch = { LANGS, render, fetchText, fill, fileUrl };
 })();

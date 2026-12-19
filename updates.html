@@ -56,7 +56,9 @@
   </footer>
 </div>
 
-<script src="launch.js"></script>
+<!-- The number moves when a page needs something new of the script: a visitor
+     back within the host's ten minutes of cache would meet the old one. -->
+<script src="launch.js?2"></script>
 <script>
   const buttons = document.querySelectorAll('[data-set-lang]');
   // A code is the app's own name for a language (AppLanguage.name, the
@@ -86,7 +88,7 @@
   // launch/builds.json lists the builds, newest first: the rail lists them
   // all, and one is shown beside it — the one #build-<n> names, or the
   // newest (유저 10-30: 「왼쪽에 레일 … 빌드버전마다」).
-  const { LANGS, render, fetchText } = window.AnicelLaunch;
+  const { LANGS, render, fetchText, fileUrl } = window.AnicelLaunch;
   const BUILD = { ja: 'ビルド', ko: '빌드', en: 'Build', fr: 'Build', zhHans: '版本' };
   const NONE = {
     ja: 'まだありません。', ko: '아직 없습니다.', en: 'Nothing yet.',
@@ -95,6 +97,28 @@
   const DATE = {
     ja: 'ja-JP', ko: 'ko-KR', en: 'en-GB', fr: 'fr-FR', zhHans: 'zh-Hans-CN',
   };
+
+  // A public version's files stay for good and are offered here; a test
+  // build's are not, and go once ten newer are up (past-builds-download-
+  // from-the-site-Q1, 유저 12-14: 「제안대로」). What makes a build public is
+  // that its entry in builds.json carries `version` and `files`.
+  const DOWNLOAD = { ja: 'ダウンロード', ko: '다운로드', en: 'Download', fr: 'Télécharger', zhHans: '下载' };
+  const FILES = [
+    ['windows', 'Windows'],
+    ['windowsArm64', 'Windows ARM64'],
+    ['macOS', 'macOS'],
+    ['linux', 'Linux'],
+    ['android', 'Android (.apk)'],
+  ];
+  const OLDER = {
+    ja: '新しいバージョンで保存したファイルは、古いバージョンでは開けないことがあります。',
+    ko: '새 버전에서 저장한 파일은 옛 버전에서 열리지 않을 수 있습니다.',
+    en: 'A file saved in a newer version may not open in an older one.',
+    fr: 'Un fichier enregistré dans une version plus récente peut ne pas s’ouvrir dans une version plus ancienne.',
+    zhHans: '用新版本保存的文件，在旧版本中可能无法打开。',
+  };
+  const inEach = (textOf) =>
+    LANGS.map((l) => `<span data-lang="${l}">${textOf(l)}</span>`).join('');
 
   (async () => {
     const rail = document.getElementById('build-rail');
@@ -105,15 +129,25 @@
       if (r.ok) builds = await r.json();
     } catch (_) {}
     if (!builds.length) {
-      root.innerHTML = '<p>' + LANGS.map((l) => `<span data-lang="${l}">${NONE[l]}</span>`).join('') + '</p>';
+      root.innerHTML = `<p>${inEach((l) => NONE[l])}</p>`;
       return;
     }
     const dayOf = (b, l) => new Date(`${b.date}T00:00:00`)
       .toLocaleDateString(DATE[l], { year: 'numeric', month: 'long', day: 'numeric' });
+    const nameOf = (b, l) => `${b.version ? `${b.version} · ` : ''}${BUILD[l]} ${b.n}`;
     rail.innerHTML = builds.map((b) =>
       `<li><a href="#build-${b.n}" data-build="${b.n}">` +
-      LANGS.map((l) => `<span data-lang="${l}"><b>${BUILD[l]} ${b.n}</b><small>${dayOf(b, l)}</small></span>`).join('') +
+      inEach((l) => `<b>${nameOf(b, l)}</b><small>${dayOf(b, l)}</small>`) +
       '</a></li>').join('');
+
+    const newest = builds.find((b) => b.files);
+    const filesOf = (b) => {
+      if (!b.files) return '';
+      const links = FILES.filter(([platform]) => b.files[platform]).map(([platform, name]) =>
+        `<a href="${fileUrl(b, b.files[platform])}">${name}</a>`).join('');
+      const older = b === newest ? '' : `<p class="build-older">${inEach((l) => OLDER[l])}</p>`;
+      return `<p class="build-files"><b>${inEach((l) => DOWNLOAD[l])}</b>${links}</p>${older}`;
+    };
 
     // Each build's notes are fetched once, when it is first shown; a pick
     // made while an earlier one is still on its way is the one that shows.
@@ -131,9 +165,9 @@
       }
       const texts = await notes.get(b.n);
       if (shown !== b.n) return;
-      const head = LANGS.map((l) => `<span data-lang="${l}">${BUILD[l]} ${b.n} · ${dayOf(b, l)}</span>`).join('');
+      const head = inEach((l) => `${nameOf(b, l)} · ${dayOf(b, l)}`);
       const body = LANGS.map((l, i) => (texts[i] ? `<div data-lang="${l}">${render(texts[i])}</div>` : '')).join('');
-      root.innerHTML = `<h2>${head}</h2>${body}`;
+      root.innerHTML = `<h2>${head}</h2>${filesOf(b)}${body}`;
       // Picked far down a long build's notes: the next starts at its top.
       if (picked && root.getBoundingClientRect().top < 0) {
         window.scrollTo({ top: window.scrollY + root.getBoundingClientRect().top - 24 });
