@@ -1,5 +1,6 @@
 - [About Anicel](/en/)
 - [Getting started](/en/start)
+- [FAQ](/en/faq)
 - [Screen and panels](/en/screen)
 - **Workflows**
   - [Key animation](/en/workflow-key)
@@ -39,7 +40,6 @@
     - [Project settings](/en/settings)
     - [Preferences](/en/preferences)
     - [Shortcuts](/en/shortcuts)
-    - [FAQ](/en/faq)
     - [Send Feedback](/en/feedback)
 - **For developers**
   - [Making FX plugins](/en/fx-plugins)

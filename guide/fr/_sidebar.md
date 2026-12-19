@@ -1,5 +1,6 @@
 - [À propos d'Anicel](/fr/)
 - [Premiers pas](/fr/start)
+- [FAQ](/fr/faq)
 - [Écran et panneaux](/fr/screen)
 - **Méthodes de travail**
   - [Animation clé](/fr/workflow-key)
@@ -39,7 +40,6 @@
     - [Réglages du projet](/fr/settings)
     - [Préférences](/fr/preferences)
     - [Raccourcis](/fr/shortcuts)
-    - [FAQ](/fr/faq)
     - [Envoyer un avis](/fr/feedback)
 - **Pour les développeurs**
   - [Créer des plug-ins FX](/fr/fx-plugins)

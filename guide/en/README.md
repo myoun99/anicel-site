@@ -31,7 +31,8 @@ From storyboard to compositing, a cut is worked on in one project file. New comp
 ## Where to start
 
 1. [Getting started](/en/start) — from a new project to drawing, playing and saving
-2. [Screen and panels](/en/screen) — how to open, close and move panels
-3. [Layers at a glance](/en/layers) — the layer kinds and the cells of a layer row
+2. [FAQ](/en/faq) — the first place to look when you get stuck
+3. [Screen and panels](/en/screen) — how to open, close and move panels
+4. [Layers at a glance](/en/layers) — the layer kinds and the cells of a layer row
 
-For a key you don't know, see [Shortcuts](/en/shortcuts). If you get stuck, see the [FAQ](/en/faq).
+For a key you don't know, see [Shortcuts](/en/shortcuts).

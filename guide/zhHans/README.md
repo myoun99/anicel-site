@@ -31,7 +31,8 @@
 ## 从哪里开始
 
 1. [快速上手](/zhHans/start) — 从新建项目到绘画、播放和保存
-2. [界面与面板](/zhHans/screen) — 如何打开、关闭和移动面板
-3. [图层一览](/zhHans/layers) — 图层的种类和图层行里的各个格子
+2. [常见问题](/zhHans/faq) — 遇到问题时先看这里
+3. [界面与面板](/zhHans/screen) — 如何打开、关闭和移动面板
+4. [图层一览](/zhHans/layers) — 图层的种类和图层行里的各个格子
 
-不认识的按键请看 [快捷键](/zhHans/shortcuts)。遇到问题请看 [常见问题](/zhHans/faq)。
+不认识的按键请看 [快捷键](/zhHans/shortcuts)。

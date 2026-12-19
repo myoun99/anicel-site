@@ -1,5 +1,6 @@
 - [Anicel について](/ja/)
 - [はじめて描いてみる](/ja/start)
+- [よくある質問](/ja/faq)
 - [画面とパネル](/ja/screen)
 - **作業の流れ**
   - [原画作業](/ja/workflow-key)
@@ -39,7 +40,6 @@
     - [プロジェクト設定](/ja/settings)
     - [環境設定](/ja/preferences)
     - [ショートカット](/ja/shortcuts)
-    - [よくある質問](/ja/faq)
     - [フィードバックを送る](/ja/feedback)
 - **開発者向け**
   - [FX プラグインを作る](/ja/fx-plugins)

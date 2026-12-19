@@ -1,5 +1,6 @@
 - [소개](/ko/)
 - [처음 그려 보기](/ko/start)
+- [자주 묻는 것](/ko/faq)
 - [화면과 패널](/ko/screen)
 - **작업 순서**
   - [원화 작업](/ko/workflow-key)
@@ -39,7 +40,6 @@
     - [프로젝트 설정](/ko/settings)
     - [환경설정](/ko/preferences)
     - [단축키](/ko/shortcuts)
-    - [자주 묻는 것](/ko/faq)
     - [의견 보내기](/ko/feedback)
 - **개발자용**
   - [FX 플러그인 만들기](/ko/fx-plugins)

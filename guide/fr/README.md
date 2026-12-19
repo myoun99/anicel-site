@@ -31,7 +31,8 @@ Du storyboard au compositing, un plan se travaille dans un seul fichier de proje
 ## Par où commencer
 
 1. [Premiers pas](/fr/start) — d'un nouveau projet jusqu'à dessiner, lire et enregistrer
-2. [Écran et panneaux](/fr/screen) — ouvrir, fermer et déplacer les panneaux
-3. [Les calques en bref](/fr/layers) — les types de calques et les cases d'une ligne de calque
+2. [FAQ](/fr/faq) — le premier endroit où regarder en cas de blocage
+3. [Écran et panneaux](/fr/screen) — ouvrir, fermer et déplacer les panneaux
+4. [Les calques en bref](/fr/layers) — les types de calques et les cases d'une ligne de calque
 
-Pour une touche que vous ne connaissez pas, voir [Raccourcis](/fr/shortcuts). En cas de blocage, voir la [FAQ](/fr/faq).
+Pour une touche que vous ne connaissez pas, voir [Raccourcis](/fr/shortcuts).

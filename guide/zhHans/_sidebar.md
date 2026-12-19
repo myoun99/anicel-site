@@ -1,5 +1,6 @@
 - [简介](/zhHans/)
 - [快速上手](/zhHans/start)
+- [常见问题](/zhHans/faq)
 - [界面与面板](/zhHans/screen)
 - **工作流程**
   - [原画工作](/zhHans/workflow-key)
@@ -39,7 +40,6 @@
     - [项目设置](/zhHans/settings)
     - [偏好设置](/zhHans/preferences)
     - [快捷键](/zhHans/shortcuts)
-    - [常见问题](/zhHans/faq)
     - [发送反馈](/zhHans/feedback)
 - **开发者**
   - [制作 FX 插件](/zhHans/fx-plugins)
