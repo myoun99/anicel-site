@@ -470,16 +470,14 @@ footer .copy{margin-left:auto}
   </div>
 </footer>
 
-<script src="launch.js"></script>
+<script src="launch.js?2"></script>
 <script>
 {
-  // Where the builds are. Each desktop and Android file is a GitHub Release
-  // asset of this repository (I-70-Q1 「둘 다」: the release counts every
-  // download, which the shared Drive folder never could); until build.json
-  // names the round's files, a row opens the shared rel folder, as before.
+  // Where the builds are. Each desktop and Android file is an asset of its
+  // build's GitHub Release (AnicelLaunch.fileUrl); until build.json names the
+  // round's files, a row opens the shared rel folder, as before.
   // iPad · iPhone come from the App Store from launch day, no longer
   // TestFlight's public invitation (관제 12-15).
-  const RELEASES = 'https://github.com/myoun99/anicel-site/releases';
   const DRIVE = 'https://drive.google.com/drive/folders/1B5DWZO5KVEDaS6vJA7UOp4mR7mVH4zZJ';
   const GET = {
     windows: DRIVE,
@@ -650,7 +648,7 @@ footer .copy{margin-left:auto}
   // The build in rel and its day, which the release round writes every
   // round (launch/latest/build.json): a number alone says nothing to a
   // reader about how new it is.
-  const { LANGS } = window.AnicelLaunch;
+  const { LANGS, fileUrl } = window.AnicelLaunch;
   const LATEST = { ja: '現在のビルド', ko: '지금 빌드', en: 'Current build', fr: 'Build actuel', zhHans: '当前版本' };
   const DATE = { ja: 'ja-JP', ko: 'ko-KR', en: 'en-GB', fr: 'fr-FR', zhHans: 'zh-Hans-CN' };
   (async () => {
@@ -658,11 +656,8 @@ footer .copy{margin-left:auto}
       const r = await fetch('launch/latest/build.json', { cache: 'no-cache' });
       if (!r.ok) return;
       const b = await r.json();
-      // The round's release: tag build-<n>, the rel files under their names;
-      // a platform that follows later names its own (build-<m>/<file>).
       for (const [platform, name] of Object.entries(b.files || {})) {
-        const [tag, file] = name.includes('/') ? name.split('/') : [`build-${b.n}`, name];
-        if (platform in GET) GET[platform] = `${RELEASES}/download/${tag}/${encodeURIComponent(file)}`;
+        if (platform in GET) GET[platform] = fileUrl(b, name);
       }
       link();
       const when = new Date(`${b.date}T00:00:00`);
