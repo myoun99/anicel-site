@@ -18,53 +18,51 @@
 ![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **프로젝트** › **파일 열기** › **파일** · **넣을 곳** › **새 레이어** › **임포트** → [미디어 패널과 임포트](/ko/media-pool)
 <!-- /step -->
 
-## 3. 레이아웃에 붙이기
+## 3. 수정 레이어
 
-수정 줄의 이름을 끌어 고르고, 다시 끌어 레이아웃의 같은 셀 줄 위에 놓습니다. 어태치 레이어로 붙습니다. → [어태치 레이어](/ko/attach-layers)
+레이아웃 줄을 고르고, 그 위에 싱크 어태치 레이어를 만듭니다. 길이와 자리는 레이아웃을 그대로 따라갑니다. → [어태치 레이어](/ko/attach-layers)
+
+<!-- step:correction-layer -->
+![](img/icon-add-layer-attach-above.png ':class=icon :no-zoom') **새 레이어** › **위에 싱크 어태치 레이어** · **레이어 마크** › **레이아웃** › **연출** → [어태치 레이어](/ko/attach-layers)
+<!-- /step -->
 
 ## 4. 고친 그림의 자리로
 
 ![](img/corrections-attached.png)
 
-길이를 맞춘 다음 빈 칸을 눌러 선택을 풀고, 블록을 하나씩 끌어 고른 뒤 다시 끌어 레이아웃의 같은 번호 위로 옮깁니다.
+받은 수정 줄의 블록을 하나씩 끌어 고르고, 다시 끌어 수정 레이어의 같은 번호 블록 위에 놓습니다. 그림이 그 자리로 옮겨 갑니다. 다 옮겨 비게 된 줄은 이름을 끌어 고르고 지웁니다.
 
-<!-- step:corrections-timing -->
-![](img/icon-set-comma-3-button.png ':class=icon :no-zoom') **프레임** › **행 전체 선택** · **3코마로 설정** → [타임라인](/ko/timeline)
+<!-- step:empty-row -->
+![](img/icon-shared-delete-button.png ':class=icon :no-zoom') **삭제** → [레이어 한눈에](/ko/layers)
 <!-- /step -->
 
 ## 5. 원화 레이어
 
-이름은 레이아웃과 같은 셀 이름(**A**)으로 맞추고, 타임시트에 원화만 남도록 레이아웃 줄의 시트 칸을 끕니다. → [레이어 한눈에](/ko/layers)
+수정 레이어 위에 싱크 어태치 레이어를 하나 더 만들고, 라벨을 원화로 고릅니다.
 
 <!-- step:key-layer -->
-![](img/icon-timeline-toolbar-add-layer-button.png ':class=icon :no-zoom') **새 레이어** · **레이어 마크** › **원화** · **편집** → [애니메이션 레이어](/ko/animation-layers)
+![](img/icon-add-layer-attach-above.png ':class=icon :no-zoom') **새 레이어** › **위에 싱크 어태치 레이어** · **레이어 마크** › **원화** → [어태치 레이어](/ko/attach-layers)
 <!-- /step -->
 
 ## 6. 수정을 비춰 보며 원화
 
 ![](img/key-drawn.png)
 
-레이아웃과 수정 줄의 불투명도를 낮추면 비춰 보입니다. → [레이어 한눈에](/ko/layers)
+레이아웃과 수정 줄의 불투명도를 낮추면 비춰 보입니다. 블록을 새로 만들 필요 없이, 레이아웃의 그림 자리마다 바로 그립니다. → [레이어 한눈에](/ko/layers)
 
 <!-- step:key-onion -->
 ![](img/icon-rail-onion-skin-button.png ':class=icon :no-zoom') **어니언 스킨 켜기/끄기** → [어니언 스킨](/ko/onion-skin)
 <!-- /step -->
 
 <!-- step:key-draw -->
-![](img/icon-new-frame-button.png ':class=icon :no-zoom') **새 프레임** · **브러시 도구** → [타임라인](/ko/timeline)
+![](img/icon-tool-brush-button.png ':class=icon :no-zoom') **브러시 도구** → [브러시](/ko/brushes)
 <!-- /step -->
 
-## 7. 그림 이름
-
-이름 없는 그림은 중간나누기 마크로 다뤄져 셀로 나가지 않습니다.
-
-<!-- step:key-names -->
-![](img/icon-shared-auto-name-button.png ':class=icon :no-zoom') **프레임** › **행 전체 선택** · **자동 이름 지정** → [타임라인](/ko/timeline)
-<!-- /step -->
-
-## 8. 셀 출력
+## 7. 셀 출력
 
 ![](img/export-key.png)
+
+라벨을 원화로 고르면 원화만, 레이아웃과 같은 이름(**A1 · A2 · A3**)으로 나갑니다.
 
 <!-- step:key-export -->
 ![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **프로젝트** › **내보내기** › **셀** · **라벨** › **원화** → [출력](/ko/export)
