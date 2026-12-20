@@ -75,6 +75,24 @@
     ja: 'まだありません。', ko: '아직 없습니다.', en: 'Nothing yet.',
     fr: 'Rien pour le moment.', zhHans: '暂无记录。',
   };
+  // About when: 유저 2026-12-20 「출시예정일도 표시할수있나? 솔직히
+  // 심사통과해야 출시니까 어느정도 짐작으로서」. `2026-12-late` (early · mid ·
+  // late), a third of a month and no day: the stores' review has the last word.
+  const THIRD = {
+    ja: { early: '上旬', mid: '中旬', late: '下旬' }, ko: { early: '초', mid: '중순', late: '말' },
+    en: { early: 'early', mid: 'mid', late: 'late' }, fr: { early: 'début', mid: 'mi', late: 'fin' },
+    zhHans: { early: '上旬', mid: '中旬', late: '下旬' },
+  };
+  const aboutOf = (about, l) => {
+    const [, year, month, third] = /^(\d{4})-(\d{2})-(early|mid|late)$/.exec(about || '') || [];
+    if (!year) return '';
+    const part = THIRD[l][third];
+    const named = () => new Intl.DateTimeFormat(l, { month: 'long' }).format(new Date(+year, +month - 1, 1));
+    if (l === 'ko') return `${+month}월 ${part}쯤`;
+    if (l === 'ja') return `${+month}月${part}ごろ`;
+    if (l === 'zhHans') return `约${+month}月${part}`;
+    return part.startsWith('mi') ? `${part}-${named()}` : `${part} ${named()}`;
+  };
   const SOON = {
     ja: 'リリース予定', ko: '출시 예정', en: 'Coming soon', fr: 'À venir', zhHans: '即将发布',
   };
@@ -114,7 +132,7 @@
     // 이런식으로 묶으면 유저가 뭐 추가될지도 기대가능하고 좋아보이는데」), told by
     // launch/next/ as a build is by its own folder. A build that carries its
     // version takes its place, so going out takes the word away.
-    if (next && !builds.some((b) => b.version === next.version)) builds.unshift({ n: 'next', version: next.version, soon: true });
+    if (next && !builds.some((b) => b.version === next.version)) builds.unshift({ n: 'next', version: next.version, about: next.about, soon: true });
     if (!builds.length) {
       root.innerHTML = `<p>${inEach((l) => NONE[l])}</p>`;
       return;
@@ -122,7 +140,7 @@
     const dayOf = (b, l) => new Date(`${b.date}T00:00:00`)
       .toLocaleDateString(DATE[l], { year: 'numeric', month: 'long', day: 'numeric' });
     const nameOf = (b, l) => (b.soon ? b.version : `${b.version ? `${b.version} · ` : ''}${BUILD[l]} ${b.n}`);
-    const whenOf = (b, l) => (b.soon ? SOON[l] : dayOf(b, l));
+    const whenOf = (b, l) => (b.soon ? [SOON[l], aboutOf(b.about, l)].filter(Boolean).join(' · ') : dayOf(b, l));
     rail.innerHTML = builds.map((b) =>
       `<li><a href="#build-${b.n}" data-build="${b.n}">` +
       inEach((l) => `<b>${nameOf(b, l)}</b><small>${whenOf(b, l)}</small>`) +
