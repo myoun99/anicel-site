@@ -18,53 +18,51 @@
 ![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **プロジェクト** › **ファイルを開く** › **ファイル** · **配置先** › **新規レイヤー** › **インポート** → [メディアパネルとインポート](/ja/media-pool)
 <!-- /step -->
 
-## 3. レイアウトに付ける
+## 3. 修正レイヤー
 
-修正の行の名前をドラッグして選び、もう一度ドラッグしてレイアウトの同じセルの行に重ねます。アタッチレイヤーとして付きます。→ [アタッチレイヤー](/ja/attach-layers)
+レイアウトの行を選び、その上にシンクのアタッチレイヤーを作ります。長さと位置はレイアウトにそのまま従います。→ [アタッチレイヤー](/ja/attach-layers)
+
+<!-- step:correction-layer -->
+![](img/icon-add-layer-attach-above.png ':class=icon :no-zoom') **新規レイヤー** › **上にシンクのアタッチレイヤー** · **レイヤーマーク** › **レイアウト** › **演出** → [アタッチレイヤー](/ja/attach-layers)
+<!-- /step -->
 
 ## 4. 直した絵の位置へ
 
 ![](img/corrections-attached.png)
 
-長さを合わせたら空きコマを押して選択を外し、ブロックを1つずつドラッグして選び、もう一度ドラッグしてレイアウトの同じ番号の上へ動かします。
+受け取った修正の行のブロックを1つずつドラッグして選び、もう一度ドラッグして修正レイヤーの同じ番号のブロックに重ねます。絵がその位置へ移ります。すべて移して空になった行は、名前をドラッグして選び、削除します。
 
-<!-- step:corrections-timing -->
-![](img/icon-set-comma-3-button.png ':class=icon :no-zoom') **フレーム** › **行全体を選択** · **3コマに設定** → [タイムライン](/ja/timeline)
+<!-- step:empty-row -->
+![](img/icon-shared-delete-button.png ':class=icon :no-zoom') **削除** → [レイヤーの概要](/ja/layers)
 <!-- /step -->
 
 ## 5. 原画レイヤー
 
-名前はレイアウトと同じセル名(**A**)にし、タイムシートに原画だけが残るよう、レイアウトの行のシート欄をオフにします。→ [レイヤーの概要](/ja/layers)
+修正レイヤーの上にシンクのアタッチレイヤーをもう1つ作り、ラベルで原画を選びます。
 
 <!-- step:key-layer -->
-![](img/icon-timeline-toolbar-add-layer-button.png ':class=icon :no-zoom') **新規レイヤー** · **レイヤーマーク** › **原画** · **編集** → [アニメーションレイヤー](/ja/animation-layers)
+![](img/icon-add-layer-attach-above.png ':class=icon :no-zoom') **新規レイヤー** › **上にシンクのアタッチレイヤー** · **レイヤーマーク** › **原画** → [アタッチレイヤー](/ja/attach-layers)
 <!-- /step -->
 
 ## 6. 修正を透かして原画
 
 ![](img/key-drawn.png)
 
-レイアウトと修正の行の不透明度を下げると、透けて見えます。→ [レイヤーの概要](/ja/layers)
+レイアウトと修正の行の不透明度を下げると、透けて見えます。ブロックを作る必要はなく、レイアウトの絵の位置ごとにそのまま描きます。→ [レイヤーの概要](/ja/layers)
 
 <!-- step:key-onion -->
 ![](img/icon-rail-onion-skin-button.png ':class=icon :no-zoom') **オニオンスキンの切り替え** → [オニオンスキン](/ja/onion-skin)
 <!-- /step -->
 
 <!-- step:key-draw -->
-![](img/icon-new-frame-button.png ':class=icon :no-zoom') **新規フレーム** · **ブラシツール** → [タイムライン](/ja/timeline)
+![](img/icon-tool-brush-button.png ':class=icon :no-zoom') **ブラシツール** → [ブラシ](/ja/brushes)
 <!-- /step -->
 
-## 7. 絵の名前
-
-名前のない絵は中割りマークとして扱われ、セルでは出ません。
-
-<!-- step:key-names -->
-![](img/icon-shared-auto-name-button.png ':class=icon :no-zoom') **フレーム** › **行全体を選択** · **自動命名** → [タイムライン](/ja/timeline)
-<!-- /step -->
-
-## 8. セル書き出し
+## 7. セル書き出し
 
 ![](img/export-key.png)
+
+ラベルで原画を選ぶと、原画だけがレイアウトと同じ名前(**A1・A2・A3**)で出ます。
 
 <!-- step:key-export -->
 ![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **プロジェクト** › **書き出し** › **セル** · **ラベル** › **原画** → [書き出し](/ja/export)
