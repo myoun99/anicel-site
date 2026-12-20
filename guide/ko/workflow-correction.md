@@ -14,7 +14,7 @@
 
 ### 컷 폴더로 열기
 
-컷은 보통 그림과, 그림으로 된 타임시트가 함께 든 폴더로 옵니다.
+컷은 보통 그림이 든 폴더로 옵니다.
 
 <!-- step:material-folder -->
 ![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **프로젝트** › **폴더 열기** → [미디어 패널과 임포트](/ko/media-pool)
@@ -32,7 +32,6 @@
 
 - **A1 · A2 · A3** 처럼 번호만 다른 그림은 한 줄로 묶여 **A** 레이어의 1 · 2 · 3 이 됩니다.
 - 색 라벨은 폴더 이름의 공정(`_lo` · `_gen` …)을 따릅니다.
-- 타임시트 그림은 **넣을 곳** 을 **미디어** 로 바꿉니다. 타임라인에는 놓이지 않고 미디어 패널에 들어갑니다.
 
 <!-- step:import-window -->
 ![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **넣을 곳** › **새 레이어** · **레이어 마크** · **임포트** → [미디어 패널과 임포트](/ko/media-pool)
@@ -50,13 +49,7 @@
 
 ![](img/material-timed.png)
 
-타임시트 그림을 서브 뷰어에 띄워 놓고 봅니다.
-
-<!-- step:sheet-beside -->
-![](img/icon-rail-group-rail-R3.png ':class=icon :no-zoom') **미디어** › **서브 뷰어에서 열기** → [미디어 패널과 임포트](/ko/media-pool)
-<!-- /step -->
-
-줄 전체의 길이를 한 번에 맞추고, 길이가 다른 그림은 블록 끝을 끌어 시트대로 맞춥니다.
+줄 전체의 길이를 한 번에 맞추고, 길이가 다른 그림은 블록 끝을 끌어 맞춥니다.
 
 <!-- step:timing -->
 ![](img/icon-set-comma-3-button.png ':class=icon :no-zoom') **프레임** › **행 전체 선택** · **3코마로 설정** → [타임라인](/ko/timeline)
