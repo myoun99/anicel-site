@@ -3,8 +3,10 @@
 - [자주 묻는 것](/ko/faq)
 - [화면과 패널](/ko/screen)
 - **작업 순서**
-  - [원화 작업](/ko/workflow-key)
   - [콘티 작업](/ko/workflow-conte)
+  - [레이아웃 작업](/ko/workflow-layout)
+  - [수정 작업](/ko/workflow-correction)
+  - [원화 작업](/ko/workflow-key)
 - **기능 설명**
   - **그리기**
     - [도구](/ko/tools)

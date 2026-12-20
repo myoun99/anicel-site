@@ -3,8 +3,10 @@
 - [よくある質問](/ja/faq)
 - [画面とパネル](/ja/screen)
 - **作業の流れ**
-  - [原画作業](/ja/workflow-key)
   - [絵コンテ作業](/ja/workflow-conte)
+  - [レイアウト作業](/ja/workflow-layout)
+  - [修正作業](/ja/workflow-correction)
+  - [原画作業](/ja/workflow-key)
 - **機能の説明**
   - **描く**
     - [ツール](/ja/tools)

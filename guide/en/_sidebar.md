@@ -3,8 +3,10 @@
 - [FAQ](/en/faq)
 - [Screen and panels](/en/screen)
 - **Workflows**
-  - [Key animation](/en/workflow-key)
   - [Storyboard](/en/workflow-conte)
+  - [Layout](/en/workflow-layout)
+  - [Corrections](/en/workflow-correction)
+  - [Key animation](/en/workflow-key)
 - **Features**
   - **Drawing**
     - [Tools](/en/tools)

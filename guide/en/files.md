@@ -29,7 +29,7 @@ You do this from the **Project** (folder icon) menu at the top left.
 - Drop a file onto a [viewer](/en/screen) and it shows in that viewer instead of opening as a project.
 - Open a `.anicel` file from the Files app on an iPad or from the Finder on a Mac and it opens in Anicel, the same as dropping it onto the window.
 
-### TVPaint and CLIP STUDIO files
+### TVPaint and CLIP STUDIO files :id=other-apps
 
 - Open a `.tvpp` and its layers, timing and in-between marks become Anicel layers, blocks and marks.
 - Open a `.clip` and its animation cels come in as layers and blocks, and the layers of a cel as [attach layers](/en/attach-layers) (A · A-1 …).

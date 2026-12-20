@@ -3,8 +3,10 @@
 - [常见问题](/zhHans/faq)
 - [界面与面板](/zhHans/screen)
 - **工作流程**
-  - [原画工作](/zhHans/workflow-key)
   - [分镜工作](/zhHans/workflow-conte)
+  - [设计稿工作](/zhHans/workflow-layout)
+  - [修正工作](/zhHans/workflow-correction)
+  - [原画工作](/zhHans/workflow-key)
 - **功能说明**
   - **绘画**
     - [工具](/zhHans/tools)

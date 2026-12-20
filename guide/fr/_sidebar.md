@@ -3,8 +3,10 @@
 - [FAQ](/fr/faq)
 - [Écran et panneaux](/fr/screen)
 - **Méthodes de travail**
-  - [Animation clé](/fr/workflow-key)
   - [Storyboard](/fr/workflow-conte)
+  - [Layout](/fr/workflow-layout)
+  - [Corrections](/fr/workflow-correction)
+  - [Animation clé](/fr/workflow-key)
 - **Fonctions**
   - **Dessin**
     - [Outils](/fr/tools)

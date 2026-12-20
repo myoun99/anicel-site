@@ -1,65 +1,71 @@
 # Animation clé
 
-D'un plan d'animation clé à ses cellulos, dans l'ordre du travail.
+D'un projet dessiné jusqu'au layout, avec les corrections reçues posées dessus, aux cellulos des clés.
 
-## 1. Importer le papier en calque de papier
+## 1. Ouvrir le projet de layout
 
-<!-- step:paper-layer -->
-![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **Projet** › **Ouvrir un fichier** › **Fichiers** · **Vers** › **Nouveau calque** › **Importer** · **Repère de calque** › **Papier** › **Layout** → [Étiquettes de couleur et prises](/fr/layer-labels)
+<!-- step:open-project -->
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **Projet** › **Ouvrir un fichier** › **Fichiers** → [Ouvrir et enregistrer](/fr/files)
 <!-- /step -->
 
-## 2. Storyboard
+## 2. Importer les corrections
 
-### Vérifier le storyboard dans la visionneuse
+![](img/import-corrections.png)
 
-<!-- step:conte-viewer -->
-![](img/icon-rail-group-rail-R5.png ':class=icon :no-zoom') **Visionneuse secondaire** › **Ouvrir un fichier** → [Panneau Médias et import](/fr/media-pool)
+Un nom qui finit par **e** prend l'étiquette de la mise en scène, par **s** celle du directeur d'animation (**A3e** · **A3s**).
+
+<!-- step:corrections-in -->
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **Projet** › **Ouvrir un fichier** › **Fichiers** · **Vers** › **Nouveau calque** › **Importer** → [Panneau Médias et import](/fr/media-pool)
 <!-- /step -->
 
-### Créer le calque storyboard
+## 3. Les attacher au layout
 
-<!-- step:conte-layer -->
-![](img/icon-timeline-mode-storyboard-button.png ':class=icon :no-zoom') **Conte** · **Conte** › **＋** → [Calque storyboard](/fr/conte-layer)
+Faites glisser sur le nom de la ligne de correction pour la sélectionner, puis faites-la glisser de nouveau et déposez-la sur la ligne du layout de la même cellulo. Elle devient un calque attaché. → [Calques attachés](/fr/attach-layers)
+
+## 4. Sur les dessins corrigés
+
+![](img/corrections-attached.png)
+
+Réglez leur durée, puis cliquez sur une case vide pour annuler la sélection. Faites glisser sur un bloc pour le sélectionner, puis faites-le glisser jusqu'au même numéro du layout.
+
+<!-- step:corrections-timing -->
+![](img/icon-set-comma-3-button.png ':class=icon :no-zoom') **Image** › **Sélectionner toute la ligne** · **Régler sur 3 commas** → [Timeline](/fr/timeline)
 <!-- /step -->
 
-### Découper une case et la placer
+## 5. Le calque des clés
 
-<!-- step:conte-koma -->
-![](img/icon-tool-cut-button.png ':class=icon :no-zoom') **Conte** › **Conte** · **Outil découpe** › **Visionneuse secondaire** · **Canevas** → [Outils](/fr/tools)
+Donnez-lui le nom de cellulo du layout (**A**) et désactivez la colonne feuille de temps sur la ligne du layout : la feuille ne garde que les clés. → [Les calques en bref](/fr/layers)
+
+<!-- step:key-layer -->
+![](img/icon-timeline-toolbar-add-layer-button.png ':class=icon :no-zoom') **Nouveau calque** · **Repère de calque** › **Animation clé** · **Modifier** → [Calques d'animation](/fr/animation-layers)
 <!-- /step -->
 
-## 3. Durée du plan
+## 6. Dessiner les clés par-dessus les corrections
 
-<!-- step:cut-length -->
-![](img/icon-cut-menu-button.png ':class=icon :no-zoom') **Plan** › **Durée du plan** → [Timeline](/fr/timeline)
+![](img/key-drawn.png)
+
+Baissez l'opacité des lignes du layout et des corrections pour voir au travers. → [Les calques en bref](/fr/layers)
+
+<!-- step:key-onion -->
+![](img/icon-rail-onion-skin-button.png ':class=icon :no-zoom') **Activer/désactiver la pelure d'oignon** → [Pelure d'oignon](/fr/onion-skin)
 <!-- /step -->
 
-## 4. Blocs SE et dialogue
-
-<!-- step:se-line -->
-![](img/icon-add-layer-kind-se.png ':class=icon :no-zoom') **Nouveau calque** › **SE** · **Nouvelle image** · **Modifier** › **Dialogue (original)** → [Calques son (SE)](/fr/sound-layers)
+<!-- step:key-draw -->
+![](img/icon-new-frame-button.png ':class=icon :no-zoom') **Nouvelle image** · **Outil pinceau** → [Timeline](/fr/timeline)
 <!-- /step -->
 
-## 5. Calque d'animation (étiquette LO)
+## 7. Nommer les dessins
 
-<!-- step:cel-layer -->
-![](img/icon-timeline-toolbar-add-layer-button.png ':class=icon :no-zoom') **Nouveau calque** · **Repère de calque** › **Layout** → [Calques d'animation](/fr/animation-layers)
+Un dessin sans nom compte comme un repère d'intervalle et ne sort pas en cellulo.
+
+<!-- step:key-names -->
+![](img/icon-shared-auto-name-button.png ':class=icon :no-zoom') **Image** › **Sélectionner toute la ligne** · **Nommer automatiquement** → [Timeline](/fr/timeline)
 <!-- /step -->
 
-## 6. Calque BOOK
+## 8. Exporter les cellulos
 
-<!-- step:book-layer -->
-![](img/icon-add-layer-kind-image.png ':class=icon :no-zoom') **Nouveau calque** › **Image** · **Repère de calque** › **Décors** → [Calques image](/fr/image-layers)
-<!-- /step -->
+![](img/export-key.png)
 
-## 7. Le panneau Feuille de temps
-
-<!-- step:sheet-panel -->
-![](img/icon-panel-tab-timesheet.png ':class=icon :no-zoom') **Feuille de temps** · **Autoriser le pinceau** → [Feuille de temps, feuille de conte, enveloppe de plan](/fr/sheets)
-<!-- /step -->
-
-## 8. Export des cellulos
-
-<!-- step:cel-export -->
-![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **Projet** › **Exporter** › **Cellulos** · **Étiquette** › **Layout** · **Appliquer** › **Papier** → [Export](/fr/export)
+<!-- step:key-export -->
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **Projet** › **Exporter** › **Cellulos** · **Étiquette** › **Animation clé** → [Export](/fr/export)
 <!-- /step -->

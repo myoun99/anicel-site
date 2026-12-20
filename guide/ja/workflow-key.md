@@ -1,65 +1,71 @@
 # 原画作業
 
-原画1カットをセルで出すまで、作業の順番どおりに。
+レイアウトまで描いたプロジェクトに受け取った修正を重ね、原画を描いてセルで出すまで。
 
-## 1. 用紙を読み込んで用紙レイヤーに
+## 1. レイアウトのプロジェクトを開く
 
-<!-- step:paper-layer -->
-![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **プロジェクト** › **ファイルを開く** › **ファイル** · **配置先** › **新規レイヤー** › **インポート** · **レイヤーマーク** › **用紙** › **レイアウト** → [カラーラベルとテイク](/ja/layer-labels)
+<!-- step:open-project -->
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **プロジェクト** › **ファイルを開く** › **ファイル** → [開く・保存](/ja/files)
 <!-- /step -->
 
-## 2. 絵コンテ
+## 2. 受け取った修正を読み込む
 
-### ビューアで絵コンテを確認
+![](img/import-corrections.png)
 
-<!-- step:conte-viewer -->
-![](img/icon-rail-group-rail-R5.png ':class=icon :no-zoom') **サブビューア** › **ファイルを開く** → [メディアパネルとインポート](/ja/media-pool)
+名前の終わりが **e** なら演出、**s** なら作画監督のラベルで入ります(**A3e**・**A3s**)。
+
+<!-- step:corrections-in -->
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **プロジェクト** › **ファイルを開く** › **ファイル** · **配置先** › **新規レイヤー** › **インポート** → [メディアパネルとインポート](/ja/media-pool)
 <!-- /step -->
 
-### 絵コンテレイヤーを作る
+## 3. レイアウトに付ける
 
-<!-- step:conte-layer -->
-![](img/icon-timeline-mode-storyboard-button.png ':class=icon :no-zoom') **コンテ** · **Conte** › **＋** → [絵コンテレイヤー](/ja/conte-layer)
+修正の行の名前をドラッグして選び、もう一度ドラッグしてレイアウトの同じセルの行に重ねます。アタッチレイヤーとして付きます。→ [アタッチレイヤー](/ja/attach-layers)
+
+## 4. 直した絵の位置へ
+
+![](img/corrections-attached.png)
+
+長さを合わせたら空きコマを押して選択を外し、ブロックを1つずつドラッグして選び、もう一度ドラッグしてレイアウトの同じ番号の上へ動かします。
+
+<!-- step:corrections-timing -->
+![](img/icon-set-comma-3-button.png ':class=icon :no-zoom') **フレーム** › **行全体を選択** · **3コマに設定** → [タイムライン](/ja/timeline)
 <!-- /step -->
 
-### 絵コンテのコマを切り抜いて配置
+## 5. 原画レイヤー
 
-<!-- step:conte-koma -->
-![](img/icon-tool-cut-button.png ':class=icon :no-zoom') **コンテ** › **Conte** · **切り抜きツール** › **サブビューア** · **カンバス** → [ツール](/ja/tools)
+名前はレイアウトと同じセル名(**A**)にし、タイムシートに原画だけが残るよう、レイアウトの行のシート欄をオフにします。→ [レイヤーの概要](/ja/layers)
+
+<!-- step:key-layer -->
+![](img/icon-timeline-toolbar-add-layer-button.png ':class=icon :no-zoom') **新規レイヤー** · **レイヤーマーク** › **原画** · **編集** → [アニメーションレイヤー](/ja/animation-layers)
 <!-- /step -->
 
-## 3. カット尺
+## 6. 修正を透かして原画
 
-<!-- step:cut-length -->
-![](img/icon-cut-menu-button.png ':class=icon :no-zoom') **カット** › **カット尺** → [タイムライン](/ja/timeline)
+![](img/key-drawn.png)
+
+レイアウトと修正の行の不透明度を下げると、透けて見えます。→ [レイヤーの概要](/ja/layers)
+
+<!-- step:key-onion -->
+![](img/icon-rail-onion-skin-button.png ':class=icon :no-zoom') **オニオンスキンの切り替え** → [オニオンスキン](/ja/onion-skin)
 <!-- /step -->
 
-## 4. SE・セリフのフレーム
-
-<!-- step:se-line -->
-![](img/icon-add-layer-kind-se.png ':class=icon :no-zoom') **新規レイヤー** › **SE** · **新規フレーム** · **編集** › **セリフ（原文）** → [サウンド(SE)レイヤー](/ja/sound-layers)
+<!-- step:key-draw -->
+![](img/icon-new-frame-button.png ':class=icon :no-zoom') **新規フレーム** · **ブラシツール** → [タイムライン](/ja/timeline)
 <!-- /step -->
 
-## 5. アニメーションレイヤー(LO ラベル)
+## 7. 絵の名前
 
-<!-- step:cel-layer -->
-![](img/icon-timeline-toolbar-add-layer-button.png ':class=icon :no-zoom') **新規レイヤー** · **レイヤーマーク** › **レイアウト** → [アニメーションレイヤー](/ja/animation-layers)
-<!-- /step -->
+名前のない絵は中割りマークとして扱われ、セルでは出ません。
 
-## 6. BOOK レイヤー
-
-<!-- step:book-layer -->
-![](img/icon-add-layer-kind-image.png ':class=icon :no-zoom') **新規レイヤー** › **画像** · **レイヤーマーク** › **美術** → [画像レイヤー](/ja/image-layers)
-<!-- /step -->
-
-## 7. タイムシート用紙パネル
-
-<!-- step:sheet-panel -->
-![](img/icon-panel-tab-timesheet.png ':class=icon :no-zoom') **タイムシート** · **ブラシを許可** → [タイムシート・コンテ用紙・カット袋](/ja/sheets)
+<!-- step:key-names -->
+![](img/icon-shared-auto-name-button.png ':class=icon :no-zoom') **フレーム** › **行全体を選択** · **自動命名** → [タイムライン](/ja/timeline)
 <!-- /step -->
 
 ## 8. セル書き出し
 
-<!-- step:cel-export -->
-![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **プロジェクト** › **書き出し** › **セル** · **ラベル** › **レイアウト** · **適用** › **用紙** → [書き出し](/ja/export)
+![](img/export-key.png)
+
+<!-- step:key-export -->
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **プロジェクト** › **書き出し** › **セル** · **ラベル** › **原画** → [書き出し](/ja/export)
 <!-- /step -->

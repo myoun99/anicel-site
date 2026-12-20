@@ -29,7 +29,7 @@
 - 把文件拖到 [查看器](/zhHans/screen) 上，会在那个查看器里显示，而不是作为项目打开。
 - 在 iPad 的“文件”应用或 Mac 的访达（Finder）里打开 `.anicel` 文件，会在 Anicel 里打开，和把它拖到窗口上一样。
 
-### TVPaint 和 CLIP STUDIO 文件
+### TVPaint 和 CLIP STUDIO 文件 :id=other-apps
 
 - 打开 `.tvpp`，它的图层、时间和中间画标记会变成 Anicel 的图层、块和标记。
 - 打开 `.clip`，它的动画赛璐珞会作为图层和块导入，赛璐珞里的图层会作为 [附属图层](/zhHans/attach-layers)（A · A-1 …）导入。

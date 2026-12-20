@@ -29,7 +29,7 @@ Tout se fait depuis le menu **Projet** (icône de dossier) en haut à gauche.
 - Déposez un fichier sur une [visionneuse](/fr/screen) et il s'affiche dans cette visionneuse au lieu de s'ouvrir comme projet.
 - Ouvrez un fichier `.anicel` depuis l'app Fichiers sur iPad ou depuis le Finder sur Mac : il s'ouvre dans Anicel, comme si vous l'aviez déposé sur la fenêtre.
 
-### Fichiers TVPaint et CLIP STUDIO
+### Fichiers TVPaint et CLIP STUDIO :id=other-apps
 
 - Ouvrez un `.tvpp` : ses calques, son timing et ses repères d'intervalle deviennent des calques, des blocs et des repères Anicel.
 - Ouvrez un `.clip` : ses cellulos d'animation arrivent en calques et en blocs, et les calques d'un cellulo en [calques attachés](/fr/attach-layers) (A · A-1 …).

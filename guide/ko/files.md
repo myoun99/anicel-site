@@ -29,7 +29,7 @@
 - 파일을 [뷰어](/ko/screen)에 끌어다 놓으면 프로젝트로 열지 않고 그 뷰어에 띄웁니다.
 - iPad 의 파일 앱이나 Mac 의 Finder 에서 `.anicel` 파일을 열면 Anicel 에서 열립니다. 창에 끌어다 놓은 것과 같습니다.
 
-### TVPaint · CLIP STUDIO 파일
+### TVPaint · CLIP STUDIO 파일 :id=other-apps
 
 - `.tvpp` 를 열면 레이어 · 타이밍 · 중간 표시가 Anicel 의 레이어 · 블록 · 마크로 바뀝니다.
 - `.clip` 을 열면 애니메이션 셀이 레이어 · 블록으로, 셀의 레이어는 [어태치 레이어](/ko/attach-layers)(A · A-1 …)로 들어옵니다.

@@ -1,65 +1,71 @@
 # Key animation
 
-From one cut of key drawings to its cels, in the order the work goes.
+From a project drawn up to layout, with the corrections you received laid over it, to the keys' cels.
 
-## 1. Bring in the paper as a paper layer
+## 1. Open the layout project
 
-<!-- step:paper-layer -->
-![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **Project** › **Open File** › **Files** · **Into** › **New layer** › **Import** · **Layer mark** › **Paper** › **Layout** → [Color labels and takes](/en/layer-labels)
+<!-- step:open-project -->
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **Project** › **Open File** › **Files** → [Opening and saving](/en/files)
 <!-- /step -->
 
-## 2. Storyboard
+## 2. Bring in the corrections
 
-### Check the storyboard in the viewer
+![](img/import-corrections.png)
 
-<!-- step:conte-viewer -->
-![](img/icon-rail-group-rail-R5.png ':class=icon :no-zoom') **Sub Viewer** › **Open File** → [Media panel and import](/en/media-pool)
+A name that ends in **e** comes in with the director's label, one that ends in **s** with the animation director's (**A3e** · **A3s**).
+
+<!-- step:corrections-in -->
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **Project** › **Open File** › **Files** · **Into** › **New layer** › **Import** → [Media panel and import](/en/media-pool)
 <!-- /step -->
 
-### Make the storyboard layer
+## 3. Attach them to the layout
 
-<!-- step:conte-layer -->
-![](img/icon-timeline-mode-storyboard-button.png ':class=icon :no-zoom') **Conte** · **Conte** › **＋** → [Storyboard layer](/en/conte-layer)
+Drag on the name of the correction's row to select it, then drag it again and drop it on the layout's row of the same cel. It becomes an attach layer. → [Attach layers](/en/attach-layers)
+
+## 4. To the drawings they correct
+
+![](img/corrections-attached.png)
+
+Set their length, then press an empty cell to let the selection go. Drag over one block to select it, and drag it again to the same number on the layout.
+
+<!-- step:corrections-timing -->
+![](img/icon-set-comma-3-button.png ':class=icon :no-zoom') **Frame** › **Select whole row** · **Set 3 Commas** → [Timeline](/en/timeline)
 <!-- /step -->
 
-### Cut out a storyboard panel and lay it in
+## 5. The key layer
 
-<!-- step:conte-koma -->
-![](img/icon-tool-cut-button.png ':class=icon :no-zoom') **Conte** › **Conte** · **Cut Tool** › **Sub Viewer** · **Canvas** → [Tools](/en/tools)
+Give it the layout's cel name (**A**), and turn the sheet cell off on the layout's row, so the timesheet shows only the keys. → [Layers at a glance](/en/layers)
+
+<!-- step:key-layer -->
+![](img/icon-timeline-toolbar-add-layer-button.png ':class=icon :no-zoom') **New Layer** · **Layer mark** › **Key** · **Edit** → [Animation layers](/en/animation-layers)
 <!-- /step -->
 
-## 3. Cut length
+## 6. Draw the keys over the corrections
 
-<!-- step:cut-length -->
-![](img/icon-cut-menu-button.png ':class=icon :no-zoom') **Cut** › **Cut length** → [Timeline](/en/timeline)
+![](img/key-drawn.png)
+
+Lower the opacity of the layout's and the corrections' rows to see through them. → [Layers at a glance](/en/layers)
+
+<!-- step:key-onion -->
+![](img/icon-rail-onion-skin-button.png ':class=icon :no-zoom') **Toggle Onion Skin** → [Onion skin](/en/onion-skin)
 <!-- /step -->
 
-## 4. SE and dialogue blocks
-
-<!-- step:se-line -->
-![](img/icon-add-layer-kind-se.png ':class=icon :no-zoom') **New Layer** › **SE** · **New Frame** · **Edit** › **Dialogue (original)** → [Sound (SE) layers](/en/sound-layers)
+<!-- step:key-draw -->
+![](img/icon-new-frame-button.png ':class=icon :no-zoom') **New Frame** · **Brush Tool** → [Timeline](/en/timeline)
 <!-- /step -->
 
-## 5. Animation layer (LO label)
+## 7. Name the drawings
 
-<!-- step:cel-layer -->
-![](img/icon-timeline-toolbar-add-layer-button.png ':class=icon :no-zoom') **New Layer** · **Layer mark** › **Layout** → [Animation layers](/en/animation-layers)
+A drawing with no name counts as an in-between mark and does not go out as a cel.
+
+<!-- step:key-names -->
+![](img/icon-shared-auto-name-button.png ':class=icon :no-zoom') **Frame** › **Select whole row** · **Auto Name** → [Timeline](/en/timeline)
 <!-- /step -->
 
-## 6. Book layer
+## 8. Export the cels
 
-<!-- step:book-layer -->
-![](img/icon-add-layer-kind-image.png ':class=icon :no-zoom') **New Layer** › **Image** · **Layer mark** › **Art** → [Image layers](/en/image-layers)
-<!-- /step -->
+![](img/export-key.png)
 
-## 7. The timesheet panel
-
-<!-- step:sheet-panel -->
-![](img/icon-panel-tab-timesheet.png ':class=icon :no-zoom') **Timesheet** · **Allow Brush** → [Timesheet, conte sheet, cut envelope](/en/sheets)
-<!-- /step -->
-
-## 8. Cel export
-
-<!-- step:cel-export -->
-![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **Project** › **Export** › **Cels** · **Label** › **Layout** · **Apply** › **Paper** → [Export](/en/export)
+<!-- step:key-export -->
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **Project** › **Export** › **Cels** · **Label** › **Key** → [Export](/en/export)
 <!-- /step -->
