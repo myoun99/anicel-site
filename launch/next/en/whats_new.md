@@ -1,0 +1,140 @@
+## What's new in this version
+
+## Changed thanks to your feedback
+
+We heard that lines come out jerky, and changed two things.
+
+- **Fixed how brush spacing works** — Small brushes used to be stamped wider apart than you set (a 20 px brush set to 1% was really 5%). Every size now uses exactly the spacing you set.
+- **Lowered the default spacing from 5% to 1%** — This applies to ordinary brushes; textured ones such as pencils stay at 5%. The smallest spacing you can set also went from 1% to 0.1%.
+
+We heard that you want to adjust how many onion skin drawings show, and changed how it starts.
+
+- **Onion skin starts with four drawings each way** — It used to show only one before and one after. It now shows four before and four after, the farther the fainter. Settings you have already changed stay as they are. The number of drawings, their colors and their opacity are set in the "Onion skin" panel. In the factory layout, the "Onion skin" button on the right strip opens it.
+
+## New
+
+- **Open digital timesheets (XDTS and TDTS)** — Bring one in with your drawings and the timeline follows the sheet, along with the cut length, dialogue, camera moves and transitions. It can also be laid on a cut you already have.
+- **Masks** — Draw a shape on a layer and only the picture inside it shows. Add "Mask" from the "Effects" menu › "Video" › "Keying", pick a "Shape" (Rectangle, Ellipse, Regular Polygon, Polygon or Lasso), press "Draw" and draw it on the canvas. Soften its edge with "Mask Feather", and set "Mask Expansion", "Mask Opacity" and "Inverted". A layer can wear several, combined by their "Mode" (Add, Subtract, Intersect), and they can be keyed to move. The AE Script export writes them as After Effects masks.
+  ![The picture of a layer](mask-before.png)
+  ![An ellipse drawn on it, its edge softened](mask.png)
+- **Track mattes** — Show a layer through the shape of another layer's picture. Press the layer's "Track matte" button in the timeline and pick the layer to borrow the shape from, or drag the button onto that layer. Cut by where it is drawn ("Cut by alpha") or by how bright it is ("Cut by luminance"), and "Invert" it. The layer that lends its shape can be hidden. The AE Script export writes it as an After Effects track matte.
+  ![The layer that lends its shape](matte-shape.png)
+  ![The layer to show through it](matte-picture.png)
+  ![With the track matte on](matte.png)
+- **Split cuts into a new project** — The "Cut" menu now has "Split cuts into a new project (all in one)" and "Split cuts into new projects (one per cut)". The cuts you picked (or the current cut when none is picked) are copied into a new project in a new tab, and the project they came from stays as it was. The SE rows, transitions and track effects that play over those cuts go along for that stretch, and linked cuts split out together stay linked. A cut joined to the one before by an O.L keeps that length empty in front of it. The new project takes the frame rate, camera size, sheet header and other project settings of the first one, and projects split one per cut are named after their cut.
+  ![The "Cut" menu](cut-split.png)
+- **Effect presets** — Effects you often use together can be kept under a name and put on at once. Pick the effects' headers on the timeline, open the "Effects" menu › "Presets" › "Manage presets" and press "Save selected effects"; from then on, pressing its name in "Presets" puts them on the current row. The same window renames presets, reorders them by dragging and deletes them, and "Export…" and "Import…" pass them on as a file (.anipreset). Presets stay on this device and work in every project.
+- **An "Effect Opacity" on every effect** — Brightness & Contrast, Hue/Saturation, Gaussian Blur, Directional Blur, Radial Blur, Camera Lens Blur and Linear Color Key now have an "Effect Opacity" as their last setting. At 100% the effect is as it was, and the lower it goes the more of the picture before the effect is mixed in. It can be keyed over time, and the AE Script export writes the same value. Files made before open looking as they did.
+  ![100%](effect-opacity-100.png)
+  ![50%](effect-opacity-50.png)
+  ![0%](effect-opacity-0.png)
+- **A "Border Type" for the edges of a blur** — The "Repeat Edge Pixels" box of Gaussian Blur and Camera Lens Blur is now a "Border Type" of four, and Directional Blur and Radial Blur have it too. What lies past the paper is read as empty (Black), as the edge pixel drawn out (Replicate), as a mirror image (Reflect) or as the opposite side (Wrap Around). In files made before, a box that was on opens as Replicate and one that was off as Black. What After Effects lacks is exported as the nearest it has, and the end of the export tells you on which layer.
+  ![Black](border-type-black.png)
+  ![Replicate](border-type-replicate.png)
+  ![Reflect](border-type-reflect.png)
+  ![Wrap Around](border-type-wrap-around.png)
+- **The timesheet as a TDTS file** — "Timesheet format" in the export window's "Cels · Timesheet" tab now offers "TDTS". Where an XDTS export is two files, one for ACTION and one for CELL, a TDTS holds both in one, with the dialogue, camera work, ringed numbers and books. A group of linked cuts goes out as one file with a sheet for each cut. DF, FOG, Blur, S.I and instructions you made yourself are not written in the camera work.
+  ![The timesheet format in the export window](export-tdts.png)
+- **A "Strength" for direction blocks** — Blur, DF, FOG and S.I blocks on a direction layer can now be given a "Strength" (Weak, Medium or Strong). It is written after the name on the timeline block and on the timesheet (paper and XDTS), in the sheet's language, like "DF(強)"; with none picked only the name is written, as before. Blocks of different strengths are different drawings. The instruction list of a new project now has Blur and no longer has PAN UP, PAN DOWN and 回転 (projects you already made keep their list, and the 回転 a turning camera writes on the sheet stays).
+  ![A DF block set to strong](direction-strength.png)
+- **The conte sheet follows the playhead** — The "Conte Sheet" panel turns to the page of the cell the playhead is on and washes that cell's cut name and time in a light accent colour, as the timesheet does its current row (the picture is left clear). It does so during playback too. The "Timesheet" panel now works the same way and follows when nothing is playing as well. Both move only when the playhead comes onto another page or cut, so scrolling to another page during playback is no longer undone at once.
+  ![The cut name and time of the playhead's cell, in the accent colour](conte-playhead.png)
+- **PSD in "Save as"** — The image formats of "Save as" are now those of the export window's "Image" tab, so a frame can be saved as a PSD too. The PSD keeps the frame's rows as separate layers, and anything it could not hold is told once it is saved.
+- **The keys of tool modifiers can be changed** — The "Keyboard shortcuts" window now lists, under "Canvas" › "Tools" › "Tool modifiers", "Constrain (one way · 45° · ratio)", "Add to the selection", "Subtract from the selection", "Scale from the far corner", "Draw from the centre" and "Grab the text box while typing", and every tool follows the keys set there. A key held before you press belongs to the canvas (pan, rotate, eyedropper); one pressed while you drag belongs to the tool. So under "TVPaint based" Alt pans the canvas even with a selection, move or shape tool in hand, and under the other presets you subtract from a selection by pressing Alt after the drag has begun ("TVPaint based" has no key for subtracting).
+  ![The tool modifiers in the keyboard shortcuts window](tool-modifiers.png)
+- **Pick the "1-finger drag" as you get started** — The "Getting started" window of the first launch now ends with "1-finger drag", under "Canvas touch". Pick "Touch drawing" there to draw with a finger right away, without a pen. It still starts as "Flip (frames / layers)", and can be changed later in Preferences, under "Input".
+- **Told when a drawing cannot be read, and read again** — When a saved drawing cannot be read (its file was deleted, or another program is holding it), "Drawing not read" and how many stand at the foot of the canvas, and the app keeps reading again until it can. Drawing on such a drawing opens a window to choose from "Read again", "Load the last saved", "Restore from history", "Reset" and "Cancel". During an export you choose between "Read again" and "Export without it", and what was left out is told when the export ends.
+- **Open a .anicel by double-clicking it in Windows Explorer** — With Anicel from the Microsoft Store, double-clicking a .anicel file in Explorer now opens it (in the window already open, if there is one). ARM64 PCs now get an app built for ARM64.
+
+## Improved
+
+- **"Interface scale" has a new, smaller 100%** — The old 100% was too large, so what was 80% is now 100%. A device left at 100% draws its interface smaller, and one set to another value moves to the value nearest the size it showed (80% → 100%, 70% → 90%). On a first install, a phone starts at 70% and any other device at 100%. Change it in "Preferences", under "Display".
+- **The "Effects" menu laid out like After Effects** — The "Effects" menu is now three rows, "Presets", "Audio" and "Video", each opening as you hover. "Video" is sorted by After Effects' own categories and names (Blur & Sharpen, Color Correction, Keying, Text), with the plug-ins on this device at its end.
+  ![Before](effects-menu-before.png)
+  ![Now](effects-menu.png)
+- **"Color Key" is now "Linear Color Key"** — Its name and the way it works now match After Effects' Linear Color Key. It keys out blue as soon as it is put on, and has an "Effect Opacity" in place of its "Amount". Color keys in files made with 1.0.0 open looking as they did. The other way round, opening a file saved by this version in 1.0.0 leaves only this effect unread, and the file opens read-only.
+- **V for the line from the last stroke** — In every shortcut preset, "Line from the Last Stroke (hold)" moves from Z to V, so it no longer comes on by mistake while you press Ctrl+Z again and again. "Stamp", which had V, starts with no key and can be given one in the "Keyboard shortcuts" window.
+- **A number for a sound's "Offset"** — Each linked sound in the "Edit SE" window now has an "Offset" field, set by dragging or typing in frames or in seconds and koma. The block on the timeline moves along while you change it. The preview where you dragged a strip of the waveform is gone.
+  ![A linked sound in the "Edit SE" window](sound-offset.png)
+- **The ruler's menu opens by a double click on one cell** — So that resting on the ruler no longer brings up a menu, its menu now opens by a right-click or by pressing the same cell twice (on a cell with a marker this still opens the marker). Other menus opened by a long press come up only while you stay on the cell you pressed: not when you slide onto the next one, stop after scrolling, or zoom with two fingers.
+- **Cuts are pasted and duplicated just as you picked them** — Pasting or duplicating several cuts keeps the empty frames picked between and around them, linked cuts picked together stay linked even in another project, and a cut's guides come along. Before, the empty frames went and the cuts closed up, linked cuts came apart and the guides were left behind. "Convert to linked cut" now matches the original's guides, colour label, sheet and staff as well.
+- **Cutting and copying a range takes everything in it** — Camera keys and transitions (O.L, F.I, F.O) inside a range are now cut and copied too, and pasted at the same spacing. A range holding keys and no drawing works, and so does one started on the camera row. Before, only Delete took them; cut and copy were dimmed or left them out.
+- **The "Effects" and "Shiage" panels have buttons of their own** — In the factory layout, "Effects" and "Shiage" leave the "Onion skin" button on the right strip and stand under "Tool size" on the left strip, each as its own button, and "Stopwatch" moves to the button of "Timesheet" and "Conte Sheet". A saved layout stays as it was.
+  ![From the top: "Tool size", "Effects", "Shiage"](left-rail.png)
+- **"Tool library" goes narrower** — On a strip without "Tool settings", the panel can be narrowed until only the groups' pictures and the brush tips are left (beside "Tool settings" it stops at the width those settings need). The groups and the brushes give way together, and a name cut short is shown whole in its tooltip. Before, a panel narrowed about halfway had to be scrolled sideways.
+  ![As it starts](library-wide.png)
+  ![As narrow as it goes](library-narrow.png)
+- **The two buttons of "Tool settings" at the bottom** — "Reset brush to its initial settings" and "Brush Details" leave the ⋮ menu and stand as buttons under the settings.
+  ![Now](tool-settings-buttons.png)
+- **The "Cels" tab is now "Cels · Timesheet"** — The export window's tab names the timesheet too, so the XDTS and TDTS export is easier to find. What is inside it has not changed.
+  ![Now](export-tabs.png)
+- **Lighter drawing and playback** — The screen stalls for less time at the first stroke after the app starts, and there is less waiting as the pen lifts. Cuts whose camera zooms or moves play more lightly too. Picking a row or a frame redraws only what changed, not the whole timeline or conte panel, and entering a cut for the first time no longer stalls as long to work out its playback-ready bar.
+- **Large Gaussian Blurs are faster** — The larger the blur, the longer it used to take. Large values are now worked out much faster (Surface Pro 11, a 2340×1654 canvas, a blur of 500: 0.19 s to 0.03 s).
+- **The app stays usable while a large camera lens blur is worked out** — Camera Lens Blur is now worked out a little at a time, so a large radius no longer freezes the app meanwhile. The picture before it stays up until it is done.
+- **Less memory while dragging an effect's value** — Dragging the value of a blur or another effect for a while used to leave a picture of every value passed in memory; now only the current value's is kept.
+- **The AE Script export tells you what it left out** — What could not be carried to After Effects, such as plugins, cel numbers and a layer's clipping, and any blend mode replaced by the nearest one, are told with the layer's name when the export ends.
+- **A window closes the moment you press outside it** — Pressing outside a window or a list of buttons closes it at once, and so does a drag begun outside. The export window opens on the tab you last had open.
+- **One button to search the "Keyboard shortcuts" window by key** — Searching by key is now one button beside the search field: the key you are looking for is written on it, and pressing it lets the key go. Action names keep enough room not to fold over several lines, and the list scrolls sideways when the app's window is narrow.
+- **Permission windows on iPhone, iPad and Mac in the app's five languages** — The text asking for the microphone, camera or photos now follows the device's language, in Japanese, Korean, English, French or Simplified Chinese. It was in English only.
+- **The menu at the top of a Mac's screen in the app's language, and "Anicel" alone** — It holds Preferences, Hide and Quit, in the language the app speaks. Everything else is in the app's own menus and shortcuts; to minimize or go full screen, use the window's buttons or the app's. It was in English only, with items for things the app does not do.
+- **Told when a plugin needs a newer Anicel** — Installing a plugin that needs a later Anicel than this one now tells you which version it works from.
+- **Android: 64-bit devices only** — From 1.0.1 the app cannot be installed on 32-bit Android devices.
+- **CLIP STUDIO files open faster** — A .clip file with large pictures takes less time to open, and the screen stalls less while it does.
+- **Transform drags are lighter in cuts with many layers** — While you drag a picture with "Transform", the layers that do not move are drawn once and kept. In a cut of many overlapping layers, the picture trails your hand less.
+- **One preset file, .anipreset** — Exported palettes, shortcuts, company papers and effect presets are all .anipreset files now. Open one from the app or drop it there, and it joins the list of its kind. The .anipalette, .anishortcut and .anisheet files you exported before still open. Brushes stay .anibrush.
+- **Exported timesheets carry the camera and transitions** — Exported XDTS and TDTS files now carry the camera layer's moves and the cut's transitions (F.I, F.O, O.L). A TDTS also carries the timesheet memo.
+
+## Fixed
+
+- Drawing on a saved drawing that cannot be read for a moment no longer loses the original. It used to be read as empty and the first stroke laid over nothing, and the original was gone.
+- An undo that puts back several drawings now stops before it starts, and says so, when one of them cannot be read. It used to put back only half, or leave an empty drawing.
+- On Windows, TIFF pictures can now be imported, viewed and used as a brush tip. None of them would open.
+- On Android, a movie kept inside the project file now shows its picture. It used to show blank. Very small movies (such as 64×48) open too.
+- On Android tablets, the canvas no longer goes out on a frame with many onion skins on. Too much work was handed to the GPU at once; it is now split up.
+- On Android, an effect plugin the device cannot build no longer takes the canvas down with it. You are told why it cannot be used.
+- "Fill" now reads a drawing with a plugin on it just as the screen shows it. It read the drawing as it was before the plugin, and stopped somewhere other than the lines you see.
+- Strokes drawn one after another on a frame with a slow plugin now appear as you go on. None of them showed until your hand stopped.
+- On Galaxy Tab, wide blurs and large brushes with a picture tip now come out the same every time. Some pixels used to change a little each time they were drawn again.
+- Looping a cut with a long movie on it no longer slows down. Frames used to drop after about 20 seconds.
+- The view stays put when your palm or a finger touches the screen while you draw with a pen. It could slide, or turn to another frame, in the middle of a stroke.
+- The playhead and the picture on the canvas now change together as you move between frames and during playback. In the Timeline and Conte panels, the playhead could be ahead of the picture for a moment.
+- On Windows, the window no longer freezes for a moment when a video (MP4) export begins. It stood still for 0.1 to 0.3 seconds while the encoder started.
+- Playback now runs with a timesheet, conte sheet or viewer laid on the floor. The play button lit up, but playback stood on its first frame.
+- On a frame where you made a drawing and linked it, the rows below now show the right picture at once. The frame before used to stay on screen, and only where you drew a stroke changed.
+- Pasting a key now puts just that key on its frame and moves none after it. The keys after it used to be pushed back.
+  ![Before: pasted at frame 5, the later keys are pushed back](key-paste-before.png)
+  ![Now: only a key at frame 5](key-paste.png)
+- "Swap the reference" and "Refresh from file" on a reference row now apply to every linked row and undo in one step. Only the row you picked pointed at the new file, and a refresh brought the old picture back.
+- Turning an image row into an animation row (or back) now turns its attached layers with it. They used to keep the old icon and kind.
+- Moving to another frame by the ruler while typing text no longer confuses undo: the text is undone on the frame it was typed on. It used to be undone while you stood on the frame you had moved to.
+- What you confirm in the "Edit SE" window is now undone in one step. Each sound used to take one more.
+- Rows you picked stay picked after a menu opened by a right-click or a pen's long press is closed. The selection used to be dropped.
+- Pressing a cell of the conte sheet now stands you on that cell's own frame. In a cut joined by an O.L you used to land that much too early.
+- On the conte sheet, the picture of a cut whose camera moves now fits into the room left. It used to take one row more than it needed and go to the next page. When a wide picture covers most of the "ACTION" column, the words now move below it.
+- When a line carries on into a cut where its mark (such as OFF) changes, the conte sheet now closes the line and writes the speaker and the mark again. The mark was missing from the part carried on.
+- The letters of a long SE block now always stand on a whole koma. They used to fall between two, so they vanished at a cut's edge or crossed a line of the paper.
+- With the onion skin placed "On top", its ghosts now lie over SE name tags too. The tags used to cover them.
+- Stepping to the previous or next block now works on the conte panel's "ACTION" row too. Nothing happened before; the playhead and the end line also no longer cross the empty space above that row.
+- Dragging with the pen or mouse held down no longer brings up tooltips along the way. Every cell you passed used to show its own.
+- Holding a finger or pen on a button, bar or dimmed cell now shows its tooltip. The slightest tremble used to stop it.
+- The message saying why a stroke cannot be drawn now stands above the pointer. It stood below and to the right, under the hand holding the pen.
+- On Windows, pressing a button that opens a file window with the pen no longer makes the system beep. It beeped each time the window came up.
+- In the export window, Enter now presses the button that has the focus. Nothing happened before.
+- Pressing Enter with a name left empty now keeps the window open and the cursor in the field. The "Instruction" window also no longer throws away a nameless mark without a word.
+- Holding Shift in the "Keyboard shortcuts" window no longer makes it lag. The whole window was drawn again and again while a key was held.
+- The first brush groups, palette and new project are now named in the language you pick on the first launch. They used to stay in the device's language.
+- Previews and sheets keep their size when there is only one picture or one page. The bar below used to come and go as you moved through the export window's list or as a conte or timesheet grew a page.
+- On tablets, the debug window no longer covers the top strip's buttons. "Project" and "Settings" could not be pressed. In the errors and file places it lists, your user folder's name is now written as ~, so a screenshot you send does not show it.
+- In a file saved with a folder or the camera row picked, "Free Transform" and the commands that clear or paste pixels work as soon as it opens. They did nothing until a row with drawings had been picked once.
+- A blur on a folder now spreads past the edge of the paper. It used to be cut straight at that edge, and even within the paper when the folder was inside another folder with an effect.
+- A layer with a Camera Lens Blur can be moved or turned and still use a folder with an effect as its blur map. That frame used not to be drawn.
+- On a phone held upright, the bars of the "Onion skin" panel are wide enough to grab. They were too narrow.
+- Where the onion skin drawings after the current one overlap, the nearer now lies on top. The farther one did.
+- A project recovered from an interrupted save is no longer asked about once you have saved it. The "Project not saved" window used to come up at every launch even after that.
+- An exported XDTS now shows PAN and other instructions by name in Toei Animation's digital timesheet. One with a start and end name was drawn as a fade-in, and empty dialogue cells printed "SYMBOL_NULL_CELL".
+- The sound of an MP4 exported on Windows now lines up with the picture in After Effects. It played about 0.02 seconds early.
+- A row handed over by the AE Script now has the same opacity as in the app. A 50% row came out at 25% in After Effects.
+- On Android, a video export now runs to the end even while the device is busy. It failed partway as soon as the encoder fell a little behind.
+- Rasterizing or merging a layer that reads a blur map, or baking its effects, keeps the picture as it was shown. It came out different where the map was a folder or stood in a folder that moves, and merging left the map out.
+- Holding Alt for the Eyedropper leaves an open "Transform" box as it is. Pressing Alt used to apply the transform at once, so Esc could no longer cancel it, and so did switching windows with Alt+Tab.
+- When a device fails to draw a piece of the picture just after the pen is lifted, that piece is drawn again. On rare occasions another picture could stay in its place and be saved.
