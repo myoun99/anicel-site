@@ -20,6 +20,10 @@ We heard that you want to adjust how many onion skin drawings show, and changed 
 - **Onion skin starts with four drawings each way** — It used to show only one before and one after. It now shows four before and four after, the farther the fainter. Settings you have already changed stay as they are. The number of drawings, their colors and their opacity are set in the "Onion skin" panel. In the factory layout, the "Onion skin" button on the right strip opens it.
 - **The bars can be grabbed on a phone held upright** — The bars of the "Onion skin" panel were too narrow there. They are wide enough now.
 
+We heard that it was hard to tell what the brush size's − and + buttons go by, and put it on the buttons.
+
+- **The brush size's − and + say what they follow** — Hover over a button, or press and hold it, and its tooltip says that it follows the sizes in the "Tool size" panel. The order of the sizes has not changed.
+
 We heard that the Android app from our site would not open, and replaced the file.
 
 - **The Android app on our site was replaced (December 19)** — The 1.0.0 file we first put up opened onto a notice to get the app from Google Play instead. If you have that file, download it again and install it over the old one, with no need to remove that first.
@@ -48,6 +52,7 @@ We heard that the Android app from our site would not open, and replaced the fil
 - **The timesheet as a TDTS file** — "Timesheet format" in the export window's "Cels · Timesheet" tab now offers "TDTS". Where an XDTS export is two files, one for ACTION and one for CELL, a TDTS holds both in one, with the dialogue, camera work, ringed numbers and books. A group of linked cuts goes out as one file with a sheet for each cut. DF, FOG, Blur, S.I and instructions you made yourself are not written in the camera work. The sheet always has at least cels A to G, two SE columns and two camera columns, and the episode, its title and the artist go in their own boxes. In the preview you can turn through the sheets of linked cuts.
   ![The timesheet format in the export window](export-tdts.png)
 - **Add your sheet to a TDTS you were given, as a tab** — With "Timesheet format" on "TDTS", pick "Tab in an existing file" and your timesheet goes into the same cut's sheet in the file you were given, as a new tab named by the label you picked. What was there stays as it is, and the result is saved as a new file, never over the one you were given. If a tab of that name is already there, you are asked whether to replace it or add another.
+- **End file names with the letters of the process label** — Under "Naming" in the export window's "Cels · Timesheet" tab, set "Suffix" to "Process label" and each correction gets its own letters: LO goes out as A1.png, the director's correction of LO as A1e.png. It starts as before, with the suffix you type yourself.
 - **A "Strength" for direction blocks** — Blur, DF, FOG and S.I blocks on a direction layer can now be given a "Strength" (Weak, Medium or Strong). It is written after the name on the timeline block and on the timesheet (paper and XDTS), in the sheet's language, like "DF(強)"; with none picked only the name is written, as before. Blocks of different strengths are different drawings. The instruction list of a new project now has Blur and no longer has PAN UP, PAN DOWN and 回転 (projects you already made keep their list, and the 回転 a turning camera writes on the sheet stays).
   ![A DF block set to strong](direction-strength.png)
 - **The conte sheet follows the playhead** — The "Conte Sheet" panel turns to the page of the cell the playhead is on and washes that cell's cut name and time in a light accent colour, as the timesheet does its current row (the picture is left clear). It does so during playback too. The "Timesheet" panel now works the same way and follows when nothing is playing as well. Both move only when the playhead comes onto another page or cut, so scrolling to another page during playback is no longer undone at once.
@@ -57,6 +62,7 @@ We heard that the Android app from our site would not open, and replaced the fil
   ![The tool modifiers in the keyboard shortcuts window](tool-modifiers.png)
 - **Pick the "1-finger drag" as you get started** — The "Getting started" window of the first launch now ends with "1-finger drag", under "Canvas touch". Pick "Touch drawing" there to draw with a finger right away, without a pen. It still starts as "Flip (frames / layers)", and can be changed later in Preferences, under "Input".
 - **Told when a drawing cannot be read, and read again** — When a saved drawing cannot be read (its file was deleted, or another program is holding it), "Drawing not read" and how many stand at the foot of the canvas, and the app keeps reading again until it can. Drawing on such a drawing opens a window to choose from "Read again", "Load the last saved", "Restore from history", "Reset" and "Cancel". During an export you choose between "Read again" and "Export without it", and what was left out is told when the export ends.
+- **Told why a movie cannot be read, too** — When the file of a movie you placed is gone, or this device cannot open it, its row's block turns red and the canvas says why. An export asks whether to read it again or go on without it. Opened in the "Viewer" panel, the movie says which format it is and what to convert it to. It used to show blank, and was exported that way, without a word.
 - **Open a .anicel by double-clicking it in Windows Explorer** — With Anicel from the Microsoft Store, double-clicking a .anicel file in Explorer now opens it (in the window already open, if there is one). ARM64 PCs now get an app built for ARM64.
 
 ## Improved
@@ -74,9 +80,11 @@ We heard that the Android app from our site would not open, and replaced the fil
 - **Cutting and copying a range takes everything in it** — Camera keys and transitions (O.L, F.I, F.O) inside a range are now cut and copied too, and pasted at the same spacing. A range holding keys and no drawing works, and so does one started on the camera row. Before, only Delete took them; cut and copy were dimmed or left them out.
 - **The "Effects" and "Shiage" panels have buttons of their own** — In the factory layout, "Effects" and "Shiage" leave the "Onion skin" button on the right strip and stand under "Tool size" on the left strip, each as its own button, and "Stopwatch" moves to the button of "Timesheet" and "Conte Sheet". A saved layout stays as it was.
   ![From the top: "Tool size", "Effects", "Shiage"](left-rail.png)
-- **"Tool library" goes narrower** — On a strip without "Tool settings", the panel can be narrowed until only the groups' pictures and the brush tips are left (beside "Tool settings" it stops at the width those settings need). The groups and the brushes give way together, and a name cut short is shown whole in its tooltip. Before, a panel narrowed about halfway had to be scrolled sideways.
+- **"Tool library" goes narrower** — The panel can be narrowed until only the groups' pictures and the brush tips are left. The groups and the brushes give way together, and a name cut short is shown whole in its tooltip. Before, a panel narrowed about halfway had to be scrolled sideways.
   ![As it starts](library-wide.png)
   ![As narrow as it goes](library-narrow.png)
+- **The left and right strips narrow to the same width** — A strip holding "Tool settings" used to stop at a set width, so the left one could not be narrowed as the app first lays it out. Every strip now goes as narrow, and settings that do not fit are scrolled sideways.
+- **The bottom panel opens at a third of the window** — On the first launch, the bottom panel with the timeline used to stand up to half of the window. If you have already changed its height, it stays as you left it.
 - **The two buttons of "Tool settings" at the bottom** — "Reset brush to its initial settings" and "Brush Details" leave the ⋮ menu and stand as buttons under the settings.
   ![Now](tool-settings-buttons.png)
 - **Lighter drawing and playback** — The screen stalls for less time at the first stroke after the app starts, and there is less waiting as the pen lifts. Cuts whose camera zooms or moves play more lightly too. Picking a row or a frame redraws only what changed, not the whole timeline or conte panel, and entering a cut for the first time no longer stalls as long to work out its playback-ready bar.
@@ -151,3 +159,7 @@ We heard that the Android app from our site would not open, and replaced the fil
 - When a device fails to draw a piece of the picture just after the pen is lifted, that piece is drawn again. On rare occasions another picture could stay in its place and be saved.
 - On Windows, Cancel now works at once while a video export runs through frames of the same picture. It used to go on to the end.
 - After a cancelled video export, you are told that the part made was kept only when it was. It used to say so even when nothing was left.
+- The bottom panel no longer jumps the first time you drag its height. In a very tall or a short window it went to another height as soon as you pulled it.
+- On Windows, an MP4 written by a screen recorder or a streaming program now shows its picture at any frame. It used to stop when you went to the middle.
+- On Windows, some MP4s were read with fewer or more frames than they have, their pictures two frames off. They are now read as they are.
+- A floating window, such as "Brush Details", now stays under the cursor as you drag it. It used to move less than the cursor, and heavily.
