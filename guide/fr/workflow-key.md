@@ -18,53 +18,51 @@ Un nom qui finit par **e** prend l'étiquette de la mise en scène, par **s** ce
 ![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **Projet** › **Ouvrir un fichier** › **Fichiers** · **Vers** › **Nouveau calque** › **Importer** → [Panneau Médias et import](/fr/media-pool)
 <!-- /step -->
 
-## 3. Les attacher au layout
+## 3. Le calque de correction
 
-Faites glisser sur le nom de la ligne de correction pour la sélectionner, puis faites-la glisser de nouveau et déposez-la sur la ligne du layout de la même cellulo. Elle devient un calque attaché. → [Calques attachés](/fr/attach-layers)
+Sélectionnez la ligne du layout et créez au-dessus un calque attaché synchronisé. Ses blocs suivent ceux du layout, en durée comme en place. → [Calques attachés](/fr/attach-layers)
+
+<!-- step:correction-layer -->
+![](img/icon-add-layer-attach-above.png ':class=icon :no-zoom') **Nouveau calque** › **Calque attaché synchronisé au-dessus** · **Repère de calque** › **Layout** › **Mise en scène** → [Calques attachés](/fr/attach-layers)
+<!-- /step -->
 
 ## 4. Sur les dessins corrigés
 
 ![](img/corrections-attached.png)
 
-Réglez leur durée, puis cliquez sur une case vide pour annuler la sélection. Faites glisser sur un bloc pour le sélectionner, puis faites-le glisser jusqu'au même numéro du layout.
+Sur la ligne importée, faites glisser sur un bloc pour le sélectionner, puis faites-le glisser sur le bloc du même numéro du calque de correction. L'image s'y déplace. Une fois tout déplacé, faites glisser sur le nom de la ligne vide pour la sélectionner et supprimez-la.
 
-<!-- step:corrections-timing -->
-![](img/icon-set-comma-3-button.png ':class=icon :no-zoom') **Image** › **Sélectionner toute la ligne** · **Régler sur 3 commas** → [Timeline](/fr/timeline)
+<!-- step:empty-row -->
+![](img/icon-shared-delete-button.png ':class=icon :no-zoom') **Supprimer** → [Les calques en bref](/fr/layers)
 <!-- /step -->
 
 ## 5. Le calque des clés
 
-Donnez-lui le nom de cellulo du layout (**A**) et désactivez la colonne feuille de temps sur la ligne du layout : la feuille ne garde que les clés. → [Les calques en bref](/fr/layers)
+Créez un autre calque attaché synchronisé au-dessus du calque de correction et choisissez l'étiquette des clés.
 
 <!-- step:key-layer -->
-![](img/icon-timeline-toolbar-add-layer-button.png ':class=icon :no-zoom') **Nouveau calque** · **Repère de calque** › **Animation clé** · **Modifier** → [Calques d'animation](/fr/animation-layers)
+![](img/icon-add-layer-attach-above.png ':class=icon :no-zoom') **Nouveau calque** › **Calque attaché synchronisé au-dessus** · **Repère de calque** › **Animation clé** → [Calques attachés](/fr/attach-layers)
 <!-- /step -->
 
 ## 6. Dessiner les clés par-dessus les corrections
 
 ![](img/key-drawn.png)
 
-Baissez l'opacité des lignes du layout et des corrections pour voir au travers. → [Les calques en bref](/fr/layers)
+Baissez l'opacité des lignes du layout et des corrections pour voir au travers. Aucun bloc à créer : dessinez directement sur chaque dessin du layout. → [Les calques en bref](/fr/layers)
 
 <!-- step:key-onion -->
 ![](img/icon-rail-onion-skin-button.png ':class=icon :no-zoom') **Activer/désactiver la pelure d'oignon** → [Pelure d'oignon](/fr/onion-skin)
 <!-- /step -->
 
 <!-- step:key-draw -->
-![](img/icon-new-frame-button.png ':class=icon :no-zoom') **Nouvelle image** · **Outil pinceau** → [Timeline](/fr/timeline)
+![](img/icon-tool-brush-button.png ':class=icon :no-zoom') **Outil pinceau** → [Pinceaux](/fr/brushes)
 <!-- /step -->
 
-## 7. Nommer les dessins
-
-Un dessin sans nom compte comme un repère d'intervalle et ne sort pas en cellulo.
-
-<!-- step:key-names -->
-![](img/icon-shared-auto-name-button.png ':class=icon :no-zoom') **Image** › **Sélectionner toute la ligne** · **Nommer automatiquement** → [Timeline](/fr/timeline)
-<!-- /step -->
-
-## 8. Exporter les cellulos
+## 7. Exporter les cellulos
 
 ![](img/export-key.png)
+
+Avec l'étiquette des clés, seules les clés sortent, sous les noms du layout (**A1 · A2 · A3**).
 
 <!-- step:key-export -->
 ![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **Projet** › **Exporter** › **Cellulos** · **Étiquette** › **Animation clé** → [Export](/fr/export)
