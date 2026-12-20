@@ -20,6 +20,7 @@
     <nav class="site-nav">
       <a href="guide/"><span data-lang="ja">使い方</span><span data-lang="ko">사용법</span><span data-lang="en">Guide</span><span data-lang="fr">Guide</span><span data-lang="zhHans">使用指南</span></a>
       <a href="updates.html"><span data-lang="ja">更新履歴</span><span data-lang="ko">업데이트 내역</span><span data-lang="en">Updates</span><span data-lang="fr">Mises à jour</span><span data-lang="zhHans">更新记录</span></a>
+      <a href="roadmap.html"><span data-lang="ja">ロードマップ</span><span data-lang="ko">로드맵</span><span data-lang="en">Roadmap</span><span data-lang="fr">Feuille de route</span><span data-lang="zhHans">路线图</span></a>
     </nav>
     <div class="lang-switch" role="group" aria-label="Language">
       <button type="button" data-set-lang="ja" aria-pressed="true">日本語</button>
@@ -58,30 +59,10 @@
 
 <!-- The number moves when a page needs something new of the script: a visitor
      back within the host's ten minutes of cache would meet the old one. -->
-<script src="launch.js?2"></script>
+<script src="lang.js"></script>
+<script src="launch.js?3"></script>
+<script src="picture-view.js"></script>
 <script>
-  const buttons = document.querySelectorAll('[data-set-lang]');
-  // A code is the app's own name for a language (AppLanguage.name, the
-  // guide's folder names too); <html lang> takes its BCP 47 tag, which
-  // differs only for Chinese — the tag is what picks a Chinese face.
-  const tagOf = (lang) => (lang === 'zhHans' ? 'zh-Hans' : lang);
-  const apply = (lang) => {
-    document.documentElement.lang = tagOf(lang);
-    buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.setLang === lang)));
-    try { localStorage.setItem('anicel-lang', lang); } catch (_) {}
-  };
-  buttons.forEach((b) => b.addEventListener('click', () => apply(b.dataset.setLang)));
-  try {
-    const saved = localStorage.getItem('anicel-lang');
-    const reader = navigator.language;
-    if (saved) apply(saved);
-    else if (reader.startsWith('ko')) apply('ko');
-    else if (reader.startsWith('fr')) apply('fr');
-    // Every Chinese reads 简体, as in the app (AppLanguage.languageCode, F-157).
-    else if (reader.startsWith('zh')) apply('zhHans');
-    else if (!reader.startsWith('ja')) apply('en');
-  } catch (_) {}
-
   // Each build's notes are the very file the app shows in its launch window
   // (assets/launch/<language>/whats_new.md), copied here by the release
   // round under launch/<build>/ — written once, read in both places.
@@ -93,6 +74,9 @@
   const NONE = {
     ja: 'まだありません。', ko: '아직 없습니다.', en: 'Nothing yet.',
     fr: 'Rien pour le moment.', zhHans: '暂无记录。',
+  };
+  const SOON = {
+    ja: 'リリース予定', ko: '출시 예정', en: 'Coming soon', fr: 'À venir', zhHans: '即将发布',
   };
   const DATE = {
     ja: 'ja-JP', ko: 'ko-KR', en: 'en-GB', fr: 'fr-FR', zhHans: 'zh-Hans-CN',
@@ -123,21 +107,25 @@
   (async () => {
     const rail = document.getElementById('build-rail');
     const root = document.getElementById('builds');
-    let builds = [];
-    try {
-      const r = await fetch('launch/builds.json', { cache: 'no-cache' });
-      if (r.ok) builds = await r.json();
-    } catch (_) {}
+    const json = (url) => fetch(url, { cache: 'no-cache' }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+    const [listed, next] = await Promise.all([json('launch/builds.json'), json('launch/next/version.json')]);
+    const builds = listed || [];
+    // The version still being made stands first (유저 2026-12-20: 「출시예정
+    // 이런식으로 묶으면 유저가 뭐 추가될지도 기대가능하고 좋아보이는데」), told by
+    // launch/next/ as a build is by its own folder. A build that carries its
+    // version takes its place, so going out takes the word away.
+    if (next && !builds.some((b) => b.version === next.version)) builds.unshift({ n: 'next', version: next.version, soon: true });
     if (!builds.length) {
       root.innerHTML = `<p>${inEach((l) => NONE[l])}</p>`;
       return;
     }
     const dayOf = (b, l) => new Date(`${b.date}T00:00:00`)
       .toLocaleDateString(DATE[l], { year: 'numeric', month: 'long', day: 'numeric' });
-    const nameOf = (b, l) => `${b.version ? `${b.version} · ` : ''}${BUILD[l]} ${b.n}`;
+    const nameOf = (b, l) => (b.soon ? b.version : `${b.version ? `${b.version} · ` : ''}${BUILD[l]} ${b.n}`);
+    const whenOf = (b, l) => (b.soon ? SOON[l] : dayOf(b, l));
     rail.innerHTML = builds.map((b) =>
       `<li><a href="#build-${b.n}" data-build="${b.n}">` +
-      inEach((l) => `<b>${nameOf(b, l)}</b><small>${dayOf(b, l)}</small>`) +
+      inEach((l) => `<b>${nameOf(b, l)}</b><small>${whenOf(b, l)}</small>`) +
       '</a></li>').join('');
 
     const newest = builds.find((b) => b.files);
@@ -153,8 +141,11 @@
     // made while an earlier one is still on its way is the one that shows.
     const notes = new Map();
     let shown = null;
+    // A platform that followed later has a number of its own, in the name of
+    // its file: the app on it asks for its notes by that one.
+    const isOf = (b, n) => String(b.n) === n || Object.values(b.files || {}).some((f) => f.includes(`-${n}.`));
     const show = async (n, picked) => {
-      const b = builds.find((x) => String(x.n) === n) || builds[0];
+      const b = builds.find((x) => isOf(x, n)) || builds[0];
       shown = b.n;
       rail.querySelectorAll('a').forEach((a) => {
         if (a.dataset.build === String(b.n)) a.setAttribute('aria-current', 'page');
@@ -165,15 +156,16 @@
       }
       const texts = await notes.get(b.n);
       if (shown !== b.n) return;
-      const head = inEach((l) => `${nameOf(b, l)} · ${dayOf(b, l)}`);
-      const body = LANGS.map((l, i) => (texts[i] ? `<div data-lang="${l}">${render(texts[i])}</div>` : '')).join('');
+      const head = inEach((l) => `${nameOf(b, l)} · ${whenOf(b, l)}`);
+      const body = LANGS.map((l, i) => (texts[i] ? `<div data-lang="${l}">${render(texts[i], `launch/${b.n}/${l}/`)}</div>` : '')).join('');
       root.innerHTML = `<h2>${head}</h2>${filesOf(b)}${body}`;
       // Picked far down a long build's notes: the next starts at its top.
       if (picked && root.getBoundingClientRect().top < 0) {
         window.scrollTo({ top: window.scrollY + root.getBoundingClientRect().top - 24 });
       }
     };
-    const named = () => (location.hash.match(/^#build-(\d+)$/) || [])[1];
+    window.AnicelPictureView.watch('.build-shown .pictures img');
+    const named = () => (location.hash.match(/^#build-(\d+|next)$/) || [])[1];
     window.addEventListener('hashchange', () => show(named(), true));
     show(named(), false);
   })();

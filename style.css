@@ -178,6 +178,20 @@ section p { margin: 0 0 1rem; }
 
 .build-shown h2 { margin: 0 0 1rem; font-size: 1.25rem; }
 .build-shown [data-lang] > h3:first-child { display: none; }
+/* The app's own screens under what they show, each over its words, beside
+   each other where the column has the room; a click shows one at its own
+   size. */
+.pictures { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 0.6rem 0 1.25rem; }
+.pictures figure { flex: 0 1 auto; min-width: 0; max-width: 100%; margin: 0; }
+.pictures img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}
+.pictures figcaption { font-size: 0.8rem; line-height: 1.5; color: var(--text-muted); }
+
 .build-files { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
 .build-files b { font-weight: 600; }
 .build-older { font-size: 0.9rem; color: var(--mark); }
