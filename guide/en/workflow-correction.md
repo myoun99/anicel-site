@@ -12,30 +12,18 @@ Match the size of the pictures you received.
 
 ## 2. Bring in the material
 
-### When you received a cut folder
+### Open the cut folder
+
+A cut usually comes as a folder of pictures.
 
 <!-- step:material-folder -->
 ![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **Project** › **Open Folder** → [Media panel and import](/en/media-pool)
 <!-- /step -->
 
-### When you received picture files
+### Pick the files yourself
 
 <!-- step:material-files -->
 ![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **Project** › **Open File** › **Files** → [Media panel and import](/en/media-pool)
-<!-- /step -->
-
-### When you received a .clip or .tvpp
-
-It opens as a project, its layers and timing with it: go on from **6. Play it**.
-
-<!-- step:material-document -->
-![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **Project** › **Open File** › **Files** → [TVPaint and CLIP STUDIO files](/en/files?id=other-apps)
-<!-- /step -->
-
-### When the timesheet is a photo or a PDF
-
-<!-- step:material-sheet -->
-![](img/icon-rail-group-rail-R5.png ':class=icon :no-zoom') **Sub Viewer** › **Open File** → [Media panel and import](/en/media-pool)
 <!-- /step -->
 
 ## 3. The import window
@@ -61,7 +49,7 @@ Drag on the name of the empty **A** row that was there from the start to select 
 
 ![](img/material-timed.png)
 
-Set the length of the whole row at once, then drag the end of a block for the drawings the timesheet holds longer or shorter.
+Set the length of the whole row at once, then drag the end of a block for the drawings held longer or shorter.
 
 <!-- step:timing -->
 ![](img/icon-set-comma-3-button.png ':class=icon :no-zoom') **Frame** › **Select whole row** · **Set 3 Commas** → [Timeline](/en/timeline)
@@ -95,8 +83,8 @@ Select the row to correct and attach a correction layer above it. For an animati
 
 ![](img/export-correction.png)
 
-With the correction picked as the label, only the corrected drawings go out as cels. The timesheet goes out with them. To end their names with a letter, as in **A3e**, write it in **Suffix** under **Naming**.
+With the correction picked as the label, only the corrected drawings go out as cels. If you did not change the timesheet, turn **Timesheet** off under **Kinds to export**; export it too when it is needed.
 
 <!-- step:correction-export -->
-![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **Project** › **Export** › **Cels** · **Label** › **Layout** › **Direction** → [Export](/en/export)
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **Project** › **Export** › **Cels** · **Label** › **Layout** › **Direction** · **Kinds to export** › **Timesheet** → [Export](/en/export)
 <!-- /step -->

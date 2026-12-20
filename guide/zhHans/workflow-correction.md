@@ -12,30 +12,18 @@
 
 ## 2. 导入素材
 
-### 收到的是镜头文件夹
+### 打开镜头文件夹
+
+镜头通常以装有画稿的文件夹送来。
 
 <!-- step:material-folder -->
 ![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **项目** › **打开文件夹** → [媒体面板与导入](/zhHans/media-pool)
 <!-- /step -->
 
-### 收到的是多张图片
+### 自己选择文件打开
 
 <!-- step:material-files -->
 ![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **项目** › **打开文件** › **文件** → [媒体面板与导入](/zhHans/media-pool)
-<!-- /step -->
-
-### 收到的是 .clip 或 .tvpp
-
-会作为项目打开，图层和时间都已带入，从 **6. 播放** 继续即可。
-
-<!-- step:material-document -->
-![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **项目** › **打开文件** › **文件** → [TVPaint 和 CLIP STUDIO 文件](/zhHans/files?id=other-apps)
-<!-- /step -->
-
-### 摄影表是照片或 PDF
-
-<!-- step:material-sheet -->
-![](img/icon-rail-group-rail-R5.png ':class=icon :no-zoom') **副查看器** › **打开文件** → [媒体面板与导入](/zhHans/media-pool)
 <!-- /step -->
 
 ## 3. 导入窗口
@@ -61,7 +49,7 @@
 
 ![](img/material-timed.png)
 
-先统一整行的长度，长度不同的画稿再拖动块的末端，对照摄影表调整。
+先统一整行的长度，长度不同的画稿再拖动块的末端调整。
 
 <!-- step:timing -->
 ![](img/icon-set-comma-3-button.png ':class=icon :no-zoom') **帧** › **选择整行** · **设为 3 格** → [时间轴](/zhHans/timeline)
@@ -95,8 +83,8 @@
 
 ![](img/export-correction.png)
 
-标签选为修正后，只有修正过的画稿作为赛璐珞导出，摄影表也会一起导出。要像 **A3e** 这样在名称末尾加字母，请写在 **命名** 的 **后缀** 里。
+标签选为修正后，只有修正过的画稿作为赛璐珞导出。没有改过摄影表时，在 **导出种类** 里关掉 **摄影表**，需要时也导出摄影表。
 
 <!-- step:correction-export -->
-![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **项目** › **导出** › **赛璐珞** · **标签** › **设计稿** › **演出** → [导出](/zhHans/export)
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **项目** › **导出** › **赛璐珞** · **标签** › **设计稿** › **演出** · **导出种类** › **摄影表** → [导出](/zhHans/export)
 <!-- /step -->

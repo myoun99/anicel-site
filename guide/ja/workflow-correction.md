@@ -12,30 +12,18 @@
 
 ## 2. 素材を読み込む
 
-### カットフォルダで受け取ったとき
+### カットフォルダで開く
+
+カットはふつう、絵の入ったフォルダで届きます。
 
 <!-- step:material-folder -->
 ![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **プロジェクト** › **フォルダを開く** → [メディアパネルとインポート](/ja/media-pool)
 <!-- /step -->
 
-### 画像ファイルで受け取ったとき
+### ファイルを選んで開く
 
 <!-- step:material-files -->
 ![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **プロジェクト** › **ファイルを開く** › **ファイル** → [メディアパネルとインポート](/ja/media-pool)
-<!-- /step -->
-
-### .clip・.tvpp で受け取ったとき
-
-プロジェクトとして開きます。レイヤーとタイミングは入っているので、**6. 再生** から続けます。
-
-<!-- step:material-document -->
-![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **プロジェクト** › **ファイルを開く** › **ファイル** → [TVPaint・CLIP STUDIO のファイル](/ja/files?id=other-apps)
-<!-- /step -->
-
-### シートを写真・PDF で受け取ったとき
-
-<!-- step:material-sheet -->
-![](img/icon-rail-group-rail-R5.png ':class=icon :no-zoom') **サブビューア** › **ファイルを開く** → [メディアパネルとインポート](/ja/media-pool)
 <!-- /step -->
 
 ## 3. インポート画面
@@ -61,7 +49,7 @@
 
 ![](img/material-timed.png)
 
-行全体の長さをまとめて合わせ、長さの違う絵はブロックの端をドラッグしてシートどおりにします。
+行全体の長さをまとめて合わせ、長さの違う絵はブロックの端をドラッグして合わせます。
 
 <!-- step:timing -->
 ![](img/icon-set-comma-3-button.png ':class=icon :no-zoom') **フレーム** › **行全体を選択** · **3コマに設定** → [タイムライン](/ja/timeline)
@@ -95,8 +83,8 @@
 
 ![](img/export-correction.png)
 
-ラベルで修正を選ぶと、修正した絵だけがセルで出ます。タイムシートもいっしょに出ます。**A3e** のように名前の終わりに文字を付けるには、**命名** の **接尾辞** に書きます。
+ラベルで修正を選ぶと、修正した絵だけがセルで出ます。タイムシートを直していなければ **書き出す種類** の **タイムシート** をオフにし、必要ならタイムシートも書き出します。
 
 <!-- step:correction-export -->
-![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **プロジェクト** › **書き出し** › **セル** · **ラベル** › **レイアウト** › **演出** → [書き出し](/ja/export)
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **プロジェクト** › **書き出し** › **セル** · **ラベル** › **レイアウト** › **演出** · **書き出す種類** › **タイムシート** → [書き出し](/ja/export)
 <!-- /step -->
