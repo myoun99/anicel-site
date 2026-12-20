@@ -18,53 +18,51 @@
 ![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **项目** › **打开文件** › **文件** · **放入** › **新图层** › **导入** → [媒体面板与导入](/zhHans/media-pool)
 <!-- /step -->
 
-## 3. 附到设计稿上
+## 3. 修正图层
 
-拖动修正行的名称选中它，再拖一次，放到设计稿中同一赛璐珞的行上，就会成为附属图层。→ [附属图层](/zhHans/attach-layers)
+选中设计稿的行，在上方添加同步附属图层。长度和位置都跟随设计稿。→ [附属图层](/zhHans/attach-layers)
+
+<!-- step:correction-layer -->
+![](img/icon-add-layer-attach-above.png ':class=icon :no-zoom') **新建图层** › **在上方添加同步附属图层** · **图层标记** › **设计稿** › **演出** → [附属图层](/zhHans/attach-layers)
+<!-- /step -->
 
 ## 4. 移到所修正的画稿处
 
 ![](img/corrections-attached.png)
 
-统一长度后，点一下空帧取消选择，再逐个拖动块选中，再拖一次，移到设计稿中相同编号的上方。
+在导入的修正行上逐个拖动块选中，再拖一次，放到修正图层中相同编号的块上，画稿就移到那里。全部移完后，拖动空行的名称选中它并删除。
 
-<!-- step:corrections-timing -->
-![](img/icon-set-comma-3-button.png ':class=icon :no-zoom') **帧** › **选择整行** · **设为 3 格** → [时间轴](/zhHans/timeline)
+<!-- step:empty-row -->
+![](img/icon-shared-delete-button.png ':class=icon :no-zoom') **删除** → [图层一览](/zhHans/layers)
 <!-- /step -->
 
 ## 5. 原画图层
 
-名称与设计稿的赛璐珞名（**A**）保持一致，并关掉设计稿行的摄影表栏，让摄影表里只留原画。→ [图层一览](/zhHans/layers)
+在修正图层上方再添加一个同步附属图层，标签选原画。
 
 <!-- step:key-layer -->
-![](img/icon-timeline-toolbar-add-layer-button.png ':class=icon :no-zoom') **新建图层** · **图层标记** › **原画** · **编辑** → [动画图层](/zhHans/animation-layers)
+![](img/icon-add-layer-attach-above.png ':class=icon :no-zoom') **新建图层** › **在上方添加同步附属图层** · **图层标记** › **原画** → [附属图层](/zhHans/attach-layers)
 <!-- /step -->
 
 ## 6. 透过修正画原画
 
 ![](img/key-drawn.png)
 
-降低设计稿行和修正行的不透明度，就能透过去看到。→ [图层一览](/zhHans/layers)
+降低设计稿行和修正行的不透明度，就能透过去看到。不需要新建块，直接在设计稿每一张的位置上画。→ [图层一览](/zhHans/layers)
 
 <!-- step:key-onion -->
 ![](img/icon-rail-onion-skin-button.png ':class=icon :no-zoom') **切换洋葱皮** → [洋葱皮](/zhHans/onion-skin)
 <!-- /step -->
 
 <!-- step:key-draw -->
-![](img/icon-new-frame-button.png ':class=icon :no-zoom') **新建帧** · **画笔工具** → [时间轴](/zhHans/timeline)
+![](img/icon-tool-brush-button.png ':class=icon :no-zoom') **画笔工具** → [画笔](/zhHans/brushes)
 <!-- /step -->
 
-## 7. 画稿名称
-
-没有名称的画稿被当作中间画标记，不会作为赛璐珞导出。
-
-<!-- step:key-names -->
-![](img/icon-shared-auto-name-button.png ':class=icon :no-zoom') **帧** › **选择整行** · **自动命名** → [时间轴](/zhHans/timeline)
-<!-- /step -->
-
-## 8. 导出赛璐珞
+## 7. 导出赛璐珞
 
 ![](img/export-key.png)
+
+标签选原画后，只导出原画，名称与设计稿相同（**A1 · A2 · A3**）。
 
 <!-- step:key-export -->
 ![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **项目** › **导出** › **赛璐珞** · **标签** › **原画** → [导出](/zhHans/export)
