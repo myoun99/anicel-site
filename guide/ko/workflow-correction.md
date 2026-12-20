@@ -12,30 +12,18 @@
 
 ## 2. 소재 불러오기
 
-### 컷 폴더로 받았을 때
+### 컷 폴더로 열기
+
+컷은 보통 그림과, 그림으로 된 타임시트가 함께 든 폴더로 옵니다.
 
 <!-- step:material-folder -->
 ![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **프로젝트** › **폴더 열기** → [미디어 패널과 임포트](/ko/media-pool)
 <!-- /step -->
 
-### 그림 여러 장으로 받았을 때
+### 직접 선택해서 열기
 
 <!-- step:material-files -->
 ![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **프로젝트** › **파일 열기** › **파일** → [미디어 패널과 임포트](/ko/media-pool)
-<!-- /step -->
-
-### .clip · .tvpp 파일로 받았을 때
-
-프로젝트로 열립니다. 레이어와 타이밍이 들어 있으니 **6. 재생** 부터 이어 갑니다.
-
-<!-- step:material-document -->
-![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **프로젝트** › **파일 열기** › **파일** → [TVPaint · CLIP STUDIO 파일](/ko/files?id=other-apps)
-<!-- /step -->
-
-### 시트를 사진 · PDF 로 받았을 때
-
-<!-- step:material-sheet -->
-![](img/icon-rail-group-rail-R5.png ':class=icon :no-zoom') **서브 뷰어** › **파일 열기** → [미디어 패널과 임포트](/ko/media-pool)
 <!-- /step -->
 
 ## 3. 임포트 창
@@ -44,6 +32,7 @@
 
 - **A1 · A2 · A3** 처럼 번호만 다른 그림은 한 줄로 묶여 **A** 레이어의 1 · 2 · 3 이 됩니다.
 - 색 라벨은 폴더 이름의 공정(`_lo` · `_gen` …)을 따릅니다.
+- 타임시트 그림은 **넣을 곳** 을 **미디어** 로 바꿉니다. 타임라인에는 놓이지 않고 미디어 패널에 들어갑니다.
 
 <!-- step:import-window -->
 ![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **넣을 곳** › **새 레이어** · **레이어 마크** · **임포트** → [미디어 패널과 임포트](/ko/media-pool)
@@ -60,6 +49,12 @@
 ## 5. 타이밍
 
 ![](img/material-timed.png)
+
+타임시트 그림을 서브 뷰어에 띄워 놓고 봅니다.
+
+<!-- step:sheet-beside -->
+![](img/icon-rail-group-rail-R3.png ':class=icon :no-zoom') **미디어** › **서브 뷰어에서 열기** → [미디어 패널과 임포트](/ko/media-pool)
+<!-- /step -->
 
 줄 전체의 길이를 한 번에 맞추고, 길이가 다른 그림은 블록 끝을 끌어 시트대로 맞춥니다.
 
@@ -95,8 +90,8 @@
 
 ![](img/export-correction.png)
 
-라벨을 수정으로 고르면 수정한 그림만 셀로 나갑니다. 타임시트도 함께 나갑니다. **A3e** 처럼 이름 끝에 글자를 붙이려면 **이름 규칙** 의 **접미사** 에 적습니다.
+라벨을 수정으로 고르면 수정한 그림만 셀로 나갑니다. 타임시트를 고치지 않았으면 **내보낼 종류** 에서 **타임시트** 를 끄고, 필요하면 타임시트도 출력합니다.
 
 <!-- step:correction-export -->
-![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **프로젝트** › **내보내기** › **셀** · **라벨** › **레이아웃** › **연출** → [출력](/ko/export)
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **프로젝트** › **내보내기** › **셀** · **라벨** › **레이아웃** › **연출** · **내보낼 종류** › **타임시트** → [출력](/ko/export)
 <!-- /step -->
