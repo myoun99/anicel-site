@@ -4,13 +4,19 @@ From a cut you received, laid on the timeline, to the corrections sent back.
 
 ## 1. Canvas size
 
-Match the size of the pictures you received.
+Match the size of the pictures you received. If you received a CLIP STUDIO or TVPaint file, start from step 2.
 
 <!-- step:cut-size -->
 ![](img/icon-cut-menu-button.png ':class=icon :no-zoom') **Cut** › **Canvas size** → [Canvas size per cut](/en/canvas-size)
 <!-- /step -->
 
 ## 2. Bring in the material
+
+### If there is a CLIP STUDIO or TVPaint file
+
+If you have a `.clip` or a `.tvpp`, open that file directly. It opens as a new project with its own layers, timing and canvas size, so skip steps 3 to 5 and go on to step 6. The original file is not changed.
+
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **Project** › **Open File** › **Files** → [Opening and saving](/en/files?id=other-apps)
 
 ### Open the cut folder
 

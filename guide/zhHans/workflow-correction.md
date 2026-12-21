@@ -4,13 +4,19 @@
 
 ## 1. 画布尺寸
 
-与收到的画稿保持相同尺寸。
+与收到的画稿保持相同尺寸。如果收到的是 CLIP STUDIO 或 TVPaint 文件，从第 2 步开始。
 
 <!-- step:cut-size -->
 ![](img/icon-cut-menu-button.png ':class=icon :no-zoom') **镜头** › **画布尺寸** → [各镜头的画布尺寸](/zhHans/canvas-size)
 <!-- /step -->
 
 ## 2. 导入素材
+
+### 有 CLIP STUDIO 或 TVPaint 文件时
+
+如果有 `.clip` 或 `.tvpp`，直接打开那个文件。它会作为新项目打开，图层、时间和画布尺寸都与文件相同，所以跳过第 3～5 步，直接到第 6 步。原文件不会改变。
+
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **项目** › **打开文件** › **文件** → [打开与保存](/zhHans/files?id=other-apps)
 
 ### 打开镜头文件夹
 

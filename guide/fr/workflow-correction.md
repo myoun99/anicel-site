@@ -4,13 +4,19 @@ D'un plan reçu, posé sur la timeline, aux corrections renvoyées.
 
 ## 1. Taille du canevas
 
-Réglez-la sur celle des images reçues.
+Réglez-la sur celle des images reçues. Si vous avez reçu un fichier CLIP STUDIO ou TVPaint, commencez à l'étape 2.
 
 <!-- step:cut-size -->
 ![](img/icon-cut-menu-button.png ':class=icon :no-zoom') **Plan** › **Taille du canevas** → [Taille du canevas par plan](/fr/canvas-size)
 <!-- /step -->
 
 ## 2. Importer le matériel
+
+### S'il y a un fichier CLIP STUDIO ou TVPaint
+
+Si vous avez un `.clip` ou un `.tvpp`, ouvrez directement ce fichier. Il s'ouvre comme nouveau projet, avec ses calques, son timing et sa taille de canevas : sautez les étapes 3 à 5 et passez à l'étape 6. Le fichier d'origine n'est pas modifié.
+
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **Projet** › **Ouvrir un fichier** › **Fichiers** → [Ouvrir et enregistrer](/fr/files?id=other-apps)
 
 ### Ouvrir le dossier du plan
 

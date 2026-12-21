@@ -4,13 +4,19 @@
 
 ## 1. カンバスサイズ
 
-受け取った絵と同じサイズに合わせます。
+受け取った絵と同じサイズに合わせます。CLIP STUDIO・TVPaint のファイルで受け取ったときは、2 から始めます。
 
 <!-- step:cut-size -->
 ![](img/icon-cut-menu-button.png ':class=icon :no-zoom') **カット** › **カンバスサイズ** → [カットごとのカンバスサイズ](/ja/canvas-size)
 <!-- /step -->
 
 ## 2. 素材を読み込む
+
+### CLIP STUDIO・TVPaint のファイルがあるとき
+
+`.clip` や `.tvpp` があれば、そのファイルをそのまま開きます。レイヤー・タイミング・カンバスサイズをそのまま持った新しいプロジェクトとして開くので、3〜5 は飛ばして 6 へ進みます。元のファイルは変わりません。
+
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **プロジェクト** › **ファイルを開く** › **ファイル** → [開く・保存](/ja/files?id=other-apps)
 
 ### カットフォルダで開く
 

@@ -4,13 +4,19 @@
 
 ## 1. 캔버스 크기
 
-받은 그림과 같은 크기로 맞춥니다.
+받은 그림과 같은 크기로 맞춥니다. 클립스튜디오 · TVPaint 파일로 받았으면 2번부터 시작합니다.
 
 <!-- step:cut-size -->
 ![](img/icon-cut-menu-button.png ':class=icon :no-zoom') **컷** › **캔버스 크기** → [컷별 캔버스 크기](/ko/canvas-size)
 <!-- /step -->
 
 ## 2. 소재 불러오기
+
+### 클립스튜디오 · TVPaint 파일이 있으면
+
+`.clip` 이나 `.tvpp` 가 있으면 그 파일을 바로 엽니다. 레이어 · 타이밍 · 캔버스 크기를 그대로 가진 새 프로젝트로 열리므로, 3~5번은 건너뛰고 6번으로 갑니다. 원본 파일은 바뀌지 않습니다.
+
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **프로젝트** › **파일 열기** › **파일** → [열기와 저장](/ko/files?id=other-apps)
 
 ### 컷 폴더로 열기
 
