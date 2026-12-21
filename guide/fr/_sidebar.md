@@ -26,6 +26,7 @@
     - [Caméra, direction, transition](/fr/camera-section)
     - [Effets et transformation](/fr/effects)
     - [Étiquettes de couleur et prises](/fr/layer-labels)
+    - [Couleur du calque](/fr/layer-color)
     - [Pelure d'oignon](/fr/onion-skin)
   - **Timeline et plans**
     - [Timeline](/fr/timeline)

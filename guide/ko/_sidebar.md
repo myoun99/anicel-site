@@ -26,6 +26,7 @@
     - [카메라 · 디렉션 · 트랜지션](/ko/camera-section)
     - [이펙트와 변형](/ko/effects)
     - [색 라벨과 테이크](/ko/layer-labels)
+    - [레이어 컬러](/ko/layer-color)
     - [어니언 스킨](/ko/onion-skin)
   - **타임라인과 컷**
     - [타임라인](/ko/timeline)

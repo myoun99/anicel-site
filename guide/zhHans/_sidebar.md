@@ -26,6 +26,7 @@
     - [Camera · Direction · Transition](/zhHans/camera-section)
     - [效果与变换](/zhHans/effects)
     - [颜色标签与镜次](/zhHans/layer-labels)
+    - [图层颜色](/zhHans/layer-color)
     - [洋葱皮](/zhHans/onion-skin)
   - **时间轴与镜头**
     - [时间轴](/zhHans/timeline)

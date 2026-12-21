@@ -26,6 +26,7 @@
     - [カメラ・ディレクション・トランジション](/ja/camera-section)
     - [エフェクトとトランスフォーム](/ja/effects)
     - [カラーラベルとテイク](/ja/layer-labels)
+    - [レイヤーカラー](/ja/layer-color)
     - [オニオンスキン](/ja/onion-skin)
   - **タイムラインとカット**
     - [タイムライン](/ja/timeline)

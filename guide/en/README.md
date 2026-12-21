@@ -22,6 +22,7 @@ From storyboard to compositing, a cut is worked on in one project file. New comp
 - Keep many cuts in one project, each with its own canvas size — [Canvas size per cut](/en/canvas-size)
 - Layers: animation, storyboard, image, folder, adjustment, SE, direction, camera and transition, plus attaches that ride a base layer — [Layers at a glance](/en/layers)
 - Put color labels and takes on layers and cuts — [Color labels and takes](/en/layer-labels)
+- Show a layer's drawing in two colors you choose, and keep the pairs you use often as presets — [Layer color](/en/layer-color)
 - See the timesheet, conte sheet and cut envelope while you work, and export them — [Timesheet, conte sheet, cut envelope](/en/sheets)
 - Lay sound files on SE layers, and record with the microphone — [Sound (SE) layers](/en/sound-layers) · [Playback and recording](/en/playback)
 - Import CLIP STUDIO (.sut) and Photoshop (.abr) brushes — [Brushes](/en/brushes)

@@ -26,6 +26,7 @@
     - [Camera, direction, transition](/en/camera-section)
     - [Effects and transform](/en/effects)
     - [Color labels and takes](/en/layer-labels)
+    - [Layer color](/en/layer-color)
     - [Onion skin](/en/onion-skin)
   - **Timeline and cuts**
     - [Timeline](/en/timeline)
