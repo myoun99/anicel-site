@@ -13,6 +13,8 @@ We heard that you want to open a digital timesheet (XDTS) together with its draw
 We heard that an attach layer should show in a color of its own, and made layer colors.
 
 - **Layer color** — Shows a layer in two colors: black in its layer color, white in its sub color, while the drawing itself stays as drawn. Turn it on from the "Layer" pill on the timeline, and keep the two colors you use often as a preset to apply them at once. Presets can be shared as files (.anipreset).
+  ![A shadow layer drawn in black, shown in blue](layer-color.png)
+  !["Layer Color" in the "Layer" pill](layer-color-menu.png)
 
 We heard that lines come out jerky, and changed two things.
 
