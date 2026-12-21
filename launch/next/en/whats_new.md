@@ -4,7 +4,9 @@
 
 We heard that you want to open a digital timesheet (XDTS) together with its drawings, and worked on both opening and exporting them.
 
-- **Open digital timesheets (XDTS and TDTS)** — Bring one in with your drawings and the timeline follows the sheet, along with the cut length, dialogue, camera moves and transitions. It can also be laid on a cut you already have.
+- **Open digital timesheets (XDTS and TDTS)** — Bring one in with your drawings and the timeline follows the sheet, along with the cut length, dialogue, camera moves and transitions.
+  ![A timeline laid out as the sheet says](sheet-timed.png)
+- **Open a timesheet by itself to retime the current cut** — On a cut that already has its drawings, open just one XDTS or TDTS: the drawings stay as they are, and their timing, the cut length, dialogue and camera change to match the sheet. Cels are matched by name, and you choose whether layers that aren't on the sheet are left alone, hidden or deleted.
 - **Exported timesheets carry the camera and transitions** — Exported XDTS and TDTS files now carry the camera layer's moves and the cut's transitions (F.I, F.O, O.L). A TDTS also carries the timesheet memo.
 - **An exported XDTS opens correctly in Toei Animation's digital timesheet** — PAN and other instructions show by name there. One with a start and end name was drawn as a fade-in, and empty dialogue cells printed "SYMBOL_NULL_CELL".
 - **The "Cels" tab is now "Cels · Timesheet"** — The export window's tab names the timesheet too, so the XDTS and TDTS export is easier to find. What is inside it has not changed.

@@ -23,6 +23,29 @@ Drop files onto the window, or use **Project** → **Open File** / **Open Folder
 - If a movie's frame rate differs from the project's, you are asked which to go by: keep the project's / fit the movie to the project / set the project to the movie's (the sound keeps its timing).
 - A row with one picture becomes an image layer, a row with several an animation layer; you can change it in the row's kind column.
 
+## Digital timesheets :id=digital-sheet
+
+> Available from version 1.0.1.
+
+![](img/import-sheet.png)
+
+Open an **XDTS** or **TDTS** and each sheet in it stands as one row; the timeline is laid out as the sheet says. It works the same with the pictures or with the sheet alone.
+
+- What it sets: how long each drawing is held, the cut's length and number, dialogue and sound effects, camera instructions and moves.
+- A column of the sheet goes on the layer of the same name. Opened with the pictures, it goes on those pictures.
+- **Into**: **Current cut** · **New cut** · the cut named after the sheet's number.
+- **Options**, when there are layers the sheet does not name: **Leave other layers** · **Hide other layers** · **Delete other layers**.
+
+### Open a sheet by itself to retime a cut
+
+This also works on a cut that already has its drawings. Open just the sheet with **Open file**, or drop it on the app, and import it with **Into** left at **Current cut**.
+
+![](img/sheet-timed.png)
+
+- The drawings stay as they are; their timing, the cut's length, dialogue and camera change to match the sheet.
+- A cel on the sheet goes on the frame of the same name. Frames the sheet does not use are not deleted.
+- One undo takes you back to before you opened it.
+
 ## The media panel
 
 ![](img/media-pool.png)

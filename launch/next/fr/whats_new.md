@@ -4,7 +4,9 @@
 
 Suite à un retour demandant d'ouvrir une feuille de temps numérique (XDTS) avec ses dessins, nous avons revu l'ouverture comme l'export.
 
-- **Ouvrez les feuilles de temps numériques (XDTS et TDTS)** — Importées avec vos dessins, elles placent tout sur la timeline : durée du plan, dialogues, mouvements de caméra et transitions. Elles s'appliquent aussi à un plan existant.
+- **Ouvrez les feuilles de temps numériques (XDTS et TDTS)** — Importées avec vos dessins, elles placent tout sur la timeline : durée du plan, dialogues, mouvements de caméra et transitions.
+  ![Une timeline calée sur la feuille](sheet-timed.png)
+- **Ouvrez une feuille de temps seule pour recaler le plan actuel** — Sur un plan qui a déjà ses dessins, ouvrez un seul fichier XDTS ou TDTS : les dessins restent tels quels, et leur placement, la durée du plan, les dialogues et la caméra suivent la feuille. Les dessins sont reconnus par leur nom, et vous choisissez de laisser, masquer ou supprimer les calques absents de la feuille.
 - **Les feuilles de temps exportées portent la caméra et les transitions** — Les XDTS et TDTS exportés contiennent maintenant les mouvements du calque caméra et les transitions du plan (F.I, F.O, O.L). Le TDTS contient aussi le mémo de la feuille.
 - **Un XDTS exporté s'ouvre correctement dans la feuille de temps numérique de Toei Animation** — PAN et les autres indications y portent leur nom. Une indication avec un début et une fin nommés s'affichait comme un fondu, et les cases de dialogue vides imprimaient « SYMBOL_NULL_CELL ».
 - **L'onglet « Cellulos » devient « Cellulos · Feuille de temps »** — L'onglet de la fenêtre d'export nomme aussi la feuille de temps, pour trouver plus facilement l'export XDTS et TDTS. Son contenu n'a pas changé.

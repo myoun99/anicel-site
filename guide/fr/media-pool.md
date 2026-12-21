@@ -23,6 +23,29 @@ Déposez des fichiers sur la fenêtre, ou utilisez **Projet** → **Ouvrir un fi
 - Si la cadence d'une vidéo diffère de celle du projet, l'application demande sur laquelle se régler : garder celle du projet / accorder la vidéo au projet / régler le projet sur celle de la vidéo (le son garde son timing).
 - Une ligne avec une seule image devient un calque image, une ligne avec plusieurs un calque d'animation ; vous pouvez le changer dans la colonne du type de la ligne.
 
+## Feuilles de temps numériques :id=digital-sheet
+
+> Disponible à partir de la version 1.0.1.
+
+![](img/import-sheet.png)
+
+Ouvrez un **XDTS** ou un **TDTS** : chaque feuille donne une ligne, et la timeline se cale sur la feuille. C'est pareil avec les images ou avec la feuille seule.
+
+- Ce qui se règle : la durée de chaque dessin, la durée et le numéro du plan, les dialogues et bruitages, les instructions et mouvements de caméra.
+- Une colonne de la feuille va sur le calque du même nom. Ouverte avec les images, elle va sur ces images.
+- **Vers** : **Plan actuel** · **Nouveau plan** · le plan qui porte le numéro de la feuille.
+- **Options**, s'il y a des calques absents de la feuille : **Laisser les autres calques** · **Masquer les autres calques** · **Supprimer les autres calques**.
+
+### Ouvrir une feuille seule pour recaler un plan
+
+Cela marche aussi sur un plan qui a déjà ses dessins. Ouvrez seulement la feuille avec **Ouvrir un fichier**, ou déposez-la sur l'application, et importez-la en laissant **Vers** sur **Plan actuel**.
+
+![](img/sheet-timed.png)
+
+- Les dessins restent tels quels ; leur placement, la durée du plan, les dialogues et la caméra suivent la feuille.
+- Un dessin de la feuille va sur l'image du même nom. Les images que la feuille n'utilise pas ne sont pas supprimées.
+- Une seule annulation ramène à l'état d'avant l'ouverture.
+
 ## Le panneau Médias
 
 ![](img/media-pool.png)
