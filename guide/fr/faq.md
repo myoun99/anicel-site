@@ -38,6 +38,9 @@ Le premier glissement sélectionne. Faites glisser encore une fois la sélection
 **Où sont le verrouillage de calque, la table lumineuse et les calques texte ?**
 Il n'y a pas de verrouillage de calque. Voyez les dessins en transparence avec la [pelure d'oignon](/fr/onion-skin), et posez les lettres dans un dessin avec l'[outil texte](/fr/tools?id=texte).
 
+**Un cellulo peut-il contenir plusieurs calques, comme un dossier de cellulo dans CLIP STUDIO ?**
+Oui. Attachez un **calque attaché synchronisé** au calque d'animation. Il suit exactement le timing du calque de base et a son propre dessin pour chaque cellulo : l'esquisse, le clean-up, les traits d'ombre et les couleurs restent séparés mais se manient comme un seul cellulo. → [Calques attachés](/fr/attach-layers)
+
 ## Écran
 
 **Un panneau a disparu / la disposition est en désordre.**

@@ -38,6 +38,9 @@ The first drag selects. Drag what you selected once more to move it. → [Gettin
 **Where are layer lock, the light table and text layers?**
 There is no layer lock. See drawings through with the [onion skin](/en/onion-skin), and put letters inside a drawing with the [Text tool](/en/tools?id=text).
 
+**Can one cel hold several layers, like a cel folder in CLIP STUDIO?**
+Yes. Attach a **synced attach layer** to the animation layer. It follows the base layer's timing exactly and has a drawing of its own for each cel, so the rough, clean-up, shadow lines and colors stay apart but work as one cel. → [Attach layers](/en/attach-layers)
+
 ## Screen
 
 **A panel disappeared / the layout is a mess.**
