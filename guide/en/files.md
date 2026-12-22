@@ -33,6 +33,7 @@ You do this from the **Project** (folder icon) menu at the top left.
 
 - Open a `.tvpp` and its layers, timing and in-between marks become Anicel layers, blocks and marks.
 - Open a `.clip` and its animation cels come in as layers and blocks, and the layers of a cel as [attach layers](/en/attach-layers) (A · A-1 …).
+- Cels placed on no timeline don't come in. When something was left out, a notice after opening gives its name and how many.
 - The original file doesn't change. Saving saves a `.anicel`.
 
 ## Saving

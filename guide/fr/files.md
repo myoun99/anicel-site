@@ -33,6 +33,7 @@ Tout se fait depuis le menu **Projet** (icône de dossier) en haut à gauche.
 
 - Ouvrez un `.tvpp` : ses calques, son timing et ses repères d'intervalle deviennent des calques, des blocs et des repères Anicel.
 - Ouvrez un `.clip` : ses cellulos d'animation arrivent en calques et en blocs, et les calques d'un cellulo en [calques attachés](/fr/attach-layers) (A · A-1 …).
+- Les cellulos qui ne sont placés sur aucune timeline n'arrivent pas. S'il en manque, un avis après l'ouverture en donne le nom et le nombre.
 - Le fichier d'origine ne change pas. L'enregistrement crée un `.anicel`.
 
 ## Enregistrer
