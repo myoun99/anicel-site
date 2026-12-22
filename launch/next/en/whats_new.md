@@ -18,6 +18,10 @@ We heard that an attach layer should show in a color of its own, and made layer 
   ![A shadow layer drawn in black, shown in blue](layer-color.png)
   !["Layer Color" in the "Layer" pill](layer-color-menu.png)
 
+We heard that you want to paste a picture copied in another program, and the app now shares the clipboard with other programs.
+
+- **Paste a picture copied in another program** — Paste a screenshot, or a picture copied in another app, and it comes in as a new layer over the one you picked. "Open File" › "Clipboard" opens one too. A picture copied in the app can be pasted into other programs as well. Only what was copied in the app could be pasted before.
+
 We heard that lines come out jerky, and changed two things.
 
 - **Fixed how brush spacing works** — Small brushes used to be stamped wider apart than you set (a 20 px brush set to 1% was really 5%). Every size now uses exactly the spacing you set.
@@ -41,7 +45,7 @@ We heard that the Android app from our site would not open, and replaced the fil
 - **Masks** — Draw a shape on a layer and only the picture inside it shows. Add "Mask" from the "Effects" menu › "Video" › "Keying", pick a "Shape" (Rectangle, Ellipse, Regular Polygon, Polygon or Lasso), press "Draw" and draw it on the canvas. Soften its edge with "Mask Feather", and set "Mask Expansion", "Mask Opacity" and "Inverted". A layer can wear several, combined by their "Mode" (Add, Subtract, Intersect), and they can be keyed to move. The AE Script export writes them as After Effects masks.
   ![The picture of a layer](mask-before.png)
   ![An ellipse drawn on it, its edge softened](mask.png)
-- **Track mattes** — Show a layer through the shape of another layer's picture. Press the layer's "Track matte" button in the timeline and pick the layer to borrow the shape from, or drag the button onto that layer. Cut by where it is drawn ("Cut by alpha") or by how bright it is ("Cut by luminance"), and "Invert" it. The layer that lends its shape can be hidden. The AE Script export writes it as an After Effects track matte.
+- **Track mattes** — Show a layer through the shape of another layer's picture. Press the layer's "Track matte" button in the timeline and pick the layer to borrow the shape from, or drag a line from the button to that layer. Cut by where it is drawn ("Cut by alpha") or by how bright it is ("Cut by luminance"), and "Invert" it. The layer that lends its shape can be hidden. The AE Script export writes it as an After Effects track matte.
   ![The layer that lends its shape](matte-shape.png)
   ![The layer to show through it](matte-picture.png)
   ![With the track matte on](matte.png)
@@ -73,6 +77,9 @@ We heard that the Android app from our site would not open, and replaced the fil
 - **Told when a drawing cannot be read, and read again** — When a saved drawing cannot be read (its file was deleted, or another program is holding it), "Drawing not read" and how many stand at the foot of the canvas, and the app keeps reading again until it can. Drawing on such a drawing opens a window to choose from "Read again", "Load the last saved", "Restore from history", "Reset" and "Cancel". During an export you choose between "Read again" and "Export without it", and what was left out is told when the export ends.
 - **Told why a movie cannot be read, too** — When the file of a movie you placed is gone, or this device cannot open it, its row's block turns red and the canvas says why. An export asks whether to read it again or go on without it. Opened in the "Viewer" panel, the movie says which format it is and what to convert it to. It used to show blank, and was exported that way, without a word.
 - **Open a .anicel by double-clicking it in Windows Explorer** — With Anicel from the Microsoft Store, double-clicking a .anicel file in Explorer now opens it (in the window already open, if there is one). ARM64 PCs now get an app built for ARM64.
+- **Set the colour labels' short forms and suffixes for each project** — The settings button at the top of the colour label list opens "Colour label settings". Pick a language and change the short forms of the stages and corrections, and the suffix each correction puts on file names. The timeline, the timesheet and exported file names use what you set, and pictures so named are read back under the same label. The settings can be shared as a file (.anipreset).
+- **"Replace Target Color" turns one color into the current one** — The "Color Edit" list has a new row, "Replace Target Color". Pick the color to change in the row's swatch and set its tolerance, and only that color becomes the current one. You see it before you apply it. "Replace Color", which changes every color, is now called "Replace All Colors".
+- **An "Eyedropper" in every color window** — Every window that picks a color has an "Eyedropper" button at the top. Turn it on and press the canvas to take the color there, with the window still open.
 
 ## Improved
 
@@ -100,7 +107,7 @@ We heard that the Android app from our site would not open, and replaced the fil
 - **Large Gaussian Blurs are faster** — The larger the blur, the longer it used to take. Large values are now worked out much faster (Surface Pro 11, a 2340×1654 canvas, a blur of 500: 0.19 s to 0.03 s).
 - **The app stays usable while a large camera lens blur is worked out** — Camera Lens Blur is now worked out a little at a time, so a large radius no longer freezes the app meanwhile. The picture before it stays up until it is done.
 - **Less memory while dragging an effect's value** — Dragging the value of a blur or another effect for a while used to leave a picture of every value passed in memory; now only the current value's is kept.
-- **The AE Script export tells you what it left out** — What could not be carried to After Effects, such as plugins, cel numbers and a layer's clipping, and any blend mode replaced by the nearest one, are told with the layer's name when the export ends.
+- **The AE Script export tells you what it left out** — What could not be carried to After Effects, such as plugins and cel numbers, and what was replaced by the nearest it has, such as a blur's "Border Type", are told with the layer's name when the export ends.
 - **A window closes the moment you press outside it** — Pressing outside a window or a list of buttons closes it at once, and so does a drag begun outside. The export window opens on the tab you last had open.
 - **One button to search the "Keyboard shortcuts" window by key** — Searching by key is now one button beside the search field: the key you are looking for is written on it, and pressing it lets the key go. Action names keep enough room not to fold over several lines, and the list scrolls sideways when the app's window is narrow.
 - **Permission windows on iPhone, iPad and Mac in the app's five languages** — The text asking for the microphone, camera or photos now follows the device's language, in Japanese, Korean, English, French or Simplified Chinese. It was in English only.
@@ -112,6 +119,9 @@ We heard that the Android app from our site would not open, and replaced the fil
 - **One preset file, .anipreset** — Exported palettes, shortcuts, company papers and effect presets are all .anipreset files now. Open one from the app or drop it there, and it joins the list of its kind. The .anipalette, .anishortcut and .anisheet files you exported before still open. Brushes stay .anibrush.
 - **A single numbered picture is named as a run is** — Even on its own, B1.png comes in as frame "1" of layer "B", and A3e.png as frame "3" of layer "A" with the "Direction" label. The layer used to take the whole file name.
 - **"Cut settings" in the "Cut" menu is now "Cut staff"** — The window is where you name who works on each cut, so it is called that. "Edit cut note" is gone: write a cut's memo by pressing the memo box in the "Timesheet" panel.
+- **Layer clipping goes to After Effects too** — A layer with "Clip to layer below" on, exported with the AE Script, comes out in After Effects in the same shape as in the app. It used to go over uncut.
+- **The "Cel Number" effect shows end, 止め and circles too** — A layer's last drawing has "end" after its number, and a cel the timesheet writes 止め (hold) on has the same word as the timesheet. A number you circled or put in a triangle is drawn with it. Only the number used to show.
+- **The timesheet's memo box is on the first page only** — The memo is written in the first page's box, and later pages have none. A memo already written on a later page moves below the first page's when the file is opened.
 
 ## Fixed
 
@@ -174,3 +184,12 @@ We heard that the Android app from our site would not open, and replaced the fil
 - On Windows, an MP4 written by a screen recorder or a streaming program now shows its picture at any frame. It used to stop when you went to the middle.
 - On Windows, some MP4s were read with fewer or more frames than they have, their pictures two frames off. They are now read as they are.
 - A floating window, such as "Brush Details", now stays under the cursor as you drag it. It used to move less than the cursor, and heavily.
+- A layer moved far by its "Transform" on the timeline can be drawn on wherever its picture shows. At some canvas zooms the pen used to leave no line there.
+- The letters of an SE line that runs on into the next cut are no longer cut in two at the edge. A letter on the edge now stands in one of the cuts, and on the timesheet none is cut at the end of a column or page. Such a letter used to be readable on neither side.
+- A new frame can be put in the middle of a block on a direction layer too. The "New Frame" button did nothing inside such a block; it now divides it there, as on any other layer.
+- Pictures numbered with zeros in front, such as A0001.png, come in as frame "1". The frame used to be named "0001". A timesheet brought in with them finds the picture whether it writes the cel as 1 or as A0001.
+- Numbered pictures brought in together from different folders stay apart, each folder on its own. The 2.png of folder A used to follow the 1.png of folder B.
+- When numbered pictures are imported, one that differs only slightly from the one before it comes in too. It could be taken for the same picture, and the one before was held longer in its place.
+- A layer with "Clip to layer below" on, exported as a cel apart from the layer below, came out empty. It now comes out as drawn.
+- Layers in "Add", "Add (Glow)" and "Glow Dodge" exported with the AE Script now have the same colors in After Effects as in the app. They differed where the picture is semi-transparent.
+- In the "Conte" panel, the markers on blocks keep their size when an SE or transition row is shown large. They used to grow with the row.
