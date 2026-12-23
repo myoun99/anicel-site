@@ -108,7 +108,7 @@ Sélectionnez un bloc et appuyez sur **Modifier** <span data-k="edit-instance" d
 | Un calque | Le nom du calque (plusieurs à la fois) |
 | Un plan dans le panneau Conte | Le nom du plan |
 
-## Feuille d'exposition
+## Feuille d'exposition :id=feuille-dexposition
 
 Appuyez sur **⇄** (Afficher en feuille d'exposition) tout à droite : la timeline devient **verticale** comme une feuille de temps papier (le temps va de haut en bas ; colonnes ACTION · SE · CAM depuis la gauche). Elle fait la même chose que la timeline, et les touches fléchées suivent les directions de la feuille. → [Raccourcis](/fr/shortcuts)
 

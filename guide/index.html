@@ -30,10 +30,10 @@
   /* The shortcut pages' tables, one per group of keys, are the tables whose
      last column holds the keys: given the same column widths they line up
      and read as one list. Every other page's tables size to their words. */
-  .markdown-section table:has(td:last-child kbd) th:first-child,
-  .markdown-section table:has(td:last-child kbd) td:first-child { width: 14em; }
-  .markdown-section table:has(td:last-child kbd) th:last-child,
-  .markdown-section table:has(td:last-child kbd) td:last-child { width: 17em; }
+  .markdown-section table:has(td:last-child > :is(kbd, [data-k]:not([data-k-paren])):first-child) th:first-child,
+  .markdown-section table:has(td:last-child > :is(kbd, [data-k]:not([data-k-paren])):first-child) td:first-child { width: 14em; }
+  .markdown-section table:has(td:last-child > :is(kbd, [data-k]:not([data-k-paren])):first-child) th:last-child,
+  .markdown-section table:has(td:last-child > :is(kbd, [data-k]:not([data-k-paren])):first-child) td:last-child { width: 17em; }
   /* A phone is narrower than the two widths together: there each table
      fits its own words instead of scrolling sideways. */
   @media (max-width: 640px) {
@@ -50,9 +50,9 @@
   /* A button's face in a table row or a workflow step's line: the picture
      is the button itself, at the size it stands in the app. */
   .markdown-section td img.icon,
-  .markdown-section p img.icon { height: 34px; width: auto; vertical-align: middle; border-radius: 6px; }
+  .markdown-section p img.icon { height: 34px; width: auto; max-width: none; vertical-align: middle; border-radius: 6px; }
   /* Buttons that stand side by side in the app (1 2 3 4 N) stay in a row. */
-  .markdown-section td:has(> img.icon) { white-space: nowrap; }
+  .markdown-section td:has(> img.icon + img.icon) { white-space: nowrap; }
   /* Two panels side by side, each shot at twice its size: shown at its own
      size, and the shorter one hangs from the top beside the taller. */
   .markdown-section td { vertical-align: top; }

@@ -21,7 +21,7 @@ Elles se règlent sur la **pilule verticale au bord gauche** du canevas.
 - Le bouton courbe sous une barre règle la **Réponse** de cette valeur (Pression · Inclinaison · Vitesse · Aléatoire, Min · Max).
 - Pour déplacer la pilule dans le bandeau du haut, utilisez **Paramètres** (⚙) → **Panneaux** → **Valeurs du pinceau dans le bandeau du haut**.
 
-### Taille de l'outil
+### Taille de l'outil :id=taille-de-loutil
 
 ![](img/panel-tool-size.png ':size=328')
 

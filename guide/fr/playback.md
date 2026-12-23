@@ -78,7 +78,7 @@ Réglez **Décompte** (0 seconde = désactivé au départ) : après l'appui sur 
 
 Le gain et les canaux d'entrée restent tels qu'ils étaient au début de la prise, jusqu'à sa fin. Changés pendant l'enregistrement, ils s'appliquent à la prise suivante.
 
-## Quand le son et l'image se décalent
+## Quand le son et l'image se décalent :id=sound-and-picture-apart
 
 - **Décalage A/V** (Préférences → Audio) : règle finement de combien d'images l'image s'affiche plus tard ou plus tôt que le son. Les écouteurs sans fil jouent souvent le son avec 150–300 ms de retard : si ça se décale quand vous écoutez avec des écouteurs, calez-le ici.
 - **Sortie** · **Entrée** : choisissez le haut-parleur et le micro à utiliser.

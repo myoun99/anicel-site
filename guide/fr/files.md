@@ -52,7 +52,7 @@ Pour exporter beaucoup d'images, des vidéos ou des cellulos, voir [Export](/fr/
 
 - Activez [Préférences](/fr/preferences) → **Sauvegarde auto** et réglez l'intervalle (**Toutes les** : 3–60 minutes, 10 minutes au départ) : le fichier du projet est enregistré à cet intervalle.
 
-## Quand l'enregistrement échoue (copie d'échec)
+## Quand l'enregistrement échoue (copie d'échec) :id=save-failed
 
 Quand un autre programme utilise le fichier, que le fichier est en lecture seule, qu'il n'y a pas assez de place ou que le disque a été retiré, l'enregistrement échoue et la raison s'affiche.
 

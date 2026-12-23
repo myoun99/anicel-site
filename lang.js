@@ -7,8 +7,11 @@
   // differs only for Chinese — the tag is what picks a Chinese face.
   const TAGS = { zhHans: 'zh-Hans', zhHant: 'zh-Hant' };
   const tagOf = (lang) => TAGS[lang] ?? lang;
+  // The tab's name is the page's own, in that language.
   const apply = (lang) => {
     document.documentElement.lang = tagOf(lang);
+    const name = document.querySelector(`main .section-label [data-lang="${lang}"]`);
+    if (name) document.title = `${name.textContent} — Anicel`;
     buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.setLang === lang)));
     try { localStorage.setItem('anicel-lang', lang); } catch (_) {}
   };

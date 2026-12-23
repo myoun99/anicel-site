@@ -216,7 +216,6 @@ h2{font-size:clamp(26px,3.4vw,38px);line-height:1.2;margin:0 0 12px}
 .other .note{font-size:14px;color:var(--mute);background:var(--card);border-radius:10px;padding:12px 16px}
 .other .note p{margin:0 0 8px}.other .note p:last-child{margin:0}
 .other .note ol{margin:0 0 8px;padding-left:20px}
-@media(min-width:601px){.other .fold{white-space:nowrap}}
 @media(max-width:600px){.other tr:not(.fold-body){display:grid;grid-template-columns:minmax(0,1fr);border-top:1px solid var(--line)}.other tr:first-child{border-top:0}.other tr:not(.fold-body) td{border-top:0;padding:3px 6px;text-align:left}.other tr:not(.fold-body) td:first-child{padding-top:12px}.other tr:not(.fold-body) td:last-child{padding-bottom:12px}.other td:empty{display:none}}
 
 .about{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:16px}
@@ -656,8 +655,18 @@ footer .copy{margin-left:auto}
   // guide's folder names too); <html lang> takes its BCP 47 tag, which
   // differs only for Chinese — the tag is what picks a Chinese face.
   const tagOf = (lang) => lang.replace(/(?=Han)/, '-');
+  // The tab's name, in that language.
+  const NAMES = {
+    ja: '手描きアニメーションの制作ツール',
+    ko: '손그림 애니메이션 제작 도구',
+    en: 'Hand-drawn animation software',
+    fr: 'Logiciel d’animation dessinée à la main',
+    zhHans: '手绘动画制作工具',
+    zhHant: '手繪動畫製作工具',
+  };
   const apply = (lang) => {
     document.documentElement.lang = tagOf(lang);
+    document.title = `Anicel — ${NAMES[lang]}`;
     buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.setLang === lang)));
     reelPoster();
     try { localStorage.setItem('anicel-lang', lang); } catch (_) {}

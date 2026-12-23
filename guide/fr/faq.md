@@ -6,7 +6,7 @@
 La sauvegarde automatique est désactivée au départ. Activez [Préférences](/fr/preferences) → **Sauvegarde auto** et elle enregistre à l'intervalle choisi. → [Ouvrir et enregistrer](/fr/files?id=sauvegarde-automatique)
 
 **Un message dit que l'enregistrement a échoué.**
-Le travail jusque-là est dans la **copie d'échec** à l'intérieur de l'application. Avant de fermer l'application, gardez-la ailleurs avec **Projet** → **Sauvegarder la copie d'échec** ou **Enregistrer sous**. → [Ouvrir et enregistrer](/fr/files?id=quand-lenregistrement-échoue-copie-déchec)
+Le travail jusque-là est dans la **copie d'échec** à l'intérieur de l'application. Avant de fermer l'application, gardez-la ailleurs avec **Projet** → **Sauvegarder la copie d'échec** ou **Enregistrer sous**. → [Ouvrir et enregistrer](/fr/files?id=save-failed)
 
 **J'ai ouvert le projet sur un autre appareil et des images, des sons ou des vidéos manquent.**
 Les fichiers apportés en « Lier » ont leurs originaux hors du fichier du projet. Reliez-les avec **Chercher dans un dossier** dans le panneau Médias, ou utilisez **Conserver dans le fichier de projet** avant d'emporter le projet. → [Panneau Médias et import](/fr/media-pool?id=quand-des-fichiers-liés-manquent)
@@ -61,7 +61,7 @@ Le mode de lecture par défaut (**Toutes les images**) attend que chaque dessin 
 Vérifiez le périphérique de **Sortie** dans [Préférences](/fr/preferences) → **Audio**. Si « {n} sons muets » s'affiche pendant la lecture, ce fichier son manque, est encore en téléchargement, ou est dans un format illisible.
 
 **Avec des écouteurs sans fil, le son et l'image se décalent.**
-Calez-les avec **Décalage A/V**. → [Lecture et enregistrement](/fr/playback?id=quand-le-son-et-limage-se-décalent)
+Calez-les avec **Décalage A/V**. → [Lecture et enregistrement](/fr/playback?id=sound-and-picture-apart)
 
 **L'enregistrement ne marche pas.**
 Activez [Préférences](/fr/preferences) → **Audio** → **Autoriser le micro**, et autorisez aussi le micro pour Anicel dans les réglages du système.
