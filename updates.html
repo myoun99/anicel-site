@@ -180,7 +180,7 @@
     // its file: the app on it asks for its notes by that one.
     const isOf = (b, n) => String(b.n) === n || Object.values(b.files || {}).some((f) => f.includes(`-${n}.`));
     const show = async (n, picked) => {
-      const b = builds.find((x) => isOf(x, n)) || builds[0];
+      const b = builds.find((x) => isOf(x, n)) || builds.find((x) => !x.soon) || builds[0];
       shown = b.n;
       rail.querySelectorAll('a').forEach((a) => {
         if (a.dataset.build === String(b.n)) a.setAttribute('aria-current', 'page');

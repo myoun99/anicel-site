@@ -28,7 +28,7 @@
 | ![](img/icon-rail-group-rail-L3.png ':class=icon :no-zoom') | 左 3 | [工具大小](/zhHans/brushes?id=工具大小) |
 | ![](img/icon-rail-group-rail-L4.png ':class=icon :no-zoom') | 左 4 | [效果](/zhHans/effects) |
 | ![](img/icon-rail-group-rail-L5.png ':class=icon :no-zoom') | 左 5 | 上色收尾 |
-| ![](img/icon-rail-group-rail-R1.png ':class=icon :no-zoom') | 右 1 | [色轮 · RGB · 色板](/zhHans/color) |
+| ![](img/icon-rail-group-rail-R1.png ':class=icon :no-zoom') | 右 1 | [颜色 · 色板](/zhHans/color) |
 | ![](img/icon-rail-group-rail-R2.png ':class=icon :no-zoom') | 右 2 | [摄影表 · 分镜用纸 · 卡袋](/zhHans/sheets) · 秒表 |
 | ![](img/icon-rail-group-rail-R3.png ':class=icon :no-zoom') | 右 3 | [媒体](/zhHans/media-pool) |
 | ![](img/icon-rail-group-rail-R4.png ':class=icon :no-zoom') | 右 4 | [洋葱皮](/zhHans/onion-skin) |

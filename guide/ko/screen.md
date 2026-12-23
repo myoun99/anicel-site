@@ -28,7 +28,7 @@
 | ![](img/icon-rail-group-rail-L3.png ':class=icon :no-zoom') | 왼쪽 3 | [툴 사이즈](/ko/brushes?id=툴-사이즈) |
 | ![](img/icon-rail-group-rail-L4.png ':class=icon :no-zoom') | 왼쪽 4 | [이펙트](/ko/effects) |
 | ![](img/icon-rail-group-rail-L5.png ':class=icon :no-zoom') | 왼쪽 5 | 시아게 |
-| ![](img/icon-rail-group-rail-R1.png ':class=icon :no-zoom') | 오른쪽 1 | [컬러 휠 · RGB · 팔레트](/ko/color) |
+| ![](img/icon-rail-group-rail-R1.png ':class=icon :no-zoom') | 오른쪽 1 | [컬러 · 팔레트](/ko/color) |
 | ![](img/icon-rail-group-rail-R2.png ':class=icon :no-zoom') | 오른쪽 2 | [타임시트 · 콘티 용지 · 컷 봉투](/ko/sheets) · 스톱워치 |
 | ![](img/icon-rail-group-rail-R3.png ':class=icon :no-zoom') | 오른쪽 3 | [미디어](/ko/media-pool) |
 | ![](img/icon-rail-group-rail-R4.png ':class=icon :no-zoom') | 오른쪽 4 | [어니언 스킨](/ko/onion-skin) |

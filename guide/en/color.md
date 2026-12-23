@@ -4,13 +4,13 @@
 |---|---|
 | ![](img/icon-rail-group-rail-R1.png ':class=icon :no-zoom') | The top button of the right strip. Front circle = **drawing color**, back circle = **background color** (press it to swap the two) |
 
-| Colour wheel | RGB | Palette |
-|---|---|---|
-| ![](img/panel-color-wheel.png ':class=panel') | ![](img/panel-color-rgb.png ':class=panel') | ![](img/panel-color-palette.png ':class=panel') |
+| Colour | Palette |
+|---|---|
+| ![](img/panel-color.png ':class=panel') | ![](img/panel-color-palette.png ':class=panel') |
 
-- **Colour wheel** — the ring picks the hue, the triangle saturation and brightness. The **recent** 10 colors and the **default palette** sit under it.
+- **Colour** — **⋮** at the top right sets how you pick: **Wheel** (the ring picks the hue, the triangle saturation and brightness) · **Square** (the strip picks the hue, the square saturation and brightness) · **RGB bars** · **HSV bars**. Whichever you use, the **recent** 10 colors and the **default palette** sit under it.
 - Press the hex or R · G · B number on the bottom row to type it.
-- **Palette** — press a slot for its color; **press an empty slot and the current color goes into it**. Drag a slot to move it. **−** removes the current colour; **⋯** holds **Rename** · **Make default** (the palette under the wheel and RGB tabs) · **Duplicate** · **Export** · **Delete**.
+- **Palette** — press a slot for its color; **press an empty slot and the current color goes into it**. Drag a slot to move it. **−** removes the current colour; **⋯** holds **Rename** · **Make default** (the palette under the **Colour** tab) · **Duplicate** · **Export** · **Delete**.
 - Press a palette's name to fold or unfold it; drag the name to change the order of the palettes. Turn on the lock left of **−** (**Lock the palette**) and a press only picks a colour (no putting in, moving or removing), and a row with no colour takes no room.
 - **Recent** — the colors your strokes used, newest first.
 

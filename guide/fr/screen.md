@@ -28,7 +28,7 @@ Voici où se trouvent les panneaux au départ.
 | ![](img/icon-rail-group-rail-L3.png ':class=icon :no-zoom') | Gauche 3 | [Taille de l'outil](/fr/brushes?id=taille-de-loutil) |
 | ![](img/icon-rail-group-rail-L4.png ':class=icon :no-zoom') | Gauche 4 | [Effets](/fr/effects) |
 | ![](img/icon-rail-group-rail-L5.png ':class=icon :no-zoom') | Gauche 5 | Finition |
-| ![](img/icon-rail-group-rail-R1.png ':class=icon :no-zoom') | Droite 1 | [Roue chromatique · RVB · Palette](/fr/color) |
+| ![](img/icon-rail-group-rail-R1.png ':class=icon :no-zoom') | Droite 1 | [Couleur · Palette](/fr/color) |
 | ![](img/icon-rail-group-rail-R2.png ':class=icon :no-zoom') | Droite 2 | [Feuille de temps · Feuille de conte · Enveloppe de plan](/fr/sheets) · Chronomètre |
 | ![](img/icon-rail-group-rail-R3.png ':class=icon :no-zoom') | Droite 3 | [Médias](/fr/media-pool) |
 | ![](img/icon-rail-group-rail-R4.png ':class=icon :no-zoom') | Droite 4 | [Pelure d'oignon](/fr/onion-skin) |

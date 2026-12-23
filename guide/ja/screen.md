@@ -28,7 +28,7 @@
 | ![](img/icon-rail-group-rail-L3.png ':class=icon :no-zoom') | 左 3 | [ツールサイズ](/ja/brushes?id=ツールサイズ) |
 | ![](img/icon-rail-group-rail-L4.png ':class=icon :no-zoom') | 左 4 | [エフェクト](/ja/effects) |
 | ![](img/icon-rail-group-rail-L5.png ':class=icon :no-zoom') | 左 5 | 仕上げ |
-| ![](img/icon-rail-group-rail-R1.png ':class=icon :no-zoom') | 右 1 | [カラーホイール・RGB・パレット](/ja/color) |
+| ![](img/icon-rail-group-rail-R1.png ':class=icon :no-zoom') | 右 1 | [カラー・パレット](/ja/color) |
 | ![](img/icon-rail-group-rail-R2.png ':class=icon :no-zoom') | 右 2 | [タイムシート・コンテ用紙・カット袋](/ja/sheets)・ストップウォッチ |
 | ![](img/icon-rail-group-rail-R3.png ':class=icon :no-zoom') | 右 3 | [メディア](/ja/media-pool) |
 | ![](img/icon-rail-group-rail-R4.png ':class=icon :no-zoom') | 右 4 | [オニオンスキン](/ja/onion-skin) |
