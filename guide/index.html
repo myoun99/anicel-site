@@ -381,6 +381,41 @@
     });
   }
 
+  // A link to a heading is gone to as the page is laid. The switch of the
+  // keys and the pictures above it come in after, and each pushes it down:
+  // it is gone to again as the page grows, till the reader moves the page.
+  // Back and forward keep the place the browser gives them.
+  function headingStays(hook, vm) {
+    var linked = true;
+    var id = null;
+    var until = 0;
+    var asked = 0;
+    function goThere() {
+      var heading = id && document.getElementById(id);
+      if (!heading) return;
+      if (Date.now() > until) { id = null; return; }
+      heading.scrollIntoView();
+    }
+    // The page's own way there takes half a second.
+    var grown = new ResizeObserver(function () {
+      clearTimeout(asked);
+      if (id) asked = setTimeout(goThere, 600);
+    });
+    ['wheel', 'touchstart', 'mousedown', 'keydown'].forEach(function (moved) {
+      window.addEventListener(moved, function () { id = null; }, { capture: true, passive: true });
+    });
+    window.addEventListener('click', function (e) {
+      if (e.target.closest && e.target.closest('a')) linked = true;
+    }, true);
+    hook.doneEach(function () {
+      id = linked ? vm.route.query.id || null : null;
+      linked = false;
+      until = Date.now() + 15000;
+      grown.disconnect();
+      grown.observe(document.querySelector('.markdown-section'));
+    });
+  }
+
   // A picture the Traditional pages do not have yet is the English one.
   window.addEventListener('error', function (e) {
     var img = e.target;
@@ -416,7 +451,7 @@
         '/fr/': 'Aucun résultat', '/zhHans/': '未找到结果', '/zhHant/': '找不到結果',
       },
     },
-    plugins: [editLink, openInReadersLanguage, keySpelling],
+    plugins: [editLink, openInReadersLanguage, keySpelling, headingStays],
   };
 </script>
 <script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/docsify.min.js"></script>
