@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>动画图层 — Anicel 使用指南</title>
+<meta name="description" content="基本图层：在每个单元格里画一张画稿，让它动起来。新项目里的 A 就是这种图层。 横向一个单元格就是一帧。一个彩色的 块 是一张画稿，块的长度就是这张画稿显示的格数。">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/zhHans/animation-layers">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/animation-layers">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/animation-layers">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/animation-layers">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/animation-layers">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/animation-layers">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/animation-layers">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/animation-layers">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="动画图层 — Anicel 使用指南">
+<meta property="og:description" content="基本图层：在每个单元格里画一张画稿，让它动起来。新项目里的 A 就是这种图层。 横向一个单元格就是一帧。一个彩色的 块 是一张画稿，块的长度就是这张画稿显示的格数。">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/zhHans/animation-layers">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/animation-layers" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/animation-layers" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/animation-layers" hreflang="en" lang="en">English</a></li><li><a href="../fr/animation-layers" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/animation-layers" hreflang="zh-Hans" lang="zh-Hans" class="active">简体中文</a></li><li><a href="../zhHant/animation-layers" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目录"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="未找到结果"><div class="input-wrap"><input type="search" aria-label="搜索" placeholder="搜索"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">简介</a></li><li><a href="start">快速上手</a></li><li><a href="faq">常见问题</a></li><li><a href="screen">界面与面板</a></li><li><strong>工作流程</strong><ul><li><a href="workflow-conte">分镜工作</a></li><li><a href="workflow-layout">设计稿工作</a></li><li><a href="workflow-correction">修正工作</a></li><li><a href="workflow-key">原画工作</a></li></ul></li><li><strong>功能说明</strong><ul><li><strong>绘画</strong><ul><li><a href="tools">工具</a></li><li><a href="brushes">画笔</a></li><li><a href="color">颜色</a></li><li><a href="canvas-view">画布视图</a></li><li><a href="touch-pen">触摸与笔</a></li></ul></li><li><strong>图层</strong><ul><li><a href="layers">图层一览</a></li><li class="active"><a aria-current="page" href="animation-layers">动画图层</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#块与单元格">块与单元格</a></li><li><a class="section-link" href="#制作画稿">制作画稿</a></li><li><a class="section-link" href="#同名-同一张画稿">同名 = 同一张画稿</a></li><li><a class="section-link" href="#连续块末端的-＋、保持与重复">连续块末端的 ＋、保持与重复</a></li><li><a class="section-link" href="#中间画标记">中间画标记</a></li><li><a class="section-link" href="#这个图层能做的事">这个图层能做的事</a></li></ul></li><li><a href="conte-layer">分镜图层</a></li><li><a href="image-layers">图像图层</a></li><li><a href="folders">文件夹</a></li><li><a href="adjustment-layers">调整图层</a></li><li><a href="attach-layers">附属图层</a></li><li><a href="sound-layers">声音（SE）图层</a></li><li><a href="camera-section">Camera · Direction · Transition</a></li><li><a href="effects">效果与变换</a></li><li><a href="layer-labels">颜色标签与镜次</a></li><li><a href="layer-color">图层颜色</a></li><li><a href="onion-skin">洋葱皮</a></li></ul></li><li><strong>时间轴与镜头</strong><ul><li><a href="timeline">时间轴</a></li><li><a href="storyboard">分镜面板</a></li><li><a href="linked-cuts">链接镜头</a></li><li><a href="canvas-size">各镜头的画布尺寸</a></li><li><a href="playback">播放与录音</a></li></ul></li><li><strong>文件与导出</strong><ul><li><a href="files">打开与保存</a></li><li><a href="media-pool">媒体面板与导入</a></li><li><a href="sheets">摄影表 · 分镜用纸 · 卡袋</a></li><li><a href="export">导出</a></li></ul></li><li><strong>设置</strong><ul><li><a href="settings">项目设置</a></li><li><a href="preferences">偏好设置</a></li><li><a href="shortcuts">快捷键</a></li><li><a href="feedback">发送反馈</a></li></ul></li></ul></li><li><strong>开发者</strong><ul><li><a href="fx-plugins">制作 FX 插件</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="动画图层"><a href="#动画图层" class="anchor"><span>动画图层</span></a></h1>
+<p>基本图层：在每个单元格里画一张画稿，让它动起来。新项目里的 <strong>A</strong> 就是这种图层。</p>
+<div class="keys-bars"><div class="keys-switch"><button type="button" data-preset="anicel" aria-pressed="false">Anicel</button><button type="button" data-preset="clipStudio" aria-pressed="true">基于 CLIP STUDIO</button><button type="button" data-preset="tvpaint" aria-pressed="false">基于 TVPaint</button></div><div class="keys-switch"><button type="button" data-keys="pc" aria-pressed="true">Windows</button><button type="button" data-keys="mac" aria-pressed="false">Mac</button></div></div>
+<p><img src="img/timeline.png" alt="" width="2376" height="608"></p>
+<h2 id="块与单元格"><a href="#块与单元格" class="anchor"><span>块与单元格</span></a></h2>
+<ul><li>横向一个单元格就是一帧。一个彩色的 <strong>块</strong> 是一张画稿，块的长度就是这张画稿显示的格数。</li><li>块里的大数字是 <strong>画稿名称</strong>；块末端的小数字是它的 <strong>长度</strong>。</li><li>没有块的单元格是 <strong>空单元格</strong>（什么都不显示；摄影表上为 ×）。</li><li>新图层的名称是 <strong>A · B · C …</strong>，颜色标签一开始是 <strong>设计稿 素材</strong>。→ <a href="layer-labels">颜色标签与镜次</a></li></ul>
+<h2 id="制作画稿"><a href="#制作画稿" class="anchor"><span>制作画稿</span></a></h2>
+<ul><li>选中一个单元格，按 <strong>帧</strong> 胶囊上的 <strong>＋</strong> 新建帧 <span data-k="frame-new-drawing" data-k-paren></span>：那个单元格里会出现一张新画稿。在块的中间按，块会在那里一分为二。</li><li>在 <strong>帧</strong> 列表里打开 <strong>自动创建帧</strong> 后，只要在空单元格里画，就会生成画稿。</li><li>拖动块末端的三角形可以改变长度。用 <strong>1 · 2 · 3 · 4 · N</strong> 格 <span data-k="timeline-comma-1 timeline-comma-2 timeline-comma-3 timeline-comma-4 timeline-comma-n" data-k-paren></span> 可以一次设定所有选中块的长度。后面的块会相应地收拢或后移。</li><li><strong>推出（空出帧） / 拉回（收拢帧）</strong> 会在选中的位置空出或收拢空单元格。</li><li><strong>×</strong>（清空）把选中的单元格变成空单元格。</li></ul>
+<h2 id="同名-同一张画稿"><a href="#同名-同一张画稿" class="anchor"><span>同名 = 同一张画稿</span></a></h2>
+<ul><li>画稿名称相同的块就是 <strong>同一张画稿</strong>。改其中一个，另一个也会跟着变（就像摄影表上的重复标记）。</li><li>把块改成已经存在的名称时，会询问 <strong>要链接的帧</strong>。</li><li><strong>粘贴链接</strong> <span data-k="edit-paste-linked" data-k-paren>(<kbd class="k-pc">Ctrl+B</kbd><kbd class="k-mac">⌘B</kbd>)</span> 作为同一张画稿粘贴；<strong>粘贴独立</strong> <span data-k="edit-paste-independent" data-k-paren>(<kbd class="k-pc">Ctrl+V</kbd><kbd class="k-mac">⌘V</kbd> 或 <kbd>F4</kbd>)</span> 作为新画稿粘贴。要把链接的画稿分开，用 <strong>取消链接</strong>。→ <a href="timeline#共用胶囊">时间轴</a></li><li><strong>自动命名</strong> 从起始编号开始，按顺序给选中的块命名。</li></ul>
+<h2 id="连续块末端的-＋、保持与重复"><a href="#连续块末端的-＋、保持与重复" class="anchor"><span>连续块末端的 ＋、保持与重复</span></a></h2>
+<p>在 <strong>连续块</strong> — 中间没有空单元格、连在一起的块 — 的两端，有一个小 <strong>＋</strong> 和一个端点标记。</p>
+<ul><li><strong>＋</strong>：点一下在末端加一张画稿，拖动则拖多少加多少。</li><li>点端点标记，选择连续块外面的空单元格怎么处理。结果会以 <strong>淡色块</strong> 填到镜头的结尾（或开头）。</li></ul>
+<table>
+<thead><tr><th>端点</th><th>作用</th></tr></thead>
+<tbody>
+<tr><td>无</td><td>空单元格保持为空</td></tr>
+<tr><td><strong>保持</strong></td><td>末端的画稿一直显示到镜头结尾</td></tr>
+<tr><td><strong>重复</strong></td><td>整个连续块重复到镜头结尾</td></tr>
+<tr><td><strong>重复所选</strong></td><td>只重复连续块中选中的部分（有选中范围时）</td></tr>
+</tbody></table>
+<p>淡色块会随着连续块的变化自动重新计算。编辑连续块或改变镜头长度时，它们会跟着变。</p>
+<h2 id="中间画标记"><a href="#中间画标记" class="anchor"><span>中间画标记</span></a></h2>
+<p>用来指示中间画（夹在中间的画稿）的标记。有两种：○ 和 ●。</p>
+<ul><li><strong>○ 中间画标记1 · ● 中间画标记2</strong>：在选中的单元格上加上或去掉标记。</li><li><strong>自动添加中间画标记</strong>（<strong>帧</strong> 列表）：设定间隔 n 和 ○/●，选中的块会从开头起每 n 格加一个标记。</li><li><strong>没有名称的画稿</strong> 在块的开头显示标记而不是名称。显示为 ○ 还是 ●，在 <a href="preferences">偏好设置</a> → <strong>Display</strong> → <strong>Mark of an unnamed block</strong> 里选择（自动添加窗口一开始也会选这个标记）。</li></ul>
+<h2 id="这个图层能做的事"><a href="#这个图层能做的事" class="anchor"><span>这个图层能做的事</span></a></h2>
+<p>作为附属图层的主图层 · 剪贴 · <a href="onion-skin">洋葱皮</a> · <a href="effects">效果与变换</a> · 混合 · 不透明度。</p>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/zhHans/animation-layers.md" target="_blank" rel="noopener">编辑此页</a></p>
+</article></section>
+</main>
+<script type="application/json" id="keymap">{"default":"clipStudio","or":{"zhHans":"或"},"keys":{"frame-new-drawing":{"anicel":[["Shift+I","⇧I"]],"tvpaint":[["I","I"]]},"timeline-comma-1":{"anicel":[["1","1"]]},"timeline-comma-2":{"anicel":[["2","2"]]},"timeline-comma-3":{"anicel":[["3","3"]]},"timeline-comma-4":{"anicel":[["4","4"]]},"timeline-comma-n":{"anicel":[["5","5"]]},"edit-paste-linked":{"anicel":[["Ctrl+B","⌘B"]],"clipStudio":[["Ctrl+B","⌘B"]],"tvpaint":[["Ctrl+B","⌘B"]]},"edit-paste-independent":{"anicel":[["Ctrl+V","⌘V"]],"clipStudio":[["Ctrl+V","⌘V"],["F4","F4"]],"tvpaint":[["Ctrl+V","⌘V"]]}}}</script>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

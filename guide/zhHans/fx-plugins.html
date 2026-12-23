@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>制作 FX 插件 — Anicel 使用指南</title>
+<meta name="description" content="你可以自己编写效果并添加到 Anicel。插件是一个 WGSL 计算着色器（plugin.wgsl）加上它的说明（plugin.json），打包成…">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/zhHans/fx-plugins">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/fx-plugins">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/fx-plugins">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/fx-plugins">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/fx-plugins">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/fx-plugins">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/fx-plugins">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/fx-plugins">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="制作 FX 插件 — Anicel 使用指南">
+<meta property="og:description" content="你可以自己编写效果并添加到 Anicel。插件是一个 WGSL 计算着色器（plugin.wgsl）加上它的说明（plugin.json），打包成…">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/zhHans/fx-plugins">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/fx-plugins" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/fx-plugins" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/fx-plugins" hreflang="en" lang="en">English</a></li><li><a href="../fr/fx-plugins" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/fx-plugins" hreflang="zh-Hans" lang="zh-Hans" class="active">简体中文</a></li><li><a href="../zhHant/fx-plugins" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目录"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="未找到结果"><div class="input-wrap"><input type="search" aria-label="搜索" placeholder="搜索"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">简介</a></li><li><a href="start">快速上手</a></li><li><a href="faq">常见问题</a></li><li><a href="screen">界面与面板</a></li><li><strong>工作流程</strong><ul><li><a href="workflow-conte">分镜工作</a></li><li><a href="workflow-layout">设计稿工作</a></li><li><a href="workflow-correction">修正工作</a></li><li><a href="workflow-key">原画工作</a></li></ul></li><li><strong>功能说明</strong><ul><li><strong>绘画</strong><ul><li><a href="tools">工具</a></li><li><a href="brushes">画笔</a></li><li><a href="color">颜色</a></li><li><a href="canvas-view">画布视图</a></li><li><a href="touch-pen">触摸与笔</a></li></ul></li><li><strong>图层</strong><ul><li><a href="layers">图层一览</a></li><li><a href="animation-layers">动画图层</a></li><li><a href="conte-layer">分镜图层</a></li><li><a href="image-layers">图像图层</a></li><li><a href="folders">文件夹</a></li><li><a href="adjustment-layers">调整图层</a></li><li><a href="attach-layers">附属图层</a></li><li><a href="sound-layers">声音（SE）图层</a></li><li><a href="camera-section">Camera · Direction · Transition</a></li><li><a href="effects">效果与变换</a></li><li><a href="layer-labels">颜色标签与镜次</a></li><li><a href="layer-color">图层颜色</a></li><li><a href="onion-skin">洋葱皮</a></li></ul></li><li><strong>时间轴与镜头</strong><ul><li><a href="timeline">时间轴</a></li><li><a href="storyboard">分镜面板</a></li><li><a href="linked-cuts">链接镜头</a></li><li><a href="canvas-size">各镜头的画布尺寸</a></li><li><a href="playback">播放与录音</a></li></ul></li><li><strong>文件与导出</strong><ul><li><a href="files">打开与保存</a></li><li><a href="media-pool">媒体面板与导入</a></li><li><a href="sheets">摄影表 · 分镜用纸 · 卡袋</a></li><li><a href="export">导出</a></li></ul></li><li><strong>设置</strong><ul><li><a href="settings">项目设置</a></li><li><a href="preferences">偏好设置</a></li><li><a href="shortcuts">快捷键</a></li><li><a href="feedback">发送反馈</a></li></ul></li></ul></li><li><strong>开发者</strong><ul><li class="active"><a aria-current="page" href="fx-plugins">制作 FX 插件</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#sdk">SDK</a></li><li><a class="section-link" href="#步骤">步骤</a></li><li><a class="section-link" href="#规范版本">规范版本</a></li></ul></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="制作-fx-插件"><a href="#制作-fx-插件" class="anchor"><span>制作 FX 插件</span></a></h1>
+<p>你可以自己编写效果并添加到 Anicel。插件是一个 WGSL 计算着色器（<code>plugin.wgsl</code>）加上它的说明（<code>plugin.json</code>），打包成 <code>.anifx</code>。Anicel 在每台设备上都用 GPU、只用整数运行它，所以 Windows、Mac、Linux、Android、iPad 和 iPhone 画出的是同一张图。</p>
+<h2 id="sdk"><a href="#sdk" class="anchor"><span>SDK</span></a></h2>
+<table>
+<thead><tr><th></th><th></th></tr></thead>
+<tbody>
+<tr><td>源代码</td><td><a href="https://github.com/myoun99/anicel-fx-sdk" target="_blank" rel="noopener">github.com/myoun99/anicel-fx-sdk</a>（MIT）</td></tr>
+<tr><td>下载</td><td><a href="https://github.com/myoun99/anicel-fx-sdk/archive/refs/tags/v2.4.0.zip" target="_blank" rel="noopener">anicel-fx-sdk-2.4.0.zip</a> — 当前 Anicel 读取的版本</td></tr>
+</tbody></table>
+<ul><li><strong><code>anicel-fx</code></strong> 命令（<code>check</code>、<code>pack</code>）。它用与 Anicel 相同的源代码检查着色器，所以 Anicel 不接受的，它会用同样的话告诉你。</li><li>七个示例 — Invert、Shadow、Box blur、Fill from a layer、Iris、Blink、Shared box blur。七个示例合起来调用了 Anicel 提供的所有函数，读取了所有种类的值。复制一个示例的文件夹开始编写。</li><li>写法（Anicel 提供的函数、数值的形式、规则）在 SDK 的 README 里；完整规范是 <code>fx_wgsl</code> 的文档。</li></ul>
+<h2 id="步骤"><a href="#步骤" class="anchor"><span>步骤</span></a></h2>
+<ol><li>安装 Rust 1.88 或更高版本（<a href="https://rustup.rs" target="_blank" rel="noopener">rustup</a>）。</li><li>在解压后的文件夹里安装命令。</li></ol>
+<pre data-lang="sh"><code class="lang-sh">cargo install --path anicel_fx</code></pre>
+<ol start="3"><li>检查并打包。</li></ol>
+<pre data-lang="sh"><code class="lang-sh">anicel-fx check anicel_fx/examples/shadow
+anicel-fx pack anicel_fx/examples/shadow</code></pre>
+<p>会生成 <code>shadow.anifx</code>。</p>
+<ol start="4"><li>在 Anicel 中打开它，会出现 <strong>安装 FX 插件</strong> 窗口 — <a href="effects">效果与变换</a>。</li></ol>
+<h2 id="规范版本"><a href="#规范版本" class="anchor"><span>规范版本</span></a></h2>
+<p>这个 SDK 是规范 2。调用 <code>anicel_spends</code> 的插件从 Anicel 1.0.1 起可以读取，不调用的从 1.0.0 起就可以。<code>anicel-fx check</code> 会告诉您从哪个 Anicel 起可以读取。</p>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/zhHans/fx-plugins.md" target="_blank" rel="noopener">编辑此页</a></p>
+</article></section>
+</main>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

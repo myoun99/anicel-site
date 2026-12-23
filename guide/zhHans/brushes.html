@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>画笔 — Anicel 使用指南</title>
+<meta name="description" content="选择画笔工具 (B 或 P) 或橡皮 (E)，画笔列表会出现在 工具库 里。 左边是 分组 标签，旁边是该组的画笔。点一下就切换到那支画笔。 内置分组：基础…">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/zhHans/brushes">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/brushes">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/brushes">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/brushes">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/brushes">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/brushes">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/brushes">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/brushes">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="画笔 — Anicel 使用指南">
+<meta property="og:description" content="选择画笔工具 (B 或 P) 或橡皮 (E)，画笔列表会出现在 工具库 里。 左边是 分组 标签，旁边是该组的画笔。点一下就切换到那支画笔。 内置分组：基础…">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/zhHans/brushes">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/brushes" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/brushes" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/brushes" hreflang="en" lang="en">English</a></li><li><a href="../fr/brushes" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/brushes" hreflang="zh-Hans" lang="zh-Hans" class="active">简体中文</a></li><li><a href="../zhHant/brushes" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目录"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="未找到结果"><div class="input-wrap"><input type="search" aria-label="搜索" placeholder="搜索"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">简介</a></li><li><a href="start">快速上手</a></li><li><a href="faq">常见问题</a></li><li><a href="screen">界面与面板</a></li><li><strong>工作流程</strong><ul><li><a href="workflow-conte">分镜工作</a></li><li><a href="workflow-layout">设计稿工作</a></li><li><a href="workflow-correction">修正工作</a></li><li><a href="workflow-key">原画工作</a></li></ul></li><li><strong>功能说明</strong><ul><li><strong>绘画</strong><ul><li><a href="tools">工具</a></li><li class="active"><a aria-current="page" href="brushes">画笔</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#选择画笔">选择画笔</a></li><li><a class="section-link" href="#大小与不透明度">大小与不透明度</a></li><li><a class="section-link" href="#画笔设置">画笔设置</a></li><li><a class="section-link" href="#制作自己的画笔">制作自己的画笔</a></li><li><a class="section-link" href="#导入其他应用的画笔">导入其他应用的画笔</a></li><li><a class="section-link" href="#笔压">笔压</a></li></ul></li><li><a href="color">颜色</a></li><li><a href="canvas-view">画布视图</a></li><li><a href="touch-pen">触摸与笔</a></li></ul></li><li><strong>图层</strong><ul><li><a href="layers">图层一览</a></li><li><a href="animation-layers">动画图层</a></li><li><a href="conte-layer">分镜图层</a></li><li><a href="image-layers">图像图层</a></li><li><a href="folders">文件夹</a></li><li><a href="adjustment-layers">调整图层</a></li><li><a href="attach-layers">附属图层</a></li><li><a href="sound-layers">声音（SE）图层</a></li><li><a href="camera-section">Camera · Direction · Transition</a></li><li><a href="effects">效果与变换</a></li><li><a href="layer-labels">颜色标签与镜次</a></li><li><a href="layer-color">图层颜色</a></li><li><a href="onion-skin">洋葱皮</a></li></ul></li><li><strong>时间轴与镜头</strong><ul><li><a href="timeline">时间轴</a></li><li><a href="storyboard">分镜面板</a></li><li><a href="linked-cuts">链接镜头</a></li><li><a href="canvas-size">各镜头的画布尺寸</a></li><li><a href="playback">播放与录音</a></li></ul></li><li><strong>文件与导出</strong><ul><li><a href="files">打开与保存</a></li><li><a href="media-pool">媒体面板与导入</a></li><li><a href="sheets">摄影表 · 分镜用纸 · 卡袋</a></li><li><a href="export">导出</a></li></ul></li><li><strong>设置</strong><ul><li><a href="settings">项目设置</a></li><li><a href="preferences">偏好设置</a></li><li><a href="shortcuts">快捷键</a></li><li><a href="feedback">发送反馈</a></li></ul></li></ul></li><li><strong>开发者</strong><ul><li><a href="fx-plugins">制作 FX 插件</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="画笔"><a href="#画笔" class="anchor"><span>画笔</span></a></h1>
+<div class="keys-bars"><div class="keys-switch"><button type="button" data-preset="anicel" aria-pressed="false">Anicel</button><button type="button" data-preset="clipStudio" aria-pressed="true">基于 CLIP STUDIO</button><button type="button" data-preset="tvpaint" aria-pressed="false">基于 TVPaint</button></div><div class="keys-switch"><button type="button" data-keys="pc" aria-pressed="true">Windows</button><button type="button" data-keys="mac" aria-pressed="false">Mac</button></div></div>
+<h2 id="选择画笔"><a href="#选择画笔" class="anchor"><span>选择画笔</span></a></h2>
+<p><img src="img/tool-brush-library.png" alt="" width="328" height="320"></p>
+<p>选择画笔工具 <span data-k="tool-brush" data-k-paren>(<kbd>B</kbd> 或 <kbd>P</kbd>)</span> 或橡皮 <span data-k="tool-eraser" data-k-paren>(<kbd>E</kbd>)</span>，画笔列表会出现在 <strong>工具库</strong> 里。</p>
+<ul><li>左边是 <strong>分组</strong> 标签，旁边是该组的画笔。点一下就切换到那支画笔。</li><li>内置分组：基础 · 铅笔 · 笔 · 干性画材 · 水彩 · 油画 · 喷枪 · 混色 · 纹理 · 装饰。</li><li>拖动画笔可以改变顺序。拖到另一个分组的标签上停一会儿：那个分组会打开，可以把画笔移过去。</li><li>每个分组和每支画笔都可以设快捷键（画笔工具和橡皮分开设）。→ <a href="shortcuts">快捷键</a></li></ul>
+<h2 id="大小与不透明度"><a href="#大小与不透明度" class="anchor"><span>大小与不透明度</span></a></h2>
+<p>在画布的 <strong>左边缘竖向胶囊</strong> 上调整。</p>
+<ul><li>顶部的小块：<strong>混合模式</strong>（正常 · 背后 · 擦除 · 变暗 · 正片叠底 …）。</li><li><strong>大小</strong>（0.1–2000 px）和 <strong>不透明度</strong> 滑条：拖动来改变。± 和鼠标滚轮会按 <a href="brushes#工具大小">工具大小</a> 的档位一档一档地变。</li><li>按数字旁边的 <strong>铅笔按钮</strong>（输入数值），会打开数字键盘。按下的第一个键会替换原来的值；用 ✓ 或 <kbd class="k-pc">Enter</kbd><kbd class="k-mac">↩</kbd> 确定，用 <kbd class="k-pc">Esc</kbd><kbd class="k-mac">⎋</kbd> 退出。</li><li>滑条下面的曲线按钮用来设置该数值的 <strong>响应</strong>（笔压 · 倾斜 · 速度 · 随机，最小值 · 最大值）。</li><li>要把胶囊移到顶部栏，用 <strong>设置</strong>（⚙）→ <strong>面板</strong> → <strong>画笔数值放在顶部栏</strong>。</li></ul>
+<h3 id="工具大小"><a href="#工具大小" class="anchor"><span>工具大小</span></a></h3>
+<p><img src="img/panel-tool-size.png" alt="" width="328" height="383"></p>
+<p>左侧栏的 <strong>工具大小</strong> 面板里放着 40 个常用的大小（0.7–2000）。点一下就用那个大小。拖动大小滑条时，也会吸附到这些数值上。</p>
+<h2 id="画笔设置"><a href="#画笔设置" class="anchor"><span>画笔设置</span></a></h2>
+<p><img src="img/tool-brush-settings.png" alt="" width="328" height="320"></p>
+<p><strong>工具设置</strong> 面板只显示当前画笔的数值里你选中的设置。按最下方的 <strong>画笔详细设置</strong> 按钮打开窗口，里面有所有数值；每项设置用眼睛按钮决定是否显示在面板上。改变数值时，顶部的预览笔画也会跟着变。与这支画笔无关的项目会隐藏。旁边的 <strong>将画笔恢复为初始设置</strong> 会把当前画笔恢复为初始值。</p>
+<table>
+<thead><tr><th>分组</th><th>主要项目</th></tr></thead>
+<tbody>
+<tr><td><strong>墨水</strong></td><td>流量（+笔压）</td></tr>
+<tr><td><strong>笔尖</strong></td><td>笔尖形状（可以从图像添加笔尖） · 重复方法 · 硬度 · 抗锯齿 · 圆度 · 角度（线条方向 · 笔的方向 · 笔杆旋转 · 随机） · 间距</td></tr>
+<tr><td><strong>混色</strong></td><td>与底色混合 / 模糊 · 颜料量 · 颜料浓度 · 色彩延伸</td></tr>
+<tr><td><strong>散布</strong></td><td>散布 % · 数量（1–16） · 双轴</td></tr>
+<tr><td><strong>纹理</strong></td><td>双重笔尖（缩放 · 浓度 · 混合 · 第二笔的圆度 · 角度 · 间距 · 散布 · 数量 · 双轴） · 纹理（缩放 · 浓度 · 正片叠底/高度 · 浓度反转 · 亮度 · 对比度）</td></tr>
+<tr><td><strong>入笔和收笔</strong></td><td>入笔 · 收笔 · 大小最小值 · 流量最小值</td></tr>
+<tr><td><strong>修正</strong></td><td>锐化拐角 · 防抖（0–100，按速度） · 后修正（0–100，按速度和缩放调整） · 贝塞尔曲线</td></tr>
+</tbody></table>
+<p>每支画笔都会记住你改过的数值，导出画笔时这些数值也会一起带走。</p>
+<h2 id="制作自己的画笔"><a href="#制作自己的画笔" class="anchor"><span>制作自己的画笔</span></a></h2>
+<ul><li>列表顶部的 <strong>＋</strong>（将当前设置保存为预设）— 把当前的数值保存为一支新画笔。</li><li><strong>⋯</strong> 菜单：新建分组 · 重命名分组 · 删除分组 · 重命名所选画笔 · 删除 · 导出画笔 · 导出画笔组 · 重置画笔库。显示方式（笔尖图标 · 笔画预览 · 名称）也在这里切换。</li><li>在 <a href="tools#裁剪">裁剪工具</a> 的图章里用 <strong>注册为笔尖</strong>，手里拿着的画就会变成画笔笔尖。</li></ul>
+<h2 id="导入其他应用的画笔"><a href="#导入其他应用的画笔" class="anchor"><span>导入其他应用的画笔</span></a></h2>
+<p>用 <strong>导入画笔</strong> 按钮选文件，或者把文件拖到窗口上。</p>
+<table>
+<thead><tr><th>格式</th><th>应用</th></tr></thead>
+<tbody>
+<tr><td><code>.abr</code></td><td>Photoshop（版本 6 · 7 · 10。很旧的 1 和 2 无法读取）</td></tr>
+<tr><td><code>.sut</code> · <code>.sutg</code></td><td>CLIP STUDIO PAINT</td></tr>
+<tr><td><code>.tvpx</code></td><td>TVPaint（自定义面板里的自定义画笔）</td></tr>
+<tr><td><code>.anibrush</code></td><td>Anicel（导出的画笔）</td></tr>
+</tbody></table>
+<h2 id="笔压"><a href="#笔压" class="anchor"><span>笔压</span></a></h2>
+<ul><li>每支画笔的响应用上面的曲线按钮设置；<strong>整个应用的笔压曲线</strong> 在 <a href="preferences">偏好设置</a> → <strong>输入</strong> → <strong>压感曲线</strong> 里设置。</li><li>如果在 Windows 上笔压不正常，可以在同一个地方切换 Windows 的 <strong>数位板服务</strong>（标准 / Wintab）试试。</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/zhHans/brushes.md" target="_blank" rel="noopener">编辑此页</a></p>
+</article></section>
+</main>
+<script type="application/json" id="keymap">{"default":"clipStudio","or":{"zhHans":"或"},"keys":{"tool-brush":{"anicel":[["B","B"]],"clipStudio":[["B","B"],["P","P"]],"tvpaint":[["D","D"]]},"tool-eraser":{"anicel":[["E","E"]],"clipStudio":[["E","E"]],"tvpaint":[["E","E"]]}}}</script>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

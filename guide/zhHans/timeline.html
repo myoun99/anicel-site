@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>时间轴 — Anicel 使用指南</title>
+<meta name="description" content="显示当前镜头的图层和时间的面板。一行是一个图层；横向是时间（帧）。图层行的格子和种类见 图层一览。 一个块就是一张画稿。大数字是画稿名称；块末端的小数字是它的长度（帧数）。">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/zhHans/timeline">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/timeline">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/timeline">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/timeline">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/timeline">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/timeline">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/timeline">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/timeline">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="时间轴 — Anicel 使用指南">
+<meta property="og:description" content="显示当前镜头的图层和时间的面板。一行是一个图层；横向是时间（帧）。图层行的格子和种类见 图层一览。 一个块就是一张画稿。大数字是画稿名称；块末端的小数字是它的长度（帧数）。">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/zhHans/timeline">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/timeline" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/timeline" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/timeline" hreflang="en" lang="en">English</a></li><li><a href="../fr/timeline" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/timeline" hreflang="zh-Hans" lang="zh-Hans" class="active">简体中文</a></li><li><a href="../zhHant/timeline" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目录"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="未找到结果"><div class="input-wrap"><input type="search" aria-label="搜索" placeholder="搜索"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">简介</a></li><li><a href="start">快速上手</a></li><li><a href="faq">常见问题</a></li><li><a href="screen">界面与面板</a></li><li><strong>工作流程</strong><ul><li><a href="workflow-conte">分镜工作</a></li><li><a href="workflow-layout">设计稿工作</a></li><li><a href="workflow-correction">修正工作</a></li><li><a href="workflow-key">原画工作</a></li></ul></li><li><strong>功能说明</strong><ul><li><strong>绘画</strong><ul><li><a href="tools">工具</a></li><li><a href="brushes">画笔</a></li><li><a href="color">颜色</a></li><li><a href="canvas-view">画布视图</a></li><li><a href="touch-pen">触摸与笔</a></li></ul></li><li><strong>图层</strong><ul><li><a href="layers">图层一览</a></li><li><a href="animation-layers">动画图层</a></li><li><a href="conte-layer">分镜图层</a></li><li><a href="image-layers">图像图层</a></li><li><a href="folders">文件夹</a></li><li><a href="adjustment-layers">调整图层</a></li><li><a href="attach-layers">附属图层</a></li><li><a href="sound-layers">声音（SE）图层</a></li><li><a href="camera-section">Camera · Direction · Transition</a></li><li><a href="effects">效果与变换</a></li><li><a href="layer-labels">颜色标签与镜次</a></li><li><a href="layer-color">图层颜色</a></li><li><a href="onion-skin">洋葱皮</a></li></ul></li><li><strong>时间轴与镜头</strong><ul><li class="active"><a aria-current="page" href="timeline">时间轴</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#顶部的命令栏">顶部的命令栏</a></li><li><a class="section-link" href="#选择与移动">选择与移动</a></li><li><a class="section-link" href="#镜头胶囊">镜头胶囊</a></li><li><a class="section-link" href="#图层胶囊">图层胶囊</a></li><li><a class="section-link" href="#帧胶囊">帧胶囊</a></li><li><a class="section-link" href="#共用胶囊">共用胶囊</a></li><li><a class="section-link" href="#编辑">编辑</a></li><li><a class="section-link" href="#摄影表显示">摄影表显示</a></li><li><a class="section-link" href="#缩放">缩放</a></li></ul></li><li><a href="storyboard">分镜面板</a></li><li><a href="linked-cuts">链接镜头</a></li><li><a href="canvas-size">各镜头的画布尺寸</a></li><li><a href="playback">播放与录音</a></li></ul></li><li><strong>文件与导出</strong><ul><li><a href="files">打开与保存</a></li><li><a href="media-pool">媒体面板与导入</a></li><li><a href="sheets">摄影表 · 分镜用纸 · 卡袋</a></li><li><a href="export">导出</a></li></ul></li><li><strong>设置</strong><ul><li><a href="settings">项目设置</a></li><li><a href="preferences">偏好设置</a></li><li><a href="shortcuts">快捷键</a></li><li><a href="feedback">发送反馈</a></li></ul></li></ul></li><li><strong>开发者</strong><ul><li><a href="fx-plugins">制作 FX 插件</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="时间轴"><a href="#时间轴" class="anchor"><span>时间轴</span></a></h1>
+<p>显示当前镜头的图层和时间的面板。<strong>一行是一个图层；横向是时间（帧）</strong>。图层行的格子和种类见 <a href="layers">图层一览</a>。</p>
+<div class="keys-bars"><div class="keys-switch"><button type="button" data-preset="anicel" aria-pressed="false">Anicel</button><button type="button" data-preset="clipStudio" aria-pressed="true">基于 CLIP STUDIO</button><button type="button" data-preset="tvpaint" aria-pressed="false">基于 TVPaint</button></div><div class="keys-switch"><button type="button" data-keys="pc" aria-pressed="true">Windows</button><button type="button" data-keys="mac" aria-pressed="false">Mac</button></div></div>
+<p><img src="img/timeline.png" alt="" width="2376" height="608"></p>
+<ul><li>一个块就是一张画稿。大数字是画稿名称；块末端的小数字是它的长度（帧数）。</li><li>面板底部的标签页在 <strong>时间轴</strong> 和 <a href="storyboard">分镜面板</a> 之间切换。</li><li>标尺（顶部的编号行）左端的按钮用来选择计数方式 — <strong>帧数</strong> · <strong>秒+帧</strong> · <strong>页</strong>（每页重新编号，换页处标出 p2）。右键单击或双击标尺上的一格，再按 <strong>添加/编辑标记</strong>，会打开 <strong>新建标记</strong> 窗口（双击标记则打开 <strong>编辑标记</strong>，<strong>删除</strong> 也在这里），设置 <strong>文本</strong> · <strong>颜色</strong> · <strong>长度</strong>；放好的标记可以拖动移动。</li></ul>
+<h2 id="顶部的命令栏"><a href="#顶部的命令栏" class="anchor"><span>顶部的命令栏</span></a></h2>
+<table>
+<thead><tr><th>位置</th><th>内容</th></tr></thead>
+<tbody>
+<tr><td>左</td><td><img src="img/icon-playback-skip-to-start-button.png" alt="" width="52" height="48" class="icon" data-no-zoom> <img src="img/icon-playback-play-button.png" alt="" width="52" height="48" class="icon" data-no-zoom> <img src="img/icon-playback-loop-toggle.png" alt="" width="52" height="48" class="icon" data-no-zoom> <img src="img/icon-timeline-camera-view-button.png" alt="" width="52" height="48" class="icon" data-no-zoom> <img src="img/icon-playback-record-voice-button.png" alt="" width="52" height="48" class="icon" data-no-zoom> → <a href="playback">播放与录音</a></td></tr>
+<tr><td>胶囊</td><td><strong>镜头</strong> · <strong>图层</strong> · <strong>帧</strong> · <strong>共用</strong> · <strong>Fx</strong></td></tr>
+<tr><td>右</td><td>镜头名称 · 缩放（左右拖动） · 适合窗口 · <strong>⇄</strong>（以摄影表显示 / 以时间轴显示）</td></tr>
+</tbody></table>
+<h2 id="选择与移动"><a href="#选择与移动" class="anchor"><span>选择与移动</span></a></h2>
+<p>块、单元格、图层、关键帧以及 <a href="storyboard">分镜面板</a> 上的镜头块，都遵循同样的规则。</p>
+<ul><li><strong>第一次拖动是选择</strong>（一个或多个，也可以跨多行）。</li><li><strong>再拖动选中的部分就是移动。</strong> 跨多行的选区会一起移动，抓哪一行都一样。</li><li>把块的前端往后拖，紧贴在前面的块会跟着变长；拖过块的末尾，经过的块会被删除。往前拖时，块会盖住前面的块而变长，被完全盖住的块会被删除。选中多个块时把前端往后拖，会按拖动的格数隔块抽掉（1 格留下 1 · 3 · 5 · 7…，2 格留下 1 · 4 · 7…）。</li><li>移动的画稿落到同一行上同名的画稿上时，会询问是否链接。</li><li><strong>双击</strong> 块会打开它的编辑窗口（见下面的“编辑”）。</li></ul>
+<h2 id="镜头胶囊"><a href="#镜头胶囊" class="anchor"><span>镜头胶囊</span></a></h2>
+<table>
+<thead><tr><th>操作</th><th>内容</th></tr></thead>
+<tbody>
+<tr><td>＋ 新建镜头</td><td>打开一个窗口来定新镜头的名称和画布尺寸，然后在当前镜头之后新建。尺寸先填好当前镜头的；没有镜头的位置使用默认值</td></tr>
+<tr><td>图层标记</td><td>镜头标签 → <a href="layer-labels">颜色标签与镜次</a></td></tr>
+<tr><td>镜头人员</td><td>这个镜头的人员</td></tr>
+<tr><td>画布尺寸</td><td>→ <a href="canvas-size">各镜头的画布尺寸</a></td></tr>
+<tr><td>创建链接镜头 · 转换为链接镜头</td><td>→ <a href="linked-cuts">链接镜头</a></td></tr>
+<tr><td>将镜头分离为新项目（全部镜头一个项目 / 每个镜头一个项目）</td><td>把所选镜头复制到新标签页的新项目里。原来的项目保持不变</td></tr>
+</tbody></table>
+<p>在 <a href="storyboard">分镜面板</a> 上重命名镜头：选中它的镜头块，用 <strong>编辑</strong>（或双击）。拖动最后一个块后面的镜头结尾手柄，可以改变镜头长度。</p>
+<h2 id="图层胶囊"><a href="#图层胶囊" class="anchor"><span>图层胶囊</span></a></h2>
+<p><img src="img/pill-layer.png" alt="" width="98" height="32"></p>
+<table>
+<thead><tr><th></th><th>操作</th><th>按键</th><th></th></tr></thead>
+<tbody>
+<tr><td><img src="img/icon-timeline-toolbar-add-layer-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>新建图层</td><td><span data-k="layer-add"><kbd class="k-pc">Ctrl+Shift+N</kbd><kbd class="k-mac">⇧⌘N</kbd></span></td><td>用旁边的 ▾ 选择种类 → <a href="layers">图层一览</a></td></tr>
+</tbody></table>
+<p>按 <strong>图层</strong> 打开菜单 — <strong>重命名图层</strong> · <strong>解除附属</strong>。开启 <strong>图层颜色</strong> 后，图层的黑色部分显示为图层颜色，白色部分显示为辅助颜色（画稿本身不变）。</p>
+<p><img src="img/menu-layer.png" alt="" width="184" height="112"></p>
+<h2 id="帧胶囊"><a href="#帧胶囊" class="anchor"><span>帧胶囊</span></a></h2>
+<p><img src="img/pill-frame.png" alt="" width="331" height="33"></p>
+<table>
+<thead><tr><th></th><th>操作</th><th>按键</th><th></th></tr></thead>
+<tbody>
+<tr><td><img src="img/icon-new-frame-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>新建帧</td><td><span data-k="frame-new-drawing"><kbd class="k-none">—</kbd></span></td><td>在选中的单元格里新建一张画稿（在参数轨上则是新关键帧）</td></tr>
+<tr><td><img src="img/icon-blank-exposure-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>清空</td><td><span data-k="frame-blank-exposure"><kbd class="k-none">—</kbd></span></td><td>把选中的单元格变成空单元格</td></tr>
+<tr><td><img src="img/icon-toggle-mark-one-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>中间画标记1</td><td><span data-k="frame-toggle-mark-one"><kbd class="k-none">—</kbd></span></td><td>→ <a href="animation-layers">动画图层</a></td></tr>
+<tr><td><img src="img/icon-toggle-mark-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>中间画标记2</td><td><span data-k="frame-toggle-mark"><kbd class="k-none">—</kbd></span></td><td></td></tr>
+<tr><td><img src="img/icon-push-blocks-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>推出（空出帧）</td><td><span data-k="timeline-push-blocks"><kbd class="k-none">—</kbd></span></td><td>在选中的位置空出空单元格</td></tr>
+<tr><td><img src="img/icon-pull-blocks-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>拉回（收拢帧）</td><td><span data-k="timeline-pull-blocks"><kbd class="k-none">—</kbd></span></td><td>收拢选中位置的空单元格</td></tr>
+<tr><td><img src="img/icon-set-comma-1-button.png" alt="" width="26" height="36" class="icon" data-no-zoom> <img src="img/icon-set-comma-2-button.png" alt="" width="26" height="36" class="icon" data-no-zoom> <img src="img/icon-set-comma-3-button.png" alt="" width="26" height="36" class="icon" data-no-zoom> <img src="img/icon-set-comma-4-button.png" alt="" width="26" height="36" class="icon" data-no-zoom> <img src="img/icon-set-comma-n-button.png" alt="" width="26" height="36" class="icon" data-no-zoom></td><td>设为 1 · 2 · 3 · 4 · N 格</td><td><span data-k="timeline-comma-1 timeline-comma-2 timeline-comma-3 timeline-comma-4 timeline-comma-n"><kbd class="k-none">—</kbd></span></td><td>一次设定选中块的长度（后面的块会相应收拢或后移）</td></tr>
+</tbody></table>
+<p>按 <strong>帧</strong> 会打开列表 — <strong>选择整行</strong>（那一行上的所有块） · <strong>删除名称前导零</strong> · <strong>自动创建帧</strong><span data-k="frame-auto-create" data-k-paren></span>：开启时，只要在空单元格里画就会生成画稿 · <strong>自动添加中间画标记</strong><span data-k="frame-mark-every" data-k-paren></span>：每 n 格加一个标记。</p>
+<h2 id="共用胶囊"><a href="#共用胶囊" class="anchor"><span>共用胶囊</span></a></h2>
+<p>无论选中的是什么（块 · 图层 · 关键帧 · 镜头），都由同一组按钮处理。</p>
+<p><img src="img/pill-shared.png" alt="" width="308" height="32"></p>
+<table>
+<thead><tr><th></th><th>操作</th><th>按键</th><th></th></tr></thead>
+<tbody>
+<tr><td><img src="img/icon-shared-edit-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>编辑</td><td><span data-k="edit-instance"><kbd class="k-none">—</kbd></span></td><td>所选内容的编辑窗口（<a href="timeline#编辑">见下</a>）</td></tr>
+<tr><td><img src="img/icon-shared-auto-name-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>自动命名</td><td><span data-k="edit-auto-name"><kbd class="k-none">—</kbd></span></td><td>从起始编号开始，按顺序给选中的块命名</td></tr>
+<tr><td><img src="img/icon-shared-cut-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>剪切</td><td><span data-k="edit-cut"><kbd class="k-pc">Ctrl+X</kbd><kbd class="k-mac">⌘X</kbd> 或 <kbd>F2</kbd></span></td><td></td></tr>
+<tr><td><img src="img/icon-shared-copy-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>复制</td><td><span data-k="edit-copy"><kbd class="k-pc">Ctrl+C</kbd><kbd class="k-mac">⌘C</kbd> 或 <kbd>F3</kbd></span></td><td></td></tr>
+<tr><td><img src="img/icon-shared-paste-independent-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>粘贴独立</td><td><span data-k="edit-paste-independent"><kbd class="k-pc">Ctrl+V</kbd><kbd class="k-mac">⌘V</kbd> 或 <kbd>F4</kbd></span></td><td>作为新画稿粘贴</td></tr>
+<tr><td><img src="img/icon-shared-paste-linked-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>粘贴链接</td><td><span data-k="edit-paste-linked"><kbd class="k-pc">Ctrl+B</kbd><kbd class="k-mac">⌘B</kbd></span></td><td>作为同一张画稿粘贴（改一个，两个都变）</td></tr>
+<tr><td><img src="img/icon-shared-unlink-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>取消链接</td><td><span data-k="edit-unlink"><kbd class="k-none">—</kbd></span></td><td>把链接的画稿或关键帧分开</td></tr>
+<tr><td><img src="img/icon-shared-duplicate-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>创建副本</td><td><span data-k="edit-duplicate"><kbd class="k-none">—</kbd></span></td><td>复制选中的图层（在分镜面板上则是镜头）</td></tr>
+<tr><td><img src="img/icon-shared-merge-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>合并</td><td><span data-k="edit-merge"><kbd class="k-pc">Alt+Shift+E</kbd><kbd class="k-mac">⌥⇧E</kbd> 或 <kbd class="k-pc">Ctrl+E</kbd><kbd class="k-mac">⌘E</kbd></span></td><td>见下</td></tr>
+<tr><td><img src="img/icon-shared-delete-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>删除</td><td><span data-k="edit-delete"><kbd class="k-pc">Delete</kbd><kbd class="k-mac">⌦</kbd> 或 <kbd class="k-pc">Shift+F5</kbd><kbd class="k-mac">⇧F5</kbd></span></td><td>删除所选内容（镜头 &gt; 图层 &gt; 单元格中较大的那一级）</td></tr>
+<tr><td><img src="img/icon-shared-colour-edit-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>颜色编辑</td><td></td><td>修改或擦除所选画稿的颜色 → <a href="color">颜色</a></td></tr>
+</tbody></table>
+<p><strong>合并</strong> — 把选中的图层（两个以上，或一个文件夹）合成一个图层 — 按看到的样子烘焙，成为最上面的图层（一次撤销）。如果看起来可能会变，会先询问。合并带有附属的图层时，没选中的附属会继续附在结果上。链接镜头的图层会在相链接的镜头里一起合并，链接图像的图层和没选主图层而单独选中的附属也按看到的样子烘焙。分镜图层和它的附属只在它们之间合并。目前会跳过：含有带指示的块的图层，以及链接镜头里带有附属或本身是附属的图层。</p>
+<p>帧选区里有同一行的两个以上的块时，<strong>合并</strong> 会逐行把它们变成 <strong>一个块</strong> — 从最左边的块开始处到最后一个块结束处（包括中间的空单元格），名称取最左边的块，重叠处以最左边块的画稿在上（一次撤销）。</p>
+<h2 id="编辑"><a href="#编辑" class="anchor"><span>编辑</span></a></h2>
+<p>选中块后按 <strong>编辑</strong> <span data-k="edit-instance" data-k-paren></span>，或双击块，会打开与所选内容相应的窗口。</p>
+<p><img src="img/se-edit.png" alt="" width="1120" height="930"></p>
+<table>
+<thead><tr><th>选中的是</th><th>在窗口里设置的内容</th></tr></thead>
+<tbody>
+<tr><td>画稿块（动画 · 分镜 · 图像）</td><td>画稿名称</td></tr>
+<tr><td>SE 块</td><td>名称（说话者） · 类型（ON · OFF · MONO） · 台词 · 已链接音频 → <a href="sound-layers">声音（SE）图层</a></td></tr>
+<tr><td>Direction 块</td><td>指示（PAN 等） · 名称 · 起点 · 终点 → <a href="camera-section">Camera · Direction · Transition</a></td></tr>
+<tr><td>Transition 块</td><td>转场的种类（FI · FO 等）</td></tr>
+<tr><td>参数轨上的关键帧</td><td>关键帧的名称 · 速度 · 路径 · 漂浮 → <a href="effects">效果与变换</a></td></tr>
+<tr><td>图层</td><td>图层名称（可以多个一起改）</td></tr>
+<tr><td>分镜面板上的镜头</td><td>镜头名称</td></tr>
+</tbody></table>
+<h2 id="摄影表显示"><a href="#摄影表显示" class="anchor"><span>摄影表显示</span></a></h2>
+<p>按右端的 <strong>⇄</strong>（以摄影表显示），时间轴会像纸质摄影表一样变成 <strong>竖向</strong>（时间从上往下走；从左到右是 ACTION · SE · CAM 栏）。功能与时间轴相同，方向键也按摄影表的方向走。→ <a href="shortcuts">快捷键</a></p>
+<h2 id="缩放"><a href="#缩放" class="anchor"><span>缩放</span></a></h2>
+<ul><li>左右拖动右侧的缩放数字，可以改变单元格的宽度。<strong>时间轴适合窗口</strong> 会把整个镜头放进面板。</li><li>按住 Alt 滚动滚轮，会以光标位置为中心缩放（摄影表和 <a href="storyboard">分镜面板</a> 也一样）。在帧区域用双指张开或捏合也会缩放，以两指之间为中心（<a href="touch-pen">触摸与笔</a> 里的 <strong>双指拖动</strong> 为 <strong>画面（平移·缩放·旋转）</strong> 时）。</li><li>打开 <a href="preferences">偏好设置</a> → <strong>Display</strong> → <strong>Frame lines inside blocks</strong>，块的里面也会按每一帧画竖线。</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/zhHans/timeline.md" target="_blank" rel="noopener">编辑此页</a></p>
+</article></section>
+</main>
+<script type="application/json" id="keymap">{"default":"clipStudio","or":{"zhHans":"或"},"keys":{"layer-add":{"anicel":[["Ctrl+N","⌘N"]],"clipStudio":[["Ctrl+Shift+N","⇧⌘N"]],"tvpaint":[["Ctrl+N","⌘N"]]},"frame-new-drawing":{"anicel":[["Shift+I","⇧I"]],"tvpaint":[["I","I"]]},"timeline-comma-1":{"anicel":[["1","1"]]},"timeline-comma-2":{"anicel":[["2","2"]]},"timeline-comma-3":{"anicel":[["3","3"]]},"timeline-comma-4":{"anicel":[["4","4"]]},"timeline-comma-n":{"anicel":[["5","5"]]},"edit-instance":{"anicel":[["Shift+F","⇧F"]]},"edit-cut":{"anicel":[["Ctrl+X","⌘X"]],"clipStudio":[["Ctrl+X","⌘X"],["F2","F2"]],"tvpaint":[["Ctrl+X","⌘X"]]},"edit-copy":{"anicel":[["Ctrl+C","⌘C"]],"clipStudio":[["Ctrl+C","⌘C"],["F3","F3"]],"tvpaint":[["Ctrl+C","⌘C"]]},"edit-paste-independent":{"anicel":[["Ctrl+V","⌘V"]],"clipStudio":[["Ctrl+V","⌘V"],["F4","F4"]],"tvpaint":[["Ctrl+V","⌘V"]]},"edit-paste-linked":{"anicel":[["Ctrl+B","⌘B"]],"clipStudio":[["Ctrl+B","⌘B"]],"tvpaint":[["Ctrl+B","⌘B"]]},"edit-merge":{"clipStudio":[["Alt+Shift+E","⌥⇧E"],["Ctrl+E","⌘E"]],"tvpaint":[["Alt+Shift+E","⌥⇧E"],["Ctrl+E","⌘E"]]},"edit-delete":{"anicel":[["Delete","⌦"]],"clipStudio":[["Delete","⌦"],["Shift+F5","⇧F5"]],"tvpaint":[["Delete","⌦"],["Shift+F5","⇧F5"]]}}}</script>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Attach layers — Anicel Guide</title>
+<meta name="description" content="A layer that is attached to a base layer: it follows the base's motion but keeps its own drawings. Use it for things that always go with the main drawing, such as shadows and highlights.">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/en/attach-layers">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/attach-layers">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/attach-layers">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/attach-layers">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/attach-layers">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/attach-layers">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/attach-layers">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/attach-layers">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="Attach layers — Anicel Guide">
+<meta property="og:description" content="A layer that is attached to a base layer: it follows the base's motion but keeps its own drawings. Use it for things that always go with the main drawing, such as shadows and highlights.">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/en/attach-layers">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/attach-layers" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/attach-layers" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/attach-layers" hreflang="en" lang="en" class="active">English</a></li><li><a href="../fr/attach-layers" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/attach-layers" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/attach-layers" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="Contents"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="No results"><div class="input-wrap"><input type="search" aria-label="Search" placeholder="Search"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">About Anicel</a></li><li><a href="start">Getting started</a></li><li><a href="faq">FAQ</a></li><li><a href="screen">Screen and panels</a></li><li><strong>Workflows</strong><ul><li><a href="workflow-conte">Storyboard</a></li><li><a href="workflow-layout">Layout</a></li><li><a href="workflow-correction">Corrections</a></li><li><a href="workflow-key">Key animation</a></li></ul></li><li><strong>Features</strong><ul><li><strong>Drawing</strong><ul><li><a href="tools">Tools</a></li><li><a href="brushes">Brushes</a></li><li><a href="color">Color</a></li><li><a href="canvas-view">Canvas view</a></li><li><a href="touch-pen">Touch and pen</a></li></ul></li><li><strong>Layers</strong><ul><li><a href="layers">Layers at a glance</a></li><li><a href="animation-layers">Animation layers</a></li><li><a href="conte-layer">Storyboard layer</a></li><li><a href="image-layers">Image layers</a></li><li><a href="folders">Folders</a></li><li><a href="adjustment-layers">Adjustment layers</a></li><li class="active"><a aria-current="page" href="attach-layers">Attach layers</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#attaching">Attaching</a></li><li><a class="section-link" href="#synced-and-free">Synced and free</a></li><li><a class="section-link" href="#what-follows-the-base-layer">What follows the base layer</a></li><li><a class="section-link" href="#attach-folders">Attach folders</a></li><li><a class="section-link" href="#cutting-and-pasting">Cutting and pasting</a></li><li><a class="section-link" href="#detaching">Detaching</a></li></ul></li><li><a href="sound-layers">Sound (SE) layers</a></li><li><a href="camera-section">Camera, direction, transition</a></li><li><a href="effects">Effects and transform</a></li><li><a href="layer-labels">Color labels and takes</a></li><li><a href="layer-color">Layer color</a></li><li><a href="onion-skin">Onion skin</a></li></ul></li><li><strong>Timeline and cuts</strong><ul><li><a href="timeline">Timeline</a></li><li><a href="storyboard">Conte panel</a></li><li><a href="linked-cuts">Linked cuts</a></li><li><a href="canvas-size">Canvas size per cut</a></li><li><a href="playback">Playback and recording</a></li></ul></li><li><strong>Files and export</strong><ul><li><a href="files">Opening and saving</a></li><li><a href="media-pool">Media panel and import</a></li><li><a href="sheets">Timesheet, conte sheet, cut envelope</a></li><li><a href="export">Export</a></li></ul></li><li><strong>Settings</strong><ul><li><a href="settings">Project settings</a></li><li><a href="preferences">Preferences</a></li><li><a href="shortcuts">Shortcuts</a></li><li><a href="feedback">Send Feedback</a></li></ul></li></ul></li><li><strong>For developers</strong><ul><li><a href="fx-plugins">Making FX plugins</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="attach-layers"><a href="#attach-layers" class="anchor"><span>Attach layers</span></a></h1>
+<p>A layer that <strong>is attached to a base layer</strong>: it follows the base's motion but keeps its own drawings. Use it for things that always go with the main drawing, such as shadows and highlights.</p>
+<p><img src="img/add-layer.png" alt="" width="1640" height="900"></p>
+<h2 id="attaching"><a href="#attaching" class="anchor"><span>Attaching</span></a></h2>
+<ul><li>Select the base layer and pick <strong>Attach free / synced layer</strong> <strong>above / below</strong> from <strong>Layer ＋ ▾</strong>.</li><li>You can also drag an existing layer and drop it <strong>on</strong> the base layer to attach it (&quot;attach to {name} (synced/free)&quot; appears). Dropping it between layers already attached also attaches it to that base.</li><li>What can be a base layer: animation · storyboard · image · direction layers (you can't attach to an attach layer).</li><li>The name is the base layer's name plus a number — <strong>A+1</strong> when attached above, <strong>A-1</strong> when attached below. The numbers count the layers attached to that base.</li></ul>
+<h2 id="synced-and-free"><a href="#synced-and-free" class="anchor"><span>Synced and free</span></a></h2>
+<table>
+<thead><tr><th></th><th>Synced</th><th>Free</th></tr></thead>
+<tbody>
+<tr><td>Timing</td><td><strong>Follows</strong> the base layer's blocks exactly</td><td>Set <strong>on its own</strong></td></tr>
+<tr><td>Block length · marks</td><td>Can't be edited (they change when you edit the base layer)</td><td>Free</td></tr>
+<tr><td>Use it when</td><td>Each drawing has its own shadow drawing</td><td>The shadow changes less often than the main drawing, and so on</td></tr>
+</tbody></table>
+<ul><li>Press the arrow on the row to turn it from synced to free or back. Turned free, it starts with the blocks it was showing; it turns synced only when its blocks match the base layer's.</li><li>A free attach layer switches between <strong>Image</strong> and <strong>Animation</strong> with its kind icon. A synced one keeps the kind of its base layer.</li></ul>
+<h2 id="what-follows-the-base-layer"><a href="#what-follows-the-base-layer" class="anchor"><span>What follows the base layer</span></a></h2>
+<ul><li><strong>Transform · effects</strong>: an attach layer has no transform or effects of its own; it wears the base layer's (position · scale · rotation · opacity · effects). If you attach a layer that already has effects, you are told first that those effects will go.</li><li><strong>The exception — attach layers on a <a href="conte-layer">storyboard layer</a></strong>: they keep their own transform and effects, and don't wear the storyboard layer's. Use them to give some drawings their own motion or effects while you work on the conte.</li><li>The <strong>color label</strong> is inherited from the base layer.</li><li>Fold the base layer and they fold with it; delete the base layer and they are deleted with it.</li><li>They don't go on the <a href="sheets">timesheet</a>.</li></ul>
+<h2 id="attach-folders"><a href="#attach-folders" class="anchor"><span>Attach folders</span></a></h2>
+<p>The attach layers of one base layer can be gathered into folders — for instance one per stage, such as direction and animation supervision.</p>
+<ul><li>A folder attaches by dragging, as a layer does: drop it on the base layer's row, or between the attach layers already there. An empty folder attaches too. Then drop attach layers on the folder row to put them in.</li><li>An attach folder moves with its base layer. Its row has only the <strong>Eye, Opacity, Blend and fold</strong>; it has no transform or effects.</li><li>Folders can go inside it. A plain layer dropped in becomes an attach of that base.</li><li>The attaches of a <a href="conte-layer">Storyboard layer</a> can be gathered into folders as well, and the <a href="storyboard">Conte panel</a> shows them as the timeline does (fold, indent, drag in).</li></ul>
+<h2 id="cutting-and-pasting"><a href="#cutting-and-pasting" class="anchor"><span>Cutting and pasting</span></a></h2>
+<ul><li>Cut a base layer and its attach layers go with it; paste it and they come back above or below, synced or free, as they were.</li><li>Cut one attach layer alone and the base stays.</li><li>Paste a frame block onto a synced row and the block stays; only its picture changes. A linked paste skips synced rows.</li><li><strong>Cut</strong> or <strong>Delete</strong> a block that holds a picture on a synced row and the block stays; only its picture is emptied.</li><li>Drag a selected block on a synced row onto another block and the blocks stay; the block you hold and the block under the cursor trade pictures. Dragging a block from another row onto a synced row's block does the same.</li></ul>
+<h2 id="detaching"><a href="#detaching" class="anchor"><span>Detaching</span></a></h2>
+<p><strong>Layer</strong> pill menu → <strong>Detach from base</strong>. A detached layer becomes an ordinary layer. Attach layers on a <a href="conte-layer">storyboard layer</a> can't be detached.</p>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/en/attach-layers.md" target="_blank" rel="noopener">Edit this page</a></p>
+</article></section>
+</main>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

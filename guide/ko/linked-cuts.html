@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>겸용컷 — Anicel 사용법</title>
+<meta name="description" content="여러 컷이 같은 그림을 같이 쓰는 컷입니다. 한 컷에서 그림을 고치면 이어진 컷에도 그대로 반영되고, 타이밍은 컷마다 따로 정합니다. 타임라인…">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/ko/linked-cuts">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/linked-cuts">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/linked-cuts">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/linked-cuts">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/linked-cuts">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/linked-cuts">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/linked-cuts">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/linked-cuts">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="겸용컷 — Anicel 사용법">
+<meta property="og:description" content="여러 컷이 같은 그림을 같이 쓰는 컷입니다. 한 컷에서 그림을 고치면 이어진 컷에도 그대로 반영되고, 타이밍은 컷마다 따로 정합니다. 타임라인…">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/ko/linked-cuts">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/linked-cuts" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/linked-cuts" hreflang="ko" lang="ko" class="active">한국어</a></li><li><a href="../en/linked-cuts" hreflang="en" lang="en">English</a></li><li><a href="../fr/linked-cuts" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/linked-cuts" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/linked-cuts" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="목차"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="결과 없음"><div class="input-wrap"><input type="search" aria-label="검색" placeholder="검색"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">소개</a></li><li><a href="start">처음 그려 보기</a></li><li><a href="faq">자주 묻는 것</a></li><li><a href="screen">화면과 패널</a></li><li><strong>작업 순서</strong><ul><li><a href="workflow-conte">콘티 작업</a></li><li><a href="workflow-layout">레이아웃 작업</a></li><li><a href="workflow-correction">수정 작업</a></li><li><a href="workflow-key">원화 작업</a></li></ul></li><li><strong>기능 설명</strong><ul><li><strong>그리기</strong><ul><li><a href="tools">도구</a></li><li><a href="brushes">브러시</a></li><li><a href="color">색</a></li><li><a href="canvas-view">캔버스 보기</a></li><li><a href="touch-pen">터치와 펜</a></li></ul></li><li><strong>레이어</strong><ul><li><a href="layers">레이어 한눈에</a></li><li><a href="animation-layers">애니메이션 레이어</a></li><li><a href="conte-layer">콘티 레이어</a></li><li><a href="image-layers">이미지 레이어</a></li><li><a href="folders">폴더</a></li><li><a href="adjustment-layers">조정 레이어</a></li><li><a href="attach-layers">어태치 레이어</a></li><li><a href="sound-layers">사운드(SE) 레이어</a></li><li><a href="camera-section">카메라 · 디렉션 · 트랜지션</a></li><li><a href="effects">이펙트와 변형</a></li><li><a href="layer-labels">색 라벨과 테이크</a></li><li><a href="layer-color">레이어 컬러</a></li><li><a href="onion-skin">어니언 스킨</a></li></ul></li><li><strong>타임라인과 컷</strong><ul><li><a href="timeline">타임라인</a></li><li><a href="storyboard">콘티 패널</a></li><li class="active"><a aria-current="page" href="linked-cuts">겸용컷</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#만들기">만들기</a></li><li><a class="section-link" href="#같이-쓰는-것-따로인-것">같이 쓰는 것, 따로인 것</a></li><li><a class="section-link" href="#알아보기-떼어-내기">알아보기, 떼어 내기</a></li></ul></li><li><a href="canvas-size">컷별 캔버스 크기</a></li><li><a href="playback">재생과 녹음</a></li></ul></li><li><strong>파일과 출력</strong><ul><li><a href="files">열기와 저장</a></li><li><a href="media-pool">미디어 패널과 임포트</a></li><li><a href="sheets">타임시트 · 콘티 용지 · 컷 봉투</a></li><li><a href="export">출력</a></li></ul></li><li><strong>설정</strong><ul><li><a href="settings">프로젝트 설정</a></li><li><a href="preferences">환경설정</a></li><li><a href="shortcuts">단축키</a></li><li><a href="feedback">의견 보내기</a></li></ul></li></ul></li><li><strong>개발자용</strong><ul><li><a href="fx-plugins">FX 플러그인 만들기</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="겸용컷"><a href="#겸용컷" class="anchor"><span>겸용컷</span></a></h1>
+<p>여러 컷이 같은 그림을 같이 쓰는 컷입니다. 한 컷에서 그림을 고치면 이어진 컷에도 그대로 반영되고, 타이밍은 컷마다 따로 정합니다.</p>
+<h2 id="만들기"><a href="#만들기" class="anchor"><span>만들기</span></a></h2>
+<p><img src="img/menu-cut.png" alt="" width="820" height="294"></p>
+<ul><li>타임라인 위쪽 <strong>컷</strong> 을 누르고 → <strong>겸용컷 만들기</strong>: 지금 컷과 그림을 같이 쓰는 새 컷을 바로 뒤에 만듭니다. 타이밍과 카메라 키는 비어 있는 채로 시작하고, 가이드·컷의 색 라벨·시트 길이·스태프 이름은 이어받습니다. 창에서는 <strong>이름</strong> 만 정하고, 캔버스 크기는 지금 컷과 같게 고정됩니다.</li><li>타임라인 위쪽 <strong>컷</strong> 을 누르고 → <strong>겸용컷으로 변환</strong>: 이미 있는 컷을 지금 컷(원본)과 잇습니다.<ul><li>이름이 같은 레이어끼리 한 장의 공유 그림이 되고, 이름이 같은 그림은 원본의 것으로 바뀝니다. 한쪽에만 있는 레이어는 다른 쪽에 빈 타이밍으로 생깁니다.</li><li>원본이 이미 다른 컷과 이어져 있으면 그 컷들도 함께 이어집니다. 고른 컷이 다른 겸용컷들과 이어져 있으면 두 묶음이 하나로 합쳐집니다.</li><li>캔버스 크기가 다르면 원본 크기로 맞춰집니다.</li><li>실행 취소 한 번에 변환이 건드린 컷이 모두 돌아옵니다.</li></ul></li><li>타이밍까지 같게 시작하려면 컷을 복제한 뒤 겸용컷으로 변환합니다. <a href="storyboard">콘티 패널</a>에서 컷 블록을 <strong>복사</strong> 해 같은 타임라인 안에 <strong>링크 붙여넣기</strong> 하면 한 번에 됩니다 — 길이 · 타이밍 · 카메라 키 · 콘티까지 지금 그대로인 겸용컷이 생깁니다.</li></ul>
+<h2 id="같이-쓰는-것-따로인-것"><a href="#같이-쓰는-것-따로인-것" class="anchor"><span>같이 쓰는 것, 따로인 것</span></a></h2>
+<ul><li><strong>같이 씀</strong>: 그림, 레이어(추가·삭제·순서·이름·<a href="layer-labels">색 라벨</a>·불투명도·블렌드·시트 버튼·클리핑·트랙 매트·어니언 스킨), 폴더와 어태치(폴더 접기·레인 펼침 포함), FX 구성(종류·순서·켜기/끄기), <a href="canvas-size">캔버스 크기</a>, 그리기 가이드, 컷의 색 라벨·시트 길이·스태프 이름</li><li><strong>컷마다 따로</strong>: 타이밍, 컷 길이, 레이어의 보이기, 카메라와 FX 의 키·값</li><li>SE 와 트랜지션은 컷이 아니라 트랙의 것이라, 어느 컷에서 보든 같은 줄입니다.</li><li>키에 이름을 붙이면(<a href="timeline#편집">편집 버튼</a>) 이름이 같은 키는 겸용컷끼리 값을 같이 씁니다.</li><li>이미지 레이어는 그림 이름이 같을 때만 같이 씁니다.</li><li>겸용컷에 가져오거나 붙여넣거나 복제해 넣은 레이어는 이어진 컷에도 들어갑니다. 이어진 컷에서는 타이밍이 빈 채로 시작합니다.</li></ul>
+<h2 id="알아보기-떼어-내기"><a href="#알아보기-떼어-내기" class="anchor"><span>알아보기, 떼어 내기</span></a></h2>
+<p><img src="img/linked-cut.png" alt="" width="1188" height="270"></p>
+<ul><li><a href="storyboard">콘티</a> 패널에서 겸용컷은 컷 이름 옆에 🔗 가 붙습니다. 누르면 이어진 컷(<strong>겸용 대상</strong>)이 보이고, <strong>겸용 해제</strong> 로 그 컷을 떼어 냅니다.</li><li>콘티 패널에서 컷을 고르고 위쪽의 <strong>링크 독립</strong> 버튼을 눌러도 떼어 집니다. 그림은 그대로 남고, 그때부터 컷마다 따로 바뀝니다.</li><li>타임라인에서 레이어 이름 칸 오른쪽 끝의 🔗 는 그 레이어가 다른 곳과 이어져 있다는 표시입니다. 겸용컷의 레이어는 하나만 떼어 낼 수 없고 컷째로 떼어 냅니다.</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/ko/linked-cuts.md" target="_blank" rel="noopener">이 페이지 편집</a></p>
+</article></section>
+</main>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

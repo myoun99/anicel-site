@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>影像圖層 — Anicel 使用指南</title>
+<meta name="description" content="把 一張圖鋪滿整個鏡頭 的圖層，比如背景（BG）或 BOOK。名稱為 BG，已有 BG 時為 BOOK，顏色標籤一開始是 美術LO。 圖層 ＋ ▾ → 影像：一個空的影像圖層。可以直接在上面畫。">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/zhHant/image-layers">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/image-layers">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/image-layers">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/image-layers">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/image-layers">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/image-layers">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/image-layers">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/image-layers">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="影像圖層 — Anicel 使用指南">
+<meta property="og:description" content="把 一張圖鋪滿整個鏡頭 的圖層，比如背景（BG）或 BOOK。名稱為 BG，已有 BG 時為 BOOK，顏色標籤一開始是 美術LO。 圖層 ＋ ▾ → 影像：一個空的影像圖層。可以直接在上面畫。">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/zhHant/image-layers">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/image-layers" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/image-layers" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/image-layers" hreflang="en" lang="en">English</a></li><li><a href="../fr/image-layers" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/image-layers" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/image-layers" hreflang="zh-Hant" lang="zh-Hant" class="active">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目錄"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="找不到結果"><div class="input-wrap"><input type="search" aria-label="搜尋" placeholder="搜尋"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">簡介</a></li><li><a href="start">快速上手</a></li><li><a href="faq">常見問題</a></li><li><a href="screen">介面與面板</a></li><li><strong>工作流程</strong><ul><li><a href="workflow-conte">分鏡工作</a></li><li><a href="workflow-layout">設計稿工作</a></li><li><a href="workflow-correction">修正工作</a></li><li><a href="workflow-key">原畫工作</a></li></ul></li><li><strong>功能說明</strong><ul><li><strong>繪畫</strong><ul><li><a href="tools">工具</a></li><li><a href="brushes">筆刷</a></li><li><a href="color">顏色</a></li><li><a href="canvas-view">畫布檢視</a></li><li><a href="touch-pen">觸控與筆</a></li></ul></li><li><strong>圖層</strong><ul><li><a href="layers">圖層一覽</a></li><li><a href="animation-layers">動畫圖層</a></li><li><a href="conte-layer">分鏡圖層</a></li><li class="active"><a aria-current="page" href="image-layers">影像圖層</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#新增">新增</a></li><li><a class="section-link" href="#保持檔案原樣與點陣化">保持檔案原樣與點陣化</a></li><li><a class="section-link" href="#編號圖片、psd、影片">編號圖片、PSD、影片</a></li><li><a class="section-link" href="#須知">須知</a></li></ul></li><li><a href="folders">資料夾</a></li><li><a href="adjustment-layers">調整圖層</a></li><li><a href="attach-layers">附屬圖層</a></li><li><a href="sound-layers">聲音（SE）圖層</a></li><li><a href="camera-section">Camera · Direction · Transition</a></li><li><a href="effects">效果與變形</a></li><li><a href="layer-labels">顏色標籤與鏡次</a></li><li><a href="layer-color">圖層顏色</a></li><li><a href="onion-skin">洋蔥皮</a></li></ul></li><li><strong>時間軸與鏡頭</strong><ul><li><a href="timeline">時間軸</a></li><li><a href="storyboard">分鏡面板</a></li><li><a href="linked-cuts">連結鏡頭</a></li><li><a href="canvas-size">各鏡頭的畫布尺寸</a></li><li><a href="playback">播放與錄音</a></li></ul></li><li><strong>檔案與匯出</strong><ul><li><a href="files">開啟與儲存</a></li><li><a href="media-pool">媒體面板與匯入</a></li><li><a href="sheets">攝影表 · 分鏡用紙 · 卡袋</a></li><li><a href="export">匯出</a></li></ul></li><li><strong>設定</strong><ul><li><a href="settings">專案設定</a></li><li><a href="preferences">偏好設定</a></li><li><a href="shortcuts">快速鍵</a></li><li><a href="feedback">傳送意見回饋</a></li></ul></li></ul></li><li><strong>開發者</strong><ul><li><a href="fx-plugins">製作 FX 外掛程式</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="影像圖層"><a href="#影像圖層" class="anchor"><span>影像圖層</span></a></h1>
+<p>把 <strong>一張圖鋪滿整個鏡頭</strong> 的圖層，比如背景（BG）或 BOOK。名稱為 <strong>BG</strong>，已有 BG 時為 <strong>BOOK</strong>，顏色標籤一開始是 <strong>美術LO</strong>。</p>
+<p><img src="img/overview-cut2.png" alt="" width="1920" height="1080"></p>
+<h2 id="新增"><a href="#新增" class="anchor"><span>新增</span></a></h2>
+<ul><li><strong>圖層 ＋ ▾ → 影像</strong>：一個空的影像圖層。可以直接在上面畫。</li><li><strong>從檔案</strong>：把圖片檔案拖到視窗上，或者用 <strong>專案</strong> → <strong>開啟檔案</strong> 選擇，會開啟 <strong>匯入</strong> 視窗。在每一列設好 <strong>放入</strong>（新圖層 · 新鏡頭 · 媒體 …），再按 <strong>匯入</strong>。→ <a href="media-pool">媒體面板與匯入</a></li><li><strong>從媒體面板</strong>：媒體的選單 → <strong>放置</strong>。</li></ul>
+<h2 id="保持檔案原樣與點陣化"><a href="#保持檔案原樣與點陣化" class="anchor"><span>保持檔案原樣與點陣化</span></a></h2>
+<p>匯入時選擇是否 <strong>點陣化</strong>。圖片一開始是開啟，影片一開始是關閉。</p>
+<table>
+<thead><tr><th></th><th>點陣化關閉（連結）</th><th>點陣化開啟</th></tr></thead>
+<tbody>
+<tr><td>進入圖層的是</td><td><strong>指向</strong> 檔案的圖片 — 保持原始解析度</td><td><strong>烘焙</strong> 成畫布像素的圖片</td></tr>
+<tr><td>能否在上面畫</td><td>不能</td><td>能</td></tr>
+<tr><td>擺放位置的調整</td><td>在參數軌頂部的 <strong>參照</strong> 裡（位置 · 縮放 · 旋轉）</td><td>與普通畫稿相同</td></tr>
+<tr><td>媒體面板</td><td>保留在那裡</td><td>不保留</td></tr>
+</tbody></table>
+<ul><li>連結的影像圖層，名稱旁邊有一個檔案按鈕。要烘焙，按參數軌裡 <strong>參照</strong> 表頭列上的 <strong>點陣化參照</strong> 按鈕（之後也可以再烘焙）。</li><li>用變形工具抓住連結圖層，畫布上會出現一個框，可以用手移動。</li></ul>
+<h2 id="編號圖片、psd、影片"><a href="#編號圖片、psd、影片" class="anchor"><span>編號圖片、PSD、影片</span></a></h2>
+<ul><li>在 <code>A1.png</code> · <code>A2.png</code> 這樣的編號檔案中只選一個，就會全部匯入。像影片一樣，<strong>一個連結圖層隨時間變化</strong> 來顯示；在預覽裡用 IN/OUT 選擇範圍。點陣化後，每張圖片會變成一張畫稿。</li><li>PSD 選擇 <strong>保留圖層</strong>（圖層和資料夾保持原樣）或 <strong>合併圖層</strong>（合成一張圖）。</li><li>影片選擇 <strong>畫面 + 聲音 / 僅畫面 / 僅聲音</strong>。</li></ul>
+<h2 id="須知"><a href="#須知" class="anchor"><span>須知</span></a></h2>
+<ul><li>影像圖層用一張圖覆蓋整個鏡頭。可以清空這張圖，但不能按儲存格分開。</li><li>把其他列的區塊拖到影像圖層（連結的除外）的區塊上時，區塊保持不變，互換影像 — 和 <a href="attach-layers">同步附屬列</a> 一樣。</li><li>沒有洋蔥皮。剪裁、混合、效果和變形都可以用。</li><li>在 <a href="linked-cuts">連結鏡頭</a> 之間，<strong>名稱相同</strong> 的影像圖層是連結的。</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/zhHant/image-layers.md" target="_blank" rel="noopener">編輯此頁</a></p>
+</article></section>
+</main>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

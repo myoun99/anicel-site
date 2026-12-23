@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>캔버스 보기 — Anicel 사용법</title>
+<meta name="description" content="캔버스 아래쪽의 알약입니다. 자리가 모자라면 일부가 ⚙ 안으로 들어갑니다. 줌 · 각도 숫자는 좌우로 끌면 연속으로 바뀌고, 연필을 누르면 직접 입력합니다. 줌은 10~1600%.">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/ko/canvas-view">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/canvas-view">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/canvas-view">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/canvas-view">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/canvas-view">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/canvas-view">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/canvas-view">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/canvas-view">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="캔버스 보기 — Anicel 사용법">
+<meta property="og:description" content="캔버스 아래쪽의 알약입니다. 자리가 모자라면 일부가 ⚙ 안으로 들어갑니다. 줌 · 각도 숫자는 좌우로 끌면 연속으로 바뀌고, 연필을 누르면 직접 입력합니다. 줌은 10~1600%.">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/ko/canvas-view">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/canvas-view" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/canvas-view" hreflang="ko" lang="ko" class="active">한국어</a></li><li><a href="../en/canvas-view" hreflang="en" lang="en">English</a></li><li><a href="../fr/canvas-view" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/canvas-view" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/canvas-view" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="목차"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="결과 없음"><div class="input-wrap"><input type="search" aria-label="검색" placeholder="검색"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">소개</a></li><li><a href="start">처음 그려 보기</a></li><li><a href="faq">자주 묻는 것</a></li><li><a href="screen">화면과 패널</a></li><li><strong>작업 순서</strong><ul><li><a href="workflow-conte">콘티 작업</a></li><li><a href="workflow-layout">레이아웃 작업</a></li><li><a href="workflow-correction">수정 작업</a></li><li><a href="workflow-key">원화 작업</a></li></ul></li><li><strong>기능 설명</strong><ul><li><strong>그리기</strong><ul><li><a href="tools">도구</a></li><li><a href="brushes">브러시</a></li><li><a href="color">색</a></li><li class="active"><a aria-current="page" href="canvas-view">캔버스 보기</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#보기-알약">보기 알약</a></li><li><a class="section-link" href="#손으로-움직이기">손으로 움직이기</a></li><li><a class="section-link" href="#페이스트보드">페이스트보드</a></li><li><a class="section-link" href="#색">색</a></li><li><a class="section-link" href="#카메라-뷰">카메라 뷰</a></li><li><a class="section-link" href="#커서">커서</a></li></ul></li><li><a href="touch-pen">터치와 펜</a></li></ul></li><li><strong>레이어</strong><ul><li><a href="layers">레이어 한눈에</a></li><li><a href="animation-layers">애니메이션 레이어</a></li><li><a href="conte-layer">콘티 레이어</a></li><li><a href="image-layers">이미지 레이어</a></li><li><a href="folders">폴더</a></li><li><a href="adjustment-layers">조정 레이어</a></li><li><a href="attach-layers">어태치 레이어</a></li><li><a href="sound-layers">사운드(SE) 레이어</a></li><li><a href="camera-section">카메라 · 디렉션 · 트랜지션</a></li><li><a href="effects">이펙트와 변형</a></li><li><a href="layer-labels">색 라벨과 테이크</a></li><li><a href="layer-color">레이어 컬러</a></li><li><a href="onion-skin">어니언 스킨</a></li></ul></li><li><strong>타임라인과 컷</strong><ul><li><a href="timeline">타임라인</a></li><li><a href="storyboard">콘티 패널</a></li><li><a href="linked-cuts">겸용컷</a></li><li><a href="canvas-size">컷별 캔버스 크기</a></li><li><a href="playback">재생과 녹음</a></li></ul></li><li><strong>파일과 출력</strong><ul><li><a href="files">열기와 저장</a></li><li><a href="media-pool">미디어 패널과 임포트</a></li><li><a href="sheets">타임시트 · 콘티 용지 · 컷 봉투</a></li><li><a href="export">출력</a></li></ul></li><li><strong>설정</strong><ul><li><a href="settings">프로젝트 설정</a></li><li><a href="preferences">환경설정</a></li><li><a href="shortcuts">단축키</a></li><li><a href="feedback">의견 보내기</a></li></ul></li></ul></li><li><strong>개발자용</strong><ul><li><a href="fx-plugins">FX 플러그인 만들기</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="캔버스-보기"><a href="#캔버스-보기" class="anchor"><span>캔버스 보기</span></a></h1>
+<div class="keys-bars"><div class="keys-switch"><button type="button" data-preset="anicel" aria-pressed="false">Anicel</button><button type="button" data-preset="clipStudio" aria-pressed="true">클립 스튜디오 기반</button><button type="button" data-preset="tvpaint" aria-pressed="false">TVPaint 기반</button></div><div class="keys-switch"><button type="button" data-keys="pc" aria-pressed="true">Windows</button><button type="button" data-keys="mac" aria-pressed="false">Mac</button></div></div>
+<h2 id="보기-알약"><a href="#보기-알약" class="anchor"><span>보기 알약</span></a></h2>
+<p><img src="img/view-pill.png" alt="" width="1016" height="72"></p>
+<p>캔버스 아래쪽의 알약입니다. 자리가 모자라면 일부가 <strong>⚙</strong> 안으로 들어갑니다.</p>
+<table>
+<thead><tr><th></th><th>버튼</th><th>키</th></tr></thead>
+<tbody>
+<tr><td><img src="img/icon-canvas-viewport-fit.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>화면에 맞추기</td><td><span data-k="canvas-fit"><kbd class="k-pc">Ctrl+0</kbd><kbd class="k-mac">⌘0</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-viewport-reset.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>줌 초기화 (100%)</td><td><span data-k="canvas-reset-view"><kbd class="k-pc">Ctrl+Alt+0</kbd><kbd class="k-mac">⌥⌘0</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-viewport-zoom-out.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>축소</td><td><span data-k="canvas-zoom-out"><kbd class="k-pc">Ctrl+Numpad Subtract</kbd><kbd class="k-mac">⌘Numpad Subtract</kbd> 또는 <kbd class="k-pc">Ctrl+-</kbd><kbd class="k-mac">⌘-</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-viewport-zoom-in.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>확대</td><td><span data-k="canvas-zoom-in"><kbd class="k-pc">Ctrl+Numpad Add</kbd><kbd class="k-mac">⌘Numpad Add</kbd> 또는 <kbd class="k-pc">Ctrl+;</kbd><kbd class="k-mac">⌘;</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-viewport-rotate-ccw.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>왼쪽 회전</td><td><span data-k="canvas-rotate-ccw"><kbd>-</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-viewport-rotate-cw.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>오른쪽 회전</td><td><span data-k="canvas-rotate-cw"><kbd>^</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-viewport-rotate-reset.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>기울기 초기화 (0°)</td><td><span data-k="canvas-straighten"><kbd class="k-pc">Ctrl+@</kbd><kbd class="k-mac">⌘@</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-viewport-flip.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>좌우 반전</td><td><span data-k="canvas-flip-horizontal"><kbd class="k-none">—</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-viewport-flip-vertical.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>상하 반전</td><td><span data-k="canvas-flip-vertical"><kbd class="k-none">—</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-paper-color-button.png" alt="" width="36" height="36" class="icon" data-no-zoom> <img src="img/icon-canvas-pasteboard-color-button.png" alt="" width="36" height="36" class="icon" data-no-zoom> <img src="img/icon-canvas-backdrop-color-button.png" alt="" width="36" height="36" class="icon" data-no-zoom></td><td><a href="canvas-view#색">캔버스 색 · 페이스트보드 색 · 배경 색</a></td><td></td></tr>
+</tbody></table>
+<ul><li>줌 · 각도 숫자는 좌우로 끌면 연속으로 바뀌고, 연필을 누르면 직접 입력합니다. 줌은 10~1600%.</li><li>키와 ± 는 정해진 단계(10 · 25 · 50 · 75 · 100 · 125 · 150 · 200 · 300 · 400 · 800 · 1600%)를, 회전 키는 15°씩 움직입니다. 마우스 휠은 커서 자리를 기준으로 확대 · 축소합니다.</li><li>반전은 보기만 뒤집습니다(그림은 그대로).</li></ul>
+<h2 id="손으로-움직이기"><a href="#손으로-움직이기" class="anchor"><span>손으로 움직이기</span></a></h2>
+<table>
+<thead><tr><th>누른 채 끌기</th><th></th></tr></thead>
+<tbody>
+<tr><td><span data-k="canvas-pan-hold"><kbd>Space</kbd></span></td><td>화면 이동</td></tr>
+<tr><td><span data-k="canvas-rotate-hold"><kbd class="k-pc">Shift+Space</kbd><kbd class="k-mac">⇧Space</kbd></span></td><td>화면 회전</td></tr>
+</tbody></table>
+<ul><li>캔버스 가장자리의 막대를 끌어도 이동합니다.</li><li>터치 · 펜 조작은 <a href="touch-pen">터치와 펜</a>에 있습니다.</li></ul>
+<h2 id="페이스트보드"><a href="#페이스트보드" class="anchor"><span>페이스트보드</span></a></h2>
+<ul><li>용지 바깥에도 그릴 수 있습니다. 그 바깥 영역이 <strong>페이스트보드</strong> 입니다. 출력할 때는 용지 크기로 잘립니다.</li><li><strong>페이스트보드 색</strong> 창에서 쓸지 말지(기본 사용)와 크기(용지의 1.5배 · 2배 · 3배, 기본 3배)를 정합니다.</li></ul>
+<h2 id="색"><a href="#색" class="anchor"><span>색</span></a></h2>
+<ul><li><strong>캔버스 색</strong>: 용지의 바탕색(보기용, 그림에는 들어가지 않습니다).</li><li><strong>페이스트보드 색</strong>: 용지 바깥의 색.</li><li><strong>배경 색</strong>: 그 바깥 창의 색.</li></ul>
+<h2 id="카메라-뷰"><a href="#카메라-뷰" class="anchor"><span>카메라 뷰</span></a></h2>
+<ul><li>타임라인 재생 버튼 옆의 <strong>카메라 뷰</strong> 를 켜면 카메라 틀 밖이 어둡게 가려집니다. 재생도 카메라 틀에 맞춰집니다.</li><li>가리는 어둡기는 카메라 행의 불투명도입니다. → <a href="camera-section">카메라 · 디렉션 · 트랜지션</a></li></ul>
+<h2 id="커서"><a href="#커서" class="anchor"><span>커서</span></a></h2>
+<ul><li><a href="preferences">환경설정</a> → <strong>화면</strong> 에서 <strong>브러시 / 펜 / 십자</strong> 를 고릅니다(기본 십자). <strong>브러시</strong> 는 마우스를 올렸을 때 브러시 끝 모양을 보여 줍니다.</li><li>손가락으로 만질 때는 커서가 사라집니다.</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/ko/canvas-view.md" target="_blank" rel="noopener">이 페이지 편집</a></p>
+</article></section>
+</main>
+<script type="application/json" id="keymap">{"default":"clipStudio","or":{"ko":"또는"},"keys":{"canvas-fit":{"clipStudio":[["Ctrl+0","⌘0"]],"tvpaint":[["Shift+V","⇧V"],["Shift+F11","⇧F11"]]},"canvas-reset-view":{"clipStudio":[["Ctrl+Alt+0","⌥⌘0"]],"tvpaint":[["Ctrl+Numpad 0","⌘Numpad 0"]]},"canvas-zoom-out":{"anicel":[["Shift+Q","⇧Q"]],"clipStudio":[["Ctrl+Numpad Subtract","⌘Numpad Subtract"],["Ctrl+-","⌘-"]],"tvpaint":[["\u003c","\u003c"]]},"canvas-zoom-in":{"anicel":[["Shift+E","⇧E"]],"clipStudio":[["Ctrl+Numpad Add","⌘Numpad Add"],["Ctrl+;","⌘;"]],"tvpaint":[[">",">"]]},"canvas-rotate-ccw":{"anicel":[["R","R"]],"clipStudio":[["-","-"]],"tvpaint":[["Shift+Page Up","⇧Page Up"]]},"canvas-rotate-cw":{"anicel":[["Shift+R","⇧R"]],"clipStudio":[["^","^"]],"tvpaint":[["Shift+Page Down","⇧Page Down"]]},"canvas-straighten":{"clipStudio":[["Ctrl+@","⌘@"]],"tvpaint":[["Insert","Insert"]]},"canvas-flip-horizontal":{"anicel":[["H","H"]],"tvpaint":[["[","["]]},"canvas-flip-vertical":{"tvpaint":[["]","]"]]},"canvas-pan-hold":{"anicel":[["Space","Space"]],"clipStudio":[["Space","Space"]],"tvpaint":[["Alt","⌥"]]},"canvas-rotate-hold":{"anicel":[["Shift+Space","⇧Space"]],"clipStudio":[["Shift+Space","⇧Space"]],"tvpaint":[["Ctrl+Alt","⌥⌘"]]}}}</script>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

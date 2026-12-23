@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>색 라벨과 테이크 — Anicel 사용법</title>
+<meta name="description" content="레이어마다 공정(콘티 · 레이아웃 · 원화 · 동화 …)을 붙이면, 줄과 블록에 그 공정의 색이 칠해집니다. 어느 단계의 그림인지 타임라인에서 한눈에 보입니다.">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/ko/layer-labels">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/layer-labels">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/layer-labels">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/layer-labels">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/layer-labels">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/layer-labels">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/layer-labels">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/layer-labels">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="색 라벨과 테이크 — Anicel 사용법">
+<meta property="og:description" content="레이어마다 공정(콘티 · 레이아웃 · 원화 · 동화 …)을 붙이면, 줄과 블록에 그 공정의 색이 칠해집니다. 어느 단계의 그림인지 타임라인에서 한눈에 보입니다.">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/ko/layer-labels">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/layer-labels" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/layer-labels" hreflang="ko" lang="ko" class="active">한국어</a></li><li><a href="../en/layer-labels" hreflang="en" lang="en">English</a></li><li><a href="../fr/layer-labels" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/layer-labels" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/layer-labels" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="목차"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="결과 없음"><div class="input-wrap"><input type="search" aria-label="검색" placeholder="검색"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">소개</a></li><li><a href="start">처음 그려 보기</a></li><li><a href="faq">자주 묻는 것</a></li><li><a href="screen">화면과 패널</a></li><li><strong>작업 순서</strong><ul><li><a href="workflow-conte">콘티 작업</a></li><li><a href="workflow-layout">레이아웃 작업</a></li><li><a href="workflow-correction">수정 작업</a></li><li><a href="workflow-key">원화 작업</a></li></ul></li><li><strong>기능 설명</strong><ul><li><strong>그리기</strong><ul><li><a href="tools">도구</a></li><li><a href="brushes">브러시</a></li><li><a href="color">색</a></li><li><a href="canvas-view">캔버스 보기</a></li><li><a href="touch-pen">터치와 펜</a></li></ul></li><li><strong>레이어</strong><ul><li><a href="layers">레이어 한눈에</a></li><li><a href="animation-layers">애니메이션 레이어</a></li><li><a href="conte-layer">콘티 레이어</a></li><li><a href="image-layers">이미지 레이어</a></li><li><a href="folders">폴더</a></li><li><a href="adjustment-layers">조정 레이어</a></li><li><a href="attach-layers">어태치 레이어</a></li><li><a href="sound-layers">사운드(SE) 레이어</a></li><li><a href="camera-section">카메라 · 디렉션 · 트랜지션</a></li><li><a href="effects">이펙트와 변형</a></li><li class="active"><a aria-current="page" href="layer-labels">색 라벨과 테이크</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#라벨-붙이기">라벨 붙이기</a></li><li><a class="section-link" href="#컷-라벨">컷 라벨</a></li><li><a class="section-link" href="#테이크">테이크</a></li><li><a class="section-link" href="#라벨을-쓰는-곳">라벨을 쓰는 곳</a></li></ul></li><li><a href="layer-color">레이어 컬러</a></li><li><a href="onion-skin">어니언 스킨</a></li></ul></li><li><strong>타임라인과 컷</strong><ul><li><a href="timeline">타임라인</a></li><li><a href="storyboard">콘티 패널</a></li><li><a href="linked-cuts">겸용컷</a></li><li><a href="canvas-size">컷별 캔버스 크기</a></li><li><a href="playback">재생과 녹음</a></li></ul></li><li><strong>파일과 출력</strong><ul><li><a href="files">열기와 저장</a></li><li><a href="media-pool">미디어 패널과 임포트</a></li><li><a href="sheets">타임시트 · 콘티 용지 · 컷 봉투</a></li><li><a href="export">출력</a></li></ul></li><li><strong>설정</strong><ul><li><a href="settings">프로젝트 설정</a></li><li><a href="preferences">환경설정</a></li><li><a href="shortcuts">단축키</a></li><li><a href="feedback">의견 보내기</a></li></ul></li></ul></li><li><strong>개발자용</strong><ul><li><a href="fx-plugins">FX 플러그인 만들기</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="색-라벨과-테이크"><a href="#색-라벨과-테이크" class="anchor"><span>색 라벨과 테이크</span></a></h1>
+<p>레이어마다 <strong>공정</strong>(콘티 · 레이아웃 · 원화 · 동화 …)을 붙이면, 줄과 블록에 그 공정의 색이 칠해집니다. 어느 단계의 그림인지 타임라인에서 한눈에 보입니다.</p>
+<p><img src="img/labels.png" alt="" width="1640" height="768"></p>
+<h2 id="라벨-붙이기"><a href="#라벨-붙이기" class="anchor"><span>라벨 붙이기</span></a></h2>
+<p>줄 맨 왼쪽의 <strong>색 라벨</strong> 칸을 누르고 공정을 고릅니다.</p>
+<table>
+<thead><tr><th>공정</th><th>칩 표기</th><th>고를 수 있는 수정</th></tr></thead>
+<tbody>
+<tr><td>용지</td><td>용지</td><td>어느 공정 · 수정의 용지인지 — 모든 공정(LO 부터)과 수정 전부</td></tr>
+<tr><td>콘티</td><td>콘티</td><td>감독 · 총감독</td></tr>
+<tr><td>미술</td><td>미술</td><td>연출 · 작화감독 · 총작화감독 · 감독 · 총감독 · 액션작화감독</td></tr>
+<tr><td>레이아웃</td><td>LO</td><td>〃</td></tr>
+<tr><td>러프원화</td><td>러프원</td><td>〃</td></tr>
+<tr><td>원화</td><td>원화</td><td>〃</td></tr>
+<tr><td>동화</td><td>동화</td><td>위 여섯 + <strong>동화검사</strong></td></tr>
+<tr><td>시아게</td><td>시아게</td><td>위 여섯 + <strong>셀검사</strong></td></tr>
+</tbody></table>
+<ul><li>공정을 고르면 옆에 <strong>소재</strong>(그 공정의 작업본)와 <strong>수정</strong> 단계가 펼쳐집니다. 칩에는 둘이 붙어서 「LO작감」처럼 적힙니다.</li><li><strong>라벨 없음</strong> 으로 지웁니다.</li><li>새 레이어는 종류에 따라 라벨을 갖고 태어납니다: 애니메이션 = 레이아웃 소재, 콘티 = 콘티 소재, 이미지 = 미술 LO.</li><li><a href="attach-layers">어태치 레이어</a>는 본 레이어의 라벨을 이어받습니다.</li></ul>
+<h2 id="컷-라벨"><a href="#컷-라벨" class="anchor"><span>컷 라벨</span></a></h2>
+<p>컷 전체에도 라벨을 붙입니다: 타임라인 위쪽 <strong>컷</strong> 알약 메뉴 → <strong>레이어 마크</strong>. <a href="linked-cuts">겸용컷</a>끼리는 같은 라벨을 씁니다.</p>
+<h2 id="테이크"><a href="#테이크" class="anchor"><span>테이크</span></a></h2>
+<p>라벨 오른쪽 칸은 <strong>테이크</strong>(T1~T9, 처음은 T1)입니다. 같은 공정을 다시 그렸을 때 번호를 올려 둡니다.</p>
+<h2 id="라벨을-쓰는-곳"><a href="#라벨을-쓰는-곳" class="anchor"><span>라벨을 쓰는 곳</span></a></h2>
+<ul><li><strong>색 솔로</strong>: 레일 머리 줄의 색 라벨 칸 → 고른 공정의 줄만 남깁니다(<strong>마크 필터 해제</strong> 로 풀기).</li><li><strong>테이크 솔로</strong>: 레일 머리 줄의 테이크 칸 → 고른 테이크의 줄만 남깁니다(<strong>테이크 솔로 지우기</strong> 로 풀기).</li><li><strong>출력</strong>: <a href="export">출력</a> → <strong>셀 · 타임시트</strong> 에서 라벨 · 테이크(최신 / 테이크 n)로 내보낼 줄을 고릅니다.</li><li><strong>스태프</strong>: <strong>설정</strong> → <strong>작품 설정</strong> · 컷의 <strong>컷 스태프</strong> 에서 공정마다 담당자를 적습니다. → <a href="sheets">타임시트 · 콘티 용지 · 컷 봉투</a></li><li><strong>색 라벨 설정</strong>: 라벨 목록 맨 위의 설정 버튼. 공정 · 수정의 <strong>축약어</strong>(언어마다)와, 수정마다 파일 이름에 붙는 <strong>접미사</strong> 를 작품마다 정합니다. 접미사는 쉼표로 여럿 적을 수 있습니다 — 가져올 때는 모두 알아보고, 내보낼 때는 맨 앞의 것을 붙입니다. 파일(<code>.anipreset</code>)로 주고받습니다.</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/ko/layer-labels.md" target="_blank" rel="noopener">이 페이지 편집</a></p>
+</article></section>
+</main>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

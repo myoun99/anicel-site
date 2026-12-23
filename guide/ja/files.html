@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>開く・保存 — Anicel 使い方</title>
+<meta name="description" content="左上の プロジェクト(フォルダーのアイコン)メニューで行います。 Anicel のプロジェクトは .anicel ファイルひとつ…">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/ja/files">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/files">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/files">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/files">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/files">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/files">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/files">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/files">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="開く・保存 — Anicel 使い方">
+<meta property="og:description" content="左上の プロジェクト(フォルダーのアイコン)メニューで行います。 Anicel のプロジェクトは .anicel ファイルひとつ…">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/ja/files">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/files" hreflang="ja" lang="ja" class="active">日本語</a></li><li><a href="../ko/files" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/files" hreflang="en" lang="en">English</a></li><li><a href="../fr/files" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/files" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/files" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目次"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="見つかりません"><div class="input-wrap"><input type="search" aria-label="検索" placeholder="検索"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">Anicel について</a></li><li><a href="start">はじめて描いてみる</a></li><li><a href="faq">よくある質問</a></li><li><a href="screen">画面とパネル</a></li><li><strong>作業の流れ</strong><ul><li><a href="workflow-conte">絵コンテ作業</a></li><li><a href="workflow-layout">レイアウト作業</a></li><li><a href="workflow-correction">修正作業</a></li><li><a href="workflow-key">原画作業</a></li></ul></li><li><strong>機能の説明</strong><ul><li><strong>描く</strong><ul><li><a href="tools">ツール</a></li><li><a href="brushes">ブラシ</a></li><li><a href="color">色</a></li><li><a href="canvas-view">カンバスの表示</a></li><li><a href="touch-pen">タッチとペン</a></li></ul></li><li><strong>レイヤー</strong><ul><li><a href="layers">レイヤーの概要</a></li><li><a href="animation-layers">アニメーションレイヤー</a></li><li><a href="conte-layer">絵コンテレイヤー</a></li><li><a href="image-layers">画像レイヤー</a></li><li><a href="folders">フォルダー</a></li><li><a href="adjustment-layers">調整レイヤー</a></li><li><a href="attach-layers">アタッチレイヤー</a></li><li><a href="sound-layers">サウンド(SE)レイヤー</a></li><li><a href="camera-section">カメラ・ディレクション・トランジション</a></li><li><a href="effects">エフェクトとトランスフォーム</a></li><li><a href="layer-labels">カラーラベルとテイク</a></li><li><a href="layer-color">レイヤーカラー</a></li><li><a href="onion-skin">オニオンスキン</a></li></ul></li><li><strong>タイムラインとカット</strong><ul><li><a href="timeline">タイムライン</a></li><li><a href="storyboard">コンテパネル</a></li><li><a href="linked-cuts">兼用カット</a></li><li><a href="canvas-size">カットごとのカンバスサイズ</a></li><li><a href="playback">再生と録音</a></li></ul></li><li><strong>ファイルと書き出し</strong><ul><li class="active"><a aria-current="page" href="files">開く・保存</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#プロジェクトファイル">プロジェクトファイル</a></li><li><a class="section-link" href="#開く">開く</a></li><li><a class="section-link" href="#保存">保存</a></li><li><a class="section-link" href="#自動保存">自動保存</a></li><li><a class="section-link" href="#保存できないとき-失敗版">保存できないとき (失敗版)</a></li><li><a class="section-link" href="#クラウド・タブレットで">クラウド・タブレットで</a></li></ul></li><li><a href="media-pool">メディアパネルとインポート</a></li><li><a href="sheets">タイムシート・コンテ用紙・カット袋</a></li><li><a href="export">書き出し</a></li></ul></li><li><strong>設定</strong><ul><li><a href="settings">プロジェクト設定</a></li><li><a href="preferences">環境設定</a></li><li><a href="shortcuts">ショートカット</a></li><li><a href="feedback">フィードバックを送る</a></li></ul></li></ul></li><li><strong>開発者向け</strong><ul><li><a href="fx-plugins">FX プラグインを作る</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="開く・保存"><a href="#開く・保存" class="anchor"><span>開く・保存</span></a></h1>
+<p>左上の <strong>プロジェクト</strong>(フォルダーのアイコン)メニューで行います。</p>
+<div class="keys-bars"><div class="keys-switch"><button type="button" data-preset="anicel" aria-pressed="false">Anicel</button><button type="button" data-preset="clipStudio" aria-pressed="true">CLIP STUDIO ベース</button><button type="button" data-preset="tvpaint" aria-pressed="false">TVPaint ベース</button></div><div class="keys-switch"><button type="button" data-keys="pc" aria-pressed="true">Windows</button><button type="button" data-keys="mac" aria-pressed="false">Mac</button></div></div>
+<h2 id="プロジェクトファイル"><a href="#プロジェクトファイル" class="anchor"><span>プロジェクトファイル</span></a></h2>
+<ul><li>Anicel のプロジェクトは <strong><code>.anicel</code> ファイルひとつ</strong> です。絵・タイムシート・音・設定がすべてこの中に入ります(音・映像を「リンク」にした場合は、元のファイルが別に必要です → <a href="media-pool">メディアパネルとインポート</a>)。</li><li>複数のプロジェクトを開くと、上部のバーにタブとして並びます。</li></ul>
+<h2 id="開く"><a href="#開く" class="anchor"><span>開く</span></a></h2>
+<p><img src="img/menu-project.png" alt="" width="245" height="296"></p>
+<p><strong>プロジェクト</strong> → <strong>ファイルを開く</strong>(またはファイルをウィンドウにドラッグ&amp;ドロップ)。何を開くかによって、行き先が自動で決まります。</p>
+<table>
+<thead><tr><th>ファイル</th><th>開く場所</th></tr></thead>
+<tbody>
+<tr><td><code>.anicel</code>・<code>.tvpp</code>(TVPaint)・<code>.clip</code>(CLIP STUDIO PAINT)</td><td>新しいプロジェクトのタブ</td></tr>
+<tr><td>画像・動画・音・PDF</td><td><a href="media-pool">インポート画面</a></td></tr>
+<tr><td><code>.abr</code>・<code>.sut</code>・<code>.sutg</code>・<code>.tvpx</code>・<code>.anibrush</code></td><td><a href="brushes">ブラシ</a>ライブラリ</td></tr>
+<tr><td><code>.ttf</code>・<code>.otf</code>・<code>.ttc</code></td><td>フォント(<a href="tools">テキストツール</a>)</td></tr>
+<tr><td>ほかのアプリのショートカットファイル</td><td><a href="shortcuts">ショートカット</a>のプリセット</td></tr>
+<tr><td><code>.anipreset</code></td><td>中身の種類どおり — <a href="color">色</a>のパレット・<a href="shortcuts">ショートカット</a>・会社の<a href="sheets">用紙</a>・<a href="effects">エフェクト</a>とレイヤーカラーのプリセット・<a href="layer-labels">カラーラベル設定</a></td></tr>
+<tr><td><code>.anisettings</code></td><td><a href="media-pool">インポート画面</a>(ファイルの設定が行として)</td></tr>
+<tr><td><code>.anifx</code></td><td><strong>FXプラグインをインストール</strong> の画面(<a href="effects">エフェクト</a>)</td></tr>
+</tbody></table>
+<ul><li><strong>フォルダを開く</strong>:フォルダーの中のファイルをまとめて選んだのと同じように、インポート画面で開きます。</li><li><strong>最近使ったプロジェクト</strong>:最近開いたファイル。移動して見つからないファイルは、<strong>再接続</strong> で新しい場所を教えます。</li><li>ファイルを<a href="screen">ビューア</a>にドラッグ&amp;ドロップすると、プロジェクトとしては開かずに、そのビューアに表示します。</li><li>iPad のファイルアプリや Mac の Finder で <code>.anicel</code> ファイルを開くと、Anicel で開きます。ウィンドウにドラッグ&amp;ドロップしたのと同じです。Microsoft Store から入れた Windows 版は、エクスプローラーでダブルクリックしても開きます。</li></ul>
+<h3 id="other-apps"><a href="#other-apps" class="anchor"><span>TVPaint・CLIP STUDIO のファイル</span></a></h3>
+<ul><li><code>.tvpp</code> を開くと、レイヤー・タイミング・中割りの印が、Anicel のレイヤー・ブロック・マークに変わります。</li><li><code>.clip</code> を開くと、アニメーションセルがレイヤー・ブロックに、セルの中のレイヤーは<a href="attach-layers">アタッチレイヤー</a>(A・A-1 …)として入ります。</li><li>どのタイムラインにも置かれていないセルは入りません。入らなかったものがあれば、開いたあとのお知らせに名前と枚数が出ます。</li><li>元のファイルは変わりません。保存すると <code>.anicel</code> で保存されます。</li></ul>
+<h2 id="保存"><a href="#保存" class="anchor"><span>保存</span></a></h2>
+<table>
+<thead><tr><th>メニュー</th><th>キー</th><th>内容</th></tr></thead>
+<tbody>
+<tr><td>保存</td><td><span data-k="file-save"><kbd class="k-pc">Ctrl+S</kbd><kbd class="k-mac">⌘S</kbd></span></td><td>最初の保存のときだけ、場所と名前をたずねます</td></tr>
+<tr><td>名前を付けて保存 → プロジェクト(.anicel)</td><td><span data-k="file-save-as"><kbd class="k-pc">Alt+Shift+S</kbd><kbd class="k-mac">⌥⇧S</kbd> または <kbd class="k-pc">Ctrl+Shift+S</kbd><kbd class="k-mac">⇧⌘S</kbd> または <kbd class="k-pc">Ctrl+Alt+S</kbd><kbd class="k-mac">⌥⌘S</kbd></span></td><td>別のファイルに</td></tr>
+<tr><td>名前を付けて保存 → PNG・JPG・PSD・BMP・TGA・TIFF …</td><td></td><td><strong>いまのフレーム1枚</strong> をカンバスサイズの画像で</td></tr>
+</tbody></table>
+<p>複数枚・動画・セルで書き出すのは<a href="export">書き出し</a>です。</p>
+<h2 id="自動保存"><a href="#自動保存" class="anchor"><span>自動保存</span></a></h2>
+<p><strong>自動保存は最初はオフになっています。</strong> オフのままだと、プロジェクトは保存したときだけ変わり、アプリが異常終了すると、最後に保存したあとの作業が消えます。</p>
+<ul><li><a href="preferences">環境設定</a> → <strong>自動保存</strong> をオンにして <strong>間隔</strong>(3〜60分、最初の値は10分)を決めると、その間隔ごとにプロジェクトファイルが保存されます。</li></ul>
+<h2 id="保存できないとき-失敗版"><a href="#保存できないとき-失敗版" class="anchor"><span>保存できないとき (失敗版)</span></a></h2>
+<p>ほかのプログラムがファイルを使っている、読み取り専用である、空き容量が足りない、ドライブが外された、といったときは保存に失敗し、理由が表示されます。</p>
+<ul><li>それまでの作業は、アプリ内の <strong>失敗版</strong> に保存しておきます。<strong>失敗版はアプリを閉じると消えます。</strong></li><li>残すには、<strong>プロジェクト</strong> → <strong>失敗版をバックアップ</strong> で好きな場所に保存するか、<strong>名前を付けて保存</strong> します。</li><li>原因がなくなってからもう一度保存すると、元のファイルに保存されます。</li><li>開いているプロジェクトのファイルが削除されたり移動されたりすると、お知らせします。ごみ箱にあれば、そのときに元に戻してください。</li><li><strong>名前を付けて保存</strong> の途中でアプリが終了してファイルが残ると、次に起動したときに <strong>保存されていないプロジェクト</strong> の画面が、そのファイルを開くかたずねます。<strong>はい</strong> は新しいタブで開き(保存先が空なので、次の <strong>保存</strong> は場所からたずねます)、<strong>いいえ</strong> はそのファイルを捨てます。</li></ul>
+<h2 id="クラウド・タブレットで"><a href="#クラウド・タブレットで" class="anchor"><span>クラウド・タブレットで</span></a></h2>
+<p>ひとつのファイルはひとつのタブでだけ開きます。ほかのタブで開いているファイルには保存しません。</p>
+<table>
+<thead><tr><th></th><th>PC<br>(Windows・Mac・Linux)</th><th>iPad・iPhone</th><th>Android</th></tr></thead>
+<tbody>
+<tr><td><strong>ドライブ・Dropbox のファイルを開く</strong></td><td>デスクトップアプリ(Linux は同期ツール)が PC に作ったフォルダーから</td><td>ファイルアプリのドライブ・Dropbox・iCloud Drive から — 受信中は「クラウドから受信中 · N秒」</td><td>ファイル画面のドライブ・Dropbox から — <strong>作業用のコピー</strong> で開き、保存のたびにファイル全体をアップロードし直します</td></tr>
+<tr><td><strong>フォルダー画面で Google ドライブ</strong></td><td>選べます(デスクトップアプリのドライブのフォルダー)</td><td><strong>選べません</strong> — 「開く」が押せません。iCloud Drive・Dropbox・この端末を使ってください</td><td>選べます(マイドライブの中のフォルダー — マイドライブそのものは画面が選ばせません)</td></tr>
+<tr><td><strong>権限</strong></td><td>特にありません</td><td>選んだファイル・フォルダーだけ、そのとき許可されます</td><td>ファイル・フォルダーを選ぶ前に <strong>すべてのファイルへのアクセス</strong> をオンにする必要があります</td></tr>
+</tbody></table>
+<ul><li><strong>フォルダー画面</strong> が出るところ:<strong>フォルダを開く</strong>・読み込み画面の <strong>フォルダを追加</strong>・メディアパネルの <strong>フォルダーから探す</strong>・複数ファイルの書き出し。</li><li>書き出しをドライブに出すには → <a href="export#google-ドライブに直接書き出す">書き出し › Google ドライブに直接書き出す</a></li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/ja/files.md" target="_blank" rel="noopener">このページを編集</a></p>
+</article></section>
+</main>
+<script type="application/json" id="keymap">{"default":"clipStudio","or":{"ja":"または"},"keys":{"file-save":{"anicel":[["Ctrl+S","⌘S"]],"clipStudio":[["Ctrl+S","⌘S"]],"tvpaint":[["Ctrl+S","⌘S"],["Shift+S","⇧S"]]},"file-save-as":{"anicel":[["Ctrl+Shift+S","⇧⌘S"]],"clipStudio":[["Alt+Shift+S","⌥⇧S"],["Ctrl+Shift+S","⇧⌘S"],["Ctrl+Alt+S","⌥⌘S"]],"tvpaint":[["Ctrl+Shift+S","⇧⌘S"]]}}}</script>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

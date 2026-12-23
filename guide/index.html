@@ -1,464 +1,50 @@
 <!DOCTYPE html>
-<html lang="ja">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Anicel — Guide</title>
-<meta name="description" content="Anicel guide / 使い方 / 사용법">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
-<style>
-  /* GitHub's editor pastes a screenshot as <img width height>; the theme
-     caps only the width, so a wide one came out squashed. */
-  .markdown-section img[height] { height: auto; }
-  /* The shortcut pages write keys as <kbd>; the theme leaves it plain,
-     so a key would read as ordinary text in the table. */
-  .markdown-section kbd {
-    display: inline-block;
-    min-width: 1.6em;
-    padding: 0 .4em;
-    border: 1px solid #c9ced3;
-    border-bottom-width: 2px;
-    border-radius: 4px;
-    background: #f6f8fa;
-    color: #34495e;
-    font-family: inherit;
-    font-size: .85em;
-    line-height: 1.7;
-    text-align: center;
-    white-space: nowrap;
-  }
-  /* The shortcut pages' tables, one per group of keys, are the tables whose
-     last column holds the keys: given the same column widths they line up
-     and read as one list. Every other page's tables size to their words. */
-  .markdown-section table:has(td:last-child > :is(kbd, [data-k]:not([data-k-paren])):first-child) th:first-child,
-  .markdown-section table:has(td:last-child > :is(kbd, [data-k]:not([data-k-paren])):first-child) td:first-child { width: 14em; }
-  .markdown-section table:has(td:last-child > :is(kbd, [data-k]:not([data-k-paren])):first-child) th:last-child,
-  .markdown-section table:has(td:last-child > :is(kbd, [data-k]:not([data-k-paren])):first-child) td:last-child { width: 17em; }
-  /* A phone is narrower than the two widths together: there each table
-     fits its own words instead of scrolling sideways. */
-  @media (max-width: 640px) {
-    .markdown-section table th,
-    .markdown-section table td { width: auto; }
-  }
-  /* The app's shortcut list writes each key twice, as a PC and as a Mac or
-     an iPad spells it; a class on <html> shows the reader's own (keySpelling
-     below). With no script the PC spelling stays. */
-  html:not(.keys-mac) .markdown-section .k-mac,
-  html.keys-mac .markdown-section .k-pc { display: none; }
-  .keys-bars { display: flex; flex-wrap: wrap; gap: .5em; margin: 0 0 1em; }
-  .markdown-section kbd.k-none { border-style: dashed; color: #9aa5ae; }
-  /* A button's face in a table row or a workflow step's line: the picture
-     is the button itself, at the size it stands in the app. */
-  .markdown-section td img.icon,
-  .markdown-section p img.icon { height: 34px; width: auto; max-width: none; vertical-align: middle; border-radius: 6px; }
-  /* Buttons that stand side by side in the app (1 2 3 4 N) stay in a row. */
-  .markdown-section td:has(> img.icon + img.icon) { white-space: nowrap; }
-  /* Two panels side by side, each shot at twice its size: shown at its own
-     size, and the shorter one hangs from the top beside the taller. */
-  .markdown-section td { vertical-align: top; }
-  .markdown-section img.panel { display: block; width: 328px; max-width: 100%; }
-  .keys-switch {
-    display: inline-flex;
-    margin: 0;
-    border: 1px solid #c9ced3;
-    border-radius: 6px;
-    overflow: hidden;
-  }
-  .keys-switch button {
-    padding: .3em 1em;
-    border: 0;
-    background: #fff;
-    color: #34495e;
-    font: inherit;
-    font-size: .85em;
-    cursor: pointer;
-  }
-  .keys-switch button + button { border-left: 1px solid #c9ced3; }
-  .keys-switch button[aria-pressed="true"] { background: #42b983; color: #fff; }
-  /* The front page's production line (README, 유저 10-29): the steps a cut
-     goes through in Anicel, one project file under them all. A dashed step
-     is usable and still growing. Where the boxes would be squeezed (a phone, the
-     sidebar open, longer words) the line runs downward. */
-  .pipeline { margin: 1em 0 1.2em; container-type: inline-size; }
-  .pipeline-steps { display: flex; align-items: stretch; gap: 1.4em; }
-  .markdown-section .pipeline .step {
-    position: relative;
-    flex: 1 1 0;
-    min-width: 0;
-    padding: .6em .7em;
-    border: 2px solid #42b983;
-    border-radius: 8px;
-    background: #f3fbf7;
-    color: #2c3e50;
-    font-weight: normal;
-    text-decoration: none;
-  }
-  .pipeline .step b { display: block; font-size: 1.05em; }
-  .pipeline .step span { display: block; margin-top: .2em; font-size: .78em; line-height: 1.4; color: #5d6b78; overflow-wrap: anywhere; }
-  /* Korean breaks between its words; Japanese and Chinese have none to keep. */
-  .pipeline .step span:lang(ko) { word-break: keep-all; }
-  .markdown-section .pipeline .step.growing { border-style: dashed; background: #fff; }
-  .pipeline .step:not(:last-child)::after {
-    content: '→';
-    position: absolute;
-    top: 50%;
-    right: -1.15em;
-    transform: translateY(-50%);
-    color: #9aa5ae;
-    font-weight: 600;
-  }
-  .pipeline-span {
-    margin-top: .5em;
-    padding: .35em;
-    border-radius: 6px;
-    background: #42b983;
-    color: #fff;
-    font-size: .85em;
-    font-weight: 600;
-    text-align: center;
-  }
-  .markdown-section p.pipeline-legend { display: flex; flex-wrap: wrap; gap: .4em 1.2em; margin: .5em 0 0; font-size: .8em; color: #5d6b78; }
-  .pipeline-legend i {
-    display: inline-block;
-    width: 1.2em;
-    height: .8em;
-    margin-right: .35em;
-    vertical-align: -.05em;
-    border: 2px solid #42b983;
-    border-radius: 3px;
-    background: #f3fbf7;
-  }
-  .pipeline-legend i.growing { border-style: dashed; background: #fff; }
-  @container (max-width: 720px) {
-    .pipeline-steps { flex-direction: column; gap: 1.1em; }
-    .pipeline .step:not(:last-child)::after {
-      content: '↓';
-      top: auto;
-      right: auto;
-      bottom: -1.2em;
-      left: 50%;
-      transform: translateX(-50%);
+<title>Anicel Guide</title>
+<meta name="description" content="Anicel guide / 使い方 / 사용법 / 使用指南">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/">
+<script>
+  (function () {
+    // Till 12-24 a page's address was guide/#/ko/tools?id=eraser, and those
+    // stand in posts, mails and older versions of the app: each opens its page.
+    var old = /^#\/(ja|ko|en|fr|zhHans|zhHant)(?:\/([\w-]*)(?:\.md)?)?\/?(?:\?(?:.*&)?id=([^&]*))?/.exec(location.hash);
+    if (old) {
+      var page = old[2] === 'README' ? '' : old[2] || '';
+      location.replace(old[1] + '/' + page + (old[3] ? '#' + old[3] : ''));
+      return;
     }
-  }
-  /* A phone (유저 10-30 「가이드페이지 폰으로여니 왼쪽 항목들이 안보여」):
-     the theme slides the left menu — and the language buttons, which it
-     moves into the menu there — off the screen, behind a see-through ☰ in
-     the bottom-left corner, where a phone browser keeps its own bar. As
-     most guide sites do, the menu opens from a bar across the top, named
-     in the page's language. */
-  @media screen and (max-width: 768px) {
-    .sidebar-toggle,
-    body.close .sidebar-toggle {
-      top: 0;
-      bottom: auto;
-      left: 0;
-      right: 0;
-      width: auto;
-      height: 44px;
-      padding: 0 14px;
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      background: rgba(255, 255, 255, .97);
-      border-bottom: 1px solid #e5e8eb;
-      transition: none;
-    }
-    .sidebar-toggle::after { content: '目次'; color: #34495e; font-size: 15px; }
-    html:lang(ko) .sidebar-toggle::after { content: '목차'; }
-    html:lang(en) .sidebar-toggle::after { content: 'Contents'; }
-    html:lang(fr) .sidebar-toggle::after { content: 'Sommaire'; }
-    html:lang(zh-Hans) .sidebar-toggle::after { content: '目录'; }
-    html:lang(zh-Hant) .sidebar-toggle::after { content: '目錄'; }
-    .sidebar { padding-top: 44px; }
-    .content { padding-top: 64px; }
-    .markdown-section h1,
-    .markdown-section h2,
-    .markdown-section h3 { scroll-margin-top: 52px; }
-  }
-</style>
+    // The bare address opens in the reader's own language when there is
+    // one, English otherwise; a language picked from the buttons is kept.
+    var saved = null;
+    try { saved = localStorage.getItem('anicel-guide-lang'); } catch (_) {}
+    var l = (navigator.language || '').toLowerCase();
+    // As the app reads the OS's Chinese (AppLanguage.fromLocale, I-230).
+    var pick = saved || (l.indexOf('ko') === 0 ? 'ko' : l.indexOf('ja') === 0 ? 'ja' :
+      l.indexOf('fr') === 0 ? 'fr' : /^zh-(hant|tw|hk|mo)/.test(l) ? 'zhHant' :
+      l.indexOf('zh') === 0 ? 'zhHans' : 'en');
+    location.replace(pick + '/');
+  })();
+</script>
 </head>
 <body>
-<!--
-  One folder per language (ja/, ko/, en/, fr/, zhHans/, zhHant/), the same file names
-  in each — a folder is named by the app's own language name.
-  A folder's left menu is its own _sidebar.md; the language buttons at the
-  top are _navbar.md. Nothing is built: the browser renders the Markdown
-  when a page opens, and GitHub Pages publishes each commit in a minute.
--->
-<div id="app"></div>
-<script>
-  // Which language a page is in, read off its path — the one answer the
-  // edit link and the search box both ask.
-  function langOf(file) {
-    var m = /^(ja|ko|en|fr|zhHans|zhHant)\//.exec(file || '');
-    return m ? m[1] : 'ja';
-  }
-
-  var EDIT_LABEL = {
-    ja: 'このページを編集', ko: '이 페이지 편집', en: 'Edit this page',
-    fr: 'Modifier cette page', zhHans: '编辑此页', zhHant: '編輯此頁',
-  };
-
-  // Every page ends with a link to its own file in GitHub's editor. Anyone
-  // may follow it; only the repository's collaborators can save — that is
-  // the admin gate, and it is GitHub's, not this page's.
-  function editLink(hook, vm) {
-    hook.beforeEach(function (md) {
-      var file = vm.route.file;
-      if (!file || file === 'README.md') return md;
-      var url = 'https://github.com/myoun99/anicel-site/edit/main/guide/' + file;
-      return md + '\n\n---\n\n[' + EDIT_LABEL[langOf(file)] + '](' + url + ')';
-    });
-  }
-
-  // The bare address opens in the reader's own language when there is
-  // one, English otherwise; a language picked from the buttons is kept.
-  function openInReadersLanguage(hook) {
-    hook.init(function () {
-      var h = location.hash;
-      var saved = null;
-      try { saved = localStorage.getItem('anicel-guide-lang'); } catch (_) {}
-      if (h && h !== '#/') return;
-      var l = (navigator.language || '').toLowerCase();
-      // As the app reads the OS's Chinese (AppLanguage.fromLocale, I-230).
-      var pick = saved || (l.indexOf('ko') === 0 ? 'ko' : l.indexOf('ja') === 0 ? 'ja' :
-        l.indexOf('fr') === 0 ? 'fr' : /^zh-(hant|tw|hk|mo)/.test(l) ? 'zhHant' :
-        l.indexOf('zh') === 0 ? 'zhHans' : 'en');
-      location.replace('#/' + pick + '/');
-    });
-    hook.doneEach(function () {
-      var m = /^#\/(ja|ko|en|fr|zhHans|zhHant)\//.exec(location.hash);
-      if (!m) return;
-      // The folder is the app's name; the page's lang is a language tag.
-      document.documentElement.lang = { zhHans: 'zh-Hans', zhHant: 'zh-Hant' }[m[1]] || m[1];
-      try { localStorage.setItem('anicel-guide-lang', m[1]); } catch (_) {}
-    });
-  }
-
-  // A key reads the way the reader's own computer spells it: ⌘ and ⇧ on a
-  // Mac or an iPad (iPadOS reports itself as a Mac), Ctrl and Shift
-  // elsewhere. Both spellings are in the page; this picks one, and a pick
-  // from the switch above the tables is kept.
-  var KEYS_SAVED = 'anicel-guide-keys';
-
-  function readerOnApple() {
-    var p = (navigator.userAgentData && navigator.userAgentData.platform) ||
-      navigator.platform || '';
-    return /mac|iphone|ipad|ipod/i.test(p);
-  }
-
-  function showKeys(which) {
-    document.documentElement.classList.toggle('keys-mac', which === 'mac');
-    var buttons = document.querySelectorAll('.keys-switch button[data-keys]');
-    for (var i = 0; i < buttons.length; i++) {
-      var on = buttons[i].getAttribute('data-keys') === which;
-      buttons[i].setAttribute('aria-pressed', on ? 'true' : 'false');
-    }
-  }
-
-  // A page names an action, never its key: <span data-k="edit-undo">. Its
-  // keys come from keys.json, which the app's own shortcut list writes for
-  // every preset the app ships, and the reader picks the preset as they
-  // pick a language — the one an install opens on until they do.
-  var PRESET_SAVED = 'anicel-guide-preset';
-  var keymap = null;
-  var keymapLoad = null;
-
-  function loadKeymap() {
-    if (!keymapLoad) {
-      keymapLoad = fetch('keys.json', { cache: 'no-cache' })
-        .then(function (r) { return r.json(); })
-        .then(function (json) { keymap = json; return json; })
-        .catch(function () { keymapLoad = null; return null; });
-    }
-    return keymapLoad;
-  }
-
-  function pickedPreset() {
-    var saved = null;
-    try { saved = localStorage.getItem(PRESET_SAVED); } catch (_) {}
-    return keymap.presets.indexOf(saved) >= 0 ? saved : keymap['default'];
-  }
-
-  function kbd(text, cls) {
-    var k = document.createElement('kbd');
-    if (cls) k.className = cls;
-    k.textContent = text;
-    return k;
-  }
-
-  // Every named action on the page, written in the picked preset's keys:
-  // each as a PC and as a Mac or an iPad spell it, and a dash where the
-  // preset puts no key on it. A spot may name several actions, written
-  // one after another; one marked data-k-paren follows an action's name in
-  // a sentence, so it is the keys in brackets, or nothing when the preset
-  // has none.
-  function fillKeys(section, lang) {
-    var preset = pickedPreset();
-    var spots = section.querySelectorAll('[data-k]');
-    for (var i = 0; i < spots.length; i++) {
-      var spot = spots[i];
-      var groups = spot.getAttribute('data-k').split(/\s+/).map(function (id) {
-        return (keymap.keys[id] || {})[preset] || [];
-      });
-      var paren = spot.hasAttribute('data-k-paren');
-      var any = groups.some(function (pairs) { return pairs.length; });
-      spot.textContent = '';
-      if (!any) {
-        if (!paren) spot.appendChild(kbd('—', 'k-none'));
-        continue;
-      }
-      if (paren) spot.appendChild(document.createTextNode('('));
-      groups.forEach(function (pairs, g) {
-        if (g) spot.appendChild(document.createTextNode(' · '));
-        if (!pairs.length) spot.appendChild(kbd('—', 'k-none'));
-        pairs.forEach(function (pair, n) {
-          if (n) spot.appendChild(document.createTextNode(' ' + keymap.or[lang] + ' '));
-          if (pair[0] === pair[1]) {
-            spot.appendChild(kbd(pair[0]));
-          } else {
-            spot.appendChild(kbd(pair[0], 'k-pc'));
-            spot.appendChild(kbd(pair[1], 'k-mac'));
-          }
-        });
-      });
-      if (paren) spot.appendChild(document.createTextNode(')'));
-    }
-    var buttons = section.querySelectorAll('.keys-switch button[data-preset]');
-    for (var j = 0; j < buttons.length; j++) {
-      buttons[j].setAttribute('aria-pressed',
-        buttons[j].getAttribute('data-preset') === preset ? 'true' : 'false');
-    }
-  }
-
-  function switchOf(pairs, onPick) {
-    var bar = document.createElement('div');
-    bar.className = 'keys-switch';
-    pairs.forEach(function (pair) {
-      var button = document.createElement('button');
-      button.type = 'button';
-      button.textContent = pair[1];
-      button.setAttribute(pair[2], pair[0]);
-      button.addEventListener('click', function () { onPick(pair[0]); });
-      bar.appendChild(button);
-    });
-    return bar;
-  }
-
-  function keySpelling(hook, vm) {
-    var which = null;
-    try { which = localStorage.getItem(KEYS_SAVED); } catch (_) {}
-    if (which !== 'mac' && which !== 'pc') which = readerOnApple() ? 'mac' : 'pc';
-    showKeys(which);
-    hook.doneEach(function () {
-      var section = document.querySelector('.markdown-section');
-      if (!section || !section.querySelector('[data-k]')) return;
-      var lang = langOf(vm.route.file);
-      loadKeymap().then(function () {
-        if (!keymap) return;
-        var bars = document.createElement('div');
-        bars.className = 'keys-bars';
-        bars.appendChild(switchOf(keymap.presets.map(function (p) {
-          return [p, keymap.names[lang][p], 'data-preset'];
-        }), function (p) {
-          try { localStorage.setItem(PRESET_SAVED, p); } catch (_) {}
-          fillKeys(section, lang);
-          showKeys(which);
-        }));
-        bars.appendChild(switchOf([
-          ['pc', 'Windows', 'data-keys'],
-          ['mac', 'Mac', 'data-keys'],
-        ], function (w) {
-          which = w;
-          try { localStorage.setItem(KEYS_SAVED, which); } catch (_) {}
-          showKeys(which);
-        }));
-        var after = section.querySelector('h1 + p') || section.querySelector('h1');
-        after.parentNode.insertBefore(bars, after.nextSibling);
-        fillKeys(section, lang);
-        showKeys(which);
-      });
-    });
-  }
-
-  // A link to a heading is gone to as the page is laid. The switch of the
-  // keys and the pictures above it come in after, and each pushes it down:
-  // it is gone to again as the page grows, till the reader moves the page.
-  // Back and forward keep the place the browser gives them.
-  function headingStays(hook, vm) {
-    var linked = true;
-    var id = null;
-    var until = 0;
-    var asked = 0;
-    function goThere() {
-      var heading = id && document.getElementById(id);
-      if (!heading) return;
-      if (Date.now() > until) { id = null; return; }
-      heading.scrollIntoView();
-    }
-    // The page's own way there takes half a second.
-    var grown = new ResizeObserver(function () {
-      clearTimeout(asked);
-      if (id) asked = setTimeout(goThere, 600);
-    });
-    ['wheel', 'touchstart', 'mousedown', 'keydown'].forEach(function (moved) {
-      window.addEventListener(moved, function () { id = null; }, { capture: true, passive: true });
-    });
-    window.addEventListener('click', function (e) {
-      if (e.target.closest && e.target.closest('a')) linked = true;
-    }, true);
-    hook.doneEach(function () {
-      id = linked ? vm.route.query.id || null : null;
-      linked = false;
-      until = Date.now() + 15000;
-      grown.disconnect();
-      grown.observe(document.querySelector('.markdown-section'));
-    });
-  }
-
-  // A picture the Traditional pages do not have yet is the English one.
-  window.addEventListener('error', function (e) {
-    var img = e.target;
-    if (!img || img.tagName !== 'IMG' || !/\/zhHant\/img\//.test(img.src)) return;
-    img.src = img.src.replace('/zhHant/img/', '/en/img/');
-  }, true);
-
-  window.$docsify = {
-    name: 'Anicel',
-    nameLink: '../',
-    loadNavbar: true,
-    loadSidebar: true,
-    mergeNavbar: true,
-    subMaxLevel: 2,
-    auto2top: true,
-    // GitHub Pages lets a browser reuse a file for ten minutes without
-    // asking, so a saved edit did not show on reload. Every file is asked
-    // for again (a 304 when nothing changed), and the search index is
-    // rebuilt from them on each load instead of being kept for a day.
-    requestHeaders: { 'cache-control': 'max-age=0' },
-    search: {
-      paths: 'auto',
-      maxAge: 0,
-      // Its own keys: every myoun99.github.io site shares one localStorage,
-      // and an index saved under the old keys would be trusted for a day.
-      namespace: 'anicel-guide',
-      placeholder: {
-        '/ja/': '検索', '/ko/': '검색', '/en/': 'Search',
-        '/fr/': 'Rechercher', '/zhHans/': '搜索', '/zhHant/': '搜尋',
-      },
-      noData: {
-        '/ja/': '見つかりません', '/ko/': '결과 없음', '/en/': 'No results',
-        '/fr/': 'Aucun résultat', '/zhHans/': '未找到结果', '/zhHant/': '找不到結果',
-      },
-    },
-    plugins: [editLink, openInReadersLanguage, keySpelling, headingStays],
-  };
-</script>
-<script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/docsify.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/docsify@4/lib/plugins/search.min.js"></script>
-<!-- A screenshot of the timeline is as wide as the app's window and the
-     page column is not; a click opens it at full size. -->
-<script src="../picture-view.js"></script>
-<script>AnicelPictureView.watch(".markdown-section img:not([data-no-zoom])");</script>
+<h1>Anicel Guide</h1>
+<ul>
+<li><a href="ja/" lang="ja">日本語</a></li>
+<li><a href="ko/" lang="ko">한국어</a></li>
+<li><a href="en/" lang="en">English</a></li>
+<li><a href="fr/" lang="fr">Français</a></li>
+<li><a href="zhHans/" lang="zh-Hans">简体中文</a></li>
+<li><a href="zhHant/" lang="zh-Hant">繁體中文</a></li>
+</ul>
 </body>
 </html>

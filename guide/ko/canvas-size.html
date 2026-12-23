@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>컷별 캔버스 크기 — Anicel 사용법</title>
+<meta name="description" content="컷마다 캔버스 크기를 따로 정할 수 있습니다. 긴 PAN 배경이 필요한 컷만 넓게 만드는 식입니다. 타임라인 위쪽 컷 을 누르고 → 캔버스…">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/ko/canvas-size">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/canvas-size">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/canvas-size">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/canvas-size">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/canvas-size">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/canvas-size">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/canvas-size">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/canvas-size">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="컷별 캔버스 크기 — Anicel 사용법">
+<meta property="og:description" content="컷마다 캔버스 크기를 따로 정할 수 있습니다. 긴 PAN 배경이 필요한 컷만 넓게 만드는 식입니다. 타임라인 위쪽 컷 을 누르고 → 캔버스…">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/ko/canvas-size">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/canvas-size" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/canvas-size" hreflang="ko" lang="ko" class="active">한국어</a></li><li><a href="../en/canvas-size" hreflang="en" lang="en">English</a></li><li><a href="../fr/canvas-size" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/canvas-size" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/canvas-size" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="목차"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="결과 없음"><div class="input-wrap"><input type="search" aria-label="검색" placeholder="검색"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">소개</a></li><li><a href="start">처음 그려 보기</a></li><li><a href="faq">자주 묻는 것</a></li><li><a href="screen">화면과 패널</a></li><li><strong>작업 순서</strong><ul><li><a href="workflow-conte">콘티 작업</a></li><li><a href="workflow-layout">레이아웃 작업</a></li><li><a href="workflow-correction">수정 작업</a></li><li><a href="workflow-key">원화 작업</a></li></ul></li><li><strong>기능 설명</strong><ul><li><strong>그리기</strong><ul><li><a href="tools">도구</a></li><li><a href="brushes">브러시</a></li><li><a href="color">색</a></li><li><a href="canvas-view">캔버스 보기</a></li><li><a href="touch-pen">터치와 펜</a></li></ul></li><li><strong>레이어</strong><ul><li><a href="layers">레이어 한눈에</a></li><li><a href="animation-layers">애니메이션 레이어</a></li><li><a href="conte-layer">콘티 레이어</a></li><li><a href="image-layers">이미지 레이어</a></li><li><a href="folders">폴더</a></li><li><a href="adjustment-layers">조정 레이어</a></li><li><a href="attach-layers">어태치 레이어</a></li><li><a href="sound-layers">사운드(SE) 레이어</a></li><li><a href="camera-section">카메라 · 디렉션 · 트랜지션</a></li><li><a href="effects">이펙트와 변형</a></li><li><a href="layer-labels">색 라벨과 테이크</a></li><li><a href="layer-color">레이어 컬러</a></li><li><a href="onion-skin">어니언 스킨</a></li></ul></li><li><strong>타임라인과 컷</strong><ul><li><a href="timeline">타임라인</a></li><li><a href="storyboard">콘티 패널</a></li><li><a href="linked-cuts">겸용컷</a></li><li class="active"><a aria-current="page" href="canvas-size">컷별 캔버스 크기</a></li><li><a href="playback">재생과 녹음</a></li></ul></li><li><strong>파일과 출력</strong><ul><li><a href="files">열기와 저장</a></li><li><a href="media-pool">미디어 패널과 임포트</a></li><li><a href="sheets">타임시트 · 콘티 용지 · 컷 봉투</a></li><li><a href="export">출력</a></li></ul></li><li><strong>설정</strong><ul><li><a href="settings">프로젝트 설정</a></li><li><a href="preferences">환경설정</a></li><li><a href="shortcuts">단축키</a></li><li><a href="feedback">의견 보내기</a></li></ul></li></ul></li><li><strong>개발자용</strong><ul><li><a href="fx-plugins">FX 플러그인 만들기</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="컷별-캔버스-크기"><a href="#컷별-캔버스-크기" class="anchor"><span>컷별 캔버스 크기</span></a></h1>
+<p>컷마다 캔버스 크기를 따로 정할 수 있습니다. 긴 PAN 배경이 필요한 컷만 넓게 만드는 식입니다.</p>
+<p><img src="img/canvas-size.png" alt="" width="920" height="606"></p>
+<ul><li>타임라인 위쪽 <strong>컷</strong> 을 누르고 → <strong>캔버스 크기</strong> 를 엽니다. 지금 컷에 적용되고, <a href="linked-cuts">겸용컷</a>이면 이어진 컷도 함께 바뀝니다. <a href="storyboard">콘티 패널</a>에서 컷 블록을 여러 개 고르고 열면 고른 컷이 모두 한 번에 바뀝니다(실행 취소 한 번).</li><li><strong>프리셋</strong>(A4 150·200·300dpi, HD·FHD·2K·4K)에서 고르거나 너비와 높이를 적고, 3×3 칸에서 기존 그림이 고정될 위치를 고릅니다.</li><li><strong>맞춤</strong> 이 기본값 <strong>원본 크기</strong> 이면 그림은 그대로 3×3 칸의 위치에 놓이고, <strong>비율 유지 늘림</strong> · <strong>비율 무시 늘림</strong> 이면 그림이 새 캔버스 가운데에 맞춰 커지거나 작아집니다(3×3 칸은 꺼짐). <strong>캔버스에서 조정</strong> 의 알약에도 같은 <strong>맞춤</strong> 이 있습니다.</li><li><strong>캔버스에서 조정</strong> 을 누르면 창이 닫히고 캔버스의 가장자리를 끌어 크기를 바꿉니다. 끄는 반대편 가장자리가 고정되고, 체크나 Enter 로 확정합니다.</li><li>카메라는 그림과 함께 옮겨져, 크기를 바꿔도 화면에 잡히는 그림이 그대로입니다.</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/ko/canvas-size.md" target="_blank" rel="noopener">이 페이지 편집</a></p>
+</article></section>
+</main>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

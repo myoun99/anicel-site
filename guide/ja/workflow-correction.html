@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>修正作業 — Anicel 使い方</title>
+<meta name="description" content="受け取ったカットを読み込んでタイムラインに並べ、修正を描いて返すまで。 受け取った絵と同じサイズに合わせます。CLIP STUDIO・TVPaint のファイルで受け取ったときは、2 から始めます。">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/ja/workflow-correction">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/workflow-correction">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/workflow-correction">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/workflow-correction">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/workflow-correction">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/workflow-correction">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/workflow-correction">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/workflow-correction">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="修正作業 — Anicel 使い方">
+<meta property="og:description" content="受け取ったカットを読み込んでタイムラインに並べ、修正を描いて返すまで。 受け取った絵と同じサイズに合わせます。CLIP STUDIO・TVPaint のファイルで受け取ったときは、2 から始めます。">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/ja/workflow-correction">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/workflow-correction" hreflang="ja" lang="ja" class="active">日本語</a></li><li><a href="../ko/workflow-correction" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/workflow-correction" hreflang="en" lang="en">English</a></li><li><a href="../fr/workflow-correction" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/workflow-correction" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/workflow-correction" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目次"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="見つかりません"><div class="input-wrap"><input type="search" aria-label="検索" placeholder="検索"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">Anicel について</a></li><li><a href="start">はじめて描いてみる</a></li><li><a href="faq">よくある質問</a></li><li><a href="screen">画面とパネル</a></li><li><strong>作業の流れ</strong><ul><li><a href="workflow-conte">絵コンテ作業</a></li><li><a href="workflow-layout">レイアウト作業</a></li><li class="active"><a aria-current="page" href="workflow-correction">修正作業</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#_1-カンバスサイズ">1. カンバスサイズ</a></li><li><a class="section-link" href="#_2-素材を読み込む">2. 素材を読み込む</a></li><li><a class="section-link" href="#_3-インポート画面">3. インポート画面</a></li><li><a class="section-link" href="#_4-空の行を削除">4. 空の行を削除</a></li><li><a class="section-link" href="#_5-タイミング">5. タイミング</a></li><li><a class="section-link" href="#_6-再生">6. 再生</a></li><li><a class="section-link" href="#_7-修正">7. 修正</a></li><li><a class="section-link" href="#_8-修正だけを書き出し">8. 修正だけを書き出し</a></li></ul></li><li><a href="workflow-key">原画作業</a></li></ul></li><li><strong>機能の説明</strong><ul><li><strong>描く</strong><ul><li><a href="tools">ツール</a></li><li><a href="brushes">ブラシ</a></li><li><a href="color">色</a></li><li><a href="canvas-view">カンバスの表示</a></li><li><a href="touch-pen">タッチとペン</a></li></ul></li><li><strong>レイヤー</strong><ul><li><a href="layers">レイヤーの概要</a></li><li><a href="animation-layers">アニメーションレイヤー</a></li><li><a href="conte-layer">絵コンテレイヤー</a></li><li><a href="image-layers">画像レイヤー</a></li><li><a href="folders">フォルダー</a></li><li><a href="adjustment-layers">調整レイヤー</a></li><li><a href="attach-layers">アタッチレイヤー</a></li><li><a href="sound-layers">サウンド(SE)レイヤー</a></li><li><a href="camera-section">カメラ・ディレクション・トランジション</a></li><li><a href="effects">エフェクトとトランスフォーム</a></li><li><a href="layer-labels">カラーラベルとテイク</a></li><li><a href="layer-color">レイヤーカラー</a></li><li><a href="onion-skin">オニオンスキン</a></li></ul></li><li><strong>タイムラインとカット</strong><ul><li><a href="timeline">タイムライン</a></li><li><a href="storyboard">コンテパネル</a></li><li><a href="linked-cuts">兼用カット</a></li><li><a href="canvas-size">カットごとのカンバスサイズ</a></li><li><a href="playback">再生と録音</a></li></ul></li><li><strong>ファイルと書き出し</strong><ul><li><a href="files">開く・保存</a></li><li><a href="media-pool">メディアパネルとインポート</a></li><li><a href="sheets">タイムシート・コンテ用紙・カット袋</a></li><li><a href="export">書き出し</a></li></ul></li><li><strong>設定</strong><ul><li><a href="settings">プロジェクト設定</a></li><li><a href="preferences">環境設定</a></li><li><a href="shortcuts">ショートカット</a></li><li><a href="feedback">フィードバックを送る</a></li></ul></li></ul></li><li><strong>開発者向け</strong><ul><li><a href="fx-plugins">FX プラグインを作る</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="修正作業"><a href="#修正作業" class="anchor"><span>修正作業</span></a></h1>
+<p>受け取ったカットを読み込んでタイムラインに並べ、修正を描いて返すまで。</p>
+<h2 id="_1-カンバスサイズ"><a href="#_1-カンバスサイズ" class="anchor"><span>1. カンバスサイズ</span></a></h2>
+<p>受け取った絵と同じサイズに合わせます。CLIP STUDIO・TVPaint のファイルで受け取ったときは、2 から始めます。</p>
+<p><img src="img/icon-cut-menu-button.png" alt="" width="84" height="48" class="icon" data-no-zoom> <strong>カット</strong> › <strong>カンバスサイズ</strong> → <a href="canvas-size">カットごとのカンバスサイズ</a></p>
+<h2 id="_2-素材を読み込む"><a href="#_2-素材を読み込む" class="anchor"><span>2. 素材を読み込む</span></a></h2>
+<h3 id="clip-studio・tvpaint-のファイルがあるとき"><a href="#clip-studio・tvpaint-のファイルがあるとき" class="anchor"><span>CLIP STUDIO・TVPaint のファイルがあるとき</span></a></h3>
+<p><code>.clip</code> や <code>.tvpp</code> があれば、そのファイルをそのまま開きます。レイヤー・タイミング・カンバスサイズをそのまま持った新しいプロジェクトとして開くので、3〜5 は飛ばして 6 へ進みます。元のファイルは変わりません。</p>
+<p><img src="img/icon-top-strip-project-button.png" alt="" width="84" height="84" class="icon" data-no-zoom> <strong>プロジェクト</strong> › <strong>ファイルを開く</strong> › <strong>ファイル</strong> → <a href="files#other-apps">TVPaint・CLIP STUDIO のファイル</a></p>
+<h3 id="カットフォルダで開く"><a href="#カットフォルダで開く" class="anchor"><span>カットフォルダで開く</span></a></h3>
+<p>カットはふつう、絵の入ったフォルダで届きます。デジタルタイムシート(<strong>XDTS</strong>・<strong>TDTS</strong>)が入っていれば、いっしょに読み込みます。</p>
+<p><img src="img/icon-top-strip-project-button.png" alt="" width="84" height="84" class="icon" data-no-zoom> <strong>プロジェクト</strong> › <strong>フォルダを開く</strong> → <a href="media-pool">メディアパネルとインポート</a></p>
+<h3 id="ファイルを選んで開く"><a href="#ファイルを選んで開く" class="anchor"><span>ファイルを選んで開く</span></a></h3>
+<p><img src="img/icon-top-strip-project-button.png" alt="" width="84" height="84" class="icon" data-no-zoom> <strong>プロジェクト</strong> › <strong>ファイルを開く</strong> › <strong>ファイル</strong> → <a href="media-pool">メディアパネルとインポート</a></p>
+<h2 id="_3-インポート画面"><a href="#_3-インポート画面" class="anchor"><span>3. インポート画面</span></a></h2>
+<p><img src="img/import-folder.png" alt="" width="1568" height="801"></p>
+<ul><li><strong>A1・A2・A3</strong> のように番号だけが違う絵は1行にまとまり、<strong>A</strong> レイヤーの 1・2・3 になります。</li><li>カラーラベルはフォルダ名の工程(<code>_lo</code>・<code>_gen</code> …)に従います。</li></ul>
+<p><img src="img/icon-top-strip-project-button.png" alt="" width="84" height="84" class="icon" data-no-zoom> <strong>配置先</strong> › <strong>新規レイヤー</strong> · <strong>レイヤーマーク</strong> · <strong>インポート</strong> → <a href="media-pool">メディアパネルとインポート</a></p>
+<h2 id="_4-空の行を削除"><a href="#_4-空の行を削除" class="anchor"><span>4. 空の行を削除</span></a></h2>
+<p>最初からある空の <strong>A</strong> の行は、名前をドラッグして選び、削除します。</p>
+<p><img src="img/icon-shared-delete-button.png" alt="" width="52" height="48" class="icon" data-no-zoom> <strong>削除</strong> → <a href="layers">レイヤーの概要</a></p>
+<h2 id="_5-タイミング"><a href="#_5-タイミング" class="anchor"><span>5. タイミング</span></a></h2>
+<h3 id="デジタルタイムシートがあるとき"><a href="#デジタルタイムシートがあるとき" class="anchor"><span>デジタルタイムシートがあるとき</span></a></h3>
+<p><img src="img/sheet-timed.png" alt="" width="2376" height="608"></p>
+<p>絵の長さ・カットの長さ・セリフ・カメラが、もうシートどおりに置かれています。→ <a href="media-pool#digital-sheet">デジタルタイムシート</a></p>
+<h3 id="ないとき"><a href="#ないとき" class="anchor"><span>ないとき</span></a></h3>
+<p><img src="img/material-timed.png" alt="" width="2376" height="608"></p>
+<p>行全体の長さをまとめて合わせ、長さの違う絵はブロックの端をドラッグして合わせます。</p>
+<p><img src="img/icon-set-comma-3-button.png" alt="" width="26" height="32" class="icon" data-no-zoom> <strong>フレーム</strong> › <strong>行全体を選択</strong> · <strong>3コマに設定</strong> → <a href="timeline">タイムライン</a></p>
+<p><img src="img/icon-cut-menu-button.png" alt="" width="84" height="48" class="icon" data-no-zoom> <strong>カット</strong> › <strong>カット尺</strong> → <a href="timeline">タイムライン</a></p>
+<h2 id="_6-再生"><a href="#_6-再生" class="anchor"><span>6. 再生</span></a></h2>
+<p><img src="img/icon-playback-play-button.png" alt="" width="52" height="48" class="icon" data-no-zoom> <strong>再生 / 一時停止</strong> → <a href="playback">再生と録音</a></p>
+<h2 id="_7-修正"><a href="#_7-修正" class="anchor"><span>7. 修正</span></a></h2>
+<p><img src="img/correction-drawn.png" alt="" width="1920" height="1080"></p>
+<p>直す行を選び、その上に修正レイヤーを付けます。作監修正なら、ラベルも作画監督を選びます。</p>
+<p><img src="img/icon-add-layer-attach-above.png" alt="" width="448" height="64" class="icon" data-no-zoom> <strong>新規レイヤー</strong> › <strong>上にシンクのアタッチレイヤー</strong> · <strong>レイヤーマーク</strong> › <strong>レイアウト</strong> › <strong>演出</strong> → <a href="attach-layers">アタッチレイヤー</a></p>
+<p><img src="img/icon-tool-brush-button.png" alt="" width="84" height="84" class="icon" data-no-zoom> <strong>ブラシツール</strong> → <a href="brushes">ブラシ</a></p>
+<h2 id="_8-修正だけを書き出し"><a href="#_8-修正だけを書き出し" class="anchor"><span>8. 修正だけを書き出し</span></a></h2>
+<p><img src="img/export-correction.png" alt="" width="1568" height="835"></p>
+<p>ラベルで修正を選ぶと、修正した絵だけがセルで出ます。タイムシートを直していなければ <strong>書き出す種類</strong> の <strong>タイムシート</strong> をオフにし、必要ならタイムシートも書き出します。</p>
+<p><img src="img/icon-top-strip-project-button.png" alt="" width="84" height="84" class="icon" data-no-zoom> <strong>プロジェクト</strong> › <strong>書き出し</strong> › <strong>セル · タイムシート</strong> · <strong>ラベル</strong> › <strong>レイアウト</strong> › <strong>演出</strong> · <strong>書き出す種類</strong> › <strong>タイムシート</strong> → <a href="export">書き出し</a></p>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/ja/workflow-correction.md" target="_blank" rel="noopener">このページを編集</a></p>
+</article></section>
+</main>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>폴더 — Anicel 사용법</title>
+<meta name="description" content="여러 레이어를 묶어 한꺼번에 보이고 숨기고, 불투명도 · 블렌드 · 이펙트 · 변형을 함께 겁니다. 레이어 ＋ ▾ → 폴더 로 폴더를…">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/ko/folders">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/folders">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/folders">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/folders">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/folders">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/folders">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/folders">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/folders">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="폴더 — Anicel 사용법">
+<meta property="og:description" content="여러 레이어를 묶어 한꺼번에 보이고 숨기고, 불투명도 · 블렌드 · 이펙트 · 변형을 함께 겁니다. 레이어 ＋ ▾ → 폴더 로 폴더를…">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/ko/folders">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/folders" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/folders" hreflang="ko" lang="ko" class="active">한국어</a></li><li><a href="../en/folders" hreflang="en" lang="en">English</a></li><li><a href="../fr/folders" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/folders" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/folders" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="목차"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="결과 없음"><div class="input-wrap"><input type="search" aria-label="검색" placeholder="검색"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">소개</a></li><li><a href="start">처음 그려 보기</a></li><li><a href="faq">자주 묻는 것</a></li><li><a href="screen">화면과 패널</a></li><li><strong>작업 순서</strong><ul><li><a href="workflow-conte">콘티 작업</a></li><li><a href="workflow-layout">레이아웃 작업</a></li><li><a href="workflow-correction">수정 작업</a></li><li><a href="workflow-key">원화 작업</a></li></ul></li><li><strong>기능 설명</strong><ul><li><strong>그리기</strong><ul><li><a href="tools">도구</a></li><li><a href="brushes">브러시</a></li><li><a href="color">색</a></li><li><a href="canvas-view">캔버스 보기</a></li><li><a href="touch-pen">터치와 펜</a></li></ul></li><li><strong>레이어</strong><ul><li><a href="layers">레이어 한눈에</a></li><li><a href="animation-layers">애니메이션 레이어</a></li><li><a href="conte-layer">콘티 레이어</a></li><li><a href="image-layers">이미지 레이어</a></li><li class="active"><a aria-current="page" href="folders">폴더</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#만들기와-넣기">만들기와 넣기</a></li><li><a class="section-link" href="#폴더-줄에서-되는-것">폴더 줄에서 되는 것</a></li><li><a class="section-link" href="#통과와-다른-블렌드">통과와 다른 블렌드</a></li></ul></li><li><a href="adjustment-layers">조정 레이어</a></li><li><a href="attach-layers">어태치 레이어</a></li><li><a href="sound-layers">사운드(SE) 레이어</a></li><li><a href="camera-section">카메라 · 디렉션 · 트랜지션</a></li><li><a href="effects">이펙트와 변형</a></li><li><a href="layer-labels">색 라벨과 테이크</a></li><li><a href="layer-color">레이어 컬러</a></li><li><a href="onion-skin">어니언 스킨</a></li></ul></li><li><strong>타임라인과 컷</strong><ul><li><a href="timeline">타임라인</a></li><li><a href="storyboard">콘티 패널</a></li><li><a href="linked-cuts">겸용컷</a></li><li><a href="canvas-size">컷별 캔버스 크기</a></li><li><a href="playback">재생과 녹음</a></li></ul></li><li><strong>파일과 출력</strong><ul><li><a href="files">열기와 저장</a></li><li><a href="media-pool">미디어 패널과 임포트</a></li><li><a href="sheets">타임시트 · 콘티 용지 · 컷 봉투</a></li><li><a href="export">출력</a></li></ul></li><li><strong>설정</strong><ul><li><a href="settings">프로젝트 설정</a></li><li><a href="preferences">환경설정</a></li><li><a href="shortcuts">단축키</a></li><li><a href="feedback">의견 보내기</a></li></ul></li></ul></li><li><strong>개발자용</strong><ul><li><a href="fx-plugins">FX 플러그인 만들기</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="폴더"><a href="#폴더" class="anchor"><span>폴더</span></a></h1>
+<p><img src="img/folder.png" alt="" width="1188" height="332"></p>
+<p>여러 레이어를 묶어 한꺼번에 보이고 숨기고, 불투명도 · 블렌드 · 이펙트 · 변형을 함께 겁니다.</p>
+<h2 id="만들기와-넣기"><a href="#만들기와-넣기" class="anchor"><span>만들기와 넣기</span></a></h2>
+<ul><li><strong>레이어 ＋ ▾ → 폴더</strong> 로 폴더를 만듭니다(이름은 <strong>Folder 1</strong> …). 레이어를 여러 개 고른 채 만들면 고른 레이어가 그 폴더에 들어갑니다.</li><li>레이어 줄을 끌어 폴더 줄 위에 놓으면 <strong>그 폴더 안으로</strong> 들어갑니다. 끌어서 폴더 바깥에 놓으면 빠집니다.</li><li>폴더 안에 폴더를 넣을 수 있습니다.</li><li>이름 끝의 접기 버튼으로 폴더를 접고 펼칩니다.</li></ul>
+<h2 id="폴더-줄에서-되는-것"><a href="#폴더-줄에서-되는-것" class="anchor"><span>폴더 줄에서 되는 것</span></a></h2>
+<table>
+<thead><tr><th>칸</th><th>하는 일</th></tr></thead>
+<tbody>
+<tr><td>눈</td><td>안의 레이어를 한꺼번에 숨기기 / 표시</td></tr>
+<tr><td>불투명도</td><td>폴더 전체의 불투명도</td></tr>
+<tr><td>블렌드</td><td>아래 「통과와 다른 블렌드」</td></tr>
+<tr><td>클리핑</td><td>폴더째로 아래 레이어에 클리핑</td></tr>
+<tr><td>FX · 레인</td><td>폴더 전체에 <a href="effects">이펙트와 변형</a></td></tr>
+</tbody></table>
+<ul><li>폴더에는 그림을 그리지 않습니다(칸이 없습니다).</li><li>변형 도구로 폴더를 고르면 안의 레이어가 모두 같이 움직입니다.</li><li>폴더는 안의 구조 그대로 잘라내고 복사해 붙여넣습니다. 복사 뒤 링크 붙여넣기를 하면 안의 레이어는 링크된 복사본입니다.</li></ul>
+<h2 id="통과와-다른-블렌드"><a href="#통과와-다른-블렌드" class="anchor"><span>통과와 다른 블렌드</span></a></h2>
+<ul><li><strong>통과</strong>(기본): 폴더가 없는 것처럼, 안의 레이어가 하나씩 아래 그림과 섞입니다. 안의 <a href="adjustment-layers">조정 레이어</a>는 폴더 밖 아래 레이어에도 효과를 줍니다.</li><li><strong>표준 · 곱하기 …</strong>(통과 외): 폴더 안을 먼저 한 장으로 합친 다음, 그 한 장을 고른 방식으로 아래와 섞습니다. 안의 조정 레이어는 폴더 안에만 효과를 줍니다.</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/ko/folders.md" target="_blank" rel="noopener">이 페이지 편집</a></p>
+</article></section>
+</main>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

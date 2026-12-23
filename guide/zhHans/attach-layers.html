@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>附属图层 — Anicel 使用指南</title>
+<meta name="description" content="附在主图层上 的图层：跟随主图层的运动，但保留自己的画稿。用于阴影、高光等总是和主画稿一起的东西。 选中主图层，从 图层 ＋ ▾ 里选 上方 / 下方 的 自由 / 同步附属图层。">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/zhHans/attach-layers">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/attach-layers">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/attach-layers">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/attach-layers">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/attach-layers">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/attach-layers">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/attach-layers">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/attach-layers">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="附属图层 — Anicel 使用指南">
+<meta property="og:description" content="附在主图层上 的图层：跟随主图层的运动，但保留自己的画稿。用于阴影、高光等总是和主画稿一起的东西。 选中主图层，从 图层 ＋ ▾ 里选 上方 / 下方 的 自由 / 同步附属图层。">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/zhHans/attach-layers">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/attach-layers" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/attach-layers" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/attach-layers" hreflang="en" lang="en">English</a></li><li><a href="../fr/attach-layers" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/attach-layers" hreflang="zh-Hans" lang="zh-Hans" class="active">简体中文</a></li><li><a href="../zhHant/attach-layers" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目录"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="未找到结果"><div class="input-wrap"><input type="search" aria-label="搜索" placeholder="搜索"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">简介</a></li><li><a href="start">快速上手</a></li><li><a href="faq">常见问题</a></li><li><a href="screen">界面与面板</a></li><li><strong>工作流程</strong><ul><li><a href="workflow-conte">分镜工作</a></li><li><a href="workflow-layout">设计稿工作</a></li><li><a href="workflow-correction">修正工作</a></li><li><a href="workflow-key">原画工作</a></li></ul></li><li><strong>功能说明</strong><ul><li><strong>绘画</strong><ul><li><a href="tools">工具</a></li><li><a href="brushes">画笔</a></li><li><a href="color">颜色</a></li><li><a href="canvas-view">画布视图</a></li><li><a href="touch-pen">触摸与笔</a></li></ul></li><li><strong>图层</strong><ul><li><a href="layers">图层一览</a></li><li><a href="animation-layers">动画图层</a></li><li><a href="conte-layer">分镜图层</a></li><li><a href="image-layers">图像图层</a></li><li><a href="folders">文件夹</a></li><li><a href="adjustment-layers">调整图层</a></li><li class="active"><a aria-current="page" href="attach-layers">附属图层</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#附属">附属</a></li><li><a class="section-link" href="#同步与自由">同步与自由</a></li><li><a class="section-link" href="#跟随主图层的内容">跟随主图层的内容</a></li><li><a class="section-link" href="#附属文件夹">附属文件夹</a></li><li><a class="section-link" href="#剪切和粘贴">剪切和粘贴</a></li><li><a class="section-link" href="#解除附属">解除附属</a></li></ul></li><li><a href="sound-layers">声音（SE）图层</a></li><li><a href="camera-section">Camera · Direction · Transition</a></li><li><a href="effects">效果与变换</a></li><li><a href="layer-labels">颜色标签与镜次</a></li><li><a href="layer-color">图层颜色</a></li><li><a href="onion-skin">洋葱皮</a></li></ul></li><li><strong>时间轴与镜头</strong><ul><li><a href="timeline">时间轴</a></li><li><a href="storyboard">分镜面板</a></li><li><a href="linked-cuts">链接镜头</a></li><li><a href="canvas-size">各镜头的画布尺寸</a></li><li><a href="playback">播放与录音</a></li></ul></li><li><strong>文件与导出</strong><ul><li><a href="files">打开与保存</a></li><li><a href="media-pool">媒体面板与导入</a></li><li><a href="sheets">摄影表 · 分镜用纸 · 卡袋</a></li><li><a href="export">导出</a></li></ul></li><li><strong>设置</strong><ul><li><a href="settings">项目设置</a></li><li><a href="preferences">偏好设置</a></li><li><a href="shortcuts">快捷键</a></li><li><a href="feedback">发送反馈</a></li></ul></li></ul></li><li><strong>开发者</strong><ul><li><a href="fx-plugins">制作 FX 插件</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="附属图层"><a href="#附属图层" class="anchor"><span>附属图层</span></a></h1>
+<p><strong>附在主图层上</strong> 的图层：跟随主图层的运动，但保留自己的画稿。用于阴影、高光等总是和主画稿一起的东西。</p>
+<p><img src="img/add-layer.png" alt="" width="1640" height="900"></p>
+<h2 id="附属"><a href="#附属" class="anchor"><span>附属</span></a></h2>
+<ul><li>选中主图层，从 <strong>图层 ＋ ▾</strong> 里选 <strong>上方 / 下方</strong> 的 <strong>自由 / 同步附属图层</strong>。</li><li>也可以拖动已有的图层，放到主图层 <strong>上</strong> 来附属（会显示“附属到 {name}（同步/自由）”）。放到已经附属的图层之间，也会附属到那个主图层。</li><li>可以作为主图层的：动画 · 分镜 · 图像 · Direction 图层（不能附属到附属图层上）。</li><li>名称是主图层名加编号 — 附在上方为 <strong>A+1</strong>，附在下方为 <strong>A-1</strong>。编号按附在该主图层上的图层计数。</li></ul>
+<h2 id="同步与自由"><a href="#同步与自由" class="anchor"><span>同步与自由</span></a></h2>
+<table>
+<thead><tr><th></th><th>同步</th><th>自由</th></tr></thead>
+<tbody>
+<tr><td>时间</td><td>完全 <strong>跟随</strong> 主图层的块</td><td><strong>单独</strong> 设定</td></tr>
+<tr><td>块的长度 · 标记</td><td>不能编辑（编辑主图层时会跟着变）</td><td>自由</td></tr>
+<tr><td>适用场景</td><td>每张画稿都有对应的阴影画稿</td><td>阴影变化比主画稿少等情况</td></tr>
+</tbody></table>
+<ul><li>按行上的箭头，可以在同步和自由之间切换。改为自由时，会保留当时显示的块；只有块与主图层相同时才能改为同步。</li><li>自由附属图层用种类图标在 <strong>图像</strong> 和 <strong>动画</strong> 之间切换。同步附属图层的种类跟随主图层。</li></ul>
+<h2 id="跟随主图层的内容"><a href="#跟随主图层的内容" class="anchor"><span>跟随主图层的内容</span></a></h2>
+<ul><li><strong>变换 · 效果</strong>：附属图层没有自己的变换和效果，而是套用主图层的（位置 · 缩放 · 旋转 · 不透明度 · 效果）。如果附属一个已经有效果的图层，会先提示这些效果将被去掉。</li><li><strong>例外 — <a href="conte-layer">分镜图层</a> 上的附属图层</strong>：保留自己的变换和效果，不套用分镜图层的。在画分镜时，可以用它们给部分画稿加上单独的运动或效果。</li><li><strong>颜色标签</strong> 继承主图层的。</li><li>折叠主图层时它们一起折叠；删除主图层时它们一起删除。</li><li>不会放上 <a href="sheets">摄影表</a>。</li></ul>
+<h2 id="附属文件夹"><a href="#附属文件夹" class="anchor"><span>附属文件夹</span></a></h2>
+<p>一个主图层的附属图层可以收进文件夹 — 比如按演出、作画监督等工序各放一个。</p>
+<ul><li>文件夹和图层一样通过拖动来附属：放到主图层的行上，或已有附属图层之间。空文件夹也可以附属。然后把附属图层放到文件夹行上，就会放进去。</li><li>附属文件夹跟随主图层移动。它的行只有 <strong>眼睛、不透明度、混合和折叠</strong>；没有变换和效果。</li><li>里面可以再放文件夹。放进去的普通图层会成为该主图层的附属。</li><li><a href="conte-layer">分镜图层</a> 的附属也可以收进文件夹，<a href="storyboard">分镜面板</a> 会像时间轴一样显示它们（折叠、缩进、拖入）。</li></ul>
+<h2 id="剪切和粘贴"><a href="#剪切和粘贴" class="anchor"><span>剪切和粘贴</span></a></h2>
+<ul><li>剪切基础图层时，附属图层会一起进入；粘贴后上下位置和同步与否保持原样。</li><li>只剪切一个附属图层时，基础图层保留。</li><li>把帧块粘贴到同步行时，块保持不变，只替换图像。链接粘贴会跳过同步行。</li><li>在同步行上对有图像的块执行 <strong>剪切</strong> · <strong>删除</strong> 时，块保持不变，只清空该块的图像。</li><li>在同步行上把选中的块拖到另一个块上时，块保持不变，抓住的块和光标下的块互换图像。把其他行的块拖到同步行的块上也一样。</li></ul>
+<h2 id="解除附属"><a href="#解除附属" class="anchor"><span>解除附属</span></a></h2>
+<p><strong>图层</strong> 胶囊菜单 → <strong>解除附属</strong>。解除后的图层会变成普通图层。<a href="conte-layer">分镜图层</a> 上的附属图层不能解除附属。</p>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/zhHans/attach-layers.md" target="_blank" rel="noopener">编辑此页</a></p>
+</article></section>
+</main>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

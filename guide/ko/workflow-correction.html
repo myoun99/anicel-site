@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>수정 작업 — Anicel 사용법</title>
+<meta name="description" content="받은 컷을 불러와 타임라인에 놓고, 수정을 그려 돌려주기까지입니다. 받은 그림과 같은 크기로 맞춥니다. 클립스튜디오 · TVPaint 파일로 받았으면 2번부터 시작합니다.">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/ko/workflow-correction">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/workflow-correction">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/workflow-correction">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/workflow-correction">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/workflow-correction">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/workflow-correction">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/workflow-correction">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/workflow-correction">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="수정 작업 — Anicel 사용법">
+<meta property="og:description" content="받은 컷을 불러와 타임라인에 놓고, 수정을 그려 돌려주기까지입니다. 받은 그림과 같은 크기로 맞춥니다. 클립스튜디오 · TVPaint 파일로 받았으면 2번부터 시작합니다.">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/ko/workflow-correction">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/workflow-correction" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/workflow-correction" hreflang="ko" lang="ko" class="active">한국어</a></li><li><a href="../en/workflow-correction" hreflang="en" lang="en">English</a></li><li><a href="../fr/workflow-correction" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/workflow-correction" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/workflow-correction" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="목차"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="결과 없음"><div class="input-wrap"><input type="search" aria-label="검색" placeholder="검색"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">소개</a></li><li><a href="start">처음 그려 보기</a></li><li><a href="faq">자주 묻는 것</a></li><li><a href="screen">화면과 패널</a></li><li><strong>작업 순서</strong><ul><li><a href="workflow-conte">콘티 작업</a></li><li><a href="workflow-layout">레이아웃 작업</a></li><li class="active"><a aria-current="page" href="workflow-correction">수정 작업</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#_1-캔버스-크기">1. 캔버스 크기</a></li><li><a class="section-link" href="#_2-소재-불러오기">2. 소재 불러오기</a></li><li><a class="section-link" href="#_3-임포트-창">3. 임포트 창</a></li><li><a class="section-link" href="#_4-빈-줄-지우기">4. 빈 줄 지우기</a></li><li><a class="section-link" href="#_5-타이밍">5. 타이밍</a></li><li><a class="section-link" href="#_6-재생">6. 재생</a></li><li><a class="section-link" href="#_7-수정">7. 수정</a></li><li><a class="section-link" href="#_8-수정만-출력">8. 수정만 출력</a></li></ul></li><li><a href="workflow-key">원화 작업</a></li></ul></li><li><strong>기능 설명</strong><ul><li><strong>그리기</strong><ul><li><a href="tools">도구</a></li><li><a href="brushes">브러시</a></li><li><a href="color">색</a></li><li><a href="canvas-view">캔버스 보기</a></li><li><a href="touch-pen">터치와 펜</a></li></ul></li><li><strong>레이어</strong><ul><li><a href="layers">레이어 한눈에</a></li><li><a href="animation-layers">애니메이션 레이어</a></li><li><a href="conte-layer">콘티 레이어</a></li><li><a href="image-layers">이미지 레이어</a></li><li><a href="folders">폴더</a></li><li><a href="adjustment-layers">조정 레이어</a></li><li><a href="attach-layers">어태치 레이어</a></li><li><a href="sound-layers">사운드(SE) 레이어</a></li><li><a href="camera-section">카메라 · 디렉션 · 트랜지션</a></li><li><a href="effects">이펙트와 변형</a></li><li><a href="layer-labels">색 라벨과 테이크</a></li><li><a href="layer-color">레이어 컬러</a></li><li><a href="onion-skin">어니언 스킨</a></li></ul></li><li><strong>타임라인과 컷</strong><ul><li><a href="timeline">타임라인</a></li><li><a href="storyboard">콘티 패널</a></li><li><a href="linked-cuts">겸용컷</a></li><li><a href="canvas-size">컷별 캔버스 크기</a></li><li><a href="playback">재생과 녹음</a></li></ul></li><li><strong>파일과 출력</strong><ul><li><a href="files">열기와 저장</a></li><li><a href="media-pool">미디어 패널과 임포트</a></li><li><a href="sheets">타임시트 · 콘티 용지 · 컷 봉투</a></li><li><a href="export">출력</a></li></ul></li><li><strong>설정</strong><ul><li><a href="settings">프로젝트 설정</a></li><li><a href="preferences">환경설정</a></li><li><a href="shortcuts">단축키</a></li><li><a href="feedback">의견 보내기</a></li></ul></li></ul></li><li><strong>개발자용</strong><ul><li><a href="fx-plugins">FX 플러그인 만들기</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="수정-작업"><a href="#수정-작업" class="anchor"><span>수정 작업</span></a></h1>
+<p>받은 컷을 불러와 타임라인에 놓고, 수정을 그려 돌려주기까지입니다.</p>
+<h2 id="_1-캔버스-크기"><a href="#_1-캔버스-크기" class="anchor"><span>1. 캔버스 크기</span></a></h2>
+<p>받은 그림과 같은 크기로 맞춥니다. 클립스튜디오 · TVPaint 파일로 받았으면 2번부터 시작합니다.</p>
+<p><img src="img/icon-cut-menu-button.png" alt="" width="48" height="48" class="icon" data-no-zoom> <strong>컷</strong> › <strong>캔버스 크기</strong> → <a href="canvas-size">컷별 캔버스 크기</a></p>
+<h2 id="_2-소재-불러오기"><a href="#_2-소재-불러오기" class="anchor"><span>2. 소재 불러오기</span></a></h2>
+<h3 id="클립스튜디오-·-tvpaint-파일이-있으면"><a href="#클립스튜디오-·-tvpaint-파일이-있으면" class="anchor"><span>클립스튜디오 · TVPaint 파일이 있으면</span></a></h3>
+<p><code>.clip</code> 이나 <code>.tvpp</code> 가 있으면 그 파일을 바로 엽니다. 레이어 · 타이밍 · 캔버스 크기를 그대로 가진 새 프로젝트로 열리므로, 3~5번은 건너뛰고 6번으로 갑니다. 원본 파일은 바뀌지 않습니다.</p>
+<p><img src="img/icon-top-strip-project-button.png" alt="" width="84" height="84" class="icon" data-no-zoom> <strong>프로젝트</strong> › <strong>파일 열기</strong> › <strong>파일</strong> → <a href="files#other-apps">TVPaint · CLIP STUDIO 파일</a></p>
+<h3 id="컷-폴더로-열기"><a href="#컷-폴더로-열기" class="anchor"><span>컷 폴더로 열기</span></a></h3>
+<p>컷은 보통 그림이 든 폴더로 옵니다. 디지털 타임시트(<strong>XDTS</strong> · <strong>TDTS</strong>)가 들어 있으면 함께 불러옵니다.</p>
+<p><img src="img/icon-top-strip-project-button.png" alt="" width="84" height="84" class="icon" data-no-zoom> <strong>프로젝트</strong> › <strong>폴더 열기</strong> → <a href="media-pool">미디어 패널과 임포트</a></p>
+<h3 id="직접-선택해서-열기"><a href="#직접-선택해서-열기" class="anchor"><span>직접 선택해서 열기</span></a></h3>
+<p><img src="img/icon-top-strip-project-button.png" alt="" width="84" height="84" class="icon" data-no-zoom> <strong>프로젝트</strong> › <strong>파일 열기</strong> › <strong>파일</strong> → <a href="media-pool">미디어 패널과 임포트</a></p>
+<h2 id="_3-임포트-창"><a href="#_3-임포트-창" class="anchor"><span>3. 임포트 창</span></a></h2>
+<p><img src="img/import-folder.png" alt="" width="1568" height="801"></p>
+<ul><li><strong>A1 · A2 · A3</strong> 처럼 번호만 다른 그림은 한 줄로 묶여 <strong>A</strong> 레이어의 1 · 2 · 3 이 됩니다.</li><li>색 라벨은 폴더 이름의 공정(<code>_lo</code> · <code>_gen</code> …)을 따릅니다.</li></ul>
+<p><img src="img/icon-top-strip-project-button.png" alt="" width="84" height="84" class="icon" data-no-zoom> <strong>넣을 곳</strong> › <strong>새 레이어</strong> · <strong>레이어 마크</strong> · <strong>임포트</strong> → <a href="media-pool">미디어 패널과 임포트</a></p>
+<h2 id="_4-빈-줄-지우기"><a href="#_4-빈-줄-지우기" class="anchor"><span>4. 빈 줄 지우기</span></a></h2>
+<p>처음부터 있던 빈 <strong>A</strong> 줄은 이름을 끌어 고르고 지웁니다.</p>
+<p><img src="img/icon-shared-delete-button.png" alt="" width="52" height="48" class="icon" data-no-zoom> <strong>삭제</strong> → <a href="layers">레이어 한눈에</a></p>
+<h2 id="_5-타이밍"><a href="#_5-타이밍" class="anchor"><span>5. 타이밍</span></a></h2>
+<h3 id="디지털-타임시트가-있으면"><a href="#디지털-타임시트가-있으면" class="anchor"><span>디지털 타임시트가 있으면</span></a></h3>
+<p><img src="img/sheet-timed.png" alt="" width="2376" height="608"></p>
+<p>그림의 길이 · 컷 길이 · 대사 · 카메라가 이미 시트대로 놓여 있습니다. → <a href="media-pool#digital-sheet">디지털 타임시트</a></p>
+<h3 id="없으면"><a href="#없으면" class="anchor"><span>없으면</span></a></h3>
+<p><img src="img/material-timed.png" alt="" width="2376" height="608"></p>
+<p>줄 전체의 길이를 한 번에 맞추고, 길이가 다른 그림은 블록 끝을 끌어 맞춥니다.</p>
+<p><img src="img/icon-set-comma-3-button.png" alt="" width="26" height="32" class="icon" data-no-zoom> <strong>프레임</strong> › <strong>행 전체 선택</strong> · <strong>3코마로 설정</strong> → <a href="timeline">타임라인</a></p>
+<p><img src="img/icon-cut-menu-button.png" alt="" width="48" height="48" class="icon" data-no-zoom> <strong>컷</strong> › <strong>컷 길이</strong> → <a href="timeline">타임라인</a></p>
+<h2 id="_6-재생"><a href="#_6-재생" class="anchor"><span>6. 재생</span></a></h2>
+<p><img src="img/icon-playback-play-button.png" alt="" width="52" height="48" class="icon" data-no-zoom> <strong>재생 / 일시정지</strong> → <a href="playback">재생과 녹음</a></p>
+<h2 id="_7-수정"><a href="#_7-수정" class="anchor"><span>7. 수정</span></a></h2>
+<p><img src="img/correction-drawn.png" alt="" width="1920" height="1080"></p>
+<p>고칠 줄을 고르고, 그 위에 수정 레이어를 붙입니다. 작화감독 수정이면 라벨도 작화감독으로 고릅니다.</p>
+<p><img src="img/icon-add-layer-attach-above.png" alt="" width="448" height="64" class="icon" data-no-zoom> <strong>새 레이어</strong> › <strong>위에 싱크 어태치 레이어</strong> · <strong>레이어 마크</strong> › <strong>레이아웃</strong> › <strong>연출</strong> → <a href="attach-layers">어태치 레이어</a></p>
+<p><img src="img/icon-tool-brush-button.png" alt="" width="84" height="84" class="icon" data-no-zoom> <strong>브러시 도구</strong> → <a href="brushes">브러시</a></p>
+<h2 id="_8-수정만-출력"><a href="#_8-수정만-출력" class="anchor"><span>8. 수정만 출력</span></a></h2>
+<p><img src="img/export-correction.png" alt="" width="1568" height="835"></p>
+<p>라벨을 수정으로 고르면 수정한 그림만 셀로 나갑니다. 타임시트를 고치지 않았으면 <strong>내보낼 종류</strong> 에서 <strong>타임시트</strong> 를 끄고, 필요하면 타임시트도 출력합니다.</p>
+<p><img src="img/icon-top-strip-project-button.png" alt="" width="84" height="84" class="icon" data-no-zoom> <strong>프로젝트</strong> › <strong>내보내기</strong> › <strong>셀 · 타임시트</strong> · <strong>라벨</strong> › <strong>레이아웃</strong> › <strong>연출</strong> · <strong>내보낼 종류</strong> › <strong>타임시트</strong> → <a href="export">출력</a></p>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/ko/workflow-correction.md" target="_blank" rel="noopener">이 페이지 편집</a></p>
+</article></section>
+</main>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

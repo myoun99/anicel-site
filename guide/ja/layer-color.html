@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>レイヤーカラー — Anicel 使い方</title>
+<meta name="description" content="バージョン 1.0.1 から使えます。 レイヤーの絵を決めた色で表示します。黒いところは レイヤーカラー に、白いところは サブカラー…">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/ja/layer-color">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/layer-color">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/layer-color">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/layer-color">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/layer-color">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/layer-color">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/layer-color">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/layer-color">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="レイヤーカラー — Anicel 使い方">
+<meta property="og:description" content="バージョン 1.0.1 から使えます。 レイヤーの絵を決めた色で表示します。黒いところは レイヤーカラー に、白いところは サブカラー…">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/ja/layer-color">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/layer-color" hreflang="ja" lang="ja" class="active">日本語</a></li><li><a href="../ko/layer-color" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/layer-color" hreflang="en" lang="en">English</a></li><li><a href="../fr/layer-color" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/layer-color" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/layer-color" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目次"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="見つかりません"><div class="input-wrap"><input type="search" aria-label="検索" placeholder="検索"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">Anicel について</a></li><li><a href="start">はじめて描いてみる</a></li><li><a href="faq">よくある質問</a></li><li><a href="screen">画面とパネル</a></li><li><strong>作業の流れ</strong><ul><li><a href="workflow-conte">絵コンテ作業</a></li><li><a href="workflow-layout">レイアウト作業</a></li><li><a href="workflow-correction">修正作業</a></li><li><a href="workflow-key">原画作業</a></li></ul></li><li><strong>機能の説明</strong><ul><li><strong>描く</strong><ul><li><a href="tools">ツール</a></li><li><a href="brushes">ブラシ</a></li><li><a href="color">色</a></li><li><a href="canvas-view">カンバスの表示</a></li><li><a href="touch-pen">タッチとペン</a></li></ul></li><li><strong>レイヤー</strong><ul><li><a href="layers">レイヤーの概要</a></li><li><a href="animation-layers">アニメーションレイヤー</a></li><li><a href="conte-layer">絵コンテレイヤー</a></li><li><a href="image-layers">画像レイヤー</a></li><li><a href="folders">フォルダー</a></li><li><a href="adjustment-layers">調整レイヤー</a></li><li><a href="attach-layers">アタッチレイヤー</a></li><li><a href="sound-layers">サウンド(SE)レイヤー</a></li><li><a href="camera-section">カメラ・ディレクション・トランジション</a></li><li><a href="effects">エフェクトとトランスフォーム</a></li><li><a href="layer-labels">カラーラベルとテイク</a></li><li class="active"><a aria-current="page" href="layer-color">レイヤーカラー</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#オン・オフ">オン・オフ</a></li><li><a class="section-link" href="#色を選ぶ">色を選ぶ</a></li><li><a class="section-link" href="#プリセット">プリセット</a></li><li><a class="section-link" href="#知っておくこと">知っておくこと</a></li></ul></li><li><a href="onion-skin">オニオンスキン</a></li></ul></li><li><strong>タイムラインとカット</strong><ul><li><a href="timeline">タイムライン</a></li><li><a href="storyboard">コンテパネル</a></li><li><a href="linked-cuts">兼用カット</a></li><li><a href="canvas-size">カットごとのカンバスサイズ</a></li><li><a href="playback">再生と録音</a></li></ul></li><li><strong>ファイルと書き出し</strong><ul><li><a href="files">開く・保存</a></li><li><a href="media-pool">メディアパネルとインポート</a></li><li><a href="sheets">タイムシート・コンテ用紙・カット袋</a></li><li><a href="export">書き出し</a></li></ul></li><li><strong>設定</strong><ul><li><a href="settings">プロジェクト設定</a></li><li><a href="preferences">環境設定</a></li><li><a href="shortcuts">ショートカット</a></li><li><a href="feedback">フィードバックを送る</a></li></ul></li></ul></li><li><strong>開発者向け</strong><ul><li><a href="fx-plugins">FX プラグインを作る</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="レイヤーカラー"><a href="#レイヤーカラー" class="anchor"><span>レイヤーカラー</span></a></h1>
+<blockquote><p>バージョン 1.0.1 から使えます。</p></blockquote>
+<p>レイヤーの絵を決めた色で表示します。黒いところは <strong>レイヤーカラー</strong> に、白いところは <strong>サブカラー</strong> になります。影・ハイライトのような色トレスを<a href="attach-layers">アタッチレイヤー</a>に描くとき、ブラシの色を変えずに黒で描いても、決めた色で見えます。</p>
+<p><img src="img/layer-color.png" alt="" width="2376" height="1656"></p>
+<h2 id="オン・オフ"><a href="#オン・オフ" class="anchor"><span>オン・オフ</span></a></h2>
+<p>タイムライン上の <strong>レイヤー</strong> ピル → <strong>レイヤーカラー</strong>。この行を押すと選んだレイヤーがレイヤーカラーで表示され、もう一度押すと描いたままの色に戻ります。</p>
+<p>オンのレイヤーは、行のアイコンの下に点が二つ付きます — 左がレイヤーカラー、右がサブカラーです。点を押すと、その色の色ウィンドウが開きます。</p>
+<h2 id="色を選ぶ"><a href="#色を選ぶ" class="anchor"><span>色を選ぶ</span></a></h2>
+<p><strong>レイヤーカラー</strong> の行の右端(▸)を押すと、リストが開きます。</p>
+<p><img src="img/layer-color-menu.png" alt="" width="1072" height="664"></p>
+<ul><li><strong>レイヤーカラー</strong> · <strong>サブカラー</strong>: 押すと色ウィンドウが開き、その色を変えます。</li><li><strong>デフォルトに設定</strong>: いまの二色を、レイヤーカラーを初めてオンにしたときの色にします。</li><li>その下はプリセットです。押すと二色が一度に入ります(取り消し一回で戻ります)。いまのレイヤーの色と同じプリセットはアクセントカラーで表示されます。</li><li><strong>レイヤーカラープリセットを管理</strong>: プリセットのウィンドウを開きます。</li></ul>
+<h2 id="プリセット"><a href="#プリセット" class="anchor"><span>プリセット</span></a></h2>
+<p>よく使う二色に名前を付けて取っておきます — たとえば <strong>影</strong> は青、<strong>ハイライト</strong> は赤。</p>
+<p><img src="img/layer-color-presets.png" alt="" width="1120" height="756"></p>
+<ul><li><strong>今の色でプリセットを追加</strong>: いまのレイヤーの二色を新しいプリセットにします。</li><li>項目ごとに右のボタンで名前の変更・書き出し・削除をします。ドラッグで順番を変えます。</li><li>書き出したファイル(.anipreset)は <strong>ファイルから読み込み…</strong> で入れます。<strong>ファイルを開く</strong> で開いても、アプリにドロップしても入ります。</li><li>プリセットとデフォルトの色はこの機器に残り、すべてのプロジェクトで使えます。<a href="preferences">環境設定</a>の <strong>設定をすべて書き出す</strong> にも一緒に入ります。</li></ul>
+<h2 id="知っておくこと"><a href="#知っておくこと" class="anchor"><span>知っておくこと</span></a></h2>
+<ul><li>出力にも、見えているとおりその色で出ます。<a href="effects">エフェクト</a>のあとにかかり、エフェクトをすべてオフにして書き出しても残ります。</li><li><a href="folders">フォルダー</a>でオンにすると、中のレイヤーがすべてその色で表示されます。</li><li><strong>レイヤーカラー</strong> と <strong>レイヤーカラープリセットを管理</strong> には<a href="shortcuts">ショートカット</a>を設定できます。</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/ja/layer-color.md" target="_blank" rel="noopener">このページを編集</a></p>
+</article></section>
+</main>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

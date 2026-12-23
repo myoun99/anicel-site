@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>链接镜头 — Anicel 使用指南</title>
+<meta name="description" content="共用同一批画稿的镜头。在一个镜头里改了画稿，与它链接的镜头里也会原样显示修改；时间则由各个镜头分别设定。 按时间轴顶部的 镜头 →…">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/zhHans/linked-cuts">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/linked-cuts">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/linked-cuts">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/linked-cuts">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/linked-cuts">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/linked-cuts">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/linked-cuts">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/linked-cuts">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="链接镜头 — Anicel 使用指南">
+<meta property="og:description" content="共用同一批画稿的镜头。在一个镜头里改了画稿，与它链接的镜头里也会原样显示修改；时间则由各个镜头分别设定。 按时间轴顶部的 镜头 →…">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/zhHans/linked-cuts">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/linked-cuts" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/linked-cuts" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/linked-cuts" hreflang="en" lang="en">English</a></li><li><a href="../fr/linked-cuts" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/linked-cuts" hreflang="zh-Hans" lang="zh-Hans" class="active">简体中文</a></li><li><a href="../zhHant/linked-cuts" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目录"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="未找到结果"><div class="input-wrap"><input type="search" aria-label="搜索" placeholder="搜索"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">简介</a></li><li><a href="start">快速上手</a></li><li><a href="faq">常见问题</a></li><li><a href="screen">界面与面板</a></li><li><strong>工作流程</strong><ul><li><a href="workflow-conte">分镜工作</a></li><li><a href="workflow-layout">设计稿工作</a></li><li><a href="workflow-correction">修正工作</a></li><li><a href="workflow-key">原画工作</a></li></ul></li><li><strong>功能说明</strong><ul><li><strong>绘画</strong><ul><li><a href="tools">工具</a></li><li><a href="brushes">画笔</a></li><li><a href="color">颜色</a></li><li><a href="canvas-view">画布视图</a></li><li><a href="touch-pen">触摸与笔</a></li></ul></li><li><strong>图层</strong><ul><li><a href="layers">图层一览</a></li><li><a href="animation-layers">动画图层</a></li><li><a href="conte-layer">分镜图层</a></li><li><a href="image-layers">图像图层</a></li><li><a href="folders">文件夹</a></li><li><a href="adjustment-layers">调整图层</a></li><li><a href="attach-layers">附属图层</a></li><li><a href="sound-layers">声音（SE）图层</a></li><li><a href="camera-section">Camera · Direction · Transition</a></li><li><a href="effects">效果与变换</a></li><li><a href="layer-labels">颜色标签与镜次</a></li><li><a href="layer-color">图层颜色</a></li><li><a href="onion-skin">洋葱皮</a></li></ul></li><li><strong>时间轴与镜头</strong><ul><li><a href="timeline">时间轴</a></li><li><a href="storyboard">分镜面板</a></li><li class="active"><a aria-current="page" href="linked-cuts">链接镜头</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#新建">新建</a></li><li><a class="section-link" href="#共用的内容和各镜头自己的内容">共用的内容和各镜头自己的内容</a></li><li><a class="section-link" href="#辨认与取消链接">辨认与取消链接</a></li></ul></li><li><a href="canvas-size">各镜头的画布尺寸</a></li><li><a href="playback">播放与录音</a></li></ul></li><li><strong>文件与导出</strong><ul><li><a href="files">打开与保存</a></li><li><a href="media-pool">媒体面板与导入</a></li><li><a href="sheets">摄影表 · 分镜用纸 · 卡袋</a></li><li><a href="export">导出</a></li></ul></li><li><strong>设置</strong><ul><li><a href="settings">项目设置</a></li><li><a href="preferences">偏好设置</a></li><li><a href="shortcuts">快捷键</a></li><li><a href="feedback">发送反馈</a></li></ul></li></ul></li><li><strong>开发者</strong><ul><li><a href="fx-plugins">制作 FX 插件</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="链接镜头"><a href="#链接镜头" class="anchor"><span>链接镜头</span></a></h1>
+<p>共用同一批画稿的镜头。在一个镜头里改了画稿，与它链接的镜头里也会原样显示修改；时间则由各个镜头分别设定。</p>
+<h2 id="新建"><a href="#新建" class="anchor"><span>新建</span></a></h2>
+<p><img src="img/menu-cut.png" alt="" width="820" height="294"></p>
+<ul><li>按时间轴顶部的 <strong>镜头</strong> → <strong>创建链接镜头</strong>：在当前镜头后面新建一个共用其画稿的镜头。它的时间和摄影机关键帧一开始是空的；参考线、镜头的颜色标签、摄影表长度和人员名字会沿用过来。窗口里只需定 <strong>名称</strong>；画布尺寸固定为与当前镜头相同。</li><li>按时间轴顶部的 <strong>镜头</strong> → <strong>转换为链接镜头</strong>：把已有的镜头与当前镜头（原镜头）链接。<ul><li>同名的图层合为一张共用的画，同名的画稿替换为原镜头的。只有一方有的图层，会在另一方以空时间新建。</li><li>如果原镜头已经与其他镜头链接，那些镜头也会被链接。如果所选的镜头与其他链接镜头链接着，两组会合并为一组。</li><li>画布尺寸不同时，会统一为原镜头的尺寸。</li><li>一次撤销就能还原这次转换涉及的所有镜头。</li></ul></li><li>如果想连时间也一样开始，先创建镜头副本，再转换为链接镜头。在 <a href="storyboard">分镜面板</a> 上 <strong>复制</strong> 镜头块，再在同一条时间轴里 <strong>粘贴链接</strong>，一步就能完成 — 生成的链接镜头保持当前的样子，长度、时间、摄影机关键帧和分镜都一并带上。</li></ul>
+<h2 id="共用的内容和各镜头自己的内容"><a href="#共用的内容和各镜头自己的内容" class="anchor"><span>共用的内容和各镜头自己的内容</span></a></h2>
+<ul><li><strong>共用</strong>：画稿；图层（添加 · 删除 · 顺序 · 名称 · <a href="layer-labels">颜色标签</a> · 不透明度 · 混合 · 摄影表按钮 · 剪贴 · 轨道遮罩 · 洋葱皮）；文件夹和附属（包括折叠的文件夹和展开的参数轨）；FX 配置（种类 · 顺序 · 开/关）；<a href="canvas-size">画布尺寸</a>；绘画参考线；镜头的颜色标签、摄影表长度和人员名字</li><li><strong>各镜头自己的</strong>：时间、镜头长度、图层是否显示、Camera 和 FX 的关键帧与数值</li><li>SE 和 Transition 属于轨道而不是镜头，从哪个镜头看都是同一行。</li><li>给关键帧起名（<a href="timeline#编辑">编辑按钮</a>），同名的关键帧会在链接镜头之间共用数值。</li><li>图像图层只有在画稿名称一致时才共用。</li><li>导入、粘贴或复制到链接镜头里的图层，也会进入与它链接的镜头，在那里从空的时间开始。</li></ul>
+<h2 id="辨认与取消链接"><a href="#辨认与取消链接" class="anchor"><span>辨认与取消链接</span></a></h2>
+<p><img src="img/linked-cut.png" alt="" width="1188" height="270"></p>
+<ul><li>在 <a href="storyboard">分镜</a> 面板上，链接镜头的镜头名称旁边有 🔗。按它可以看到链接的镜头（<strong>链接到</strong>），用 <strong>取消链接</strong> 把某个镜头移出。</li><li>在分镜面板上选中镜头，按顶部的 <strong>取消链接</strong> 按钮，也会取消链接。画稿保持原样，之后每个镜头各自变化。</li><li>在时间轴上，图层名称格右端的 🔗 表示该图层在别处有链接。链接镜头的图层不能一个一个地取消链接；要取消就是整个镜头一起取消。</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/zhHans/linked-cuts.md" target="_blank" rel="noopener">编辑此页</a></p>
+</article></section>
+</main>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

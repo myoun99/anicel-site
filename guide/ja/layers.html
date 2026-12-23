@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>レイヤーの概要 — Anicel 使い方</title>
+<meta name="description" content="タイムラインでは、一行がひとつのレイヤー です。行は3つのセクションに分かれ、左の縦の帯にセクション名が書かれています。…">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/ja/layers">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/layers">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/layers">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/layers">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/layers">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/layers">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/layers">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/layers">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="レイヤーの概要 — Anicel 使い方">
+<meta property="og:description" content="タイムラインでは、一行がひとつのレイヤー です。行は3つのセクションに分かれ、左の縦の帯にセクション名が書かれています。…">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/ja/layers">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/layers" hreflang="ja" lang="ja" class="active">日本語</a></li><li><a href="../ko/layers" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/layers" hreflang="en" lang="en">English</a></li><li><a href="../fr/layers" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/layers" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/layers" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目次"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="見つかりません"><div class="input-wrap"><input type="search" aria-label="検索" placeholder="検索"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">Anicel について</a></li><li><a href="start">はじめて描いてみる</a></li><li><a href="faq">よくある質問</a></li><li><a href="screen">画面とパネル</a></li><li><strong>作業の流れ</strong><ul><li><a href="workflow-conte">絵コンテ作業</a></li><li><a href="workflow-layout">レイアウト作業</a></li><li><a href="workflow-correction">修正作業</a></li><li><a href="workflow-key">原画作業</a></li></ul></li><li><strong>機能の説明</strong><ul><li><strong>描く</strong><ul><li><a href="tools">ツール</a></li><li><a href="brushes">ブラシ</a></li><li><a href="color">色</a></li><li><a href="canvas-view">カンバスの表示</a></li><li><a href="touch-pen">タッチとペン</a></li></ul></li><li><strong>レイヤー</strong><ul><li class="active"><a aria-current="page" href="layers">レイヤーの概要</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#レイヤーの種類">レイヤーの種類</a></li><li><a class="section-link" href="#レイヤーを作る">レイヤーを作る</a></li><li><a class="section-link" href="#レイヤーの行の欄">レイヤーの行の欄</a></li><li><a class="section-link" href="#選ぶ・動かす・消す">選ぶ・動かす・消す</a></li><li><a class="section-link" href="#レイヤーにないもの">レイヤーにないもの</a></li></ul></li><li><a href="animation-layers">アニメーションレイヤー</a></li><li><a href="conte-layer">絵コンテレイヤー</a></li><li><a href="image-layers">画像レイヤー</a></li><li><a href="folders">フォルダー</a></li><li><a href="adjustment-layers">調整レイヤー</a></li><li><a href="attach-layers">アタッチレイヤー</a></li><li><a href="sound-layers">サウンド(SE)レイヤー</a></li><li><a href="camera-section">カメラ・ディレクション・トランジション</a></li><li><a href="effects">エフェクトとトランスフォーム</a></li><li><a href="layer-labels">カラーラベルとテイク</a></li><li><a href="layer-color">レイヤーカラー</a></li><li><a href="onion-skin">オニオンスキン</a></li></ul></li><li><strong>タイムラインとカット</strong><ul><li><a href="timeline">タイムライン</a></li><li><a href="storyboard">コンテパネル</a></li><li><a href="linked-cuts">兼用カット</a></li><li><a href="canvas-size">カットごとのカンバスサイズ</a></li><li><a href="playback">再生と録音</a></li></ul></li><li><strong>ファイルと書き出し</strong><ul><li><a href="files">開く・保存</a></li><li><a href="media-pool">メディアパネルとインポート</a></li><li><a href="sheets">タイムシート・コンテ用紙・カット袋</a></li><li><a href="export">書き出し</a></li></ul></li><li><strong>設定</strong><ul><li><a href="settings">プロジェクト設定</a></li><li><a href="preferences">環境設定</a></li><li><a href="shortcuts">ショートカット</a></li><li><a href="feedback">フィードバックを送る</a></li></ul></li></ul></li><li><strong>開発者向け</strong><ul><li><a href="fx-plugins">FX プラグインを作る</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="レイヤーの概要"><a href="#レイヤーの概要" class="anchor"><span>レイヤーの概要</span></a></h1>
+<p>タイムラインでは、<strong>一行がひとつのレイヤー</strong> です。行は3つのセクションに分かれ、左の縦の帯にセクション名が書かれています。</p>
+<div class="keys-bars"><div class="keys-switch"><button type="button" data-preset="anicel" aria-pressed="false">Anicel</button><button type="button" data-preset="clipStudio" aria-pressed="true">CLIP STUDIO ベース</button><button type="button" data-preset="tvpaint" aria-pressed="false">TVPaint ベース</button></div><div class="keys-switch"><button type="button" data-keys="pc" aria-pressed="true">Windows</button><button type="button" data-keys="mac" aria-pressed="false">Mac</button></div></div>
+<table>
+<thead><tr><th>セクション</th><th>画面の位置</th><th>入るレイヤー</th></tr></thead>
+<tbody>
+<tr><td><strong>CAM</strong>(カメラ)</td><td>いちばん上</td><td>カメラ・トランジション・ディレクション</td></tr>
+<tr><td><strong>SE</strong>(効果音・セリフ)</td><td>中ほど</td><td>SE</td></tr>
+<tr><td><strong>ACTION</strong>(絵)</td><td>下</td><td>アニメーション・絵コンテ・画像・フォルダー・調整レイヤー</td></tr>
+</tbody></table>
+<p>セクション名は、紙のタイムシートの欄の名前と同じです。<a href="timeline#xシート">Xシート</a>に切り替えると、紙のシートのように左から ACTION・SE・CAM の順で縦の列になります。</p>
+<h2 id="レイヤーの種類"><a href="#レイヤーの種類" class="anchor"><span>レイヤーの種類</span></a></h2>
+<table>
+<thead><tr><th>種類</th><th>ひとこと説明</th><th>詳しく</th></tr></thead>
+<tbody>
+<tr><td><strong>アニメーション</strong></td><td>コマごとに絵を描く基本のレイヤー</td><td><a href="animation-layers">アニメーションレイヤー</a></td></tr>
+<tr><td><strong>絵コンテ</strong></td><td>コンテの絵。ブロックひとつがコンテ用紙の1コマ</td><td><a href="conte-layer">絵コンテレイヤー</a></td></tr>
+<tr><td><strong>画像</strong></td><td>背景のような絵1枚をカット全体に</td><td><a href="image-layers">画像レイヤー</a></td></tr>
+<tr><td><strong>フォルダー</strong></td><td>レイヤーをまとめて、いっしょに表示・非表示・移動する</td><td><a href="folders">フォルダー</a></td></tr>
+<tr><td><strong>調整レイヤー</strong></td><td>下のレイヤー全体にエフェクト(明るさ・色相・ぼかし …)</td><td><a href="adjustment-layers">調整レイヤー</a></td></tr>
+<tr><td><strong>SE</strong></td><td>音・セリフ。波形を見ながらタイミングを合わせる</td><td><a href="sound-layers">サウンド(SE)レイヤー</a></td></tr>
+<tr><td><strong>ディレクション</strong></td><td>PAN・FIX のようなカメラの指示をシートに書く</td><td><a href="camera-section">カメラ・ディレクション・トランジション</a></td></tr>
+<tr><td><strong>カメラ</strong></td><td>カメラワーク(位置・スケール・回転)。カットごとにひとつ、最初からある</td><td>〃</td></tr>
+<tr><td><strong>トランジション</strong></td><td>FI・FO・O.L のような画面転換。トラックにひとつ、最初からある</td><td>〃</td></tr>
+<tr><td><strong>アタッチ</strong>(種類ではなく付け方)</td><td>本体のレイヤーにくっついて、動き・エフェクトにいっしょに従うレイヤー(影・ハイライト)</td><td><a href="attach-layers">アタッチレイヤー</a></td></tr>
+</tbody></table>
+<blockquote><p>新しいレイヤーの既定の名前:アニメーションは <strong>A・B・C …</strong>、画像は <strong>BG</strong>(すでにあれば <strong>BOOK</strong>)、絵コンテは <strong>Conte</strong>、調整レイヤーは <strong>FX1</strong>、SE は <strong>S1・S2</strong>、ディレクションは <strong>Direction 1</strong>、フォルダーは <strong>Folder 1</strong>、カメラ・トランジションは <strong>Camera</strong>・<strong>Transition</strong>。業界の表記に合わせて、どの言語の画面でも同じ名前です。</p></blockquote>
+<h2 id="レイヤーを作る"><a href="#レイヤーを作る" class="anchor"><span>レイヤーを作る</span></a></h2>
+<p>タイムライン上部の <strong>レイヤー</strong> のピルで作ります。</p>
+<ul><li><strong>＋</strong> 新規レイヤー<span data-k="layer-add" data-k-paren>(<kbd class="k-pc">Ctrl+Shift+N</kbd><kbd class="k-mac">⇧⌘N</kbd>)</span>:アニメーションレイヤー。<a href="storyboard">コンテパネル</a>では SE レイヤー。</li><li><strong>＋ ▾</strong>:種類を選んで作ります — アニメーション・絵コンテ・画像・SE・ディレクション・調整レイヤー・フォルダー、それにいまのレイヤーの上/下に付く <strong>フリー / シンクのアタッチレイヤー</strong>。</li></ul>
+<p><img src="img/add-layer.png" alt="" width="1640" height="900"></p>
+<h2 id="レイヤーの行の欄"><a href="#レイヤーの行の欄" class="anchor"><span>レイヤーの行の欄</span></a></h2>
+<p><img src="img/layer-row.png" alt="" width="465" height="32"></p>
+<p>行の左(レール)に、左から次の欄があります。種類に合わない欄は空いています。</p>
+<table>
+<thead><tr><th>欄</th><th>すること</th></tr></thead>
+<tbody>
+<tr><td><strong>カラーラベル</strong></td><td>工程(コンテ・原画・動画 …)。→ <a href="layer-labels">カラーラベルとテイク</a></td></tr>
+<tr><td><strong>テイク</strong></td><td>T1〜T9</td></tr>
+<tr><td><strong>▸</strong></td><td>レーン(トランスフォーム・エフェクト …)を開きます。→ <a href="effects">エフェクトとトランスフォーム</a></td></tr>
+<tr><td><strong>シートのボタン</strong></td><td>このレイヤーを<a href="sheets">タイムシート</a>に載せるか・外すか。アタッチの行では、この場所に<a href="attach-layers">シンク・フリーの矢印</a>があります</td></tr>
+<tr><td><strong>種類のアイコン・名前</strong></td><td>アニメーション・絵コンテ・画像の行(シンクアタッチを除く)は、種類のアイコンを押すと <strong>画像</strong>・<strong>アニメーション</strong>・<strong>絵コンテ</strong> のあいだで種類を変えられます。なれない種類は灰色です(絵コンテはカットにひとつ、画像はブロックがひとつ以下の行だけ)。名前を <strong>ダブルクリック</strong> すると変えられます。名前の横に、リンク 🔗・グラフ・折りたたみのような小さなボタンが付くこともあります</td></tr>
+<tr><td><strong>クリッピング</strong></td><td>下のレイヤーでクリッピング(下のレイヤーの絵の中だけに表示)</td></tr>
+<tr><td><strong>トラックマット</strong></td><td>別の行の絵の形で見せます。押して形を借りる行を選ぶか、ボタンからその行まで線を引きます。<strong>アルファで抜く</strong> / <strong>ルミナンスで抜く</strong>・<strong>反転</strong>。貸す側の行は目を消しておいてもかまいません</td></tr>
+<tr><td><strong>FX</strong></td><td>このレイヤーのエフェクトをまとめてバイパス / 適用</td></tr>
+<tr><td><strong>オニオンスキン</strong></td><td>このレイヤーのオニオンスキン。→ <a href="onion-skin">オニオンスキン</a></td></tr>
+<tr><td><strong>目</strong></td><td>非表示 / 表示</td></tr>
+<tr><td><strong>不透明度</strong></td><td>バーをドラッグして 0〜100%。ダブルクリックで数値を入力します</td></tr>
+<tr><td><strong>合成モード</strong></td><td>合成のしかた(通常・乗算・スクリーン・オーバーレイ …)。フォルダーは <strong>通過</strong> が既定</td></tr>
+</tbody></table>
+<ul><li>目・オニオンスキン・クリッピング・FX・シートのような、オン/オフを切り替える欄は、<strong>押したまま上下になぞる</strong> と、通った行がすべて同じ状態に変わります。</li></ul>
+<h3 id="いちばん上の見出し行-すべてのレイヤーにまとめて"><a href="#いちばん上の見出し行-すべてのレイヤーにまとめて" class="anchor"><span>いちばん上の見出し行 (すべてのレイヤーにまとめて)</span></a></h3>
+<p>レールのいちばん上の行の各欄を押すと、その欄についてのメニューが開きます。</p>
+<table>
+<thead><tr><th>欄</th><th>メニュー</th></tr></thead>
+<tbody>
+<tr><td>セクション</td><td>SE行を表示・カメラ行を表示</td></tr>
+<tr><td>シート</td><td>すべてシートに載せる / すべてシートから外す・シートオンの行をソロ</td></tr>
+<tr><td>カラーラベル</td><td>色をソロ・マークフィルターを解除</td></tr>
+<tr><td>テイク</td><td>テイクをソロ・テイクソロを解除</td></tr>
+<tr><td>種類</td><td>種類をソロ</td></tr>
+<tr><td>クリッピング</td><td>クリッピングをすべて解除・クリッピングをソロ</td></tr>
+<tr><td>FX</td><td>FXをすべて適用 / FXをすべてバイパス・FXオンの行をソロ</td></tr>
+<tr><td>オニオンスキン</td><td>表示中のレイヤーにオニオンスキンを適用 / 表示中のレイヤーのオニオンスキンを解除・オニオンスキンパネルを開く</td></tr>
+<tr><td>目</td><td>すべて表示 / すべて隠す</td></tr>
+<tr><td>不透明度・合成モード</td><td>表示中のレイヤー全体に</td></tr>
+</tbody></table>
+<p><strong>ソロ</strong> は、条件に合う行だけを残して、ほかを一時的に隠します。もう一度押すと解除されます。目を手で切り替えると、ソロはそのとき見えていたままで終わります。</p>
+<h2 id="選ぶ・動かす・消す"><a href="#選ぶ・動かす・消す" class="anchor"><span>選ぶ・動かす・消す</span></a></h2>
+<ul><li>名前を押すと、そのレイヤーが <strong>いまのレイヤー</strong>(描く場所)になります。ドラッグすると複数の行を選びます。</li><li>選んだ行をもう一度ドラッグすると <strong>順番が変わります。</strong> フォルダーの上に置くと、そのフォルダーの中に入ります。</li><li>セクションをまたいで動かすことはできません(作画レイヤーを SE のセクションへ、など)。CAM のセクションは、上からカメラ・トランジション・ディレクションの順に固定で、ディレクションどうしだけ順番を変えられます。</li><li>複製・切り取り・コピー・貼り付け・削除は共用のピルで行います。→ <a href="timeline#共用のピル">タイムライン</a></li><li>レイヤー名は <strong>編集</strong><span data-k="edit-instance" data-k-paren></span>でも変えられます。複数の行を選んで編集すると、まとめて変わります。</li></ul>
+<h2 id="レイヤーにないもの"><a href="#レイヤーにないもの" class="anchor"><span>レイヤーにないもの</span></a></h2>
+<ul><li><strong>レイヤーのロック</strong> はありません。</li><li><strong>ライトテーブル</strong> はありません。ほかの絵を透かして見るのは<a href="onion-skin">オニオンスキン</a>で行います。</li><li><strong>テキストレイヤー</strong> はありません。文字は<a href="tools#テキスト">テキストツール</a>で絵の中に入れます。</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/ja/layers.md" target="_blank" rel="noopener">このページを編集</a></p>
+</article></section>
+</main>
+<script type="application/json" id="keymap">{"default":"clipStudio","or":{"ja":"または"},"keys":{"layer-add":{"anicel":[["Ctrl+N","⌘N"]],"clipStudio":[["Ctrl+Shift+N","⇧⌘N"]],"tvpaint":[["Ctrl+N","⌘N"]]},"edit-instance":{"anicel":[["Shift+F","⇧F"]]}}}</script>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

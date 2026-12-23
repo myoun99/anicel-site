@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Effects and transform — Anicel Guide</title>
+<meta name="description" content="Press ▸ on a layer row to open that layer's lanes. One lane is one value; put keys (◆) on a lane and that value changes over time. Animation ·…">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/en/effects">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/effects">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/effects">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/effects">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/effects">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/effects">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/effects">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/effects">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="Effects and transform — Anicel Guide">
+<meta property="og:description" content="Press ▸ on a layer row to open that layer's lanes. One lane is one value; put keys (◆) on a lane and that value changes over time. Animation ·…">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/en/effects">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/effects" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/effects" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/effects" hreflang="en" lang="en" class="active">English</a></li><li><a href="../fr/effects" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/effects" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/effects" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="Contents"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="No results"><div class="input-wrap"><input type="search" aria-label="Search" placeholder="Search"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">About Anicel</a></li><li><a href="start">Getting started</a></li><li><a href="faq">FAQ</a></li><li><a href="screen">Screen and panels</a></li><li><strong>Workflows</strong><ul><li><a href="workflow-conte">Storyboard</a></li><li><a href="workflow-layout">Layout</a></li><li><a href="workflow-correction">Corrections</a></li><li><a href="workflow-key">Key animation</a></li></ul></li><li><strong>Features</strong><ul><li><strong>Drawing</strong><ul><li><a href="tools">Tools</a></li><li><a href="brushes">Brushes</a></li><li><a href="color">Color</a></li><li><a href="canvas-view">Canvas view</a></li><li><a href="touch-pen">Touch and pen</a></li></ul></li><li><strong>Layers</strong><ul><li><a href="layers">Layers at a glance</a></li><li><a href="animation-layers">Animation layers</a></li><li><a href="conte-layer">Storyboard layer</a></li><li><a href="image-layers">Image layers</a></li><li><a href="folders">Folders</a></li><li><a href="adjustment-layers">Adjustment layers</a></li><li><a href="attach-layers">Attach layers</a></li><li><a href="sound-layers">Sound (SE) layers</a></li><li><a href="camera-section">Camera, direction, transition</a></li><li class="active"><a aria-current="page" href="effects">Effects and transform</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#transform">Transform</a></li><li><a class="section-link" href="#effects">Effects</a></li><li><a class="section-link" href="#making-keys">Making keys</a></li><li><a class="section-link" href="#key-edit-window">Key edit window</a></li><li><a class="section-link" href="#graph">Graph</a></li></ul></li><li><a href="layer-labels">Color labels and takes</a></li><li><a href="layer-color">Layer color</a></li><li><a href="onion-skin">Onion skin</a></li></ul></li><li><strong>Timeline and cuts</strong><ul><li><a href="timeline">Timeline</a></li><li><a href="storyboard">Conte panel</a></li><li><a href="linked-cuts">Linked cuts</a></li><li><a href="canvas-size">Canvas size per cut</a></li><li><a href="playback">Playback and recording</a></li></ul></li><li><strong>Files and export</strong><ul><li><a href="files">Opening and saving</a></li><li><a href="media-pool">Media panel and import</a></li><li><a href="sheets">Timesheet, conte sheet, cut envelope</a></li><li><a href="export">Export</a></li></ul></li><li><strong>Settings</strong><ul><li><a href="settings">Project settings</a></li><li><a href="preferences">Preferences</a></li><li><a href="shortcuts">Shortcuts</a></li><li><a href="feedback">Send Feedback</a></li></ul></li></ul></li><li><strong>For developers</strong><ul><li><a href="fx-plugins">Making FX plugins</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="effects-and-transform"><a href="#effects-and-transform" class="anchor"><span>Effects and transform</span></a></h1>
+<p><img src="img/lanes.png" alt="" width="2376" height="1032"></p>
+<div class="keys-bars"><div class="keys-switch"><button type="button" data-preset="anicel" aria-pressed="false">Anicel</button><button type="button" data-preset="clipStudio" aria-pressed="true">Clip Studio based</button><button type="button" data-preset="tvpaint" aria-pressed="false">TVPaint based</button></div><div class="keys-switch"><button type="button" data-keys="pc" aria-pressed="true">Windows</button><button type="button" data-keys="mac" aria-pressed="false">Mac</button></div></div>
+<p>Press <strong>▸</strong> on a layer row to open that layer's <strong>lanes</strong>. One lane is one value; put <strong>keys</strong> (◆) on a lane and that value changes over time.</p>
+<h2 id="transform"><a href="#transform" class="anchor"><span>Transform</span></a></h2>
+<p>Animation · storyboard · image · folder layers have it. On an SE layer it sits inside <strong>Name Tag</strong>.</p>
+<ul><li><strong>Rotation</strong> has two boxes, turns and degrees (450° = <strong>1x</strong> · <strong>+90.00°</strong>). Dragging round the dial in front of them turns it too.</li><li>Turn on <strong>Separate Dimensions</strong> on the <strong>Position</strong> lane and it becomes <strong>X Position</strong> and <strong>Y Position</strong>, each with keys and easing of its own. Turn it off and they are one again. The camera's and the name tag's position have it too.</li><li>On the right of the head row: <strong>Graph</strong> · <strong>Reset</strong> (values back to where they started; the keys stay) · <strong>fx</strong> (bypass / apply).</li><li>Grab that layer with the transform tool to change its position, size and rotation by hand on the canvas.</li><li>Stand on a transform or effect row and the canvas shows the path its keys travel (position · anchor point · an effect's center); bend it by its handles. How paths are shown is set in <strong>Fx</strong> → <strong>Fx settings</strong>, under <strong>Motion path</strong>, with the same choices as the <a href="camera-section">camera path</a>.</li></ul>
+<h2 id="effects"><a href="#effects" class="anchor"><span>Effects</span></a></h2>
+<p><img src="img/menu-effects.png" alt="" width="304" height="146"></p>
+<p>Select a layer and add effects from the timeline's <strong>Fx</strong> button. The list is <strong>Presets</strong> · <strong>Audio</strong> · <strong>Video</strong>, and <strong>Video</strong> is sorted as After Effects sorts it (<strong>Blur &amp; Sharpen</strong> · <strong>Color Correction</strong> · <strong>Generate</strong> · <strong>Keying</strong> · <strong>Text</strong>). On the <a href="storyboard">Conte panel</a>, the Conte row (and its attach rows) takes them from the same button — put one on the Conte row and it appears in every cut of that track that has a conte.</p>
+<table>
+<thead><tr><th>Effect</th><th>Values</th></tr></thead>
+<tbody>
+<tr><td><strong>Brightness &amp; Contrast</strong></td><td>Brightness · Contrast (−100–100)</td></tr>
+<tr><td><strong>Hue/Saturation</strong></td><td>Master Hue (−180–180°) · Master Saturation · Master Lightness</td></tr>
+<tr><td><strong>Change Color</strong></td><td>Changes only the parts close to the color you pick · Hue Transform · Lightness Transform · Saturation Transform · Color To Change · Matching Tolerance · Matching Softness · Match Colors (Using RGB / Using Hue / Using Chroma) · Invert Color Correction Mask</td></tr>
+<tr><td><strong>Change to Color</strong></td><td>Turns the parts close to one color into another · From · To · Change · Change By · Hue Tolerance · Lightness Tolerance · Saturation Tolerance · Softness</td></tr>
+<tr><td><strong>Tint</strong></td><td>Maps the black and the white to two colors · Map Black To · Map White To · Amount to Tint</td></tr>
+<tr><td><strong>Fill</strong></td><td>Fills what is drawn with one color · Color · Opacity</td></tr>
+<tr><td><strong>Gaussian Blur</strong></td><td>Blurriness · Blur Dimensions (Horizontal and Vertical / Horizontal / Vertical) · <strong>Border Type</strong></td></tr>
+<tr><td><strong>Radial Blur</strong></td><td>Amount · Type (<strong>Spin</strong> / <strong>Zoom</strong>) · Center (drag the cross on the canvas) · Antialiasing (Best / Draft) · Border Type</td></tr>
+<tr><td><strong>Directional Blur</strong></td><td>Direction (angle) · Blur Length · Border Type</td></tr>
+<tr><td><strong>Camera Lens Blur</strong></td><td>Blur Radius (0–500) · Shape (Triangle – Decagon; Square at first) · Roundness · Aspect Ratio · Rotation · Diffraction Fringe (a ring bright only at its edge) · Border Type · Blur Map Layer</td></tr>
+<tr><td><strong>Linear Color Key</strong></td><td>Key Operation (<strong>Key Colors</strong>: erases the chosen color / <strong>Keep Colors</strong>: brings back the chosen color from what the key just before it erased) · key color (blue at first) · Tolerance</td></tr>
+<tr><td><strong>Mask</strong></td><td>Shows only the picture inside the shape you draw · <strong>Shape</strong> (Rectangle · Ellipse · Regular Polygon · Polygon · Lasso) · <strong>Draw</strong> (press it, then draw on the canvas) · Mask Feather · Mask Expansion · Mask Opacity · Inverted · Mode (Add / Subtract / Intersect)</td></tr>
+<tr><td><strong>Cel Number</strong></td><td>Stamps a cel number (A1 …) on the drawing, except where the block is headed by an in-between mark (○ · ●) · Position · Scale · Ink (animation · storyboard · image only)</td></tr>
+</tbody></table>
+<ul><li><strong>Border Type</strong>: what a blur reads past the paper — <strong>Black</strong> (empty) · <strong>Replicate</strong> (the edge pixels drawn out) · <strong>Reflect</strong> (a mirror image) · <strong>Wrap Around</strong> (the opposite side).</li><li><strong>Effect Opacity</strong>: the last value of every effect from Brightness &amp; Contrast to Linear Color Key. The lower it is, the more of the picture before the effect is mixed in.</li><li><strong>Presets</strong>: select the effects' head rows and press <strong>Add a preset of the selected effects</strong> in <strong>Fx</strong> → <strong>Presets</strong> → <strong>Manage presets</strong>. From then on, its name in <strong>Presets</strong> puts them on the current row. Presets work in every project and can be shared as files (<code>.anipreset</code>).</li><li>They apply in order from the top. You can change the order freely.</li><li>The <strong>fx</strong> cell on a layer row bypasses / applies all of that layer's effects at once.</li><li>To remove one, select its head row and press <strong>Delete</strong>.</li><li>The button right of <strong>fx</strong> on a head row (<strong>Rasterize</strong>) bakes that effect into the drawing just as it shows, together with the effects that are on above it. On the transform's head row it bakes every effect that is on plus the transform; it can't be pressed when it would change nothing.</li><li>Open an FX plugin file (<code>.anifx</code>) with <strong>Project</strong> → <strong>Open File</strong> or drop it onto the window, and the <strong>Install FX plugin</strong> window appears; press <strong>Install</strong> and the plugin is listed under <strong>Plugins on this device</strong> at the end of <strong>Fx</strong> → <strong>Video</strong>. To remove it, use that row's bin button (<strong>Delete plugin</strong>). To make one, see <a href="fx-plugins">Making FX plugins</a>.</li><li>To put one on every layer below, use an <a href="adjustment-layers">adjustment layer</a>.</li><li>Camera and transition rows have none. <a href="attach-layers">Attach layers</a> follow the base layer's transform and effects (attach layers on a storyboard layer have their own).</li><li><strong>Layer FX</strong> in <a href="export">Export</a>: FX on / Basic only / FX off.</li></ul>
+<h2 id="making-keys"><a href="#making-keys" class="anchor"><span>Making keys</span></a></h2>
+<ul><li>Press <strong>◆</strong> on a lane at the playhead's frame and a key appears with the value there (press it again to remove it).</li><li>On a lane that has keys, dragging the value, typing a number with the pencil button, or dragging a handle on the canvas also makes a key on that frame.</li><li>Selecting a lane cell and pressing <strong>Frame ＋</strong> makes one too.</li><li>Drag a key to move it in time. Copy · paste · delete work as for drawing blocks.</li></ul>
+<h2 id="key-edit-window"><a href="#key-edit-window" class="anchor"><span>Key edit window</span></a></h2>
+<p><img src="img/key-edit.png" alt="" width="400" height="362"></p>
+<p>Select a key and press <strong>Edit</strong> <span data-k="edit-instance" data-k-paren></span>, or double-click the key.</p>
+<table>
+<thead><tr><th>Item</th><th></th></tr></thead>
+<tbody>
+<tr><td>Name</td><td>Shared between linked cuts</td></tr>
+<tr><td>In · Out</td><td>The speed coming in from the previous key · going out to the next. <strong>Smooth</strong> passes through without a corner, at the speed the keys on either side set · <strong>Hold</strong> keeps the value until the next key</td></tr>
+<tr><td>Influence</td><td>How much of the span the change in speed covers</td></tr>
+<tr><td>Path · Roving (position keys)</td><td>The way between keys · frees the key's time to pass at an even speed (not the first and last keys)</td></tr>
+</tbody></table>
+<p>The shape of the key mark changes with the speed you choose.</p>
+<h2 id="graph"><a href="#graph" class="anchor"><span>Graph</span></a></h2>
+<p><img src="img/lane-graph.png" alt="" width="2376" height="1032"></p>
+<p>The <strong>Graph</strong> button on a head row or a lane opens it under the lane.</p>
+<ul><li><strong>Value / Speed</strong>: switch between the value curve and the speed curve.</li><li>Drag keys to move their value and time; use the handles to adjust the easing. The handles show once you select a key. Where both sides pass through a key at one speed, its two handles move together; hold <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> as you grab one to move that side alone. With <kbd class="k-pc">Shift</kbd><kbd class="k-mac">⇧</kbd>, a handle stays level on the value graph, and snaps to zero or to another key's speed on the speed graph.</li><li><strong>Pen</strong> (when on, press on a curve to add a key — even when it's off, <kbd class="k-pc">Ctrl</kbd><kbd class="k-mac">⌘</kbd>+click) · <strong>Transform box</strong> (moves and stretches the selected keys with a box) · <strong>Snap</strong> · <strong>Enlarge</strong>.</li><li>Drag a corner or side of the <strong>Transform box</strong> to stretch the selected keys. <kbd class="k-pc">Shift</kbd><kbd class="k-mac">⇧</kbd> = keep the proportions from a corner · <kbd class="k-pc">Ctrl</kbd><kbd class="k-mac">⌘</kbd> = stretch about the anchor point in the box (drag the point to move it). Drag a corner with <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> to move that corner alone, with <kbd class="k-pc">Ctrl+Alt</kbd><kbd class="k-mac">⌘⌥</kbd> to taper that side open or closed, and with <kbd class="k-pc">Ctrl+Alt+Shift</kbd><kbd class="k-mac">⌘⌥⇧</kbd> to move that whole side up or down.</li><li>Drag an empty part to select the keys inside the box.</li><li><strong>Pin to every graph</strong>: keeps that lane overlaid while you look at other graphs.</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/en/effects.md" target="_blank" rel="noopener">Edit this page</a></p>
+</article></section>
+</main>
+<script type="application/json" id="keymap">{"default":"clipStudio","or":{"en":"or"},"keys":{"edit-instance":{"anicel":[["Shift+F","⇧F"]]}}}</script>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

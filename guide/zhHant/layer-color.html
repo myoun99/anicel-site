@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>圖層顏色 — Anicel 使用指南</title>
+<meta name="description" content="從 1.0.1 版起可用。 讓圖層的畫稿以指定的顏色顯示：黑色部分顯示為 圖層顏色，白色部分顯示為 輔助顏色。在附屬圖層上畫陰影、亮部等色線時，不用換筆刷顏色，直接用黑色畫，也會以設定的顏色顯示。">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/zhHant/layer-color">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/layer-color">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/layer-color">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/layer-color">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/layer-color">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/layer-color">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/layer-color">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/layer-color">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="圖層顏色 — Anicel 使用指南">
+<meta property="og:description" content="從 1.0.1 版起可用。 讓圖層的畫稿以指定的顏色顯示：黑色部分顯示為 圖層顏色，白色部分顯示為 輔助顏色。在附屬圖層上畫陰影、亮部等色線時，不用換筆刷顏色，直接用黑色畫，也會以設定的顏色顯示。">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/zhHant/layer-color">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/layer-color" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/layer-color" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/layer-color" hreflang="en" lang="en">English</a></li><li><a href="../fr/layer-color" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/layer-color" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/layer-color" hreflang="zh-Hant" lang="zh-Hant" class="active">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目錄"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="找不到結果"><div class="input-wrap"><input type="search" aria-label="搜尋" placeholder="搜尋"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">簡介</a></li><li><a href="start">快速上手</a></li><li><a href="faq">常見問題</a></li><li><a href="screen">介面與面板</a></li><li><strong>工作流程</strong><ul><li><a href="workflow-conte">分鏡工作</a></li><li><a href="workflow-layout">設計稿工作</a></li><li><a href="workflow-correction">修正工作</a></li><li><a href="workflow-key">原畫工作</a></li></ul></li><li><strong>功能說明</strong><ul><li><strong>繪畫</strong><ul><li><a href="tools">工具</a></li><li><a href="brushes">筆刷</a></li><li><a href="color">顏色</a></li><li><a href="canvas-view">畫布檢視</a></li><li><a href="touch-pen">觸控與筆</a></li></ul></li><li><strong>圖層</strong><ul><li><a href="layers">圖層一覽</a></li><li><a href="animation-layers">動畫圖層</a></li><li><a href="conte-layer">分鏡圖層</a></li><li><a href="image-layers">影像圖層</a></li><li><a href="folders">資料夾</a></li><li><a href="adjustment-layers">調整圖層</a></li><li><a href="attach-layers">附屬圖層</a></li><li><a href="sound-layers">聲音（SE）圖層</a></li><li><a href="camera-section">Camera · Direction · Transition</a></li><li><a href="effects">效果與變形</a></li><li><a href="layer-labels">顏色標籤與鏡次</a></li><li class="active"><a aria-current="page" href="layer-color">圖層顏色</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#開啟與關閉">開啟與關閉</a></li><li><a class="section-link" href="#選擇顏色">選擇顏色</a></li><li><a class="section-link" href="#預設集">預設集</a></li><li><a class="section-link" href="#須知">須知</a></li></ul></li><li><a href="onion-skin">洋蔥皮</a></li></ul></li><li><strong>時間軸與鏡頭</strong><ul><li><a href="timeline">時間軸</a></li><li><a href="storyboard">分鏡面板</a></li><li><a href="linked-cuts">連結鏡頭</a></li><li><a href="canvas-size">各鏡頭的畫布尺寸</a></li><li><a href="playback">播放與錄音</a></li></ul></li><li><strong>檔案與匯出</strong><ul><li><a href="files">開啟與儲存</a></li><li><a href="media-pool">媒體面板與匯入</a></li><li><a href="sheets">攝影表 · 分鏡用紙 · 卡袋</a></li><li><a href="export">匯出</a></li></ul></li><li><strong>設定</strong><ul><li><a href="settings">專案設定</a></li><li><a href="preferences">偏好設定</a></li><li><a href="shortcuts">快速鍵</a></li><li><a href="feedback">傳送意見回饋</a></li></ul></li></ul></li><li><strong>開發者</strong><ul><li><a href="fx-plugins">製作 FX 外掛程式</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="圖層顏色"><a href="#圖層顏色" class="anchor"><span>圖層顏色</span></a></h1>
+<blockquote><p>從 1.0.1 版起可用。</p></blockquote>
+<p>讓圖層的畫稿以指定的顏色顯示：黑色部分顯示為 <strong>圖層顏色</strong>，白色部分顯示為 <strong>輔助顏色</strong>。在<a href="attach-layers">附屬圖層</a>上畫陰影、亮部等色線時，不用換筆刷顏色，直接用黑色畫，也會以設定的顏色顯示。</p>
+<p><img src="img/layer-color.png" alt="" width="2376" height="1656"></p>
+<h2 id="開啟與關閉"><a href="#開啟與關閉" class="anchor"><span>開啟與關閉</span></a></h2>
+<p>時間軸上方 <strong>圖層</strong> 膠囊 → <strong>圖層顏色</strong>。按下這一列，選取的圖層以圖層顏色顯示；再按一次，恢復為畫的原樣。</p>
+<p>開啟的圖層，在列圖示下方會有兩個圓點 — 左邊是圖層顏色，右邊是輔助顏色。按圓點會開啟該顏色的顏色視窗。</p>
+<h2 id="選擇顏色"><a href="#選擇顏色" class="anchor"><span>選擇顏色</span></a></h2>
+<p>按 <strong>圖層顏色</strong> 列的右端（▸），開啟清單。</p>
+<p><img src="img/layer-color-menu.png" alt="" width="736" height="664"></p>
+<ul><li><strong>圖層顏色</strong> · <strong>輔助顏色</strong>：開啟顏色視窗，修改該顏色。</li><li><strong>儲存為預設顏色</strong>：把目前兩種顏色設為首次開啟圖層顏色時使用的顏色。</li><li>下面是預設集。按下後兩種顏色一次套用（復原一次即可恢復）。與目前圖層顏色相同的預設集以強調色顯示。</li><li><strong>管理圖層顏色預設集</strong>：開啟預設集視窗。</li></ul>
+<h2 id="預設集"><a href="#預設集" class="anchor"><span>預設集</span></a></h2>
+<p>把常用的兩種顏色取名儲存 — 例如 <strong>陰影</strong> 用藍色，<strong>亮部</strong> 用紅色。</p>
+<p><img src="img/layer-color-presets.png" alt="" width="1120" height="756"></p>
+<ul><li><strong>以目前顏色新增預設集</strong>：把目前圖層的兩種顏色存為新的預設集。</li><li>每一項右側的按鈕可以重新命名、匯出、刪除。拖曳可以調整順序。</li><li>匯出的檔案（.anipreset）用 <strong>從檔案匯入…</strong> 匯入；用 <strong>開啟檔案</strong> 開啟或拖到應用程式上也可以。</li><li>預設集和預設顏色儲存在本裝置上，所有專案通用，也會隨<a href="preferences">偏好設定</a>的 <strong>匯出全部設定</strong> 一起匯出。</li></ul>
+<h2 id="須知"><a href="#須知" class="anchor"><span>須知</span></a></h2>
+<ul><li>匯出的結果也和看到的一樣帶有該顏色。它在<a href="effects">效果</a>之後套用，即使關閉全部效果再匯出也會保留。</li><li>在<a href="folders">資料夾</a>上開啟時，其中所有圖層都以該顏色顯示。</li><li><strong>圖層顏色</strong> 和 <strong>管理圖層顏色預設集</strong> 可以設定<a href="shortcuts">快速鍵</a>。</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/zhHant/layer-color.md" target="_blank" rel="noopener">編輯此頁</a></p>
+</article></section>
+</main>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

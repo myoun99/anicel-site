@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>タイムライン — Anicel 使い方</title>
+<meta name="description" content="いまのカットのレイヤーと時間を扱うパネルです。一行がひとつのレイヤー、横が時間(フレーム) です。レイヤーの行の欄と種類はレイヤーの概要にあります。…">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/ja/timeline">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/timeline">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/timeline">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/timeline">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/timeline">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/timeline">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/timeline">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/timeline">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="タイムライン — Anicel 使い方">
+<meta property="og:description" content="いまのカットのレイヤーと時間を扱うパネルです。一行がひとつのレイヤー、横が時間(フレーム) です。レイヤーの行の欄と種類はレイヤーの概要にあります。…">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/ja/timeline">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/timeline" hreflang="ja" lang="ja" class="active">日本語</a></li><li><a href="../ko/timeline" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/timeline" hreflang="en" lang="en">English</a></li><li><a href="../fr/timeline" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/timeline" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/timeline" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目次"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="見つかりません"><div class="input-wrap"><input type="search" aria-label="検索" placeholder="検索"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">Anicel について</a></li><li><a href="start">はじめて描いてみる</a></li><li><a href="faq">よくある質問</a></li><li><a href="screen">画面とパネル</a></li><li><strong>作業の流れ</strong><ul><li><a href="workflow-conte">絵コンテ作業</a></li><li><a href="workflow-layout">レイアウト作業</a></li><li><a href="workflow-correction">修正作業</a></li><li><a href="workflow-key">原画作業</a></li></ul></li><li><strong>機能の説明</strong><ul><li><strong>描く</strong><ul><li><a href="tools">ツール</a></li><li><a href="brushes">ブラシ</a></li><li><a href="color">色</a></li><li><a href="canvas-view">カンバスの表示</a></li><li><a href="touch-pen">タッチとペン</a></li></ul></li><li><strong>レイヤー</strong><ul><li><a href="layers">レイヤーの概要</a></li><li><a href="animation-layers">アニメーションレイヤー</a></li><li><a href="conte-layer">絵コンテレイヤー</a></li><li><a href="image-layers">画像レイヤー</a></li><li><a href="folders">フォルダー</a></li><li><a href="adjustment-layers">調整レイヤー</a></li><li><a href="attach-layers">アタッチレイヤー</a></li><li><a href="sound-layers">サウンド(SE)レイヤー</a></li><li><a href="camera-section">カメラ・ディレクション・トランジション</a></li><li><a href="effects">エフェクトとトランスフォーム</a></li><li><a href="layer-labels">カラーラベルとテイク</a></li><li><a href="layer-color">レイヤーカラー</a></li><li><a href="onion-skin">オニオンスキン</a></li></ul></li><li><strong>タイムラインとカット</strong><ul><li class="active"><a aria-current="page" href="timeline">タイムライン</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#上部のコマンドの行">上部のコマンドの行</a></li><li><a class="section-link" href="#選ぶ・動かす">選ぶ・動かす</a></li><li><a class="section-link" href="#カットのピル">カットのピル</a></li><li><a class="section-link" href="#レイヤーのピル">レイヤーのピル</a></li><li><a class="section-link" href="#フレームのピル">フレームのピル</a></li><li><a class="section-link" href="#共用のピル">共用のピル</a></li><li><a class="section-link" href="#編集">編集</a></li><li><a class="section-link" href="#xシート">Xシート</a></li><li><a class="section-link" href="#ズーム">ズーム</a></li></ul></li><li><a href="storyboard">コンテパネル</a></li><li><a href="linked-cuts">兼用カット</a></li><li><a href="canvas-size">カットごとのカンバスサイズ</a></li><li><a href="playback">再生と録音</a></li></ul></li><li><strong>ファイルと書き出し</strong><ul><li><a href="files">開く・保存</a></li><li><a href="media-pool">メディアパネルとインポート</a></li><li><a href="sheets">タイムシート・コンテ用紙・カット袋</a></li><li><a href="export">書き出し</a></li></ul></li><li><strong>設定</strong><ul><li><a href="settings">プロジェクト設定</a></li><li><a href="preferences">環境設定</a></li><li><a href="shortcuts">ショートカット</a></li><li><a href="feedback">フィードバックを送る</a></li></ul></li></ul></li><li><strong>開発者向け</strong><ul><li><a href="fx-plugins">FX プラグインを作る</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="タイムライン"><a href="#タイムライン" class="anchor"><span>タイムライン</span></a></h1>
+<p>いまのカットのレイヤーと時間を扱うパネルです。<strong>一行がひとつのレイヤー、横が時間(フレーム)</strong> です。レイヤーの行の欄と種類は<a href="layers">レイヤーの概要</a>にあります。</p>
+<div class="keys-bars"><div class="keys-switch"><button type="button" data-preset="anicel" aria-pressed="false">Anicel</button><button type="button" data-preset="clipStudio" aria-pressed="true">CLIP STUDIO ベース</button><button type="button" data-preset="tvpaint" aria-pressed="false">TVPaint ベース</button></div><div class="keys-switch"><button type="button" data-keys="pc" aria-pressed="true">Windows</button><button type="button" data-keys="mac" aria-pressed="false">Mac</button></div></div>
+<p><img src="img/timeline.png" alt="" width="2376" height="608"></p>
+<ul><li>ブロックひとつが絵一枚です。大きい数字は絵の名前、ブロックの端の小さい数字は長さ(フレーム数)です。</li><li>パネル下部のタブで、<strong>タイムライン</strong> と<a href="storyboard">コンテパネル</a>を切り替えます。</li><li>ルーラー(いちばん上の番号の行)の左端のボタンで数え方を選びます — <strong>コマ数</strong>・<strong>秒+コマ</strong>・<strong>ページ</strong>(枚ごとに番号を数え直し、枚が変わる位置に p2 のように表示)。ルーラーのコマを右クリックかダブルクリックして <strong>マーカーを追加／編集</strong> を押すと <strong>マーカーの新規作成</strong> の画面(マーカーをダブルクリックすると <strong>マーカーの編集</strong>、<strong>削除</strong> もここ)が開いて <strong>テキスト</strong>・<strong>色</strong>・<strong>長さ</strong> を決め、置いたマーカーはドラッグで動かします。</li></ul>
+<h2 id="上部のコマンドの行"><a href="#上部のコマンドの行" class="anchor"><span>上部のコマンドの行</span></a></h2>
+<table>
+<thead><tr><th>場所</th><th>内容</th></tr></thead>
+<tbody>
+<tr><td>左</td><td><img src="img/icon-playback-skip-to-start-button.png" alt="" width="52" height="48" class="icon" data-no-zoom> <img src="img/icon-playback-play-button.png" alt="" width="52" height="48" class="icon" data-no-zoom> <img src="img/icon-playback-loop-toggle.png" alt="" width="52" height="48" class="icon" data-no-zoom> <img src="img/icon-timeline-camera-view-button.png" alt="" width="52" height="48" class="icon" data-no-zoom> <img src="img/icon-playback-record-voice-button.png" alt="" width="52" height="48" class="icon" data-no-zoom> → <a href="playback">再生と録音</a></td></tr>
+<tr><td>ピル</td><td><strong>カット</strong>・<strong>レイヤー</strong>・<strong>フレーム</strong>・<strong>共用</strong>・<strong>Fx</strong></td></tr>
+<tr><td>右</td><td>カット名・ズーム(左右にドラッグ)・タイムラインを全体表示・<strong>⇄</strong>(Xシートで表示 / タイムラインで表示)</td></tr>
+</tbody></table>
+<h2 id="選ぶ・動かす"><a href="#選ぶ・動かす" class="anchor"><span>選ぶ・動かす</span></a></h2>
+<p>ブロック・コマ・レイヤー・キー・<a href="storyboard">コンテパネル</a>のカットブロック、すべて同じルールです。</p>
+<ul><li><strong>最初のドラッグで選びます</strong>(ひとつでも複数でも、複数の行にまたがっても)。</li><li><strong>選んだところをもう一度ドラッグすると動かします。</strong> 複数の行にまたがる選択は、どの行でつかんでもいっしょに動きます。</li><li>ブロックの前の端を後ろへドラッグすると、前にくっついたブロックがついて伸び、ブロックの終わりを越えると通り過ぎたブロックが消えます。前へドラッグすると前のブロックにかぶさって伸び、すっかり隠れたブロックは消えます。複数のブロックを選んだまま前の端を後ろへドラッグすると、引いたコマ数ずつ飛ばして間引きます(1コマなら 1・3・5・7…、2コマなら 1・4・7… が残る)。</li><li>動かした絵が、その行の同じ名前の絵の上に置かれると、リンクするかをたずねます。</li><li>ブロックを <strong>ダブルクリック</strong> すると、そのブロックの編集画面が開きます(下の「編集」)。</li></ul>
+<h2 id="カットのピル"><a href="#カットのピル" class="anchor"><span>カットのピル</span></a></h2>
+<table>
+<thead><tr><th>操作</th><th>内容</th></tr></thead>
+<tbody>
+<tr><td>＋ 新規カット</td><td>名前とカンバスサイズを決める画面が開き、いまのカットの後ろに新しいカットができます。サイズにはいまのカットのものが先に入っていて、カットのない位置では既定値です</td></tr>
+<tr><td>レイヤーマーク</td><td>カットのラベル → <a href="layer-labels">カラーラベルとテイク</a></td></tr>
+<tr><td>カットスタッフ</td><td>このカットのスタッフ</td></tr>
+<tr><td>カンバスサイズ</td><td>→ <a href="canvas-size">カットごとのカンバスサイズ</a></td></tr>
+<tr><td>兼用カットを作成・兼用カットに変換</td><td>→ <a href="linked-cuts">兼用カット</a></td></tr>
+<tr><td>カットを新規プロジェクトに分離（全カットで1プロジェクト / カットごとに1プロジェクト）</td><td>選んだカットを新しいタブの新しいプロジェクトにコピーします。元のプロジェクトはそのままです</td></tr>
+</tbody></table>
+<p>カット名は、<a href="storyboard">コンテパネル</a>でカットブロックを選んで <strong>編集</strong>(またはダブルクリック)で変えます。カットの長さは、最後のブロックの後ろにあるカットの終わりのハンドルをドラッグして変えます。</p>
+<h2 id="レイヤーのピル"><a href="#レイヤーのピル" class="anchor"><span>レイヤーのピル</span></a></h2>
+<p><img src="img/pill-layer.png" alt="" width="116" height="32"></p>
+<table>
+<thead><tr><th></th><th>操作</th><th>キー</th><th></th></tr></thead>
+<tbody>
+<tr><td><img src="img/icon-timeline-toolbar-add-layer-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>新規レイヤー</td><td><span data-k="layer-add"><kbd class="k-pc">Ctrl+Shift+N</kbd><kbd class="k-mac">⇧⌘N</kbd></span></td><td>横の ▾ で種類を選ぶ → <a href="layers">レイヤーの概要</a></td></tr>
+</tbody></table>
+<p><strong>レイヤー</strong> を押すとメニューが開きます — <strong>レイヤー名を変更</strong>・<strong>アタッチを解除</strong>。<strong>レイヤーカラー</strong> をオンにすると、黒いところはレイヤーカラーで、白いところはサブカラーで見えます(描いた絵はそのまま)。</p>
+<p><img src="img/menu-layer.png" alt="" width="184" height="86"></p>
+<h2 id="フレームのピル"><a href="#フレームのピル" class="anchor"><span>フレームのピル</span></a></h2>
+<p><img src="img/pill-frame.png" alt="" width="361.5" height="33"></p>
+<table>
+<thead><tr><th></th><th>操作</th><th>キー</th><th></th></tr></thead>
+<tbody>
+<tr><td><img src="img/icon-new-frame-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>新規フレーム</td><td><span data-k="frame-new-drawing"><kbd class="k-none">—</kbd></span></td><td>選んだコマに新しい絵(レーンでは新しいキー)</td></tr>
+<tr><td><img src="img/icon-blank-exposure-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>空にする</td><td><span data-k="frame-blank-exposure"><kbd class="k-none">—</kbd></span></td><td>選んだコマを空きコマに</td></tr>
+<tr><td><img src="img/icon-toggle-mark-one-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>中割りマーク1</td><td><span data-k="frame-toggle-mark-one"><kbd class="k-none">—</kbd></span></td><td>→ <a href="animation-layers">アニメーションレイヤー</a></td></tr>
+<tr><td><img src="img/icon-toggle-mark-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>中割りマーク2</td><td><span data-k="frame-toggle-mark"><kbd class="k-none">—</kbd></span></td><td></td></tr>
+<tr><td><img src="img/icon-push-blocks-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>押し出し(コマを開ける)</td><td><span data-k="timeline-push-blocks"><kbd class="k-none">—</kbd></span></td><td>選んだ位置に空きコマを開ける</td></tr>
+<tr><td><img src="img/icon-pull-blocks-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>詰め(コマを詰める)</td><td><span data-k="timeline-pull-blocks"><kbd class="k-none">—</kbd></span></td><td>選んだ位置の空きコマを詰める</td></tr>
+<tr><td><img src="img/icon-set-comma-1-button.png" alt="" width="26" height="32" class="icon" data-no-zoom> <img src="img/icon-set-comma-2-button.png" alt="" width="26" height="32" class="icon" data-no-zoom> <img src="img/icon-set-comma-3-button.png" alt="" width="26" height="32" class="icon" data-no-zoom> <img src="img/icon-set-comma-4-button.png" alt="" width="26" height="32" class="icon" data-no-zoom> <img src="img/icon-set-comma-n-button.png" alt="" width="26" height="32" class="icon" data-no-zoom></td><td>1・2・3・4・N コマ</td><td><span data-k="timeline-comma-1 timeline-comma-2 timeline-comma-3 timeline-comma-4 timeline-comma-n"><kbd class="k-none">—</kbd></span></td><td>選んだブロックの長さをまとめて(後ろのブロックは詰まったり送られたりする)</td></tr>
+</tbody></table>
+<p><strong>フレーム</strong> を押すと一覧が開きます — <strong>行全体を選択</strong>(その行のブロックすべて)・<strong>名前の先頭の0を削除</strong>・<strong>フレーム自動生成</strong><span data-k="frame-auto-create" data-k-paren></span>:オンにしておくと、空きコマに描くだけで絵ができる・<strong>中割りマークを自動追加</strong><span data-k="frame-mark-every" data-k-paren></span>:n コマごとにマーク。</p>
+<h2 id="共用のピル"><a href="#共用のピル" class="anchor"><span>共用のピル</span></a></h2>
+<p>何を選んでいても(ブロック・レイヤー・キー・カット)、同じボタンが応えます。</p>
+<p><img src="img/pill-shared.png" alt="" width="308" height="32"></p>
+<table>
+<thead><tr><th></th><th>操作</th><th>キー</th><th></th></tr></thead>
+<tbody>
+<tr><td><img src="img/icon-shared-edit-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>編集</td><td><span data-k="edit-instance"><kbd class="k-none">—</kbd></span></td><td>選んだものの編集画面(<a href="timeline#編集">下</a>)</td></tr>
+<tr><td><img src="img/icon-shared-auto-name-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>自動命名</td><td><span data-k="edit-auto-name"><kbd class="k-none">—</kbd></span></td><td>選んだブロックに開始番号から順に名前</td></tr>
+<tr><td><img src="img/icon-shared-cut-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>切り取り</td><td><span data-k="edit-cut"><kbd class="k-pc">Ctrl+X</kbd><kbd class="k-mac">⌘X</kbd> または <kbd>F2</kbd></span></td><td></td></tr>
+<tr><td><img src="img/icon-shared-copy-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>コピー</td><td><span data-k="edit-copy"><kbd class="k-pc">Ctrl+C</kbd><kbd class="k-mac">⌘C</kbd> または <kbd>F3</kbd></span></td><td></td></tr>
+<tr><td><img src="img/icon-shared-paste-independent-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>独立して貼り付け</td><td><span data-k="edit-paste-independent"><kbd class="k-pc">Ctrl+V</kbd><kbd class="k-mac">⌘V</kbd> または <kbd>F4</kbd></span></td><td>新しい絵として貼り付ける</td></tr>
+<tr><td><img src="img/icon-shared-paste-linked-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>リンクして貼り付け</td><td><span data-k="edit-paste-linked"><kbd class="k-pc">Ctrl+B</kbd><kbd class="k-mac">⌘B</kbd></span></td><td>同じ絵として貼り付ける(片方を直すと両方変わる)</td></tr>
+<tr><td><img src="img/icon-shared-unlink-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>リンクから独立</td><td><span data-k="edit-unlink"><kbd class="k-none">—</kbd></span></td><td>リンクされた絵やキーを別々に切り離す</td></tr>
+<tr><td><img src="img/icon-shared-duplicate-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>複製</td><td><span data-k="edit-duplicate"><kbd class="k-none">—</kbd></span></td><td>選んだレイヤー(コンテパネルではカット)を複製</td></tr>
+<tr><td><img src="img/icon-shared-merge-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>結合</td><td><span data-k="edit-merge"><kbd class="k-pc">Alt+Shift+E</kbd><kbd class="k-mac">⌥⇧E</kbd> または <kbd class="k-pc">Ctrl+E</kbd><kbd class="k-mac">⌘E</kbd></span></td><td>下</td></tr>
+<tr><td><img src="img/icon-shared-delete-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>削除</td><td><span data-k="edit-delete"><kbd class="k-pc">Delete</kbd><kbd class="k-mac">⌦</kbd> または <kbd class="k-pc">Shift+F5</kbd><kbd class="k-mac">⇧F5</kbd></span></td><td>選んだものを消す(カット &gt; レイヤー &gt; コマの順に大きいもの)</td></tr>
+<tr><td><img src="img/icon-shared-colour-edit-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>色編集</td><td></td><td>選んだ絵の色を変える・消す → <a href="color">色</a></td></tr>
+</tbody></table>
+<p><strong>結合</strong> — 選んだレイヤー(二つ以上、またはフォルダー一つ)を一枚に — 見えていたとおりに焼き込んで、いちばん上のレイヤーになります(取り消し一回)。見た目が変わるかもしれないときは先に知らせます。アタッチの付いたレイヤーを結合すると、選ばなかったアタッチは結果のレイヤーに付いたまま残ります。兼用カットのレイヤーはつながったカットでも一緒に結合され、参照の画像レイヤーと本体なしで選んだアタッチも、見えていたとおりに焼き込まれます。絵コンテレイヤーとそのアタッチは、それらどうしでだけ結合されます。指示の載ったブロックがあるレイヤーと、兼用カットでアタッチが付いているかアタッチであるレイヤーは、まだ飛ばします。</p>
+<p>フレームの選択範囲が一つの行のブロックを二つ以上含んでいると、<strong>結合</strong> は行ごとにそのブロックを <strong>ブロック一つ</strong> にします — いちばん左のブロックの位置から最後のブロックの終わりまで(間の空きコマも覆う)、名前はいちばん左のブロックのもの、重なるところは左のブロックの絵が上(取り消し一回)。</p>
+<h2 id="編集"><a href="#編集" class="anchor"><span>編集</span></a></h2>
+<p>ブロックを選んで <strong>編集</strong><span data-k="edit-instance" data-k-paren></span>を押すか、ブロックをダブルクリックすると、選んだものに合った画面が開きます。</p>
+<p><img src="img/se-edit.png" alt="" width="1120" height="930"></p>
+<table>
+<thead><tr><th>選んだもの</th><th>画面で決めること</th></tr></thead>
+<tbody>
+<tr><td>絵のブロック(アニメーション・絵コンテ・画像)</td><td>絵の名前</td></tr>
+<tr><td>SE のブロック</td><td>名前(話者)・タイプ(ON・OFF・MONO)・セリフ・リンクされた音声 → <a href="sound-layers">サウンド(SE)レイヤー</a></td></tr>
+<tr><td>ディレクションのブロック</td><td>指示(PAN など)・名前・始点・終点 → <a href="camera-section">カメラ・ディレクション・トランジション</a></td></tr>
+<tr><td>トランジションのブロック</td><td>転換の種類(FI・FO など)</td></tr>
+<tr><td>レーンのキー</td><td>キーの名前・速さ・パス・ロービング → <a href="effects">エフェクトとトランスフォーム</a></td></tr>
+<tr><td>レイヤー</td><td>レイヤー名(複数をまとめて)</td></tr>
+<tr><td>コンテパネルのカット</td><td>カット名</td></tr>
+</tbody></table>
+<h2 id="xシート"><a href="#xシート" class="anchor"><span>Xシート</span></a></h2>
+<p>右端の <strong>⇄</strong>(Xシートで表示)を押すと、タイムラインが紙のタイムシートのように <strong>縦</strong> に変わります(上から下が時間、左から ACTION・SE・CAM の列)。することはタイムラインと同じで、矢印キーの向きがシートに沿います。→ <a href="shortcuts">ショートカット</a></p>
+<h2 id="ズーム"><a href="#ズーム" class="anchor"><span>ズーム</span></a></h2>
+<ul><li>右のズームの数値を左右にドラッグして、コマの幅を変えます。<strong>タイムラインを全体表示</strong> は、カット全体がパネルに収まるようにします。</li><li>Alt を押したままホイールを回すと、カーソルの位置を基準にズームします(Xシート・<a href="storyboard">コンテパネル</a>も同じ)。フレームの領域を2本指で広げたり狭めたりしても、指のあいだを基準にズームします(<a href="touch-pen">タッチとペン</a>の <strong>2本指ドラッグ</strong> が <strong>画面（移動・ズーム・回転）</strong> のとき)。</li><li><a href="preferences">環境設定</a> → <strong>表示</strong> → <strong>ブロック内のフレーム線</strong> をオンにすると、ブロックの中にもフレームごとに縦線が引かれます。</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/ja/timeline.md" target="_blank" rel="noopener">このページを編集</a></p>
+</article></section>
+</main>
+<script type="application/json" id="keymap">{"default":"clipStudio","or":{"ja":"または"},"keys":{"layer-add":{"anicel":[["Ctrl+N","⌘N"]],"clipStudio":[["Ctrl+Shift+N","⇧⌘N"]],"tvpaint":[["Ctrl+N","⌘N"]]},"frame-new-drawing":{"anicel":[["Shift+I","⇧I"]],"tvpaint":[["I","I"]]},"timeline-comma-1":{"anicel":[["1","1"]]},"timeline-comma-2":{"anicel":[["2","2"]]},"timeline-comma-3":{"anicel":[["3","3"]]},"timeline-comma-4":{"anicel":[["4","4"]]},"timeline-comma-n":{"anicel":[["5","5"]]},"edit-instance":{"anicel":[["Shift+F","⇧F"]]},"edit-cut":{"anicel":[["Ctrl+X","⌘X"]],"clipStudio":[["Ctrl+X","⌘X"],["F2","F2"]],"tvpaint":[["Ctrl+X","⌘X"]]},"edit-copy":{"anicel":[["Ctrl+C","⌘C"]],"clipStudio":[["Ctrl+C","⌘C"],["F3","F3"]],"tvpaint":[["Ctrl+C","⌘C"]]},"edit-paste-independent":{"anicel":[["Ctrl+V","⌘V"]],"clipStudio":[["Ctrl+V","⌘V"],["F4","F4"]],"tvpaint":[["Ctrl+V","⌘V"]]},"edit-paste-linked":{"anicel":[["Ctrl+B","⌘B"]],"clipStudio":[["Ctrl+B","⌘B"]],"tvpaint":[["Ctrl+B","⌘B"]]},"edit-merge":{"clipStudio":[["Alt+Shift+E","⌥⇧E"],["Ctrl+E","⌘E"]],"tvpaint":[["Alt+Shift+E","⌥⇧E"],["Ctrl+E","⌘E"]]},"edit-delete":{"anicel":[["Delete","⌦"]],"clipStudio":[["Delete","⌦"],["Shift+F5","⇧F5"]],"tvpaint":[["Delete","⌦"],["Shift+F5","⇧F5"]]}}}</script>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

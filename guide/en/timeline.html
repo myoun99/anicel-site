@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timeline — Anicel Guide</title>
+<meta name="description" content="The panel for the current cut's layers and time. One row is one layer; across is time (frames). The cells and kinds of a layer row are in Layers at a glance.">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/en/timeline">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/timeline">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/timeline">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/timeline">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/timeline">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/timeline">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/timeline">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/timeline">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="Timeline — Anicel Guide">
+<meta property="og:description" content="The panel for the current cut's layers and time. One row is one layer; across is time (frames). The cells and kinds of a layer row are in Layers at a glance.">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/en/timeline">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/timeline" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/timeline" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/timeline" hreflang="en" lang="en" class="active">English</a></li><li><a href="../fr/timeline" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/timeline" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/timeline" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="Contents"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="No results"><div class="input-wrap"><input type="search" aria-label="Search" placeholder="Search"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">About Anicel</a></li><li><a href="start">Getting started</a></li><li><a href="faq">FAQ</a></li><li><a href="screen">Screen and panels</a></li><li><strong>Workflows</strong><ul><li><a href="workflow-conte">Storyboard</a></li><li><a href="workflow-layout">Layout</a></li><li><a href="workflow-correction">Corrections</a></li><li><a href="workflow-key">Key animation</a></li></ul></li><li><strong>Features</strong><ul><li><strong>Drawing</strong><ul><li><a href="tools">Tools</a></li><li><a href="brushes">Brushes</a></li><li><a href="color">Color</a></li><li><a href="canvas-view">Canvas view</a></li><li><a href="touch-pen">Touch and pen</a></li></ul></li><li><strong>Layers</strong><ul><li><a href="layers">Layers at a glance</a></li><li><a href="animation-layers">Animation layers</a></li><li><a href="conte-layer">Storyboard layer</a></li><li><a href="image-layers">Image layers</a></li><li><a href="folders">Folders</a></li><li><a href="adjustment-layers">Adjustment layers</a></li><li><a href="attach-layers">Attach layers</a></li><li><a href="sound-layers">Sound (SE) layers</a></li><li><a href="camera-section">Camera, direction, transition</a></li><li><a href="effects">Effects and transform</a></li><li><a href="layer-labels">Color labels and takes</a></li><li><a href="layer-color">Layer color</a></li><li><a href="onion-skin">Onion skin</a></li></ul></li><li><strong>Timeline and cuts</strong><ul><li class="active"><a aria-current="page" href="timeline">Timeline</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#the-command-bar-at-the-top">The command bar at the top</a></li><li><a class="section-link" href="#selecting-and-moving">Selecting and moving</a></li><li><a class="section-link" href="#cut-pill">Cut pill</a></li><li><a class="section-link" href="#layer-pill">Layer pill</a></li><li><a class="section-link" href="#frame-pill">Frame pill</a></li><li><a class="section-link" href="#shared-pill">Shared pill</a></li><li><a class="section-link" href="#edit">Edit</a></li><li><a class="section-link" href="#x-sheet">X-sheet</a></li><li><a class="section-link" href="#zoom">Zoom</a></li></ul></li><li><a href="storyboard">Conte panel</a></li><li><a href="linked-cuts">Linked cuts</a></li><li><a href="canvas-size">Canvas size per cut</a></li><li><a href="playback">Playback and recording</a></li></ul></li><li><strong>Files and export</strong><ul><li><a href="files">Opening and saving</a></li><li><a href="media-pool">Media panel and import</a></li><li><a href="sheets">Timesheet, conte sheet, cut envelope</a></li><li><a href="export">Export</a></li></ul></li><li><strong>Settings</strong><ul><li><a href="settings">Project settings</a></li><li><a href="preferences">Preferences</a></li><li><a href="shortcuts">Shortcuts</a></li><li><a href="feedback">Send Feedback</a></li></ul></li></ul></li><li><strong>For developers</strong><ul><li><a href="fx-plugins">Making FX plugins</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="timeline"><a href="#timeline" class="anchor"><span>Timeline</span></a></h1>
+<p>The panel for the current cut's layers and time. <strong>One row is one layer; across is time (frames)</strong>. The cells and kinds of a layer row are in <a href="layers">Layers at a glance</a>.</p>
+<div class="keys-bars"><div class="keys-switch"><button type="button" data-preset="anicel" aria-pressed="false">Anicel</button><button type="button" data-preset="clipStudio" aria-pressed="true">Clip Studio based</button><button type="button" data-preset="tvpaint" aria-pressed="false">TVPaint based</button></div><div class="keys-switch"><button type="button" data-keys="pc" aria-pressed="true">Windows</button><button type="button" data-keys="mac" aria-pressed="false">Mac</button></div></div>
+<p><img src="img/timeline.png" alt="" width="2376" height="608"></p>
+<ul><li>One block is one drawing. The big number is the drawing's name; the small number at the block's end is its length (in frames).</li><li>The tabs at the bottom of the panel switch between the <strong>Timeline</strong> and the <a href="storyboard">Conte panel</a>.</li><li>The button at the left end of the ruler (the numbered row at the top) picks how it counts — <strong>Frames</strong> · <strong>Seconds+frames</strong> · <strong>Pages</strong> (the numbers restart on each page, and a page's turn reads like p2). Right-click or double-click a cell of the ruler and press <strong>Add / Edit Marker</strong> to open the <strong>New Marker</strong> window (double-click a marker for <strong>Edit Marker</strong>, with <strong>Delete</strong> there too) and set its <strong>Text</strong> · <strong>Color</strong> · <strong>Length</strong>; drag a placed marker to move it.</li></ul>
+<h2 id="the-command-bar-at-the-top"><a href="#the-command-bar-at-the-top" class="anchor"><span>The command bar at the top</span></a></h2>
+<table>
+<thead><tr><th>Where</th><th>Contents</th></tr></thead>
+<tbody>
+<tr><td>Left</td><td><img src="img/icon-playback-skip-to-start-button.png" alt="" width="52" height="48" class="icon" data-no-zoom> <img src="img/icon-playback-play-button.png" alt="" width="52" height="48" class="icon" data-no-zoom> <img src="img/icon-playback-loop-toggle.png" alt="" width="52" height="48" class="icon" data-no-zoom> <img src="img/icon-timeline-camera-view-button.png" alt="" width="52" height="48" class="icon" data-no-zoom> <img src="img/icon-playback-record-voice-button.png" alt="" width="52" height="48" class="icon" data-no-zoom> → <a href="playback">Playback and recording</a></td></tr>
+<tr><td>Pills</td><td><strong>Cut</strong> · <strong>Layer</strong> · <strong>Frame</strong> · <strong>Shared</strong> · <strong>Fx</strong></td></tr>
+<tr><td>Right</td><td>Cut name · zoom (drag left and right) · zoom to fit · <strong>⇄</strong> (Show X-sheet / Show timeline)</td></tr>
+</tbody></table>
+<h2 id="selecting-and-moving"><a href="#selecting-and-moving" class="anchor"><span>Selecting and moving</span></a></h2>
+<p>Blocks, cells, layers, keys and the cut blocks of the <a href="storyboard">Conte panel</a> all follow the same rules.</p>
+<ul><li><strong>The first drag selects</strong> (one or several, across several rows too).</li><li><strong>Drag the selection again to move it.</strong> A selection across several rows moves together, whichever row you grab.</li><li>Drag a block's front edge backward and the block glued in front of it stretches along; past the block's end, the blocks it passes are deleted. Drag it the other way, to earlier frames, and the block grows over the ones before it; a block it covers whole is deleted. With several blocks selected, dragging a front edge backward thins them out, skipping as many blocks as the frames you pulled (one frame keeps 1, 3, 5, 7…; two keep 1, 4, 7…).</li><li>If a moved drawing lands on a drawing of the same name on its row, you are asked whether to link them.</li><li><strong>Double-click</strong> a block to open its edit window (see &quot;Edit&quot; below).</li></ul>
+<h2 id="cut-pill"><a href="#cut-pill" class="anchor"><span>Cut pill</span></a></h2>
+<table>
+<thead><tr><th>Action</th><th>Contents</th></tr></thead>
+<tbody>
+<tr><td>＋ New cut</td><td>Opens a window for the new cut's name and canvas size, then adds the cut after the current one. The size starts at the current cut's; where there is no cut, at the default</td></tr>
+<tr><td>Layer mark</td><td>The cut label → <a href="layer-labels">Color labels and takes</a></td></tr>
+<tr><td>Cut staff</td><td>This cut's staff</td></tr>
+<tr><td>Canvas size</td><td>→ <a href="canvas-size">Canvas size per cut</a></td></tr>
+<tr><td>Create linked cut · Convert to linked cut</td><td>→ <a href="linked-cuts">Linked cuts</a></td></tr>
+<tr><td>Split cuts into a new project (all in one) · Split cuts into new projects (one per cut)</td><td>Copies the cuts you selected into a new project in a new tab. The original project stays as it is</td></tr>
+</tbody></table>
+<p>Rename a cut on the <a href="storyboard">Conte panel</a>: select its cut block and use <strong>Edit</strong> (or double-click). Change a cut's length by dragging the cut-end handle after the last block.</p>
+<h2 id="layer-pill"><a href="#layer-pill" class="anchor"><span>Layer pill</span></a></h2>
+<p><img src="img/pill-layer.png" alt="" width="110" height="32"></p>
+<table>
+<thead><tr><th></th><th>Action</th><th>Key</th><th></th></tr></thead>
+<tbody>
+<tr><td><img src="img/icon-timeline-toolbar-add-layer-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>New Layer</td><td><span data-k="layer-add"><kbd class="k-pc">Ctrl+Shift+N</kbd><kbd class="k-mac">⇧⌘N</kbd></span></td><td>Pick the kind with the ▾ beside it → <a href="layers">Layers at a glance</a></td></tr>
+</tbody></table>
+<p>Press <strong>Layer</strong> for its menu — <strong>Rename layer</strong> · <strong>Detach from base</strong>. Turn on <strong>Layer Color</strong> and the black in the layer shows in its layer color, the white in its sub color, while the drawing stays as drawn.</p>
+<p><img src="img/menu-layer.png" alt="" width="240" height="112"></p>
+<h2 id="frame-pill"><a href="#frame-pill" class="anchor"><span>Frame pill</span></a></h2>
+<p><img src="img/pill-frame.png" alt="" width="359" height="33"></p>
+<table>
+<thead><tr><th></th><th>Action</th><th>Key</th><th></th></tr></thead>
+<tbody>
+<tr><td><img src="img/icon-new-frame-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>New Frame</td><td><span data-k="frame-new-drawing"><kbd class="k-none">—</kbd></span></td><td>A new drawing in the selected cell (a new key on a lane)</td></tr>
+<tr><td><img src="img/icon-blank-exposure-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Clear</td><td><span data-k="frame-blank-exposure"><kbd class="k-none">—</kbd></span></td><td>Turns the selected cells into empty cells</td></tr>
+<tr><td><img src="img/icon-toggle-mark-one-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>In-between Mark 1</td><td><span data-k="frame-toggle-mark-one"><kbd class="k-none">—</kbd></span></td><td>→ <a href="animation-layers">Animation layers</a></td></tr>
+<tr><td><img src="img/icon-toggle-mark-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>In-between Mark 2</td><td><span data-k="frame-toggle-mark"><kbd class="k-none">—</kbd></span></td><td></td></tr>
+<tr><td><img src="img/icon-push-blocks-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Push Blocks</td><td><span data-k="timeline-push-blocks"><kbd class="k-none">—</kbd></span></td><td>Opens empty cells at the selected place</td></tr>
+<tr><td><img src="img/icon-pull-blocks-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Pull Blocks</td><td><span data-k="timeline-pull-blocks"><kbd class="k-none">—</kbd></span></td><td>Closes the empty cells at the selected place</td></tr>
+<tr><td><img src="img/icon-set-comma-1-button.png" alt="" width="26" height="32" class="icon" data-no-zoom> <img src="img/icon-set-comma-2-button.png" alt="" width="26" height="32" class="icon" data-no-zoom> <img src="img/icon-set-comma-3-button.png" alt="" width="26" height="32" class="icon" data-no-zoom> <img src="img/icon-set-comma-4-button.png" alt="" width="26" height="32" class="icon" data-no-zoom> <img src="img/icon-set-comma-n-button.png" alt="" width="26" height="32" class="icon" data-no-zoom></td><td>Set 1 · 2 · 3 · 4 · N Commas</td><td><span data-k="timeline-comma-1 timeline-comma-2 timeline-comma-3 timeline-comma-4 timeline-comma-n"><kbd class="k-none">—</kbd></span></td><td>Sets the length of the selected blocks at once (the blocks after them close up or move along)</td></tr>
+</tbody></table>
+<p>Press <strong>Frame</strong> to open its list — <strong>Select whole row</strong> (every block on that row) · <strong>Strip Leading Zeros from Names</strong> · <strong>Auto-create Frames</strong><span data-k="frame-auto-create" data-k-paren></span>: when on, just drawing in an empty cell makes a drawing · <strong>Auto-add In-between Marks</strong><span data-k="frame-mark-every" data-k-paren></span>: a mark every n commas.</p>
+<h2 id="shared-pill"><a href="#shared-pill" class="anchor"><span>Shared pill</span></a></h2>
+<p>Whatever you selected (blocks · layers · keys · cuts), the same buttons answer.</p>
+<p><img src="img/pill-shared.png" alt="" width="308" height="32"></p>
+<table>
+<thead><tr><th></th><th>Action</th><th>Key</th><th></th></tr></thead>
+<tbody>
+<tr><td><img src="img/icon-shared-edit-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Edit</td><td><span data-k="edit-instance"><kbd class="k-none">—</kbd></span></td><td>The edit window for what you selected (<a href="timeline#edit">below</a>)</td></tr>
+<tr><td><img src="img/icon-shared-auto-name-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Auto Name</td><td><span data-k="edit-auto-name"><kbd class="k-none">—</kbd></span></td><td>Names the selected blocks in order, from a start number</td></tr>
+<tr><td><img src="img/icon-shared-cut-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Cut</td><td><span data-k="edit-cut"><kbd class="k-pc">Ctrl+X</kbd><kbd class="k-mac">⌘X</kbd> or <kbd>F2</kbd></span></td><td></td></tr>
+<tr><td><img src="img/icon-shared-copy-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Copy</td><td><span data-k="edit-copy"><kbd class="k-pc">Ctrl+C</kbd><kbd class="k-mac">⌘C</kbd> or <kbd>F3</kbd></span></td><td></td></tr>
+<tr><td><img src="img/icon-shared-paste-independent-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Paste independent</td><td><span data-k="edit-paste-independent"><kbd class="k-pc">Ctrl+V</kbd><kbd class="k-mac">⌘V</kbd> or <kbd>F4</kbd></span></td><td>Pastes as a new drawing</td></tr>
+<tr><td><img src="img/icon-shared-paste-linked-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Paste linked</td><td><span data-k="edit-paste-linked"><kbd class="k-pc">Ctrl+B</kbd><kbd class="k-mac">⌘B</kbd></span></td><td>Pastes as the same drawing (fix one and both change)</td></tr>
+<tr><td><img src="img/icon-shared-unlink-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Make independent</td><td><span data-k="edit-unlink"><kbd class="k-none">—</kbd></span></td><td>Pulls a linked drawing or key apart</td></tr>
+<tr><td><img src="img/icon-shared-duplicate-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Duplicate</td><td><span data-k="edit-duplicate"><kbd class="k-none">—</kbd></span></td><td>Duplicates the selected layer (on the Conte panel, the cut)</td></tr>
+<tr><td><img src="img/icon-shared-merge-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Merge</td><td><span data-k="edit-merge"><kbd class="k-pc">Alt+Shift+E</kbd><kbd class="k-mac">⌥⇧E</kbd> or <kbd class="k-pc">Ctrl+E</kbd><kbd class="k-mac">⌘E</kbd></span></td><td>Below</td></tr>
+<tr><td><img src="img/icon-shared-delete-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Delete</td><td><span data-k="edit-delete"><kbd class="k-pc">Delete</kbd><kbd class="k-mac">⌦</kbd> or <kbd class="k-pc">Shift+F5</kbd><kbd class="k-mac">⇧F5</kbd></span></td><td>Deletes what you selected (the larger of cut &gt; layer &gt; cell)</td></tr>
+<tr><td><img src="img/icon-shared-colour-edit-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Color Edit</td><td></td><td>Changes or erases the colors of the selected drawings → <a href="color">Color</a></td></tr>
+</tbody></table>
+<p><strong>Merge</strong> — makes the selected layers (two or more, or one folder) one layer — baked as they looked, becoming the topmost layer (one undo). If how it looks may change, it asks first. Merging a layer with attaches keeps the attaches you did not select attached to the result. A linked cut's layers merge in the cuts it is linked with too, and reference-image layers and attaches selected without their base are baked as they looked. A conte layer and its attaches merge only among themselves. Skipped for now: layers with a block that carries an instruction, and, in linked cuts, layers that have attaches or are attaches.</p>
+<p>When the frame selection holds two or more blocks of one row, <strong>Merge</strong> makes them <strong>one block</strong>, row by row — from where the leftmost block starts to where the last one ends (covering the empty cells between), named after the leftmost block, with the leftmost block's drawing on top where they overlap (one undo).</p>
+<h2 id="edit"><a href="#edit" class="anchor"><span>Edit</span></a></h2>
+<p>Select a block and press <strong>Edit</strong> <span data-k="edit-instance" data-k-paren></span>, or double-click the block, and the window that fits what you selected opens.</p>
+<p><img src="img/se-edit.png" alt="" width="1120" height="930"></p>
+<table>
+<thead><tr><th>Selected</th><th>What you set in the window</th></tr></thead>
+<tbody>
+<tr><td>A drawing block (animation · storyboard · image)</td><td>The drawing's name</td></tr>
+<tr><td>An SE block</td><td>Name (speaker) · Type (ON · OFF · MONO) · Dialogue · Linked audio → <a href="sound-layers">Sound (SE) layers</a></td></tr>
+<tr><td>A direction block</td><td>Instruction (PAN and so on) · name · start · end → <a href="camera-section">Camera, direction, transition</a></td></tr>
+<tr><td>A transition block</td><td>The kind of change (FI · FO and so on)</td></tr>
+<tr><td>A key on a lane</td><td>The key's name · speed · path · roving → <a href="effects">Effects and transform</a></td></tr>
+<tr><td>A layer</td><td>The layer's name (several at once)</td></tr>
+<tr><td>A cut on the Conte panel</td><td>The cut's name</td></tr>
+</tbody></table>
+<h2 id="x-sheet"><a href="#x-sheet" class="anchor"><span>X-sheet</span></a></h2>
+<p>Press <strong>⇄</strong> (Show X-sheet) at the right end, and the timeline turns <strong>vertical</strong> like a paper timesheet (time runs from top to bottom; ACTION · SE · CAM columns from the left). It does the same as the timeline, and the arrow keys follow the sheet's directions. → <a href="shortcuts">Shortcuts</a></p>
+<h2 id="zoom"><a href="#zoom" class="anchor"><span>Zoom</span></a></h2>
+<ul><li>Drag the zoom number on the right left and right to change the cell width. <strong>Timeline Zoom to Fit</strong> fits the whole cut in the panel.</li><li>Turn the wheel with Alt held to zoom around the cursor (on the X-sheet and the <a href="storyboard">Conte panel</a> too). Spreading or pinching two fingers on the frame area zooms as well, around the point between them (when <strong>2-finger drag</strong> in <a href="touch-pen">Touch and pen</a> is <strong>Screen (pan · zoom · rotate)</strong>).</li><li>Turn on <a href="preferences">Preferences</a> → <strong>Display</strong> → <strong>Frame lines inside blocks</strong>, and a vertical line is drawn for every frame inside blocks too.</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/en/timeline.md" target="_blank" rel="noopener">Edit this page</a></p>
+</article></section>
+</main>
+<script type="application/json" id="keymap">{"default":"clipStudio","or":{"en":"or"},"keys":{"layer-add":{"anicel":[["Ctrl+N","⌘N"]],"clipStudio":[["Ctrl+Shift+N","⇧⌘N"]],"tvpaint":[["Ctrl+N","⌘N"]]},"frame-new-drawing":{"anicel":[["Shift+I","⇧I"]],"tvpaint":[["I","I"]]},"timeline-comma-1":{"anicel":[["1","1"]]},"timeline-comma-2":{"anicel":[["2","2"]]},"timeline-comma-3":{"anicel":[["3","3"]]},"timeline-comma-4":{"anicel":[["4","4"]]},"timeline-comma-n":{"anicel":[["5","5"]]},"edit-instance":{"anicel":[["Shift+F","⇧F"]]},"edit-cut":{"anicel":[["Ctrl+X","⌘X"]],"clipStudio":[["Ctrl+X","⌘X"],["F2","F2"]],"tvpaint":[["Ctrl+X","⌘X"]]},"edit-copy":{"anicel":[["Ctrl+C","⌘C"]],"clipStudio":[["Ctrl+C","⌘C"],["F3","F3"]],"tvpaint":[["Ctrl+C","⌘C"]]},"edit-paste-independent":{"anicel":[["Ctrl+V","⌘V"]],"clipStudio":[["Ctrl+V","⌘V"],["F4","F4"]],"tvpaint":[["Ctrl+V","⌘V"]]},"edit-paste-linked":{"anicel":[["Ctrl+B","⌘B"]],"clipStudio":[["Ctrl+B","⌘B"]],"tvpaint":[["Ctrl+B","⌘B"]]},"edit-merge":{"clipStudio":[["Alt+Shift+E","⌥⇧E"],["Ctrl+E","⌘E"]],"tvpaint":[["Alt+Shift+E","⌥⇧E"],["Ctrl+E","⌘E"]]},"edit-delete":{"anicel":[["Delete","⌦"]],"clipStudio":[["Delete","⌦"],["Shift+F5","⇧F5"]],"tvpaint":[["Delete","⌦"],["Shift+F5","⇧F5"]]}}}</script>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>分镜图层 — Anicel 使用指南</title>
+<meta name="description" content="用来画镜头分镜的图层。每个镜头 一个（名为 Conte；颜色标签一开始是 分镜 素材）。 在时间轴上用 图层 ＋ ▾ → 分镜。 在 分镜面板 上，对没有分镜图层的镜头，按 分镜 行上的 ＋。">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/zhHans/conte-layer">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/conte-layer">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/conte-layer">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/conte-layer">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/conte-layer">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/conte-layer">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/conte-layer">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/conte-layer">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="分镜图层 — Anicel 使用指南">
+<meta property="og:description" content="用来画镜头分镜的图层。每个镜头 一个（名为 Conte；颜色标签一开始是 分镜 素材）。 在时间轴上用 图层 ＋ ▾ → 分镜。 在 分镜面板 上，对没有分镜图层的镜头，按 分镜 行上的 ＋。">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/zhHans/conte-layer">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/conte-layer" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/conte-layer" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/conte-layer" hreflang="en" lang="en">English</a></li><li><a href="../fr/conte-layer" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/conte-layer" hreflang="zh-Hans" lang="zh-Hans" class="active">简体中文</a></li><li><a href="../zhHant/conte-layer" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目录"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="未找到结果"><div class="input-wrap"><input type="search" aria-label="搜索" placeholder="搜索"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">简介</a></li><li><a href="start">快速上手</a></li><li><a href="faq">常见问题</a></li><li><a href="screen">界面与面板</a></li><li><strong>工作流程</strong><ul><li><a href="workflow-conte">分镜工作</a></li><li><a href="workflow-layout">设计稿工作</a></li><li><a href="workflow-correction">修正工作</a></li><li><a href="workflow-key">原画工作</a></li></ul></li><li><strong>功能说明</strong><ul><li><strong>绘画</strong><ul><li><a href="tools">工具</a></li><li><a href="brushes">画笔</a></li><li><a href="color">颜色</a></li><li><a href="canvas-view">画布视图</a></li><li><a href="touch-pen">触摸与笔</a></li></ul></li><li><strong>图层</strong><ul><li><a href="layers">图层一览</a></li><li><a href="animation-layers">动画图层</a></li><li class="active"><a aria-current="page" href="conte-layer">分镜图层</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#新建">新建</a></li><li><a class="section-link" href="#分格">分格</a></li><li><a class="section-link" href="#整条轨道共用的内容">整条轨道共用的内容</a></li><li><a class="section-link" href="#附在分镜上的图层">附在分镜上的图层</a></li><li><a class="section-link" href="#导出">导出</a></li></ul></li><li><a href="image-layers">图像图层</a></li><li><a href="folders">文件夹</a></li><li><a href="adjustment-layers">调整图层</a></li><li><a href="attach-layers">附属图层</a></li><li><a href="sound-layers">声音（SE）图层</a></li><li><a href="camera-section">Camera · Direction · Transition</a></li><li><a href="effects">效果与变换</a></li><li><a href="layer-labels">颜色标签与镜次</a></li><li><a href="layer-color">图层颜色</a></li><li><a href="onion-skin">洋葱皮</a></li></ul></li><li><strong>时间轴与镜头</strong><ul><li><a href="timeline">时间轴</a></li><li><a href="storyboard">分镜面板</a></li><li><a href="linked-cuts">链接镜头</a></li><li><a href="canvas-size">各镜头的画布尺寸</a></li><li><a href="playback">播放与录音</a></li></ul></li><li><strong>文件与导出</strong><ul><li><a href="files">打开与保存</a></li><li><a href="media-pool">媒体面板与导入</a></li><li><a href="sheets">摄影表 · 分镜用纸 · 卡袋</a></li><li><a href="export">导出</a></li></ul></li><li><strong>设置</strong><ul><li><a href="settings">项目设置</a></li><li><a href="preferences">偏好设置</a></li><li><a href="shortcuts">快捷键</a></li><li><a href="feedback">发送反馈</a></li></ul></li></ul></li><li><strong>开发者</strong><ul><li><a href="fx-plugins">制作 FX 插件</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="分镜图层"><a href="#分镜图层" class="anchor"><span>分镜图层</span></a></h1>
+<p>用来画镜头分镜的图层。每个镜头 <strong>一个</strong>（名为 <strong>Conte</strong>；颜色标签一开始是 <strong>分镜 素材</strong>）。</p>
+<p><img src="img/conte-layer.png" alt="" width="2376" height="608"></p>
+<h2 id="新建"><a href="#新建" class="anchor"><span>新建</span></a></h2>
+<ul><li>在时间轴上用 <strong>图层 ＋ ▾ → 分镜</strong>。</li><li>在 <a href="storyboard">分镜面板</a> 上，对没有分镜图层的镜头，按 <strong>分镜</strong> 行上的 <strong>＋</strong>。</li><li>要把已经画好的动画图层变成分镜图层：按该图层那一行的 <strong>种类图标</strong>，选择 <strong>分镜</strong>。用同一个按钮选择 <strong>动画</strong> 就会变回动画图层（作为分镜图层时，空单元格会被填满）。</li><li>镜头里已经有分镜图层时，不能再新建。</li></ul>
+<h2 id="分格"><a href="#分格" class="anchor"><span>分格</span></a></h2>
+<ul><li><strong>一个块就是 <a href="sheets">分镜用纸</a> 上的一格</strong>。</li><li>没有空单元格。一个块一直延续到下一个块或镜头结尾，所以没有 ×（清空）、保持和重复。</li><li>在块的里面按 <strong>帧 ＋</strong>，会在那里把这一格分开。拖动块之间的分界线，两边的格子会互相让出长度。</li><li>可以在画布上画，也可以直接画在 <a href="sheets">分镜用纸</a> 面板上。</li></ul>
+<h2 id="整条轨道共用的内容"><a href="#整条轨道共用的内容" class="anchor"><span>整条轨道共用的内容</span></a></h2>
+<p>同一条轨道上的镜头共用分镜图层的 <strong>名称 · 颜色标签 · 不透明度 · 混合 · 效果配置 · 附属配置</strong>。在一个镜头里修改，所有镜头都会改变。格子和画稿是各个镜头自己的。</p>
+<h2 id="附在分镜上的图层"><a href="#附在分镜上的图层" class="anchor"><span>附在分镜上的图层</span></a></h2>
+<p>分镜图层上也可以附加 <a href="attach-layers">附属图层</a>。分镜上的附属图层不能解除附属。</p>
+<h2 id="导出"><a href="#导出" class="anchor"><span>导出</span></a></h2>
+<ul><li>从 <a href="export">导出</a> → <strong>分镜用纸</strong> 导出为 PDF（矢量）、PNG 或 JPG。</li><li>要把分镜当作视频来看，在 <a href="storyboard">分镜面板</a> 上播放，或导出为序列。</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/zhHans/conte-layer.md" target="_blank" rel="noopener">编辑此页</a></p>
+</article></section>
+</main>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Camera · Direction · Transition — Anicel 使用指南</title>
+<meta name="description" content="時間軸頂部的 CAM 區段負責攝影機運動和轉場。從上到下的順序 Camera · Transition · Direction 是固定的。三者都會直接寫進…">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/zhHant/camera-section">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/camera-section">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/camera-section">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/camera-section">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/camera-section">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/camera-section">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/camera-section">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/camera-section">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="Camera · Direction · Transition — Anicel 使用指南">
+<meta property="og:description" content="時間軸頂部的 CAM 區段負責攝影機運動和轉場。從上到下的順序 Camera · Transition · Direction 是固定的。三者都會直接寫進…">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/zhHant/camera-section">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/camera-section" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/camera-section" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/camera-section" hreflang="en" lang="en">English</a></li><li><a href="../fr/camera-section" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/camera-section" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/camera-section" hreflang="zh-Hant" lang="zh-Hant" class="active">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目錄"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="找不到結果"><div class="input-wrap"><input type="search" aria-label="搜尋" placeholder="搜尋"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">簡介</a></li><li><a href="start">快速上手</a></li><li><a href="faq">常見問題</a></li><li><a href="screen">介面與面板</a></li><li><strong>工作流程</strong><ul><li><a href="workflow-conte">分鏡工作</a></li><li><a href="workflow-layout">設計稿工作</a></li><li><a href="workflow-correction">修正工作</a></li><li><a href="workflow-key">原畫工作</a></li></ul></li><li><strong>功能說明</strong><ul><li><strong>繪畫</strong><ul><li><a href="tools">工具</a></li><li><a href="brushes">筆刷</a></li><li><a href="color">顏色</a></li><li><a href="canvas-view">畫布檢視</a></li><li><a href="touch-pen">觸控與筆</a></li></ul></li><li><strong>圖層</strong><ul><li><a href="layers">圖層一覽</a></li><li><a href="animation-layers">動畫圖層</a></li><li><a href="conte-layer">分鏡圖層</a></li><li><a href="image-layers">影像圖層</a></li><li><a href="folders">資料夾</a></li><li><a href="adjustment-layers">調整圖層</a></li><li><a href="attach-layers">附屬圖層</a></li><li><a href="sound-layers">聲音（SE）圖層</a></li><li class="active"><a aria-current="page" href="camera-section">Camera · Direction · Transition</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#camera">Camera</a></li><li><a class="section-link" href="#transition">Transition</a></li><li><a class="section-link" href="#direction">Direction</a></li></ul></li><li><a href="effects">效果與變形</a></li><li><a href="layer-labels">顏色標籤與鏡次</a></li><li><a href="layer-color">圖層顏色</a></li><li><a href="onion-skin">洋蔥皮</a></li></ul></li><li><strong>時間軸與鏡頭</strong><ul><li><a href="timeline">時間軸</a></li><li><a href="storyboard">分鏡面板</a></li><li><a href="linked-cuts">連結鏡頭</a></li><li><a href="canvas-size">各鏡頭的畫布尺寸</a></li><li><a href="playback">播放與錄音</a></li></ul></li><li><strong>檔案與匯出</strong><ul><li><a href="files">開啟與儲存</a></li><li><a href="media-pool">媒體面板與匯入</a></li><li><a href="sheets">攝影表 · 分鏡用紙 · 卡袋</a></li><li><a href="export">匯出</a></li></ul></li><li><strong>設定</strong><ul><li><a href="settings">專案設定</a></li><li><a href="preferences">偏好設定</a></li><li><a href="shortcuts">快速鍵</a></li><li><a href="feedback">傳送意見回饋</a></li></ul></li></ul></li><li><strong>開發者</strong><ul><li><a href="fx-plugins">製作 FX 外掛程式</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="camera-·-direction-·-transition"><a href="#camera-·-direction-·-transition" class="anchor"><span>Camera · Direction · Transition</span></a></h1>
+<p>時間軸頂部的 <strong>CAM</strong> 區段負責攝影機運動和轉場。從上到下的順序 <strong>Camera · Transition · Direction</strong> 是固定的。三者都會直接寫進 <a href="sheets">攝影表</a> 的 CAM 欄。攝影機和轉場也會即時進入 <a href="sheets">分鏡用紙</a>。</p>
+<div class="keys-bars"><div class="keys-switch"><button type="button" data-preset="anicel" aria-pressed="false">Anicel</button><button type="button" data-preset="clipStudio" aria-pressed="true">基於 CLIP STUDIO</button><button type="button" data-preset="tvpaint" aria-pressed="false">基於 TVPaint</button></div><div class="keys-switch"><button type="button" data-keys="pc" aria-pressed="true">Windows</button><button type="button" data-keys="mac" aria-pressed="false">Mac</button></div></div>
+<p><img src="img/timeline-cut2.png" alt="" width="2376" height="608"></p>
+<h2 id="camera"><a href="#camera" class="anchor"><span>Camera</span></a></h2>
+<p>每個鏡頭自動各有一列（名為 <strong>Camera</strong>）。選取 Camera 列，畫布就切換為移動攝影機的狀態。</p>
+<h3 id="移動攝影機"><a href="#移動攝影機" class="anchor"><span>移動攝影機</span></a></h3>
+<ul><li>用關鍵影格設定攝影機的 <strong>位置 · 縮放</strong>（推拉）<strong>· 旋轉</strong>。展開這一列，三者會變成各自的參數軌。畫布、播放和匯出都會跟著動。</li><li>在畫布上直接拖曳或旋轉攝影機框，那一影格上也會出現關鍵影格。</li><li>關鍵影格只能放在該鏡頭的影格範圍內。縮短鏡頭時，末端碰到關鍵影格就推著走，只剩下與關鍵影格數量相同的影格時停止。</li><li>關鍵影格的速度（進入 · 離開：線性 · 緩動 · 快速 · 平滑 · 保持）和 <strong>影響</strong>，以及位置關鍵影格的 <strong>路徑</strong>（線性 · 貝茲曲線 · 連續貝茲曲線 · 自動貝茲曲線）和 <strong>浮動</strong>，在關鍵影格編輯視窗裡設定。→ <a href="effects#關鍵影格編輯視窗">效果與變形</a></li><li>貝茲路徑用畫布上的控制桿來彎曲。</li><li>Camera 列混合格子裡的 <strong>圖表</strong> 按鈕會顯示 <strong>值 · 速度</strong> 圖表。</li></ul>
+<h3 id="自動寫入的指示"><a href="#自動寫入的指示" class="anchor"><span>自動寫入的指示</span></a></h3>
+<p>在兩個關鍵影格之間，如果攝影機框變大，Camera 列上會寫 <strong>T.U</strong>；變小寫 <strong>T.B</strong>；只有位置移動寫 <strong>PAN</strong>；只旋轉寫 <strong>回転</strong> — 這些也會寫到攝影表上（一邊旋轉一邊移動時寫在 回転 之後，如「回転 T.B」）。不動的地方什麼都不寫。</p>
+<h3 id="攝影機檢視與攝影機路徑"><a href="#攝影機檢視與攝影機路徑" class="anchor"><span>攝影機檢視與攝影機路徑</span></a></h3>
+<ul><li>Camera 列的 <strong>眼睛</strong> = 攝影機檢視（與播放按鈕旁邊的 <strong>攝影機檢視</strong> 相同）。開啟後攝影機框以外的部分會變暗；旁邊的 <strong>不透明度</strong> 就是變暗的程度。</li><li>Camera 列混合格子裡的 <strong>攝影機路徑</strong> 按鈕會在畫布上畫出攝影機的移動路線。</li></ul>
+<table>
+<thead><tr><th>項目</th><th>內容</th></tr></thead>
+<tbody>
+<tr><td>顯示</td><td>關 · <strong>空間</strong>（路線） · <strong>空間＋時間</strong>（路線上每影格一個點）</td></tr>
+<tr><td>範圍</td><td><strong>全部關鍵影格</strong> · <strong>播放頭附近</strong></td></tr>
+<tr><td>點間隔</td><td>點與點之間隔幾影格</td></tr>
+<tr><td>前後</td><td>選播放頭附近時，前後各顯示幾影格</td></tr>
+</tbody></table>
+<ul><li>關閉 Camera 列的 <strong>FX</strong> 格子，匯出和播放會跳過攝影機運動（攝影機框不動）。</li><li>攝影機框的大小在 <strong>設定</strong>（⚙）→ <strong>專案設定</strong> → <strong>攝影機</strong> 裡設定（整個專案共用）。→ <a href="settings">專案設定</a></li></ul>
+<h3 id="storyboard-camera"><a href="#storyboard-camera" class="anchor"><span>分鏡面板中的攝影機</span></a></h3>
+<p><a href="storyboard">分鏡面板</a>的 <strong>Camera</strong> 列把軌道上所有鏡頭的攝影機按整部作品的時間排成一列(時間軸只顯示所在的那一個鏡頭)。</p>
+<ul><li>每個鏡頭只在自己的影格內繪製(有 O.L 時包括重疊的部分)，範圍外的關鍵影格不繪製。鏡頭之間的虛線就是切開的位置。</li><li>按下這一列，就會選取該鏡頭的攝影機，播放位置移到那一影格。用畫布上的攝影機框移動它 — 在框內拖曳為移動，拖角為縮放，在框外拖曳為旋轉 — 關鍵影格落在那一影格上。</li><li>按兩下與時間軸相同：空格會新增關鍵影格，有關鍵影格則開啟它。</li><li>選取一段關鍵影格並拖曳。只在開始的鏡頭內移動，不會越過下一個鏡頭。</li><li>數值軌道(位置・大小・旋轉 …)也在這裡展開，數值是所在鏡頭的。</li><li>寫入的指示(<strong>PAN</strong>・<strong>T.U</strong>・<strong>T.B</strong>・<strong>回転</strong>)與時間軸相同。</li><li>O.L 期間分成兩列：出去的鏡頭在上，進來的鏡頭在下，關鍵影格的線在兩列之間折線相連。</li></ul>
+<h2 id="transition"><a href="#transition" class="anchor"><span>Transition</span></a></h2>
+<p><strong>每條軌道一個</strong> 的列（名為 <strong>Transition</strong>）。在鏡頭之間加入轉場。</p>
+<table>
+<thead><tr><th>記號</th><th>含義</th></tr></thead>
+<tbody>
+<tr><td>FI · FO</td><td>從黑色淡入 · 淡出到黑色</td></tr>
+<tr><td>WI · WO</td><td>從白色 · 到白色</td></tr>
+<tr><td>O.L</td><td>與上一個鏡頭重疊著切換（疊化）</td></tr>
+</tbody></table>
+<ul><li>用 <strong>編輯</strong> <span data-k="edit-instance" data-k-paren></span> 改變種類，拖曳區塊的末端改變長度。畫布、播放和匯出中都會依原樣顯示。</li><li>Transition 列的 <strong>眼睛</strong> 決定是否播放淡入淡出。不能重新命名、刪除或移動。</li><li>O.L 跨兩個鏡頭，所以在 <a href="storyboard">分鏡面板</a> 上編輯。</li></ul>
+<h2 id="direction"><a href="#direction" class="anchor"><span>Direction</span></a></h2>
+<p>用區塊來寫 <strong>PAN · FIX · T.U</strong> 等攝影機指示的列（名為 <strong>Direction 1</strong> …；每個鏡頭一列或多列）。這是寫在攝影表上的標註，所以不會讓畫面動。</p>
+<ul><li>新增一個區塊，用 <strong>編輯</strong> 開啟 <strong>新增指示 / 編輯指示</strong> 視窗。</li></ul>
+<table>
+<thead><tr><th>項目</th><th>內容</th></tr></thead>
+<tbody>
+<tr><td>指示（記號）</td><td>FIX · PAN · SL · Follow · T.U · T.B · Q T.U · Q T.B …</td></tr>
+<tr><td>名稱</td><td>留空時為記號的名稱</td></tr>
+<tr><td>強度</td><td>只有 Blur · DF · FOG · S.I 才有：弱 · 中 · 強。選擇後，時間軸和攝影表上會寫成「DF(強)」</td></tr>
+<tr><td>起點名稱（A） · 終點名稱（B）</td><td>寫在攝影表上 A ⊢──⊣ B 處的內容（例如 PAN 的起點和終點位置）</td></tr>
+</tbody></table>
+<ul><li>用 <strong>編輯指示記號</strong> 新增或修改指示（名稱 · 圖示 · 顏色 · 畫法）。</li><li>Direction 列上也可以畫畫。洋蔥皮在這裡也能用。</li><li>Direction 列之間可以互換順序。在 <a href="linked-cuts">連結鏡頭</a> 之間也會連結 — 畫稿和指示（包括起點和終點的名稱）共用，時間由各鏡頭自己設定。</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/zhHant/camera-section.md" target="_blank" rel="noopener">編輯此頁</a></p>
+</article></section>
+</main>
+<script type="application/json" id="keymap">{"default":"clipStudio","or":{"zhHant":"或"},"keys":{"edit-instance":{"anicel":[["Shift+F","⇧F"]]}}}</script>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

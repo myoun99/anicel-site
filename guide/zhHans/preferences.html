@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>偏好设置 — Anicel 使用指南</title>
+<meta name="description" content="设置（⚙）→ 偏好设置(Ctrl+K)。这些设置作用于 这台设备上的整个应用，不会保存到项目文件里。 各项说明见 触摸与笔。 一开始是关闭的。 → 打开与保存 应用容器：应用在项目文件之外保存了多少内容。">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/zhHans/preferences">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/preferences">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/preferences">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/preferences">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/preferences">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/preferences">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/preferences">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/preferences">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="偏好设置 — Anicel 使用指南">
+<meta property="og:description" content="设置（⚙）→ 偏好设置(Ctrl+K)。这些设置作用于 这台设备上的整个应用，不会保存到项目文件里。 各项说明见 触摸与笔。 一开始是关闭的。 → 打开与保存 应用容器：应用在项目文件之外保存了多少内容。">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/zhHans/preferences">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/preferences" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/preferences" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/preferences" hreflang="en" lang="en">English</a></li><li><a href="../fr/preferences" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/preferences" hreflang="zh-Hans" lang="zh-Hans" class="active">简体中文</a></li><li><a href="../zhHant/preferences" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目录"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="未找到结果"><div class="input-wrap"><input type="search" aria-label="搜索" placeholder="搜索"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">简介</a></li><li><a href="start">快速上手</a></li><li><a href="faq">常见问题</a></li><li><a href="screen">界面与面板</a></li><li><strong>工作流程</strong><ul><li><a href="workflow-conte">分镜工作</a></li><li><a href="workflow-layout">设计稿工作</a></li><li><a href="workflow-correction">修正工作</a></li><li><a href="workflow-key">原画工作</a></li></ul></li><li><strong>功能说明</strong><ul><li><strong>绘画</strong><ul><li><a href="tools">工具</a></li><li><a href="brushes">画笔</a></li><li><a href="color">颜色</a></li><li><a href="canvas-view">画布视图</a></li><li><a href="touch-pen">触摸与笔</a></li></ul></li><li><strong>图层</strong><ul><li><a href="layers">图层一览</a></li><li><a href="animation-layers">动画图层</a></li><li><a href="conte-layer">分镜图层</a></li><li><a href="image-layers">图像图层</a></li><li><a href="folders">文件夹</a></li><li><a href="adjustment-layers">调整图层</a></li><li><a href="attach-layers">附属图层</a></li><li><a href="sound-layers">声音（SE）图层</a></li><li><a href="camera-section">Camera · Direction · Transition</a></li><li><a href="effects">效果与变换</a></li><li><a href="layer-labels">颜色标签与镜次</a></li><li><a href="layer-color">图层颜色</a></li><li><a href="onion-skin">洋葱皮</a></li></ul></li><li><strong>时间轴与镜头</strong><ul><li><a href="timeline">时间轴</a></li><li><a href="storyboard">分镜面板</a></li><li><a href="linked-cuts">链接镜头</a></li><li><a href="canvas-size">各镜头的画布尺寸</a></li><li><a href="playback">播放与录音</a></li></ul></li><li><strong>文件与导出</strong><ul><li><a href="files">打开与保存</a></li><li><a href="media-pool">媒体面板与导入</a></li><li><a href="sheets">摄影表 · 分镜用纸 · 卡袋</a></li><li><a href="export">导出</a></li></ul></li><li><strong>设置</strong><ul><li><a href="settings">项目设置</a></li><li class="active"><a aria-current="page" href="preferences">偏好设置</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#输入">输入</a></li><li><a class="section-link" href="#自动保存">自动保存</a></li><li><a class="section-link" href="#音频">音频</a></li><li><a class="section-link" href="#语言">语言</a></li><li><a class="section-link" href="#显示">显示</a></li><li><a class="section-link" href="#系统">系统</a></li><li><a class="section-link" href="#内存">内存</a></li></ul></li><li><a href="shortcuts">快捷键</a></li><li><a href="feedback">发送反馈</a></li></ul></li></ul></li><li><strong>开发者</strong><ul><li><a href="fx-plugins">制作 FX 插件</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="偏好设置"><a href="#偏好设置" class="anchor"><span>偏好设置</span></a></h1>
+<p><strong>设置</strong>（⚙）→ <strong>偏好设置</strong><span data-k="edit-preferences" data-k-paren>(<kbd class="k-pc">Ctrl+K</kbd><kbd class="k-mac">⌘K</kbd>)</span>。这些设置作用于 <strong>这台设备上的整个应用</strong>，不会保存到项目文件里。</p>
+<div class="keys-bars"><div class="keys-switch"><button type="button" data-preset="anicel" aria-pressed="false">Anicel</button><button type="button" data-preset="clipStudio" aria-pressed="true">基于 CLIP STUDIO</button><button type="button" data-preset="tvpaint" aria-pressed="false">基于 TVPaint</button></div><div class="keys-switch"><button type="button" data-keys="pc" aria-pressed="true">Windows</button><button type="button" data-keys="mac" aria-pressed="false">Mac</button></div></div>
+<h2 id="输入"><a href="#输入" class="anchor"><span>输入</span></a></h2>
+<p><img src="img/prefs-input.png" alt="" width="720" height="932"></p>
+<p>各项说明见 <a href="touch-pen">触摸与笔</a>。</p>
+<h2 id="自动保存"><a href="#自动保存" class="anchor"><span>自动保存</span></a></h2>
+<p><img src="img/prefs-autosave.png" alt="" width="720" height="312"></p>
+<ul><li><strong>一开始是关闭的。</strong> → <a href="files">打开与保存</a></li><li><strong>应用容器</strong>：应用在项目文件之外保存了多少内容。</li></ul>
+<h2 id="音频"><a href="#音频" class="anchor"><span>音频</span></a></h2>
+<p><img src="img/prefs-audio.png" alt="" width="720" height="747"></p>
+<ul><li><strong>A/V 偏移</strong>：让画面比声音晚或早显示（用来弥补无线耳机的延迟）。设置时用 <strong>同步检查器</strong> 确认。</li><li><strong>降噪</strong> 是给人声用的 — 录音效时请关闭。</li><li>录音方法见 <a href="playback">播放与录音</a>。</li></ul>
+<h2 id="语言"><a href="#语言" class="anchor"><span>语言</span></a></h2>
+<p><img src="img/prefs-language.png" alt="" width="720" height="168"></p>
+<p><strong>标注语言</strong> 是印在摄影表等交付物上的语言。应用界面用中文，交出的表格照样可以用日语。</p>
+<h2 id="显示"><a href="#显示" class="anchor"><span>显示</span></a></h2>
+<p><img src="img/prefs-display.png" alt="" width="720" height="408"></p>
+<ul><li><strong>外观</strong>：深色 / 浅色。</li><li><strong>光标</strong>：画笔 / 钢笔 / 十字。画笔会显示笔尖的形状。</li><li><strong>无名块的标记</strong>：没有名称的画稿显示的标记（○ 中间画标记1 / ● 中间画标记2）。</li></ul>
+<h2 id="系统"><a href="#系统" class="anchor"><span>系统</span></a></h2>
+<p>显示应用各部分当前的运行方式。某一部分以备用方式运行时，仍然可以用，但通常会慢一些。<strong>GPU</strong> 的选择、<strong>发送使用统计</strong> 和 <strong>外部 FX 插件工作上限</strong> 也在这个标签页里。</p>
+<h2 id="内存"><a href="#内存" class="anchor"><span>内存</span></a></h2>
+<p><img src="img/prefs-memory.png" alt="" width="720" height="708"></p>
+<p><strong>应用配额</strong> 是应用可以使用的内存上限。一开始会按设备自动设定；旁边的按钮可以恢复到这个值。</p>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/zhHans/preferences.md" target="_blank" rel="noopener">编辑此页</a></p>
+</article></section>
+</main>
+<script type="application/json" id="keymap">{"default":"clipStudio","or":{"zhHans":"或"},"keys":{"edit-preferences":{"clipStudio":[["Ctrl+K","⌘K"]],"tvpaint":[["Shift+D","⇧D"]]}}}</script>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

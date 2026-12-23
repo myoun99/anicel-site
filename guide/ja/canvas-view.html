@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>カンバスの表示 — Anicel 使い方</title>
+<meta name="description" content="カンバスの下にあるピルです。場所が足りないと、一部が ⚙ の中に入ります。 ズーム・角度の数値は左右にドラッグすると連続して変わり、鉛筆を押すと直接入力できます。ズームは 10〜1600%。">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/ja/canvas-view">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/canvas-view">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/canvas-view">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/canvas-view">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/canvas-view">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/canvas-view">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/canvas-view">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/canvas-view">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="カンバスの表示 — Anicel 使い方">
+<meta property="og:description" content="カンバスの下にあるピルです。場所が足りないと、一部が ⚙ の中に入ります。 ズーム・角度の数値は左右にドラッグすると連続して変わり、鉛筆を押すと直接入力できます。ズームは 10〜1600%。">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/ja/canvas-view">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/canvas-view" hreflang="ja" lang="ja" class="active">日本語</a></li><li><a href="../ko/canvas-view" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/canvas-view" hreflang="en" lang="en">English</a></li><li><a href="../fr/canvas-view" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/canvas-view" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/canvas-view" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目次"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="見つかりません"><div class="input-wrap"><input type="search" aria-label="検索" placeholder="検索"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">Anicel について</a></li><li><a href="start">はじめて描いてみる</a></li><li><a href="faq">よくある質問</a></li><li><a href="screen">画面とパネル</a></li><li><strong>作業の流れ</strong><ul><li><a href="workflow-conte">絵コンテ作業</a></li><li><a href="workflow-layout">レイアウト作業</a></li><li><a href="workflow-correction">修正作業</a></li><li><a href="workflow-key">原画作業</a></li></ul></li><li><strong>機能の説明</strong><ul><li><strong>描く</strong><ul><li><a href="tools">ツール</a></li><li><a href="brushes">ブラシ</a></li><li><a href="color">色</a></li><li class="active"><a aria-current="page" href="canvas-view">カンバスの表示</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#表示のピル">表示のピル</a></li><li><a class="section-link" href="#手で動かす">手で動かす</a></li><li><a class="section-link" href="#ペーストボード">ペーストボード</a></li><li><a class="section-link" href="#色">色</a></li><li><a class="section-link" href="#カメラビュー">カメラビュー</a></li><li><a class="section-link" href="#カーソル">カーソル</a></li></ul></li><li><a href="touch-pen">タッチとペン</a></li></ul></li><li><strong>レイヤー</strong><ul><li><a href="layers">レイヤーの概要</a></li><li><a href="animation-layers">アニメーションレイヤー</a></li><li><a href="conte-layer">絵コンテレイヤー</a></li><li><a href="image-layers">画像レイヤー</a></li><li><a href="folders">フォルダー</a></li><li><a href="adjustment-layers">調整レイヤー</a></li><li><a href="attach-layers">アタッチレイヤー</a></li><li><a href="sound-layers">サウンド(SE)レイヤー</a></li><li><a href="camera-section">カメラ・ディレクション・トランジション</a></li><li><a href="effects">エフェクトとトランスフォーム</a></li><li><a href="layer-labels">カラーラベルとテイク</a></li><li><a href="layer-color">レイヤーカラー</a></li><li><a href="onion-skin">オニオンスキン</a></li></ul></li><li><strong>タイムラインとカット</strong><ul><li><a href="timeline">タイムライン</a></li><li><a href="storyboard">コンテパネル</a></li><li><a href="linked-cuts">兼用カット</a></li><li><a href="canvas-size">カットごとのカンバスサイズ</a></li><li><a href="playback">再生と録音</a></li></ul></li><li><strong>ファイルと書き出し</strong><ul><li><a href="files">開く・保存</a></li><li><a href="media-pool">メディアパネルとインポート</a></li><li><a href="sheets">タイムシート・コンテ用紙・カット袋</a></li><li><a href="export">書き出し</a></li></ul></li><li><strong>設定</strong><ul><li><a href="settings">プロジェクト設定</a></li><li><a href="preferences">環境設定</a></li><li><a href="shortcuts">ショートカット</a></li><li><a href="feedback">フィードバックを送る</a></li></ul></li></ul></li><li><strong>開発者向け</strong><ul><li><a href="fx-plugins">FX プラグインを作る</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="カンバスの表示"><a href="#カンバスの表示" class="anchor"><span>カンバスの表示</span></a></h1>
+<div class="keys-bars"><div class="keys-switch"><button type="button" data-preset="anicel" aria-pressed="false">Anicel</button><button type="button" data-preset="clipStudio" aria-pressed="true">CLIP STUDIO ベース</button><button type="button" data-preset="tvpaint" aria-pressed="false">TVPaint ベース</button></div><div class="keys-switch"><button type="button" data-keys="pc" aria-pressed="true">Windows</button><button type="button" data-keys="mac" aria-pressed="false">Mac</button></div></div>
+<h2 id="表示のピル"><a href="#表示のピル" class="anchor"><span>表示のピル</span></a></h2>
+<p><img src="img/view-pill.png" alt="" width="1016" height="72"></p>
+<p>カンバスの下にあるピルです。場所が足りないと、一部が <strong>⚙</strong> の中に入ります。</p>
+<table>
+<thead><tr><th></th><th>ボタン</th><th>キー</th></tr></thead>
+<tbody>
+<tr><td><img src="img/icon-canvas-viewport-fit.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>画面に合わせる</td><td><span data-k="canvas-fit"><kbd class="k-pc">Ctrl+0</kbd><kbd class="k-mac">⌘0</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-viewport-reset.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>ズームをリセット（100%）</td><td><span data-k="canvas-reset-view"><kbd class="k-pc">Ctrl+Alt+0</kbd><kbd class="k-mac">⌥⌘0</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-viewport-zoom-out.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>ズームアウト</td><td><span data-k="canvas-zoom-out"><kbd class="k-pc">Ctrl+Numpad Subtract</kbd><kbd class="k-mac">⌘Numpad Subtract</kbd> または <kbd class="k-pc">Ctrl+-</kbd><kbd class="k-mac">⌘-</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-viewport-zoom-in.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>ズームイン</td><td><span data-k="canvas-zoom-in"><kbd class="k-pc">Ctrl+Numpad Add</kbd><kbd class="k-mac">⌘Numpad Add</kbd> または <kbd class="k-pc">Ctrl+;</kbd><kbd class="k-mac">⌘;</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-viewport-rotate-ccw.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>表示を左に回転</td><td><span data-k="canvas-rotate-ccw"><kbd>-</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-viewport-rotate-cw.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>表示を右に回転</td><td><span data-k="canvas-rotate-cw"><kbd>^</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-viewport-rotate-reset.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>傾きをリセット（0°）</td><td><span data-k="canvas-straighten"><kbd class="k-pc">Ctrl+@</kbd><kbd class="k-mac">⌘@</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-viewport-flip.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>表示を左右反転</td><td><span data-k="canvas-flip-horizontal"><kbd class="k-none">—</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-viewport-flip-vertical.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>表示を上下反転</td><td><span data-k="canvas-flip-vertical"><kbd class="k-none">—</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-paper-color-button.png" alt="" width="36" height="36" class="icon" data-no-zoom> <img src="img/icon-canvas-pasteboard-color-button.png" alt="" width="36" height="36" class="icon" data-no-zoom> <img src="img/icon-canvas-backdrop-color-button.png" alt="" width="36" height="36" class="icon" data-no-zoom></td><td><a href="canvas-view#色">カンバスの色・ペーストボードの色・背景の色</a></td><td></td></tr>
+</tbody></table>
+<ul><li>ズーム・角度の数値は左右にドラッグすると連続して変わり、鉛筆を押すと直接入力できます。ズームは 10〜1600%。</li><li>キーと ± は決まった段階(10・25・50・75・100・125・150・200・300・400・800・1600%)に沿って、回転キーは 15° ずつ動きます。マウスホイールはカーソルの位置を基準に拡大・縮小します。</li><li>反転は表示だけを反転します(絵はそのまま)。</li></ul>
+<h2 id="手で動かす"><a href="#手で動かす" class="anchor"><span>手で動かす</span></a></h2>
+<table>
+<thead><tr><th>押したままドラッグ</th><th></th></tr></thead>
+<tbody>
+<tr><td><span data-k="canvas-pan-hold"><kbd>Space</kbd></span></td><td>画面の移動</td></tr>
+<tr><td><span data-k="canvas-rotate-hold"><kbd class="k-pc">Shift+Space</kbd><kbd class="k-mac">⇧Space</kbd></span></td><td>画面の回転</td></tr>
+</tbody></table>
+<ul><li>カンバスの縁のバーをドラッグしても移動します。</li><li>タッチ・ペンの操作は<a href="touch-pen">タッチとペン</a>にあります。</li></ul>
+<h2 id="ペーストボード"><a href="#ペーストボード" class="anchor"><span>ペーストボード</span></a></h2>
+<ul><li>用紙の外側にも描けます。その外側の領域が <strong>ペーストボード</strong> です。書き出すときは用紙のサイズで切り取られます。</li><li><strong>ペーストボードの色</strong> の画面で、使うかどうか(既定は使用)とサイズ(用紙の 1.5倍・2倍・3倍、既定は3倍)を決めます。</li></ul>
+<h2 id="色"><a href="#色" class="anchor"><span>色</span></a></h2>
+<ul><li><strong>カンバスの色</strong>:用紙の地の色(表示用で、絵には入りません)。</li><li><strong>ペーストボードの色</strong>:用紙の外側の色。</li><li><strong>背景の色</strong>:そのさらに外側のウィンドウの色。</li></ul>
+<h2 id="カメラビュー"><a href="#カメラビュー" class="anchor"><span>カメラビュー</span></a></h2>
+<ul><li>タイムラインの再生ボタンの横の <strong>カメラビュー</strong> をオンにすると、カメラフレームの外が暗く隠れます。再生もカメラフレームに合わせて行われます。</li><li>隠す暗さは、カメラ行の不透明度です。→ <a href="camera-section">カメラ・ディレクション・トランジション</a></li></ul>
+<h2 id="カーソル"><a href="#カーソル" class="anchor"><span>カーソル</span></a></h2>
+<ul><li><a href="preferences">環境設定</a> → <strong>表示</strong> で <strong>ブラシ / ペン / 十字</strong> を選びます(既定は十字)。<strong>ブラシ</strong> は、マウスを乗せたときにブラシの先端の形を表示します。</li><li>指で触れているときはカーソルが消えます。</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/ja/canvas-view.md" target="_blank" rel="noopener">このページを編集</a></p>
+</article></section>
+</main>
+<script type="application/json" id="keymap">{"default":"clipStudio","or":{"ja":"または"},"keys":{"canvas-fit":{"clipStudio":[["Ctrl+0","⌘0"]],"tvpaint":[["Shift+V","⇧V"],["Shift+F11","⇧F11"]]},"canvas-reset-view":{"clipStudio":[["Ctrl+Alt+0","⌥⌘0"]],"tvpaint":[["Ctrl+Numpad 0","⌘Numpad 0"]]},"canvas-zoom-out":{"anicel":[["Shift+Q","⇧Q"]],"clipStudio":[["Ctrl+Numpad Subtract","⌘Numpad Subtract"],["Ctrl+-","⌘-"]],"tvpaint":[["\u003c","\u003c"]]},"canvas-zoom-in":{"anicel":[["Shift+E","⇧E"]],"clipStudio":[["Ctrl+Numpad Add","⌘Numpad Add"],["Ctrl+;","⌘;"]],"tvpaint":[[">",">"]]},"canvas-rotate-ccw":{"anicel":[["R","R"]],"clipStudio":[["-","-"]],"tvpaint":[["Shift+Page Up","⇧Page Up"]]},"canvas-rotate-cw":{"anicel":[["Shift+R","⇧R"]],"clipStudio":[["^","^"]],"tvpaint":[["Shift+Page Down","⇧Page Down"]]},"canvas-straighten":{"clipStudio":[["Ctrl+@","⌘@"]],"tvpaint":[["Insert","Insert"]]},"canvas-flip-horizontal":{"anicel":[["H","H"]],"tvpaint":[["[","["]]},"canvas-flip-vertical":{"tvpaint":[["]","]"]]},"canvas-pan-hold":{"anicel":[["Space","Space"]],"clipStudio":[["Space","Space"]],"tvpaint":[["Alt","⌥"]]},"canvas-rotate-hold":{"anicel":[["Shift+Space","⇧Space"]],"clipStudio":[["Shift+Space","⇧Space"]],"tvpaint":[["Ctrl+Alt","⌥⌘"]]}}}</script>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FX プラグインを作る — Anicel 使い方</title>
+<meta name="description" content="エフェクトは自分で作って Anicel に足せます。プラグインは WGSL…">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/ja/fx-plugins">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/fx-plugins">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/fx-plugins">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/fx-plugins">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/fx-plugins">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/fx-plugins">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/fx-plugins">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/fx-plugins">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="FX プラグインを作る — Anicel 使い方">
+<meta property="og:description" content="エフェクトは自分で作って Anicel に足せます。プラグインは WGSL…">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/ja/fx-plugins">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/fx-plugins" hreflang="ja" lang="ja" class="active">日本語</a></li><li><a href="../ko/fx-plugins" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/fx-plugins" hreflang="en" lang="en">English</a></li><li><a href="../fr/fx-plugins" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/fx-plugins" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/fx-plugins" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目次"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="見つかりません"><div class="input-wrap"><input type="search" aria-label="検索" placeholder="検索"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">Anicel について</a></li><li><a href="start">はじめて描いてみる</a></li><li><a href="faq">よくある質問</a></li><li><a href="screen">画面とパネル</a></li><li><strong>作業の流れ</strong><ul><li><a href="workflow-conte">絵コンテ作業</a></li><li><a href="workflow-layout">レイアウト作業</a></li><li><a href="workflow-correction">修正作業</a></li><li><a href="workflow-key">原画作業</a></li></ul></li><li><strong>機能の説明</strong><ul><li><strong>描く</strong><ul><li><a href="tools">ツール</a></li><li><a href="brushes">ブラシ</a></li><li><a href="color">色</a></li><li><a href="canvas-view">カンバスの表示</a></li><li><a href="touch-pen">タッチとペン</a></li></ul></li><li><strong>レイヤー</strong><ul><li><a href="layers">レイヤーの概要</a></li><li><a href="animation-layers">アニメーションレイヤー</a></li><li><a href="conte-layer">絵コンテレイヤー</a></li><li><a href="image-layers">画像レイヤー</a></li><li><a href="folders">フォルダー</a></li><li><a href="adjustment-layers">調整レイヤー</a></li><li><a href="attach-layers">アタッチレイヤー</a></li><li><a href="sound-layers">サウンド(SE)レイヤー</a></li><li><a href="camera-section">カメラ・ディレクション・トランジション</a></li><li><a href="effects">エフェクトとトランスフォーム</a></li><li><a href="layer-labels">カラーラベルとテイク</a></li><li><a href="layer-color">レイヤーカラー</a></li><li><a href="onion-skin">オニオンスキン</a></li></ul></li><li><strong>タイムラインとカット</strong><ul><li><a href="timeline">タイムライン</a></li><li><a href="storyboard">コンテパネル</a></li><li><a href="linked-cuts">兼用カット</a></li><li><a href="canvas-size">カットごとのカンバスサイズ</a></li><li><a href="playback">再生と録音</a></li></ul></li><li><strong>ファイルと書き出し</strong><ul><li><a href="files">開く・保存</a></li><li><a href="media-pool">メディアパネルとインポート</a></li><li><a href="sheets">タイムシート・コンテ用紙・カット袋</a></li><li><a href="export">書き出し</a></li></ul></li><li><strong>設定</strong><ul><li><a href="settings">プロジェクト設定</a></li><li><a href="preferences">環境設定</a></li><li><a href="shortcuts">ショートカット</a></li><li><a href="feedback">フィードバックを送る</a></li></ul></li></ul></li><li><strong>開発者向け</strong><ul><li class="active"><a aria-current="page" href="fx-plugins">FX プラグインを作る</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#sdk">SDK</a></li><li><a class="section-link" href="#作り方">作り方</a></li><li><a class="section-link" href="#仕様の版">仕様の版</a></li></ul></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="fx-プラグインを作る"><a href="#fx-プラグインを作る" class="anchor"><span>FX プラグインを作る</span></a></h1>
+<p>エフェクトは自分で作って Anicel に足せます。プラグインは WGSL のコンピュートシェーダーひとつ(<code>plugin.wgsl</code>)と、その説明(<code>plugin.json</code>)を <code>.anifx</code> にまとめたものです。Anicel はどの端末でも GPU で、整数だけで動かすので、Windows・Mac・Linux・Android・iPad・iPhone で同じ絵になります。</p>
+<h2 id="sdk"><a href="#sdk" class="anchor"><span>SDK</span></a></h2>
+<table>
+<thead><tr><th></th><th></th></tr></thead>
+<tbody>
+<tr><td>ソース</td><td><a href="https://github.com/myoun99/anicel-fx-sdk" target="_blank" rel="noopener">github.com/myoun99/anicel-fx-sdk</a>(MIT)</td></tr>
+<tr><td>ダウンロード</td><td><a href="https://github.com/myoun99/anicel-fx-sdk/archive/refs/tags/v2.4.0.zip" target="_blank" rel="noopener">anicel-fx-sdk-2.4.0.zip</a> — 今の Anicel が読む版</td></tr>
+</tbody></table>
+<ul><li><strong><code>anicel-fx</code></strong> コマンド(<code>check</code>・<code>pack</code>)。Anicel 自身と同じソースでシェーダーをチェックするので、Anicel が受け付けないものを同じ言葉で知らせます。</li><li>例が七つ — Invert・Shadow・Box blur・Fill from a layer・Iris・Blink・Shared box blur。七つで Anicel が渡す関数をすべて呼び、値の種類をすべて読みます。例のフォルダーをコピーして始めます。</li><li>書き方(Anicel が用意する関数・値の形・決まりごと)は SDK の README に、仕様の全文は <code>fx_wgsl</code> のドキュメントにあります。</li></ul>
+<h2 id="作り方"><a href="#作り方" class="anchor"><span>作り方</span></a></h2>
+<ol><li>Rust 1.88 以上を入れます(<a href="https://rustup.rs" target="_blank" rel="noopener">rustup</a>)。</li><li>zip を展開したフォルダーで、コマンドを入れます。</li></ol>
+<pre data-lang="sh"><code class="lang-sh">cargo install --path anicel_fx</code></pre>
+<ol start="3"><li>チェックして、まとめます。</li></ol>
+<pre data-lang="sh"><code class="lang-sh">anicel-fx check anicel_fx/examples/shadow
+anicel-fx pack anicel_fx/examples/shadow</code></pre>
+<p><code>shadow.anifx</code> ができます。</p>
+<ol start="4"><li>Anicel で開くと <strong>FXプラグインをインストール</strong> の画面が出ます — <a href="effects">エフェクトとトランスフォーム</a>。</li></ol>
+<h2 id="仕様の版"><a href="#仕様の版" class="anchor"><span>仕様の版</span></a></h2>
+<p>この SDK は仕様 2 です。<code>anicel_spends</code> を呼ぶプラグインは Anicel 1.0.1 から、呼ばないプラグインは 1.0.0 から読めます。どの Anicel から読めるかは <code>anicel-fx check</code> が教えます。</p>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/ja/fx-plugins.md" target="_blank" rel="noopener">このページを編集</a></p>
+</article></section>
+</main>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

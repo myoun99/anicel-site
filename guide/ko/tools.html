@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>도구 — Anicel 사용법</title>
+<meta name="description" content="캔버스 왼쪽의 세로 막대입니다. 도구를 고르면 도구 라이브러리(종류)와 도구 설정(값)이 그 도구의 것으로 바뀝니다. 도구 버튼은 마지막에 쓴 종류로 다시 열립니다.">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/ko/tools">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/tools">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/tools">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/tools">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/tools">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/tools">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/tools">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/tools">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="도구 — Anicel 사용법">
+<meta property="og:description" content="캔버스 왼쪽의 세로 막대입니다. 도구를 고르면 도구 라이브러리(종류)와 도구 설정(값)이 그 도구의 것으로 바뀝니다. 도구 버튼은 마지막에 쓴 종류로 다시 열립니다.">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/ko/tools">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/tools" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/tools" hreflang="ko" lang="ko" class="active">한국어</a></li><li><a href="../en/tools" hreflang="en" lang="en">English</a></li><li><a href="../fr/tools" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/tools" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/tools" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="목차"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="결과 없음"><div class="input-wrap"><input type="search" aria-label="검색" placeholder="검색"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">소개</a></li><li><a href="start">처음 그려 보기</a></li><li><a href="faq">자주 묻는 것</a></li><li><a href="screen">화면과 패널</a></li><li><strong>작업 순서</strong><ul><li><a href="workflow-conte">콘티 작업</a></li><li><a href="workflow-layout">레이아웃 작업</a></li><li><a href="workflow-correction">수정 작업</a></li><li><a href="workflow-key">원화 작업</a></li></ul></li><li><strong>기능 설명</strong><ul><li><strong>그리기</strong><ul><li class="active"><a aria-current="page" href="tools">도구</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#브러시">브러시</a></li><li><a class="section-link" href="#지우개">지우개</a></li><li><a class="section-link" href="#스포이트">스포이트</a></li><li><a class="section-link" href="#채우기">채우기</a></li><li><a class="section-link" href="#텍스트">텍스트</a></li><li><a class="section-link" href="#도형">도형</a></li><li><a class="section-link" href="#가이드">가이드</a></li><li><a class="section-link" href="#선택">선택</a></li><li><a class="section-link" href="#변형">변형</a></li><li><a class="section-link" href="#잘라내기">잘라내기</a></li><li><a class="section-link" href="#확정과-취소">확정과 취소</a></li></ul></li><li><a href="brushes">브러시</a></li><li><a href="color">색</a></li><li><a href="canvas-view">캔버스 보기</a></li><li><a href="touch-pen">터치와 펜</a></li></ul></li><li><strong>레이어</strong><ul><li><a href="layers">레이어 한눈에</a></li><li><a href="animation-layers">애니메이션 레이어</a></li><li><a href="conte-layer">콘티 레이어</a></li><li><a href="image-layers">이미지 레이어</a></li><li><a href="folders">폴더</a></li><li><a href="adjustment-layers">조정 레이어</a></li><li><a href="attach-layers">어태치 레이어</a></li><li><a href="sound-layers">사운드(SE) 레이어</a></li><li><a href="camera-section">카메라 · 디렉션 · 트랜지션</a></li><li><a href="effects">이펙트와 변형</a></li><li><a href="layer-labels">색 라벨과 테이크</a></li><li><a href="layer-color">레이어 컬러</a></li><li><a href="onion-skin">어니언 스킨</a></li></ul></li><li><strong>타임라인과 컷</strong><ul><li><a href="timeline">타임라인</a></li><li><a href="storyboard">콘티 패널</a></li><li><a href="linked-cuts">겸용컷</a></li><li><a href="canvas-size">컷별 캔버스 크기</a></li><li><a href="playback">재생과 녹음</a></li></ul></li><li><strong>파일과 출력</strong><ul><li><a href="files">열기와 저장</a></li><li><a href="media-pool">미디어 패널과 임포트</a></li><li><a href="sheets">타임시트 · 콘티 용지 · 컷 봉투</a></li><li><a href="export">출력</a></li></ul></li><li><strong>설정</strong><ul><li><a href="settings">프로젝트 설정</a></li><li><a href="preferences">환경설정</a></li><li><a href="shortcuts">단축키</a></li><li><a href="feedback">의견 보내기</a></li></ul></li></ul></li><li><strong>개발자용</strong><ul><li><a href="fx-plugins">FX 플러그인 만들기</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="도구"><a href="#도구" class="anchor"><span>도구</span></a></h1>
+<p>캔버스 왼쪽의 세로 막대입니다.</p>
+<div class="keys-bars"><div class="keys-switch"><button type="button" data-preset="anicel" aria-pressed="false">Anicel</button><button type="button" data-preset="clipStudio" aria-pressed="true">클립 스튜디오 기반</button><button type="button" data-preset="tvpaint" aria-pressed="false">TVPaint 기반</button></div><div class="keys-switch"><button type="button" data-keys="pc" aria-pressed="true">Windows</button><button type="button" data-keys="mac" aria-pressed="false">Mac</button></div></div>
+<table>
+<thead><tr><th></th><th>버튼</th><th>키</th></tr></thead>
+<tbody>
+<tr><td><img src="img/icon-undo-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td>실행 취소</td><td><span data-k="edit-undo"><kbd class="k-pc">Ctrl+Z</kbd><kbd class="k-mac">⌘Z</kbd></span></td></tr>
+<tr><td><img src="img/icon-redo-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td>다시 실행</td><td><span data-k="edit-redo"><kbd class="k-pc">Ctrl+Y</kbd><kbd class="k-mac">⌘Y</kbd> 또는 <kbd class="k-pc">Ctrl+Shift+Z</kbd><kbd class="k-mac">⇧⌘Z</kbd></span></td></tr>
+<tr><td><img src="img/icon-rail-onion-skin-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="onion-skin">어니언 스킨 켜기/끄기</a></td><td><span data-k="onion-skin-toggle"><kbd class="k-pc">Ctrl+L</kbd><kbd class="k-mac">⌘L</kbd></span></td></tr>
+<tr><td><img src="img/icon-rail-deselect-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td>선택 해제</td><td><span data-k="selection-deselect"><kbd class="k-pc">Ctrl+D</kbd><kbd class="k-mac">⌘D</kbd></span></td></tr>
+<tr><td><img src="img/icon-rail-confirm-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="tools#확정과-취소">확정</a></td><td><span data-k="edit-confirm"><kbd class="k-pc">Enter</kbd><kbd class="k-mac">↩</kbd></span></td></tr>
+<tr><td><img src="img/icon-rail-visibility-solo-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td>활성 레이어 솔로</td><td><span data-k="layer-visibility-solo"><kbd>=</kbd></span></td></tr>
+<tr><td><img src="img/icon-tool-brush-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="tools#브러시">브러시</a></td><td><span data-k="tool-brush"><kbd>B</kbd> 또는 <kbd>P</kbd></span></td></tr>
+<tr><td><img src="img/icon-tool-eraser-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="tools#지우개">지우개</a></td><td><span data-k="tool-eraser"><kbd>E</kbd></span></td></tr>
+<tr><td><img src="img/icon-tool-eyedropper-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="tools#스포이트">스포이트</a></td><td><span data-k="tool-eyedropper"><kbd>I</kbd></span></td></tr>
+<tr><td><img src="img/icon-tool-fill-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="tools#채우기">채우기</a></td><td><span data-k="tool-fill"><kbd>G</kbd></span></td></tr>
+<tr><td><img src="img/icon-tool-text-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="tools#텍스트">텍스트</a></td><td><span data-k="tool-text"><kbd>T</kbd></span></td></tr>
+<tr><td><img src="img/icon-tool-shape-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="tools#도형">도형</a></td><td><span data-k="tool-shape"><kbd>U</kbd></span></td></tr>
+<tr><td><img src="img/icon-tool-guide-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="tools#가이드">가이드</a></td><td><span data-k="tool-guide"><kbd class="k-none">—</kbd></span></td></tr>
+<tr><td><img src="img/icon-tool-select-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="tools#선택">선택</a></td><td><span data-k="tool-select"><kbd>M</kbd></span></td></tr>
+<tr><td><img src="img/icon-tool-move-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="tools#변형">변형</a></td><td><span data-k="tool-transform-normal"><kbd class="k-pc">Ctrl+T</kbd><kbd class="k-mac">⌘T</kbd></span></td></tr>
+<tr><td><img src="img/icon-tool-cut-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="tools#잘라내기">잘라내기</a></td><td><span data-k="tool-cut"><kbd class="k-none">—</kbd></span></td></tr>
+</tbody></table>
+<p>도구를 고르면 <strong>도구 라이브러리</strong>(종류)와 <strong>도구 설정</strong>(값)이 그 도구의 것으로 바뀝니다. 도구 버튼은 마지막에 쓴 종류로 다시 열립니다.</p>
+<h2 id="브러시"><a href="#브러시" class="anchor"><span>브러시</span></a></h2>
+<table>
+<thead><tr><th>도구 라이브러리</th><th>도구 설정</th></tr></thead>
+<tbody>
+<tr><td><img src="img/tool-brush-library.png" alt="" width="656" height="640" class="panel"></td><td><img src="img/tool-brush-settings.png" alt="" width="656" height="640" class="panel"></td></tr>
+</tbody></table>
+<ul><li>크기 · 불투명도 · 합성 모드는 캔버스 왼쪽 가장자리의 세로 알약에서 바꿉니다. 브러시를 만들고 고치는 법 → <a href="brushes">브러시</a></li></ul>
+<table>
+<thead><tr><th>동작</th><th>키</th></tr></thead>
+<tbody>
+<tr><td>45° 단위로 곧게(긋는 동안)</td><td><kbd class="k-pc">Shift</kbd><kbd class="k-mac">⇧</kbd></td></tr>
+<tr><td>직전 획의 끝에서 직선(누르는 동안 찍기)</td><td><span data-k="canvas-line-hold"><kbd>V</kbd></span></td></tr>
+</tbody></table>
+<h2 id="지우개"><a href="#지우개" class="anchor"><span>지우개</span></a></h2>
+<ul><li>도구 라이브러리 · 도구 설정은 <a href="tools#브러시">브러시</a>와 같습니다. 고른 브러시 · 크기는 따로 기억합니다.</li></ul>
+<h2 id="스포이트"><a href="#스포이트" class="anchor"><span>스포이트</span></a></h2>
+<table>
+<thead><tr><th>도구 설정</th></tr></thead>
+<tbody>
+<tr><td><img src="img/tool-eyedropper-settings.png" alt="" width="656" height="640" class="panel"></td></tr>
+</tbody></table>
+<ul><li>다른 도구를 쓰는 중에도 <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> 를 누르고 있으면 스포이트가 됩니다.</li></ul>
+<h2 id="채우기"><a href="#채우기" class="anchor"><span>채우기</span></a></h2>
+<table>
+<thead><tr><th>도구 라이브러리</th><th>도구 설정</th></tr></thead>
+<tbody>
+<tr><td><img src="img/tool-fill-library.png" alt="" width="656" height="640" class="panel"></td><td><img src="img/tool-fill-settings.png" alt="" width="656" height="714" class="panel"></td></tr>
+</tbody></table>
+<ul><li><strong>펼치기</strong> — 칠한 영역을 넓혀 선 밑까지 메웁니다.</li><li><strong>틈 메우기</strong> — 선이 조금 끊겨 있어도 막힌 것으로 봅니다.</li><li><strong>캔버스 밖도 채우기</strong> — 켜면 캔버스 가장자리에 걸친 영역이 캔버스 밖까지 칠해집니다. 캔버스 밖에서 막혀 있지 않은 영역은 칠하지 않습니다.</li><li><strong>연속 채우기</strong> — 누른 채 끌면 지나간 영역을 모두 채웁니다.</li><li><strong>그라데이션</strong> — 켜면 영역을 그라데이션으로 채웁니다.</li></ul>
+<h2 id="텍스트"><a href="#텍스트" class="anchor"><span>텍스트</span></a></h2>
+<table>
+<thead><tr><th>도구 설정</th></tr></thead>
+<tbody>
+<tr><td><img src="img/tool-text-settings.png" alt="" width="656" height="1006" class="panel"></td></tr>
+</tbody></table>
+<ul><li>누르면 그 자리에 글자, 끌면 그 너비의 글상자. 있는 글자를 누르면 다시 고칩니다.</li><li>글자는 <strong>그 칸의 그림 안에</strong> 들어갑니다(텍스트 레이어가 따로 없습니다).</li><li><strong>글꼴 파일 가져오기</strong>(.ttf · .otf · .ttc)로 넣은 글꼴은 프로젝트 파일과 함께 다닙니다.</li></ul>
+<h2 id="도형"><a href="#도형" class="anchor"><span>도형</span></a></h2>
+<table>
+<thead><tr><th>도구 라이브러리</th><th>도구 설정</th></tr></thead>
+<tbody>
+<tr><td><img src="img/tool-shape-library.png" alt="" width="656" height="640" class="panel"></td><td><img src="img/tool-shape-settings.png" alt="" width="656" height="640" class="panel"></td></tr>
+</tbody></table>
+<ul><li>지금 브러시로 그려집니다. <kbd class="k-pc">Shift</kbd><kbd class="k-mac">⇧</kbd> 를 누르면 <strong>비율 고정</strong> 이 반대로 됩니다.</li></ul>
+<h2 id="가이드"><a href="#가이드" class="anchor"><span>가이드</span></a></h2>
+<table>
+<thead><tr><th>도구 라이브러리</th><th>도구 설정</th></tr></thead>
+<tbody>
+<tr><td><img src="img/tool-guide-library.png" alt="" width="656" height="640" class="panel"></td><td><img src="img/tool-guide-settings.png" alt="" width="656" height="1006" class="panel"></td></tr>
+</tbody></table>
+<ul><li><strong>컷마다</strong> 따로 갖습니다. 대칭 가이드는 하나만, 퍼스 가이드는 여럿이 함께 작용합니다.</li><li>캔버스 위 손잡이를 끌어 원점 · 각도 · 소실점 · 아이레벨을 옮깁니다.</li><li>도구 라이브러리의 가이드 행에서 색과 불투명도를 바꿉니다. 다른 도구로 옮겨도 선은 그대로입니다.</li><li>퍼스 가이드의 도구 설정에서 아이레벨의 표시 · 색 · 위치와, 소실점마다 위치 · 선 밀도(최대 192)를 정합니다.</li></ul>
+<h2 id="선택"><a href="#선택" class="anchor"><span>선택</span></a></h2>
+<table>
+<thead><tr><th>도구 라이브러리</th><th>도구 설정</th></tr></thead>
+<tbody>
+<tr><td><img src="img/tool-select-library.png" alt="" width="656" height="640" class="panel"></td><td><img src="img/tool-select-settings.png" alt="" width="656" height="640" class="panel"></td></tr>
+</tbody></table>
+<table>
+<thead><tr><th>키</th><th>모드</th></tr></thead>
+<tbody>
+<tr><td>누를 때 <kbd class="k-pc">Shift</kbd><kbd class="k-mac">⇧</kbd></td><td>추가</td></tr>
+<tr><td>끌기 시작한 뒤 <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd>(뗄 때까지)</td><td>삭제</td></tr>
+<tr><td>둘 다</td><td>선택중(겹친 곳만)</td></tr>
+</tbody></table>
+<ul><li>끄는 동안의 키는 <strong>설정</strong>(⚙) → <strong>키보드 단축키</strong> 의 <strong>도구 수정자</strong> 에서 바꿉니다. <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> 처럼 캔버스(이동 · 스포이트)에서도 쓰는 키는, 누르기 전에 쥐면 캔버스의 것이고 끄는 도중에 누르면 도구의 것입니다.</li><li>다각형은 첫 점을 누르거나 <span data-k="edit-confirm"><kbd class="k-pc">Enter</kbd><kbd class="k-mac">↩</kbd></span> 로 닫습니다. 끌지 않고 한 번 누르면 선택이 풀립니다.</li><li>선택은 다른 칸 · 다른 레이어로 옮겨 가도 남습니다.</li><li>선택을 끝내면 선택 아래 알약에 <strong>선택 해제</strong> · <strong>캔버스 안 선택 반전</strong> · <strong>캔버스 밖도 선택 반전</strong> · <strong>안티앨리어스</strong> 버튼이 섭니다.</li></ul>
+<h2 id="변형"><a href="#변형" class="anchor"><span>변형</span></a></h2>
+<table>
+<thead><tr><th>도구 라이브러리</th><th>도구 설정</th></tr></thead>
+<tbody>
+<tr><td><img src="img/tool-move-library.png" alt="" width="656" height="640" class="panel"></td><td><img src="img/tool-move-settings.png" alt="" width="656" height="856" class="panel"></td></tr>
+</tbody></table>
+<table>
+<thead><tr><th>방식</th><th>키</th></tr></thead>
+<tbody>
+<tr><td>일반 변형</td><td><span data-k="tool-transform-normal"><kbd class="k-pc">Ctrl+T</kbd><kbd class="k-mac">⌘T</kbd></span></td></tr>
+<tr><td>자유 변형</td><td><span data-k="tool-transform-free"><kbd class="k-pc">Ctrl+Shift+T</kbd><kbd class="k-mac">⇧⌘T</kbd></span></td></tr>
+</tbody></table>
+<ul><li>상자 안을 끌면 이동, 밖은 회전, 모서리는 크기(끄는 도중 <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> = 반대쪽 모서리 기준), 변 가운데는 한 방향 크기.</li><li>선택이 없으면 그림 전체가 변형됩니다.</li><li>타임라인에서 <strong>여러 칸 · 여러 레이어</strong> 를 고른 채 변형하면 고른 범위의 모든 그림에 같은 변형이 들어갑니다(숨긴 레이어 · 빈 칸은 건너뜁니다).</li><li>변형 도구를 들면 상자 아래 알약에 <strong>안티앨리어스</strong> · <strong>좌우 반전</strong> · <strong>상하 반전</strong> · ✓(<strong>적용</strong>) · ✕(<strong>취소</strong>) 버튼이 섭니다.</li></ul>
+<h2 id="잘라내기"><a href="#잘라내기" class="anchor"><span>잘라내기</span></a></h2>
+<table>
+<thead><tr><th>도구 라이브러리</th><th>도구 설정</th></tr></thead>
+<tbody>
+<tr><td><img src="img/tool-cut-library.png" alt="" width="656" height="646" class="panel"></td><td><img src="img/tool-cut-settings.png" alt="" width="656" height="640" class="panel"></td></tr>
+</tbody></table>
+<ul><li>둘러싼 부분을 떼어 들고 옮깁니다. <strong>원본 삭제</strong> 를 끄면 복사가 됩니다. <strong>참조</strong> 에서 대상을 <strong>표시</strong> / <strong>레이어</strong> 로 고릅니다.</li><li><strong>스탬프</strong> — 든 그림을 누르면 한 번, 끌면 이어서 찍습니다. 끌 때 찍히는 사이는 도구 설정의 <strong>간격</strong>(든 그림 크기에 대한 %, 처음은 100%)입니다. <strong>팁으로 등록</strong> 하면 브러시 끝이 됩니다.</li></ul>
+<h2 id="확정과-취소"><a href="#확정과-취소" class="anchor"><span>확정과 취소</span></a></h2>
+<table>
+<thead><tr><th></th><th>키</th></tr></thead>
+<tbody>
+<tr><td>확정 <img src="img/icon-rail-confirm-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><span data-k="edit-confirm"><kbd class="k-pc">Enter</kbd><kbd class="k-mac">↩</kbd></span></td></tr>
+<tr><td>취소</td><td><span data-k="selection-transform-cancel"><kbd class="k-pc">Escape</kbd><kbd class="k-mac">⎋</kbd></span></td></tr>
+</tbody></table>
+<ul><li>적용 전에는 실행 취소가 한 동작씩, 적용 후에는 변형 전체가 한 번에 되돌아갑니다.</li><li>다른 도구로 바꾸면 열려 있던 변형은 적용됩니다.</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/ko/tools.md" target="_blank" rel="noopener">이 페이지 편집</a></p>
+</article></section>
+</main>
+<script type="application/json" id="keymap">{"default":"clipStudio","or":{"ko":"또는"},"keys":{"edit-undo":{"anicel":[["Ctrl+Z","⌘Z"]],"clipStudio":[["Ctrl+Z","⌘Z"]],"tvpaint":[["Ctrl+Z","⌘Z"],["U","U"]]},"edit-redo":{"anicel":[["Ctrl+Shift+Z","⇧⌘Z"]],"clipStudio":[["Ctrl+Y","⌘Y"],["Ctrl+Shift+Z","⇧⌘Z"]],"tvpaint":[["Ctrl+Y","⌘Y"],["Shift+U","⇧U"]]},"onion-skin-toggle":{"anicel":[["T","T"]],"clipStudio":[["Ctrl+L","⌘L"]],"tvpaint":[["Ctrl+L","⌘L"]]},"selection-deselect":{"anicel":[["Ctrl+D","⌘D"]],"clipStudio":[["Ctrl+D","⌘D"]],"tvpaint":[["Ctrl+D","⌘D"]]},"edit-confirm":{"anicel":[["Enter","↩"],["Numpad Enter","Numpad Enter"]],"clipStudio":[["Enter","↩"]],"tvpaint":[["Enter","↩"]]},"layer-visibility-solo":{"anicel":[["Q","Q"]],"clipStudio":[["=","="]],"tvpaint":[["=","="]]},"tool-brush":{"anicel":[["B","B"]],"clipStudio":[["B","B"],["P","P"]],"tvpaint":[["D","D"]]},"tool-eraser":{"anicel":[["E","E"]],"clipStudio":[["E","E"]],"tvpaint":[["E","E"]]},"tool-eyedropper":{"anicel":[["I","I"]],"clipStudio":[["I","I"]],"tvpaint":[[";",";"]]},"tool-fill":{"clipStudio":[["G","G"]],"tvpaint":[["G","G"]]},"tool-text":{"clipStudio":[["T","T"]],"tvpaint":[["T","T"]]},"tool-shape":{"clipStudio":[["U","U"]]},"tool-guide":{"anicel":[["G","G"]]},"tool-select":{"clipStudio":[["M","M"]],"tvpaint":[["M","M"]]},"tool-transform-normal":{"anicel":[["Ctrl+T","⌘T"]],"clipStudio":[["Ctrl+T","⌘T"]],"tvpaint":[["Ctrl+T","⌘T"]]},"tool-cut":{"tvpaint":[["B","B"]]},"canvas-line-hold":{"anicel":[["V","V"]],"clipStudio":[["V","V"]],"tvpaint":[["V","V"]]},"tool-transform-free":{"anicel":[["Ctrl+Y","⌘Y"]],"clipStudio":[["Ctrl+Shift+T","⇧⌘T"]],"tvpaint":[["Ctrl+Shift+T","⇧⌘T"]]},"selection-transform-cancel":{"anicel":[["Escape","⎋"]],"clipStudio":[["Escape","⎋"]],"tvpaint":[["Escape","⎋"]]}}}</script>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

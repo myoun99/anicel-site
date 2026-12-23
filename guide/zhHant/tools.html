@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>工具 — Anicel 使用指南</title>
+<meta name="description" content="畫布左側的豎條。 選取一個工具後，工具庫（它的種類）和 工具設定（它的數值）會換成這個工具的內容。工具按鈕會以您上次用過的種類重新開啟。 大小 · 不透明度…">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/zhHant/tools">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/tools">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/tools">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/tools">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/tools">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/tools">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/tools">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/tools">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="工具 — Anicel 使用指南">
+<meta property="og:description" content="畫布左側的豎條。 選取一個工具後，工具庫（它的種類）和 工具設定（它的數值）會換成這個工具的內容。工具按鈕會以您上次用過的種類重新開啟。 大小 · 不透明度…">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/zhHant/tools">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/tools" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/tools" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/tools" hreflang="en" lang="en">English</a></li><li><a href="../fr/tools" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/tools" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/tools" hreflang="zh-Hant" lang="zh-Hant" class="active">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目錄"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="找不到結果"><div class="input-wrap"><input type="search" aria-label="搜尋" placeholder="搜尋"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">簡介</a></li><li><a href="start">快速上手</a></li><li><a href="faq">常見問題</a></li><li><a href="screen">介面與面板</a></li><li><strong>工作流程</strong><ul><li><a href="workflow-conte">分鏡工作</a></li><li><a href="workflow-layout">設計稿工作</a></li><li><a href="workflow-correction">修正工作</a></li><li><a href="workflow-key">原畫工作</a></li></ul></li><li><strong>功能說明</strong><ul><li><strong>繪畫</strong><ul><li class="active"><a aria-current="page" href="tools">工具</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#筆刷">筆刷</a></li><li><a class="section-link" href="#橡皮">橡皮</a></li><li><a class="section-link" href="#滴管">滴管</a></li><li><a class="section-link" href="#填充">填充</a></li><li><a class="section-link" href="#文字">文字</a></li><li><a class="section-link" href="#形狀">形狀</a></li><li><a class="section-link" href="#參考線">參考線</a></li><li><a class="section-link" href="#選擇">選擇</a></li><li><a class="section-link" href="#變形">變形</a></li><li><a class="section-link" href="#裁切">裁切</a></li><li><a class="section-link" href="#確認與取消">確認與取消</a></li></ul></li><li><a href="brushes">筆刷</a></li><li><a href="color">顏色</a></li><li><a href="canvas-view">畫布檢視</a></li><li><a href="touch-pen">觸控與筆</a></li></ul></li><li><strong>圖層</strong><ul><li><a href="layers">圖層一覽</a></li><li><a href="animation-layers">動畫圖層</a></li><li><a href="conte-layer">分鏡圖層</a></li><li><a href="image-layers">影像圖層</a></li><li><a href="folders">資料夾</a></li><li><a href="adjustment-layers">調整圖層</a></li><li><a href="attach-layers">附屬圖層</a></li><li><a href="sound-layers">聲音（SE）圖層</a></li><li><a href="camera-section">Camera · Direction · Transition</a></li><li><a href="effects">效果與變形</a></li><li><a href="layer-labels">顏色標籤與鏡次</a></li><li><a href="layer-color">圖層顏色</a></li><li><a href="onion-skin">洋蔥皮</a></li></ul></li><li><strong>時間軸與鏡頭</strong><ul><li><a href="timeline">時間軸</a></li><li><a href="storyboard">分鏡面板</a></li><li><a href="linked-cuts">連結鏡頭</a></li><li><a href="canvas-size">各鏡頭的畫布尺寸</a></li><li><a href="playback">播放與錄音</a></li></ul></li><li><strong>檔案與匯出</strong><ul><li><a href="files">開啟與儲存</a></li><li><a href="media-pool">媒體面板與匯入</a></li><li><a href="sheets">攝影表 · 分鏡用紙 · 卡袋</a></li><li><a href="export">匯出</a></li></ul></li><li><strong>設定</strong><ul><li><a href="settings">專案設定</a></li><li><a href="preferences">偏好設定</a></li><li><a href="shortcuts">快速鍵</a></li><li><a href="feedback">傳送意見回饋</a></li></ul></li></ul></li><li><strong>開發者</strong><ul><li><a href="fx-plugins">製作 FX 外掛程式</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="工具"><a href="#工具" class="anchor"><span>工具</span></a></h1>
+<p>畫布左側的豎條。</p>
+<div class="keys-bars"><div class="keys-switch"><button type="button" data-preset="anicel" aria-pressed="false">Anicel</button><button type="button" data-preset="clipStudio" aria-pressed="true">基於 CLIP STUDIO</button><button type="button" data-preset="tvpaint" aria-pressed="false">基於 TVPaint</button></div><div class="keys-switch"><button type="button" data-keys="pc" aria-pressed="true">Windows</button><button type="button" data-keys="mac" aria-pressed="false">Mac</button></div></div>
+<table>
+<thead><tr><th></th><th>按鈕</th><th>按鍵</th></tr></thead>
+<tbody>
+<tr><td><img src="img/icon-undo-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td>復原</td><td><span data-k="edit-undo"><kbd class="k-pc">Ctrl+Z</kbd><kbd class="k-mac">⌘Z</kbd></span></td></tr>
+<tr><td><img src="img/icon-redo-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td>重做</td><td><span data-k="edit-redo"><kbd class="k-pc">Ctrl+Y</kbd><kbd class="k-mac">⌘Y</kbd> 或 <kbd class="k-pc">Ctrl+Shift+Z</kbd><kbd class="k-mac">⇧⌘Z</kbd></span></td></tr>
+<tr><td><img src="img/icon-rail-onion-skin-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="onion-skin">切換洋蔥皮</a></td><td><span data-k="onion-skin-toggle"><kbd class="k-pc">Ctrl+L</kbd><kbd class="k-mac">⌘L</kbd></span></td></tr>
+<tr><td><img src="img/icon-rail-deselect-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td>取消選擇</td><td><span data-k="selection-deselect"><kbd class="k-pc">Ctrl+D</kbd><kbd class="k-mac">⌘D</kbd></span></td></tr>
+<tr><td><img src="img/icon-rail-confirm-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="tools#確認與取消">確認</a></td><td><span data-k="edit-confirm"><kbd class="k-pc">Enter</kbd><kbd class="k-mac">↩</kbd></span></td></tr>
+<tr><td><img src="img/icon-rail-visibility-solo-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td>獨奏目前圖層</td><td><span data-k="layer-visibility-solo"><kbd>=</kbd></span></td></tr>
+<tr><td><img src="img/icon-tool-brush-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="tools#筆刷">筆刷</a></td><td><span data-k="tool-brush"><kbd>B</kbd> 或 <kbd>P</kbd></span></td></tr>
+<tr><td><img src="img/icon-tool-eraser-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="tools#橡皮">橡皮</a></td><td><span data-k="tool-eraser"><kbd>E</kbd></span></td></tr>
+<tr><td><img src="img/icon-tool-eyedropper-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="tools#滴管">滴管</a></td><td><span data-k="tool-eyedropper"><kbd>I</kbd></span></td></tr>
+<tr><td><img src="img/icon-tool-fill-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="tools#填充">填充</a></td><td><span data-k="tool-fill"><kbd>G</kbd></span></td></tr>
+<tr><td><img src="img/icon-tool-text-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="tools#文字">文字</a></td><td><span data-k="tool-text"><kbd>T</kbd></span></td></tr>
+<tr><td><img src="img/icon-tool-shape-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="tools#形狀">形狀</a></td><td><span data-k="tool-shape"><kbd>U</kbd></span></td></tr>
+<tr><td><img src="img/icon-tool-guide-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="tools#參考線">參考線</a></td><td><span data-k="tool-guide"><kbd class="k-none">—</kbd></span></td></tr>
+<tr><td><img src="img/icon-tool-select-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="tools#選擇">選擇</a></td><td><span data-k="tool-select"><kbd>M</kbd></span></td></tr>
+<tr><td><img src="img/icon-tool-move-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="tools#變形">變形</a></td><td><span data-k="tool-transform-normal"><kbd class="k-pc">Ctrl+T</kbd><kbd class="k-mac">⌘T</kbd></span></td></tr>
+<tr><td><img src="img/icon-tool-cut-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="tools#裁切">裁切</a></td><td><span data-k="tool-cut"><kbd class="k-none">—</kbd></span></td></tr>
+</tbody></table>
+<p>選取一個工具後，<strong>工具庫</strong>（它的種類）和 <strong>工具設定</strong>（它的數值）會換成這個工具的內容。工具按鈕會以您上次用過的種類重新開啟。</p>
+<h2 id="筆刷"><a href="#筆刷" class="anchor"><span>筆刷</span></a></h2>
+<table>
+<thead><tr><th>工具庫</th><th>工具設定</th></tr></thead>
+<tbody>
+<tr><td><img src="img/tool-brush-library.png" alt="" width="656" height="640" class="panel"></td><td><img src="img/tool-brush-settings.png" alt="" width="656" height="640" class="panel"></td></tr>
+</tbody></table>
+<ul><li>大小 · 不透明度 · 混合模式在畫布左邊緣的豎向膠囊上。製作和編輯筆刷 → <a href="brushes">筆刷</a></li></ul>
+<table>
+<thead><tr><th>操作</th><th>按鍵</th></tr></thead>
+<tbody>
+<tr><td>以 45° 為單位畫直線（畫的時候）</td><td><kbd class="k-pc">Shift</kbd><kbd class="k-mac">⇧</kbd></td></tr>
+<tr><td>從上一筆的終點畫直線（按住時點按）</td><td><span data-k="canvas-line-hold"><kbd>V</kbd></span></td></tr>
+</tbody></table>
+<h2 id="橡皮"><a href="#橡皮" class="anchor"><span>橡皮</span></a></h2>
+<ul><li>工具庫和工具設定與 <a href="tools#筆刷">筆刷</a> 相同。橡皮會記住自己的筆刷和大小。</li></ul>
+<h2 id="滴管"><a href="#滴管" class="anchor"><span>滴管</span></a></h2>
+<table>
+<thead><tr><th>工具設定</th></tr></thead>
+<tbody>
+<tr><td><img src="img/tool-eyedropper-settings.png" alt="" width="656" height="640" class="panel"></td></tr>
+</tbody></table>
+<ul><li>使用其他工具時，按住 <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> 就會變成滴管。</li></ul>
+<h2 id="填充"><a href="#填充" class="anchor"><span>填充</span></a></h2>
+<table>
+<thead><tr><th>工具庫</th><th>工具設定</th></tr></thead>
+<tbody>
+<tr><td><img src="img/tool-fill-library.png" alt="" width="656" height="640" class="panel"></td><td><img src="img/tool-fill-settings.png" alt="" width="656" height="714" class="panel"></td></tr>
+</tbody></table>
+<ul><li><strong>展開</strong> — 把填充區域向外擴，填到線條下面。</li><li><strong>閉合縫隙</strong> — 把有小斷口的線當作閉合的線。</li><li><strong>填充到畫布之外</strong> — 開啟後，跨過畫布邊緣的區域會一直填充到畫布外面。在畫布外沒有閉合的區域不會填充。</li><li><strong>連續填充</strong> — 按住拖曳，會把經過的區域都填上。</li><li><strong>漸層</strong> — 開啟時，用漸層填充區域。</li></ul>
+<h2 id="文字"><a href="#文字" class="anchor"><span>文字</span></a></h2>
+<table>
+<thead><tr><th>工具設定</th></tr></thead>
+<tbody>
+<tr><td><img src="img/tool-text-settings.png" alt="" width="656" height="1006" class="panel"></td></tr>
+</tbody></table>
+<ul><li>點一下在那裡輸入文字，或拖出一個那麼寬的文字框。點已有的文字可以再次編輯。</li><li>文字會進入 <strong>那個儲存格的畫稿裡</strong>（沒有單獨的文字圖層）。</li><li>用 <strong>匯入字型檔案</strong>（.ttf · .otf · .ttc）匯入的字型會隨專案檔案一起儲存。</li></ul>
+<h2 id="形狀"><a href="#形狀" class="anchor"><span>形狀</span></a></h2>
+<table>
+<thead><tr><th>工具庫</th><th>工具設定</th></tr></thead>
+<tbody>
+<tr><td><img src="img/tool-shape-library.png" alt="" width="656" height="640" class="panel"></td><td><img src="img/tool-shape-settings.png" alt="" width="656" height="640" class="panel"></td></tr>
+</tbody></table>
+<ul><li>用目前筆刷繪製。按住 <kbd class="k-pc">Shift</kbd><kbd class="k-mac">⇧</kbd> 可以暫時切換 <strong>鎖定比例</strong>。</li></ul>
+<h2 id="參考線"><a href="#參考線" class="anchor"><span>參考線</span></a></h2>
+<table>
+<thead><tr><th>工具庫</th><th>工具設定</th></tr></thead>
+<tbody>
+<tr><td><img src="img/tool-guide-library.png" alt="" width="656" height="640" class="panel"></td><td><img src="img/tool-guide-settings.png" alt="" width="656" height="1006" class="panel"></td></tr>
+</tbody></table>
+<ul><li><strong>每個鏡頭</strong> 有自己的參考線。對稱參考線同時只有一條起作用；透視參考線可以多條一起起作用。</li><li>拖曳畫布上的控制桿，可以移動原點、角度、消失點和視平線。</li><li>在工具庫的參考線列上變更顏色和不透明度。切換到其他工具時線條保持不變。</li><li>在透視參考線的工具設定中，設定視平線的顯示、顏色和位置，以及每個滅點的位置和線條密度（最高 192）。</li></ul>
+<h2 id="選擇"><a href="#選擇" class="anchor"><span>選擇</span></a></h2>
+<table>
+<thead><tr><th>工具庫</th><th>工具設定</th></tr></thead>
+<tbody>
+<tr><td><img src="img/tool-select-library.png" alt="" width="656" height="640" class="panel"></td><td><img src="img/tool-select-settings.png" alt="" width="656" height="640" class="panel"></td></tr>
+</tbody></table>
+<table>
+<thead><tr><th>按鍵</th><th>模式</th></tr></thead>
+<tbody>
+<tr><td>按下時按住 <kbd class="k-pc">Shift</kbd><kbd class="k-mac">⇧</kbd></td><td>新增到選取範圍</td></tr>
+<tr><td>開始拖曳後按住 <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd>（直到放開）</td><td>從選取範圍減去</td></tr>
+<tr><td>兩者都按</td><td>與選取範圍交叉（只保留重疊部分）</td></tr>
+</tbody></table>
+<ul><li>拖曳時使用的按鍵可在 <strong>設定</strong>（⚙）→ <strong>鍵盤快速鍵</strong> 的 <strong>工具輔助鍵</strong> 裡變更。像 <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> 這樣畫布也會用到的鍵（移動 · 滴管），按下之前就按住時歸畫布，拖曳途中按下時歸工具。</li><li>點多邊形的第一個點或按 <span data-k="edit-confirm"><kbd class="k-pc">Enter</kbd><kbd class="k-mac">↩</kbd></span> 來閉合多邊形。不拖曳只點一下會清除選取範圍。</li><li>移到其他儲存格或圖層時，選取範圍會保留。</li><li>選取範圍完成後，選取範圍下方的膠囊裡有 <strong>取消選擇</strong> · <strong>在畫布內反向選取</strong> · <strong>反向選取到畫布之外</strong> · <strong>消除鋸齒</strong> 按鈕。</li></ul>
+<h2 id="變形"><a href="#變形" class="anchor"><span>變形</span></a></h2>
+<table>
+<thead><tr><th>工具庫</th><th>工具設定</th></tr></thead>
+<tbody>
+<tr><td><img src="img/tool-move-library.png" alt="" width="656" height="640" class="panel"></td><td><img src="img/tool-move-settings.png" alt="" width="656" height="856" class="panel"></td></tr>
+</tbody></table>
+<table>
+<thead><tr><th>模式</th><th>按鍵</th></tr></thead>
+<tbody>
+<tr><td>普通變形</td><td><span data-k="tool-transform-normal"><kbd class="k-pc">Ctrl+T</kbd><kbd class="k-mac">⌘T</kbd></span></td></tr>
+<tr><td>自由變形</td><td><span data-k="tool-transform-free"><kbd class="k-pc">Ctrl+Shift+T</kbd><kbd class="k-mac">⇧⌘T</kbd></span></td></tr>
+</tbody></table>
+<ul><li>在框內拖曳是移動，框外拖曳是旋轉，拖角是縮放（拖曳途中按 <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> = 以對角為基準），拖邊的中點是單方向縮放。</li><li>沒有選取範圍時，整張畫稿一起變形。</li><li>在時間軸上選取 <strong>多個儲存格和圖層</strong> 再變形，範圍內的每張畫稿都會得到同樣的變形（隱藏的圖層和空儲存格會跳過）。</li><li>拿起變形工具時，框下方的膠囊裡有 <strong>消除鋸齒</strong> · <strong>水平翻轉</strong> · <strong>垂直翻轉</strong> · ✓（<strong>套用</strong>） · ✕（<strong>取消</strong>） 按鈕。</li></ul>
+<h2 id="裁切"><a href="#裁切" class="anchor"><span>裁切</span></a></h2>
+<table>
+<thead><tr><th>工具庫</th><th>工具設定</th></tr></thead>
+<tbody>
+<tr><td><img src="img/tool-cut-library.png" alt="" width="656" height="646" class="panel"></td><td><img src="img/tool-cut-settings.png" alt="" width="656" height="640" class="panel"></td></tr>
+</tbody></table>
+<ul><li>把圈起來的部分拿起來，可以移動。關閉 <strong>刪除原圖</strong> 就變成複製。<strong>參考</strong> 選擇讀取的對象：<strong>顯示</strong> / <strong>圖層</strong>。</li><li><strong>印章</strong> — 點一下把拿著的東西蓋一次，拖曳可以連續蓋。拖曳時蓋章的間隔由工具設定裡的 <strong>間距</strong> 決定（相對於拿著的畫的大小的 %，一開始是 100%）。<strong>註冊為筆尖</strong> 會把它做成筆刷筆尖。</li></ul>
+<h2 id="確認與取消"><a href="#確認與取消" class="anchor"><span>確認與取消</span></a></h2>
+<table>
+<thead><tr><th></th><th>按鍵</th></tr></thead>
+<tbody>
+<tr><td>確認 <img src="img/icon-rail-confirm-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><span data-k="edit-confirm"><kbd class="k-pc">Enter</kbd><kbd class="k-mac">↩</kbd></span></td></tr>
+<tr><td>取消</td><td><span data-k="selection-transform-cancel"><kbd class="k-pc">Escape</kbd><kbd class="k-mac">⎋</kbd></span></td></tr>
+</tbody></table>
+<ul><li>套用之前，復原會一步一步退回每個操作；套用之後，整個變形會一次復原。</li><li>切換到別的工具時，正在進行的變形會被套用。</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/zhHant/tools.md" target="_blank" rel="noopener">編輯此頁</a></p>
+</article></section>
+</main>
+<script type="application/json" id="keymap">{"default":"clipStudio","or":{"zhHant":"或"},"keys":{"edit-undo":{"anicel":[["Ctrl+Z","⌘Z"]],"clipStudio":[["Ctrl+Z","⌘Z"]],"tvpaint":[["Ctrl+Z","⌘Z"],["U","U"]]},"edit-redo":{"anicel":[["Ctrl+Shift+Z","⇧⌘Z"]],"clipStudio":[["Ctrl+Y","⌘Y"],["Ctrl+Shift+Z","⇧⌘Z"]],"tvpaint":[["Ctrl+Y","⌘Y"],["Shift+U","⇧U"]]},"onion-skin-toggle":{"anicel":[["T","T"]],"clipStudio":[["Ctrl+L","⌘L"]],"tvpaint":[["Ctrl+L","⌘L"]]},"selection-deselect":{"anicel":[["Ctrl+D","⌘D"]],"clipStudio":[["Ctrl+D","⌘D"]],"tvpaint":[["Ctrl+D","⌘D"]]},"edit-confirm":{"anicel":[["Enter","↩"],["Numpad Enter","Numpad Enter"]],"clipStudio":[["Enter","↩"]],"tvpaint":[["Enter","↩"]]},"layer-visibility-solo":{"anicel":[["Q","Q"]],"clipStudio":[["=","="]],"tvpaint":[["=","="]]},"tool-brush":{"anicel":[["B","B"]],"clipStudio":[["B","B"],["P","P"]],"tvpaint":[["D","D"]]},"tool-eraser":{"anicel":[["E","E"]],"clipStudio":[["E","E"]],"tvpaint":[["E","E"]]},"tool-eyedropper":{"anicel":[["I","I"]],"clipStudio":[["I","I"]],"tvpaint":[[";",";"]]},"tool-fill":{"clipStudio":[["G","G"]],"tvpaint":[["G","G"]]},"tool-text":{"clipStudio":[["T","T"]],"tvpaint":[["T","T"]]},"tool-shape":{"clipStudio":[["U","U"]]},"tool-guide":{"anicel":[["G","G"]]},"tool-select":{"clipStudio":[["M","M"]],"tvpaint":[["M","M"]]},"tool-transform-normal":{"anicel":[["Ctrl+T","⌘T"]],"clipStudio":[["Ctrl+T","⌘T"]],"tvpaint":[["Ctrl+T","⌘T"]]},"tool-cut":{"tvpaint":[["B","B"]]},"canvas-line-hold":{"anicel":[["V","V"]],"clipStudio":[["V","V"]],"tvpaint":[["V","V"]]},"tool-transform-free":{"anicel":[["Ctrl+Y","⌘Y"]],"clipStudio":[["Ctrl+Shift+T","⇧⌘T"]],"tvpaint":[["Ctrl+Shift+T","⇧⌘T"]]},"selection-transform-cancel":{"anicel":[["Escape","⎋"]],"clipStudio":[["Escape","⎋"]],"tvpaint":[["Escape","⎋"]]}}}</script>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

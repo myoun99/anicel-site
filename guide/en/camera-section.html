@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Camera, direction, transition — Anicel Guide</title>
+<meta name="description" content="The CAM section at the top of the timeline handles camerawork and scene changes. From the top, the order camera · transition · direction is fixed.…">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/en/camera-section">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/camera-section">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/camera-section">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/camera-section">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/camera-section">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/camera-section">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/camera-section">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/camera-section">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="Camera, direction, transition — Anicel Guide">
+<meta property="og:description" content="The CAM section at the top of the timeline handles camerawork and scene changes. From the top, the order camera · transition · direction is fixed.…">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/en/camera-section">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/camera-section" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/camera-section" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/camera-section" hreflang="en" lang="en" class="active">English</a></li><li><a href="../fr/camera-section" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/camera-section" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/camera-section" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="Contents"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="No results"><div class="input-wrap"><input type="search" aria-label="Search" placeholder="Search"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">About Anicel</a></li><li><a href="start">Getting started</a></li><li><a href="faq">FAQ</a></li><li><a href="screen">Screen and panels</a></li><li><strong>Workflows</strong><ul><li><a href="workflow-conte">Storyboard</a></li><li><a href="workflow-layout">Layout</a></li><li><a href="workflow-correction">Corrections</a></li><li><a href="workflow-key">Key animation</a></li></ul></li><li><strong>Features</strong><ul><li><strong>Drawing</strong><ul><li><a href="tools">Tools</a></li><li><a href="brushes">Brushes</a></li><li><a href="color">Color</a></li><li><a href="canvas-view">Canvas view</a></li><li><a href="touch-pen">Touch and pen</a></li></ul></li><li><strong>Layers</strong><ul><li><a href="layers">Layers at a glance</a></li><li><a href="animation-layers">Animation layers</a></li><li><a href="conte-layer">Storyboard layer</a></li><li><a href="image-layers">Image layers</a></li><li><a href="folders">Folders</a></li><li><a href="adjustment-layers">Adjustment layers</a></li><li><a href="attach-layers">Attach layers</a></li><li><a href="sound-layers">Sound (SE) layers</a></li><li class="active"><a aria-current="page" href="camera-section">Camera, direction, transition</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#camera">Camera</a></li><li><a class="section-link" href="#transition">Transition</a></li><li><a class="section-link" href="#direction">Direction</a></li></ul></li><li><a href="effects">Effects and transform</a></li><li><a href="layer-labels">Color labels and takes</a></li><li><a href="layer-color">Layer color</a></li><li><a href="onion-skin">Onion skin</a></li></ul></li><li><strong>Timeline and cuts</strong><ul><li><a href="timeline">Timeline</a></li><li><a href="storyboard">Conte panel</a></li><li><a href="linked-cuts">Linked cuts</a></li><li><a href="canvas-size">Canvas size per cut</a></li><li><a href="playback">Playback and recording</a></li></ul></li><li><strong>Files and export</strong><ul><li><a href="files">Opening and saving</a></li><li><a href="media-pool">Media panel and import</a></li><li><a href="sheets">Timesheet, conte sheet, cut envelope</a></li><li><a href="export">Export</a></li></ul></li><li><strong>Settings</strong><ul><li><a href="settings">Project settings</a></li><li><a href="preferences">Preferences</a></li><li><a href="shortcuts">Shortcuts</a></li><li><a href="feedback">Send Feedback</a></li></ul></li></ul></li><li><strong>For developers</strong><ul><li><a href="fx-plugins">Making FX plugins</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="camera-direction-transition"><a href="#camera-direction-transition" class="anchor"><span>Camera, direction, transition</span></a></h1>
+<p>The <strong>CAM</strong> section at the top of the timeline handles camerawork and scene changes. From the top, the order <strong>camera · transition · direction</strong> is fixed. All three go straight into the CAM column of the <a href="sheets">timesheet</a>. The camera and transitions also go onto the <a href="sheets">conte sheet</a> in real time.</p>
+<div class="keys-bars"><div class="keys-switch"><button type="button" data-preset="anicel" aria-pressed="false">Anicel</button><button type="button" data-preset="clipStudio" aria-pressed="true">Clip Studio based</button><button type="button" data-preset="tvpaint" aria-pressed="false">TVPaint based</button></div><div class="keys-switch"><button type="button" data-keys="pc" aria-pressed="true">Windows</button><button type="button" data-keys="mac" aria-pressed="false">Mac</button></div></div>
+<p><img src="img/timeline-cut2.png" alt="" width="2376" height="608"></p>
+<h2 id="camera"><a href="#camera" class="anchor"><span>Camera</span></a></h2>
+<p>A row that every cut has by itself, one each (named <strong>Camera</strong>). Select the camera row and the canvas switches to moving the camera.</p>
+<h3 id="moving-it"><a href="#moving-it" class="anchor"><span>Moving it</span></a></h3>
+<ul><li>Set the camera's <strong>Position · Scale</strong> (zoom) <strong>· Rotation</strong> with keys. Open the row and the three become separate lanes. The canvas, playback and export all move with it.</li><li>Drag or turn the camera frame directly on the canvas, and a key appears on that frame too.</li><li>Keys are placed only inside that cut's frames. Shorten a cut and its end pushes each key it meets; it stops when only as many frames as keys are left.</li><li>A key's speed (In · Out: Linear · Ease · Fast · Smooth · Hold) and <strong>Influence</strong>, and a position key's <strong>Path</strong> (Linear · Bezier · Continuous Bezier · Auto Bezier) and <strong>Roving</strong>, are set in the key edit window. → <a href="effects#key-edit-window">Effects and transform</a></li><li>Bend a Bezier path with its handles on the canvas.</li><li>The <strong>Graph</strong> button in the camera row's Blend cell shows the <strong>Value · Speed</strong> graphs.</li></ul>
+<h3 id="instructions-written-for-you"><a href="#instructions-written-for-you" class="anchor"><span>Instructions written for you</span></a></h3>
+<p>Between two keys, if the camera gets bigger, <strong>T.U</strong> is written on the camera row; if it gets smaller, <strong>T.B</strong>; if only its position moves, <strong>PAN</strong>; if it only turns, <strong>回転</strong> — and they go on the timesheet too (a move that also turns is written after 回転, as in &quot;回転 T.B&quot;). Nothing is written where it doesn't move.</p>
+<h3 id="camera-view-and-camera-path"><a href="#camera-view-and-camera-path" class="anchor"><span>Camera view and camera path</span></a></h3>
+<ul><li>The camera row's <strong>eye</strong> = camera view (the same as <strong>Camera view</strong> next to the play button). Turn it on to darken everything outside the camera frame; the <strong>opacity</strong> beside it is how dark.</li><li>The <strong>Camera path</strong> button in the camera row's Blend cell draws the camera's route on the canvas.</li></ul>
+<table>
+<thead><tr><th>Item</th><th>Contents</th></tr></thead>
+<tbody>
+<tr><td>Show</td><td>Off · <strong>Space</strong> (the route) · <strong>Space + time</strong> (a dot on the route for each frame)</td></tr>
+<tr><td>Range</td><td><strong>All keys</strong> · <strong>Around playhead</strong></td></tr>
+<tr><td>Dots every</td><td>How many frames apart the dots go</td></tr>
+<tr><td>Either side</td><td>With Around playhead, how many frames before and after</td></tr>
+</tbody></table>
+<ul><li>Turn off the camera row's <strong>FX</strong> cell, and export and playback skip the camerawork (the camera frame stays put).</li><li>The camera frame's size is set in <strong>Settings</strong> (⚙) → <strong>Project settings</strong> → <strong>Camera</strong> (shared by the whole project). → <a href="settings">Project settings</a></li></ul>
+<h3 id="storyboard-camera"><a href="#storyboard-camera" class="anchor"><span>The camera on the conte panel</span></a></h3>
+<p>The <strong>Camera</strong> row of the <a href="storyboard">conte panel</a> lays the cameras of every cut of the track along the film's time, in one row (the timeline shows only the cut you stand on).</p>
+<ul><li>Each cut is drawn only within its own frames (and the overlap an O.L needs); keys outside them are not drawn. The dotted line between cuts is where each is cut off.</li><li>Press the row and that cut's camera is picked, and the playhead moves to that frame. Move it with the camera frame on the canvas — drag inside to move, a corner to zoom, outside to turn — and the key lands on that frame.</li><li>Double-click works as on the timeline: an empty cell makes a key, a key opens.</li><li>Select a range of keys and drag it. It moves only inside the cut where you started and never crosses into the next.</li><li>The lanes (position · size · rotation …) open here too; their values are the cut you stand on.</li><li>The instructions written (<strong>PAN</strong> · <strong>T.U</strong> · <strong>T.B</strong> · <strong>回転</strong>) are the timeline's.</li><li>During an O.L the row splits in two: the outgoing cut above, the incoming one below, and the key line bends between the two.</li></ul>
+<h2 id="transition"><a href="#transition" class="anchor"><span>Transition</span></a></h2>
+<p>A row with <strong>one per track</strong> (named <strong>Transition</strong>). It puts scene changes between cuts.</p>
+<table>
+<thead><tr><th>Mark</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td>FI · FO</td><td>Fade in from black · fade out to black</td></tr>
+<tr><td>WI · WO</td><td>From white · to white</td></tr>
+<tr><td>O.L</td><td>Changes by overlapping the previous cut (overlap)</td></tr>
+</tbody></table>
+<ul><li>Change the kind with <strong>Edit</strong> <span data-k="edit-instance" data-k-paren></span> and the length by dragging the block's end. It shows as is on the canvas, in playback and in export.</li><li>The transition row's <strong>eye</strong> is whether the fades play. You can't rename, delete or move it.</li><li>O.L spans two cuts, so you edit it on the <a href="storyboard">Conte panel</a>.</li></ul>
+<h2 id="direction"><a href="#direction" class="anchor"><span>Direction</span></a></h2>
+<p>A row where you write camera instructions such as <strong>PAN · FIX · T.U</strong> as blocks (named <strong>Direction 1</strong> …; one or more per cut). It is notation for the sheet, so it doesn't move the picture.</p>
+<ul><li>Make a block and open the <strong>New instruction / Edit instruction</strong> window with <strong>Edit</strong>.</li></ul>
+<table>
+<thead><tr><th>Item</th><th>Contents</th></tr></thead>
+<tbody>
+<tr><td>Instruction (mark)</td><td>FIX · PAN · SL · Follow · T.U · T.B · Q T.U · Q T.B …</td></tr>
+<tr><td>Name</td><td>When blank, the instruction's name</td></tr>
+<tr><td>Strength</td><td>Only on Blur · DF · FOG · S.I: Weak · Medium · Strong. Once picked, the timeline and the sheet read like &quot;DF(強)&quot;</td></tr>
+<tr><td>Start name (A) · End name (B)</td><td>What is written at A ⊢──⊣ B on the sheet (e.g. a PAN's start and end positions)</td></tr>
+</tbody></table>
+<ul><li>Add or change instructions with <strong>Edit instructions</strong> (name · icon · color · how it is drawn).</li><li>You can draw on a direction row too. Onion skin works there as well.</li><li>Direction rows can change order with each other. They are linked across <a href="linked-cuts">linked cuts</a> too: the drawings and the instruction (its start and end names included) are shared, the timing is each cut's own.</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/en/camera-section.md" target="_blank" rel="noopener">Edit this page</a></p>
+</article></section>
+</main>
+<script type="application/json" id="keymap">{"default":"clipStudio","or":{"en":"or"},"keys":{"edit-instance":{"anicel":[["Shift+F","⇧F"]]}}}</script>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

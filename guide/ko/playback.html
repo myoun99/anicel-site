@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>재생과 녹음 — Anicel 사용법</title>
+<meta name="description" content="타임라인 · 콘티 패널의 위쪽 왼쪽에 있습니다. 타임라인 에서 재생하면 지금 컷만, 콘티 패널 에서 재생하면 모든 컷을 이어서 재생합니다.…">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/ko/playback">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/playback">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/playback">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/playback">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/playback">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/playback">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/playback">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/playback">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="재생과 녹음 — Anicel 사용법">
+<meta property="og:description" content="타임라인 · 콘티 패널의 위쪽 왼쪽에 있습니다. 타임라인 에서 재생하면 지금 컷만, 콘티 패널 에서 재생하면 모든 컷을 이어서 재생합니다.…">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/ko/playback">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/playback" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/playback" hreflang="ko" lang="ko" class="active">한국어</a></li><li><a href="../en/playback" hreflang="en" lang="en">English</a></li><li><a href="../fr/playback" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/playback" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/playback" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="목차"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="결과 없음"><div class="input-wrap"><input type="search" aria-label="검색" placeholder="검색"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">소개</a></li><li><a href="start">처음 그려 보기</a></li><li><a href="faq">자주 묻는 것</a></li><li><a href="screen">화면과 패널</a></li><li><strong>작업 순서</strong><ul><li><a href="workflow-conte">콘티 작업</a></li><li><a href="workflow-layout">레이아웃 작업</a></li><li><a href="workflow-correction">수정 작업</a></li><li><a href="workflow-key">원화 작업</a></li></ul></li><li><strong>기능 설명</strong><ul><li><strong>그리기</strong><ul><li><a href="tools">도구</a></li><li><a href="brushes">브러시</a></li><li><a href="color">색</a></li><li><a href="canvas-view">캔버스 보기</a></li><li><a href="touch-pen">터치와 펜</a></li></ul></li><li><strong>레이어</strong><ul><li><a href="layers">레이어 한눈에</a></li><li><a href="animation-layers">애니메이션 레이어</a></li><li><a href="conte-layer">콘티 레이어</a></li><li><a href="image-layers">이미지 레이어</a></li><li><a href="folders">폴더</a></li><li><a href="adjustment-layers">조정 레이어</a></li><li><a href="attach-layers">어태치 레이어</a></li><li><a href="sound-layers">사운드(SE) 레이어</a></li><li><a href="camera-section">카메라 · 디렉션 · 트랜지션</a></li><li><a href="effects">이펙트와 변형</a></li><li><a href="layer-labels">색 라벨과 테이크</a></li><li><a href="layer-color">레이어 컬러</a></li><li><a href="onion-skin">어니언 스킨</a></li></ul></li><li><strong>타임라인과 컷</strong><ul><li><a href="timeline">타임라인</a></li><li><a href="storyboard">콘티 패널</a></li><li><a href="linked-cuts">겸용컷</a></li><li><a href="canvas-size">컷별 캔버스 크기</a></li><li class="active"><a aria-current="page" href="playback">재생과 녹음</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#재생-버튼">재생 버튼</a></li><li><a class="section-link" href="#재생-방식">재생 방식</a></li><li><a class="section-link" href="#녹음">녹음</a></li><li><a class="section-link" href="#소리와-그림이-어긋날-때">소리와 그림이 어긋날 때</a></li></ul></li></ul></li><li><strong>파일과 출력</strong><ul><li><a href="files">열기와 저장</a></li><li><a href="media-pool">미디어 패널과 임포트</a></li><li><a href="sheets">타임시트 · 콘티 용지 · 컷 봉투</a></li><li><a href="export">출력</a></li></ul></li><li><strong>설정</strong><ul><li><a href="settings">프로젝트 설정</a></li><li><a href="preferences">환경설정</a></li><li><a href="shortcuts">단축키</a></li><li><a href="feedback">의견 보내기</a></li></ul></li></ul></li><li><strong>개발자용</strong><ul><li><a href="fx-plugins">FX 플러그인 만들기</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="재생과-녹음"><a href="#재생과-녹음" class="anchor"><span>재생과 녹음</span></a></h1>
+<div class="keys-bars"><div class="keys-switch"><button type="button" data-preset="anicel" aria-pressed="false">Anicel</button><button type="button" data-preset="clipStudio" aria-pressed="true">클립 스튜디오 기반</button><button type="button" data-preset="tvpaint" aria-pressed="false">TVPaint 기반</button></div><div class="keys-switch"><button type="button" data-keys="pc" aria-pressed="true">Windows</button><button type="button" data-keys="mac" aria-pressed="false">Mac</button></div></div>
+<h2 id="재생-버튼"><a href="#재생-버튼" class="anchor"><span>재생 버튼</span></a></h2>
+<p>타임라인 · 콘티 패널의 위쪽 왼쪽에 있습니다.</p>
+<table>
+<thead><tr><th></th><th>버튼</th><th>키</th><th>하는 일</th></tr></thead>
+<tbody>
+<tr><td><img src="img/icon-playback-skip-to-start-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>처음으로</td><td><span data-k="playback-to-start"><kbd class="k-pc">Shift+Home</kbd><kbd class="k-mac">⇧Home</kbd> 또는 <kbd>Home</kbd></span></td><td>컷(콘티 패널에서는 트랙)의 처음으로</td></tr>
+<tr><td><img src="img/icon-playback-play-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>재생 / 정지</td><td><span data-k="playback-toggle"><kbd class="k-none">—</kbd></span></td><td></td></tr>
+<tr><td><img src="img/icon-playback-loop-toggle.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>반복 / 한 번 재생</td><td><span data-k="playback-loop-toggle"><kbd class="k-none">—</kbd></span></td><td>끝에서 처음으로 돌아갈지</td></tr>
+<tr><td><img src="img/icon-timeline-camera-view-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>카메라 뷰</td><td><span data-k="camera-view-toggle"><kbd class="k-none">—</kbd></span></td><td>카메라 틀 밖을 가리고 틀에 맞춰 재생 → <a href="canvas-view">캔버스 보기</a></td></tr>
+<tr><td><img src="img/icon-playback-record-voice-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>녹음</td><td><span data-k="voice-record-toggle"><kbd class="k-none">—</kbd></span></td><td>아래 「녹음」</td></tr>
+<tr><td></td><td>레벨 미터</td><td></td><td>지금 나는 소리의 크기</td></tr>
+</tbody></table>
+<ul><li><strong>타임라인</strong> 에서 재생하면 지금 컷만, <strong>콘티 패널</strong> 에서 재생하면 모든 컷을 이어서 재생합니다.</li><li>재생 · 처음으로 키는 마지막으로 만진 패널의 버튼을 누릅니다.</li><li>손가락으로는 네 손가락 탭이 재생 / 정지입니다. → <a href="touch-pen">터치와 펜</a></li></ul>
+<h2 id="재생-방식"><a href="#재생-방식" class="anchor"><span>재생 방식</span></a></h2>
+<p>그림이 아직 준비되지 않은 프레임에 닿았을 때 어떻게 할지를 <strong>설정</strong>(⚙) → <strong>프로젝트 설정</strong> → <strong>재생 방식</strong> 에서 고릅니다.</p>
+<table>
+<thead><tr><th>방식</th><th>하는 일</th></tr></thead>
+<tbody>
+<tr><td><strong>모든 그림</strong>(기본)</td><td>그림이 준비될 때까지 그 앞에서 잠깐 기다렸다가 이어 갑니다. 그림을 건너뛰지 않습니다</td></tr>
+<tr><td><strong>건너뛰기</strong></td><td>시간을 지키고, 제때 못 그린 그림은 건너뜁니다(소리와 시간이 정확)</td></tr>
+<tr><td><strong>재생 전 렌더링</strong></td><td>앞으로 재생할 구간을 먼저 다 그려 두고 시작합니다</td></tr>
+</tbody></table>
+<p>건너뛰기로 재생하면 건너뛴 그림 수가 「{n} 건너뜀」으로 표시됩니다.</p>
+<h2 id="녹음"><a href="#녹음" class="anchor"><span>녹음</span></a></h2>
+<p><img src="img/icon-playback-record-voice-button.png" alt="" width="52" height="48" class="icon" data-no-zoom> 재생 버튼 옆의 <strong>마이크</strong> 로 대사 · 효과음을 녹음합니다. 녹음은 <strong>재생하면서 소리를 받는 것</strong> 입니다 — 그림과 다른 소리를 보고 들으며 맞춰 녹음합니다.</p>
+<h3 id="처음-한-번"><a href="#처음-한-번" class="anchor"><span>처음 한 번</span></a></h3>
+<ol><li><a href="preferences#오디오">환경설정</a> → <strong>오디오</strong> → <strong>마이크 허용</strong> 을 켭니다. 꺼져 있으면 마이크를 눌러도 「마이크가 허용되어 있지 않습니다」만 뜹니다.</li><li>OS 가 마이크 권한을 물으면 허용합니다. 거절했다면 OS 설정에서 Anicel 의 마이크를 켭니다.</li><li>같은 곳의 <strong>입력</strong> 에서 마이크를 고르고, 말해 보며 <strong>입력 레벨</strong> 이 움직이는지 봅니다.</li></ol>
+<h3 id="녹음하기"><a href="#녹음하기" class="anchor"><span>녹음하기</span></a></h3>
+<ol><li>녹음을 놓을 <strong>SE 줄</strong> 에 섭니다. 다른 줄에 서 있으면 <strong>새 SE 줄</strong> 이 생겨 거기에 놓입니다.</li><li>플레이헤드를 시작할 자리에 둡니다(재생 중이어도 됩니다 — 누른 자리부터).</li><li><strong>마이크</strong><span data-k="voice-record-toggle" data-k-paren></span> 를 누릅니다 → 그 자리부터 재생이 돌며 녹음됩니다. 녹음하는 동안 블록과 파형이 자라며 보입니다.</li><li><strong>마이크</strong> 를 다시 누르거나 <strong>정지</strong> 하면 멈추고, 그 테이크가 SE 줄에 블록으로 놓입니다.</li></ol>
+<table>
+<thead><tr><th>알아 둘 것</th><th></th></tr></thead>
+<tbody>
+<tr><td>들리는 소리</td><td>다른 줄의 소리는 그대로 들리고, <strong>녹음 중인 줄</strong> 의 소리만 꺼집니다</td></tr>
+<tr><td>이미 블록이 있는 자리</td><td>새 테이크가 그 구간을 이깁니다 — 겹친 부분만 잘려 나가고, 원래 소리 파일은 미디어 패널에 남습니다</td></tr>
+<tr><td>되돌리기</td><td>실행 취소 한 번이면 테이크와 잘린 블록이 모두 돌아옵니다</td></tr>
+<tr><td>테이크가 있는 곳</td><td>프로젝트 파일 안 · 미디어 패널</td></tr>
+<tr><td>소리가 너무 컸을 때</td><td>한 번이라도 깨지면 마이크 오른쪽 위에 <strong>빨간 점</strong> 이 켜집니다. <strong>클리핑 주의 안내</strong> 를 켜 두면 알림과 블록의 빨간 모서리도</td></tr>
+</tbody></table>
+<h3 id="정해진-구간만-녹음하기-펀치-인"><a href="#정해진-구간만-녹음하기-펀치-인" class="anchor"><span>정해진 구간만 녹음하기 (펀치 인)</span></a></h3>
+<p>SE 줄에서 녹음할 구간을 <strong>범위로 고르고</strong>, 그보다 앞에 플레이헤드를 두고 마이크를 누릅니다. 재생은 플레이헤드부터 돌지만 녹음은 <strong>범위 안에서만</strong> 됩니다 — 앞부분을 들으며 들어갈 때를 잡습니다.</p>
+<table>
+<thead><tr><th>신호 (환경설정 → 오디오)</th><th>처음</th><th>하는 일</th></tr></thead>
+<tbody>
+<tr><td><strong>큐 비프</strong></td><td>켬</td><td>범위 시작 전 1초 간격으로 「삐 · 삐 · 삐」 — 세 번째 바로 뒤가 시작</td></tr>
+<tr><td><strong>스트리머</strong></td><td>켬</td><td>시작 전 최대 3초 동안 화면을 가로질러 띠가 지나가고, 끝에 닿는 순간이 시작</td></tr>
+</tbody></table>
+<h3 id="바로-시작하지-않으려면-카운트인"><a href="#바로-시작하지-않으려면-카운트인" class="anchor"><span>바로 시작하지 않으려면 (카운트인)</span></a></h3>
+<p><strong>카운트인</strong>(처음 0초 = 끔)에 초를 정해 두면, 마이크를 누른 뒤 그만큼 기다렸다가 재생이 시작됩니다(큐 비프가 켜져 있으면 기다리는 동안 삐 소리). 범위를 고른 녹음에는 쓰이지 않습니다.</p>
+<h3 id="소리를-다듬는-설정-환경설정-→-오디오"><a href="#소리를-다듬는-설정-환경설정-→-오디오" class="anchor"><span>소리를 다듬는 설정 (환경설정 → 오디오)</span></a></h3>
+<table>
+<thead><tr><th>설정</th><th>처음</th><th></th></tr></thead>
+<tbody>
+<tr><td><strong>마이크 게인</strong></td><td>0 dB</td><td>받는 소리의 크기</td></tr>
+<tr><td><strong>입력 채널</strong></td><td>장치 그대로</td><td>모노 믹스 / 왼쪽만 / 오른쪽만</td></tr>
+<tr><td><strong>잡음 제거</strong></td><td>끔</td><td>목소리용 — 발소리 · 소품 소리까지 지우므로 효과음을 녹음할 때는 끕니다</td></tr>
+<tr><td><strong>클리핑 주의 안내</strong></td><td>끔</td><td>깨진 테이크를 알림 + 블록 모서리를 빨갛게</td></tr>
+</tbody></table>
+<p>게인 · 입력 채널은 녹음을 시작할 때의 값으로 한 테이크를 끝까지 받습니다. 녹음 중에 바꾸면 다음 테이크부터입니다.</p>
+<h2 id="소리와-그림이-어긋날-때"><a href="#소리와-그림이-어긋날-때" class="anchor"><span>소리와 그림이 어긋날 때</span></a></h2>
+<ul><li><strong>A/V 오프셋</strong>(환경설정 → 오디오): 그림을 소리보다 몇 프레임 늦게 · 빠르게 보일지 미세 조정합니다. 무선 이어폰은 소리가 150~300ms 늦게 나는 일이 흔하므로, 이어폰으로 들을 때 어긋나면 여기서 맞춥니다.</li><li><strong>출력</strong> · <strong>입력</strong>: 쓸 스피커와 마이크를 고릅니다.</li><li>소리가 안 나는 블록은 재생 중 「소리 n개 못 냄」으로 알려 줍니다(파일이 없거나, 아직 내려받는 중이거나, 읽을 수 없는 형식).</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/ko/playback.md" target="_blank" rel="noopener">이 페이지 편집</a></p>
+</article></section>
+</main>
+<script type="application/json" id="keymap">{"default":"clipStudio","or":{"ko":"또는"},"keys":{"playback-to-start":{"anicel":[["Shift+Z","⇧Z"]],"clipStudio":[["Shift+Home","⇧Home"],["Home","Home"]],"tvpaint":[["Shift+Home","⇧Home"],["Home","Home"]]},"playback-toggle":{"anicel":[["Shift+X","⇧X"]],"tvpaint":[["Space","Space"]]},"voice-record-toggle":{"anicel":[["Ctrl+R","⌘R"]]}}}</script>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

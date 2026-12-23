@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>カラーラベルとテイク — Anicel 使い方</title>
+<meta name="description" content="レイヤーごとに 工程(コンテ・レイアウト・原画・動画 …)を付けると、行とブロックにその工程の色が塗られます。どの段階の絵なのか、タイムラインでひと目でわかります。">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/ja/layer-labels">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/layer-labels">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/layer-labels">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/layer-labels">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/layer-labels">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/layer-labels">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/layer-labels">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/layer-labels">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="カラーラベルとテイク — Anicel 使い方">
+<meta property="og:description" content="レイヤーごとに 工程(コンテ・レイアウト・原画・動画 …)を付けると、行とブロックにその工程の色が塗られます。どの段階の絵なのか、タイムラインでひと目でわかります。">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/ja/layer-labels">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/layer-labels" hreflang="ja" lang="ja" class="active">日本語</a></li><li><a href="../ko/layer-labels" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/layer-labels" hreflang="en" lang="en">English</a></li><li><a href="../fr/layer-labels" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/layer-labels" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/layer-labels" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目次"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="見つかりません"><div class="input-wrap"><input type="search" aria-label="検索" placeholder="検索"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">Anicel について</a></li><li><a href="start">はじめて描いてみる</a></li><li><a href="faq">よくある質問</a></li><li><a href="screen">画面とパネル</a></li><li><strong>作業の流れ</strong><ul><li><a href="workflow-conte">絵コンテ作業</a></li><li><a href="workflow-layout">レイアウト作業</a></li><li><a href="workflow-correction">修正作業</a></li><li><a href="workflow-key">原画作業</a></li></ul></li><li><strong>機能の説明</strong><ul><li><strong>描く</strong><ul><li><a href="tools">ツール</a></li><li><a href="brushes">ブラシ</a></li><li><a href="color">色</a></li><li><a href="canvas-view">カンバスの表示</a></li><li><a href="touch-pen">タッチとペン</a></li></ul></li><li><strong>レイヤー</strong><ul><li><a href="layers">レイヤーの概要</a></li><li><a href="animation-layers">アニメーションレイヤー</a></li><li><a href="conte-layer">絵コンテレイヤー</a></li><li><a href="image-layers">画像レイヤー</a></li><li><a href="folders">フォルダー</a></li><li><a href="adjustment-layers">調整レイヤー</a></li><li><a href="attach-layers">アタッチレイヤー</a></li><li><a href="sound-layers">サウンド(SE)レイヤー</a></li><li><a href="camera-section">カメラ・ディレクション・トランジション</a></li><li><a href="effects">エフェクトとトランスフォーム</a></li><li class="active"><a aria-current="page" href="layer-labels">カラーラベルとテイク</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#ラベルを付ける">ラベルを付ける</a></li><li><a class="section-link" href="#カットのラベル">カットのラベル</a></li><li><a class="section-link" href="#テイク">テイク</a></li><li><a class="section-link" href="#ラベルを使うところ">ラベルを使うところ</a></li></ul></li><li><a href="layer-color">レイヤーカラー</a></li><li><a href="onion-skin">オニオンスキン</a></li></ul></li><li><strong>タイムラインとカット</strong><ul><li><a href="timeline">タイムライン</a></li><li><a href="storyboard">コンテパネル</a></li><li><a href="linked-cuts">兼用カット</a></li><li><a href="canvas-size">カットごとのカンバスサイズ</a></li><li><a href="playback">再生と録音</a></li></ul></li><li><strong>ファイルと書き出し</strong><ul><li><a href="files">開く・保存</a></li><li><a href="media-pool">メディアパネルとインポート</a></li><li><a href="sheets">タイムシート・コンテ用紙・カット袋</a></li><li><a href="export">書き出し</a></li></ul></li><li><strong>設定</strong><ul><li><a href="settings">プロジェクト設定</a></li><li><a href="preferences">環境設定</a></li><li><a href="shortcuts">ショートカット</a></li><li><a href="feedback">フィードバックを送る</a></li></ul></li></ul></li><li><strong>開発者向け</strong><ul><li><a href="fx-plugins">FX プラグインを作る</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="カラーラベルとテイク"><a href="#カラーラベルとテイク" class="anchor"><span>カラーラベルとテイク</span></a></h1>
+<p>レイヤーごとに <strong>工程</strong>(コンテ・レイアウト・原画・動画 …)を付けると、行とブロックにその工程の色が塗られます。どの段階の絵なのか、タイムラインでひと目でわかります。</p>
+<p><img src="img/labels.png" alt="" width="1640" height="768"></p>
+<h2 id="ラベルを付ける"><a href="#ラベルを付ける" class="anchor"><span>ラベルを付ける</span></a></h2>
+<p>行のいちばん左の <strong>カラーラベル</strong> の欄を押して、工程を選びます。</p>
+<table>
+<thead><tr><th>工程</th><th>チップの表記</th><th>選べる修正</th></tr></thead>
+<tbody>
+<tr><td>用紙</td><td>用紙</td><td>どの工程・修正の用紙か — すべての工程(LO から)と修正すべて</td></tr>
+<tr><td>コンテ</td><td>コンテ</td><td>監督・総監督</td></tr>
+<tr><td>美術</td><td>美術</td><td>演出・作画監督・総作画監督・監督・総監督・アクション作画監督</td></tr>
+<tr><td>レイアウト</td><td>LO</td><td>〃</td></tr>
+<tr><td>ラフ原</td><td>ラフ原</td><td>〃</td></tr>
+<tr><td>原画</td><td>原画</td><td>〃</td></tr>
+<tr><td>動画</td><td>動画</td><td>上の6つ + <strong>動画検査</strong></td></tr>
+<tr><td>仕上げ</td><td>仕上</td><td>上の6つ + <strong>セル検査</strong></td></tr>
+</tbody></table>
+<ul><li>工程を選ぶと、横に <strong>上がり</strong>(その工程の作業そのもの)と <strong>修正</strong> の段階が開きます。チップにはふたつが並んで「LO作監」のように書かれます。</li><li><strong>ラベルなし</strong> で消します。</li><li>新しいレイヤーは、種類に応じたラベルを持って作られます:アニメーション = レイアウト上がり、絵コンテ = コンテ上がり、画像 = 美術LO。</li><li><a href="attach-layers">アタッチレイヤー</a>は、本体のレイヤーのラベルを引き継ぎます。</li></ul>
+<h2 id="カットのラベル"><a href="#カットのラベル" class="anchor"><span>カットのラベル</span></a></h2>
+<p>カット全体にもラベルを付けます:タイムライン上部の <strong>カット</strong> のピルのメニュー → <strong>レイヤーマーク</strong>。<a href="linked-cuts">兼用カット</a>どうしは同じラベルを使います。</p>
+<h2 id="テイク"><a href="#テイク" class="anchor"><span>テイク</span></a></h2>
+<p>ラベルの右の欄は <strong>テイク</strong>(T1〜T9、最初は T1)です。同じ工程を描き直したときに番号を上げておきます。</p>
+<h2 id="ラベルを使うところ"><a href="#ラベルを使うところ" class="anchor"><span>ラベルを使うところ</span></a></h2>
+<ul><li><strong>色をソロ</strong>:レールの見出し行のカラーラベルの欄 → 選んだ工程の行だけを残します(<strong>マークフィルターを解除</strong> で戻す)。</li><li><strong>テイクをソロ</strong>:レールの見出し行のテイクの欄 → 選んだテイクの行だけを残します(<strong>テイクソロを解除</strong> で戻す)。</li><li><strong>書き出し</strong>:<a href="export">書き出し</a> → <strong>セル · タイムシート</strong> で、ラベル・テイク(最新 / テイクn)で書き出す行を選びます。</li><li><strong>スタッフ</strong>:<strong>設定</strong> → <strong>作品設定</strong>・カットの <strong>カットスタッフ</strong> で、工程ごとに担当者を書きます。→ <a href="sheets">タイムシート・コンテ用紙・カット袋</a></li><li><strong>カラーラベル設定</strong>:ラベルの一覧の一番上の設定ボタン。工程と修正の <strong>略称</strong>(言語ごと)と、修正ごとにファイル名に付く <strong>接尾辞</strong> を作品ごとに決めます。接尾辞はカンマで区切って複数書けます — 読み込むときはどれも見分け、書き出すときは先頭のものを付けます。ファイル(<code>.anipreset</code>)でやり取りできます。</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/ja/layer-labels.md" target="_blank" rel="noopener">このページを編集</a></p>
+</article></section>
+</main>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

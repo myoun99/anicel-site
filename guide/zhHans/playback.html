@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>播放与录音 — Anicel 使用指南</title>
+<meta name="description" content="位于时间轴和分镜面板的左上方。 在 时间轴 上播放只播当前镜头；在 分镜面板 上播放则连续播放所有镜头。 播放键和回到开头键作用于你最后触碰的那个面板的按钮。 用手指时，四指点按是播放 / 停止。→ 触摸与笔">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/zhHans/playback">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/playback">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/playback">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/playback">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/playback">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/playback">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/playback">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/playback">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="播放与录音 — Anicel 使用指南">
+<meta property="og:description" content="位于时间轴和分镜面板的左上方。 在 时间轴 上播放只播当前镜头；在 分镜面板 上播放则连续播放所有镜头。 播放键和回到开头键作用于你最后触碰的那个面板的按钮。 用手指时，四指点按是播放 / 停止。→ 触摸与笔">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/zhHans/playback">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/playback" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/playback" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/playback" hreflang="en" lang="en">English</a></li><li><a href="../fr/playback" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/playback" hreflang="zh-Hans" lang="zh-Hans" class="active">简体中文</a></li><li><a href="../zhHant/playback" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目录"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="未找到结果"><div class="input-wrap"><input type="search" aria-label="搜索" placeholder="搜索"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">简介</a></li><li><a href="start">快速上手</a></li><li><a href="faq">常见问题</a></li><li><a href="screen">界面与面板</a></li><li><strong>工作流程</strong><ul><li><a href="workflow-conte">分镜工作</a></li><li><a href="workflow-layout">设计稿工作</a></li><li><a href="workflow-correction">修正工作</a></li><li><a href="workflow-key">原画工作</a></li></ul></li><li><strong>功能说明</strong><ul><li><strong>绘画</strong><ul><li><a href="tools">工具</a></li><li><a href="brushes">画笔</a></li><li><a href="color">颜色</a></li><li><a href="canvas-view">画布视图</a></li><li><a href="touch-pen">触摸与笔</a></li></ul></li><li><strong>图层</strong><ul><li><a href="layers">图层一览</a></li><li><a href="animation-layers">动画图层</a></li><li><a href="conte-layer">分镜图层</a></li><li><a href="image-layers">图像图层</a></li><li><a href="folders">文件夹</a></li><li><a href="adjustment-layers">调整图层</a></li><li><a href="attach-layers">附属图层</a></li><li><a href="sound-layers">声音（SE）图层</a></li><li><a href="camera-section">Camera · Direction · Transition</a></li><li><a href="effects">效果与变换</a></li><li><a href="layer-labels">颜色标签与镜次</a></li><li><a href="layer-color">图层颜色</a></li><li><a href="onion-skin">洋葱皮</a></li></ul></li><li><strong>时间轴与镜头</strong><ul><li><a href="timeline">时间轴</a></li><li><a href="storyboard">分镜面板</a></li><li><a href="linked-cuts">链接镜头</a></li><li><a href="canvas-size">各镜头的画布尺寸</a></li><li class="active"><a aria-current="page" href="playback">播放与录音</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#播放按钮">播放按钮</a></li><li><a class="section-link" href="#播放方式">播放方式</a></li><li><a class="section-link" href="#录音">录音</a></li><li><a class="section-link" href="#声音和画面错开时">声音和画面错开时</a></li></ul></li></ul></li><li><strong>文件与导出</strong><ul><li><a href="files">打开与保存</a></li><li><a href="media-pool">媒体面板与导入</a></li><li><a href="sheets">摄影表 · 分镜用纸 · 卡袋</a></li><li><a href="export">导出</a></li></ul></li><li><strong>设置</strong><ul><li><a href="settings">项目设置</a></li><li><a href="preferences">偏好设置</a></li><li><a href="shortcuts">快捷键</a></li><li><a href="feedback">发送反馈</a></li></ul></li></ul></li><li><strong>开发者</strong><ul><li><a href="fx-plugins">制作 FX 插件</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="播放与录音"><a href="#播放与录音" class="anchor"><span>播放与录音</span></a></h1>
+<div class="keys-bars"><div class="keys-switch"><button type="button" data-preset="anicel" aria-pressed="false">Anicel</button><button type="button" data-preset="clipStudio" aria-pressed="true">基于 CLIP STUDIO</button><button type="button" data-preset="tvpaint" aria-pressed="false">基于 TVPaint</button></div><div class="keys-switch"><button type="button" data-keys="pc" aria-pressed="true">Windows</button><button type="button" data-keys="mac" aria-pressed="false">Mac</button></div></div>
+<h2 id="播放按钮"><a href="#播放按钮" class="anchor"><span>播放按钮</span></a></h2>
+<p>位于时间轴和分镜面板的左上方。</p>
+<table>
+<thead><tr><th></th><th>按钮</th><th>按键</th><th>作用</th></tr></thead>
+<tbody>
+<tr><td><img src="img/icon-playback-skip-to-start-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>回到开头</td><td><span data-k="playback-to-start"><kbd class="k-pc">Shift+Home</kbd><kbd class="k-mac">⇧Home</kbd> 或 <kbd>Home</kbd></span></td><td>回到镜头的开头（在分镜面板上则是轨道的开头）</td></tr>
+<tr><td><img src="img/icon-playback-play-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>播放 / 暂停</td><td><span data-k="playback-toggle"><kbd class="k-none">—</kbd></span></td><td></td></tr>
+<tr><td><img src="img/icon-playback-loop-toggle.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>循环 / 单次播放</td><td><span data-k="playback-loop-toggle"><kbd class="k-none">—</kbd></span></td><td>播到结尾时是否回到开头</td></tr>
+<tr><td><img src="img/icon-timeline-camera-view-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>摄影机视图</td><td><span data-k="camera-view-toggle"><kbd class="k-none">—</kbd></span></td><td>遮住摄影机框以外的部分，并按框的大小播放 → <a href="canvas-view">画布视图</a></td></tr>
+<tr><td><img src="img/icon-playback-record-voice-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>录音</td><td><span data-k="voice-record-toggle"><kbd class="k-none">—</kbd></span></td><td>见下面的“录音”</td></tr>
+<tr><td></td><td>音频电平表</td><td></td><td>当前播放的声音有多大</td></tr>
+</tbody></table>
+<ul><li>在 <strong>时间轴</strong> 上播放只播当前镜头；在 <strong>分镜面板</strong> 上播放则连续播放所有镜头。</li><li>播放键和回到开头键作用于你最后触碰的那个面板的按钮。</li><li>用手指时，四指点按是播放 / 停止。→ <a href="touch-pen">触摸与笔</a></li></ul>
+<h2 id="播放方式"><a href="#播放方式" class="anchor"><span>播放方式</span></a></h2>
+<p>在 <strong>设置</strong>（⚙）→ <strong>项目设置</strong> → <strong>播放方式</strong> 里，选择播放到画稿还没准备好的帧时怎么办。</p>
+<table>
+<thead><tr><th>方式</th><th>作用</th></tr></thead>
+<tbody>
+<tr><td><strong>所有帧</strong>（默认）</td><td>在那一帧前稍等，画稿准备好后再继续。绝不跳过画稿</td></tr>
+<tr><td><strong>跳帧</strong></td><td>保持时间，跳过来不及画出的画稿（声音和时间保持准确）</td></tr>
+<tr><td><strong>播放前渲染</strong></td><td>先把要播放的整段画出来，然后开始播放</td></tr>
+</tbody></table>
+<p>用跳帧播放时，跳过的画稿数会显示为“跳过{n}帧”。</p>
+<h2 id="录音"><a href="#录音" class="anchor"><span>录音</span></a></h2>
+<p><img src="img/icon-playback-record-voice-button.png" alt="" width="52" height="48" class="icon" data-no-zoom> 用播放按钮旁边的 <strong>麦克风</strong> 录台词和音效。录音就是 <strong>一边播放一边收音</strong> — 一边看画面、听其他声音，一边对着录。</p>
+<h3 id="第一次的准备"><a href="#第一次的准备" class="anchor"><span>第一次的准备</span></a></h3>
+<ol><li>打开 <a href="preferences#音频">偏好设置</a> → <strong>音频</strong> → <strong>允许麦克风</strong>。关闭时，麦克风只会提示未允许使用麦克风。</li><li>系统询问麦克风权限时，选择允许。如果拒绝过，请在系统设置里打开 Anicel 的麦克风权限。</li><li>在同一个地方的 <strong>输入</strong> 下选择麦克风，说话看看 <strong>输入电平</strong> 有没有动。</li></ol>
+<h3 id="录一条"><a href="#录一条" class="anchor"><span>录一条</span></a></h3>
+<ol><li>停在录音要放进去的 <strong>SE 行</strong> 上。停在其他行上时，会新建一个 <strong>SE 行</strong> 并放到那里。</li><li>把播放头放到要开始的位置（正在播放也可以 — 从按下的位置开始）。</li><li>按 <strong>麦克风</strong> <span data-k="voice-record-toggle" data-k-paren></span> → 从那里一边播放一边录音。块和它的波形会随着录音变长。</li><li>再按一次 <strong>麦克风</strong> 或 <strong>停止</strong>，录下的内容会作为块放到 SE 行上。</li></ol>
+<table>
+<thead><tr><th>须知</th><th></th></tr></thead>
+<tbody>
+<tr><td>听到的声音</td><td>其他行照常播放；只有 <strong>正在录音的那一行</strong> 静音</td></tr>
+<tr><td>已经有块的地方</td><td>新录的内容优先占用那一段 — 只切掉重叠的部分，原来的声音文件仍留在媒体面板里</td></tr>
+<tr><td>撤销</td><td>一次撤销就能还原这条录音和被它切掉的块</td></tr>
+<tr><td>录音保存在哪里</td><td>项目文件内 · 媒体面板里</td></tr>
+<tr><td>声音过大</td><td>哪怕只削波一次，麦克风右上角也会亮起 <strong>红点</strong>。打开 <strong>削波警告</strong> 时，还会有提示和块的红角</td></tr>
+</tbody></table>
+<h3 id="只录一段（切入录音）"><a href="#只录一段（切入录音）" class="anchor"><span>只录一段（切入录音）</span></a></h3>
+<p>在 SE 行上 <strong>选中要录的范围</strong>，把播放头放在它前面，按麦克风。播放从播放头开始，但 <strong>只在范围内录音</strong> — 可以听着前面的部分，抓准开口的时机。</p>
+<table>
+<thead><tr><th>信号（偏好设置 → 音频）</th><th>初始</th><th>作用</th></tr></thead>
+<tbody>
+<tr><td><strong>提示音</strong></td><td>开</td><td>在范围之前每隔一秒响一声，共三声 — 第三声之后立刻开始</td></tr>
+<tr><td><strong>光带</strong></td><td>开</td><td>开始前最多 3 秒，一条光带横穿画面；光带到达边缘的那一刻开始</td></tr>
+</tbody></table>
+<h3 id="不立刻开始（倒数）"><a href="#不立刻开始（倒数）" class="anchor"><span>不立刻开始（倒数）</span></a></h3>
+<p>设好 <strong>倒数</strong>（初始为 0 秒 = 关），按麦克风后，播放会等待这么长时间再开始（打开提示音时，等待中会响提示音）。选了范围的录音不使用倒数。</p>
+<h3 id="影响声音的设置（偏好设置-→-音频）"><a href="#影响声音的设置（偏好设置-→-音频）" class="anchor"><span>影响声音的设置（偏好设置 → 音频）</span></a></h3>
+<table>
+<thead><tr><th>设置</th><th>初始</th><th></th></tr></thead>
+<tbody>
+<tr><td><strong>麦克风增益</strong></td><td>0 dB</td><td>输入声音的大小</td></tr>
+<tr><td><strong>输入声道</strong></td><td>按设备</td><td>单声道混合 / 仅左声道 / 仅右声道</td></tr>
+<tr><td><strong>降噪</strong></td><td>关</td><td>用于人声 — 脚步声和道具声也会被去掉，所以录音效时请关闭</td></tr>
+<tr><td><strong>削波警告</strong></td><td>关</td><td>对削波的录音给出提示，并在块上标红角</td></tr>
+</tbody></table>
+<p>增益和输入声道从录音开始到结束都保持开始时的设置。录音中修改的话，从下一条开始生效。</p>
+<h2 id="声音和画面错开时"><a href="#声音和画面错开时" class="anchor"><span>声音和画面错开时</span></a></h2>
+<ul><li><strong>A/V 偏移</strong>（偏好设置 → 音频）：微调画面比声音晚或早几帧显示。无线耳机播放声音常常晚 150–300 ms，所以戴耳机听时如果对不上，在这里调整。</li><li><strong>输出</strong> · <strong>输入</strong>：选择要用的扬声器和麦克风。</li><li>播放中发不出声音的块会报告为“{n}个音频无法播放”（文件丢失、还在下载中，或格式无法读取）。</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/zhHans/playback.md" target="_blank" rel="noopener">编辑此页</a></p>
+</article></section>
+</main>
+<script type="application/json" id="keymap">{"default":"clipStudio","or":{"zhHans":"或"},"keys":{"playback-to-start":{"anicel":[["Shift+Z","⇧Z"]],"clipStudio":[["Shift+Home","⇧Home"],["Home","Home"]],"tvpaint":[["Shift+Home","⇧Home"],["Home","Home"]]},"playback-toggle":{"anicel":[["Shift+X","⇧X"]],"tvpaint":[["Space","Space"]]},"voice-record-toggle":{"anicel":[["Ctrl+R","⌘R"]]}}}</script>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

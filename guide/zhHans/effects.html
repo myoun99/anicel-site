@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>效果与变换 — Anicel 使用指南</title>
+<meta name="description" content="按图层行上的 ▸，打开该图层的 参数轨。一条参数轨就是一个数值；在参数轨上放 关键帧（◆），这个数值就会随时间变化。 动画 · 分镜 · 图像 · 文件夹图层都有变换。SE 图层的变换在 名字条 里面。">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/zhHans/effects">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/effects">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/effects">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/effects">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/effects">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/effects">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/effects">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/effects">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="效果与变换 — Anicel 使用指南">
+<meta property="og:description" content="按图层行上的 ▸，打开该图层的 参数轨。一条参数轨就是一个数值；在参数轨上放 关键帧（◆），这个数值就会随时间变化。 动画 · 分镜 · 图像 · 文件夹图层都有变换。SE 图层的变换在 名字条 里面。">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/zhHans/effects">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/effects" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/effects" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/effects" hreflang="en" lang="en">English</a></li><li><a href="../fr/effects" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/effects" hreflang="zh-Hans" lang="zh-Hans" class="active">简体中文</a></li><li><a href="../zhHant/effects" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目录"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="未找到结果"><div class="input-wrap"><input type="search" aria-label="搜索" placeholder="搜索"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">简介</a></li><li><a href="start">快速上手</a></li><li><a href="faq">常见问题</a></li><li><a href="screen">界面与面板</a></li><li><strong>工作流程</strong><ul><li><a href="workflow-conte">分镜工作</a></li><li><a href="workflow-layout">设计稿工作</a></li><li><a href="workflow-correction">修正工作</a></li><li><a href="workflow-key">原画工作</a></li></ul></li><li><strong>功能说明</strong><ul><li><strong>绘画</strong><ul><li><a href="tools">工具</a></li><li><a href="brushes">画笔</a></li><li><a href="color">颜色</a></li><li><a href="canvas-view">画布视图</a></li><li><a href="touch-pen">触摸与笔</a></li></ul></li><li><strong>图层</strong><ul><li><a href="layers">图层一览</a></li><li><a href="animation-layers">动画图层</a></li><li><a href="conte-layer">分镜图层</a></li><li><a href="image-layers">图像图层</a></li><li><a href="folders">文件夹</a></li><li><a href="adjustment-layers">调整图层</a></li><li><a href="attach-layers">附属图层</a></li><li><a href="sound-layers">声音（SE）图层</a></li><li><a href="camera-section">Camera · Direction · Transition</a></li><li class="active"><a aria-current="page" href="effects">效果与变换</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#变换">变换</a></li><li><a class="section-link" href="#效果">效果</a></li><li><a class="section-link" href="#打关键帧">打关键帧</a></li><li><a class="section-link" href="#关键帧编辑窗口">关键帧编辑窗口</a></li><li><a class="section-link" href="#图表">图表</a></li></ul></li><li><a href="layer-labels">颜色标签与镜次</a></li><li><a href="layer-color">图层颜色</a></li><li><a href="onion-skin">洋葱皮</a></li></ul></li><li><strong>时间轴与镜头</strong><ul><li><a href="timeline">时间轴</a></li><li><a href="storyboard">分镜面板</a></li><li><a href="linked-cuts">链接镜头</a></li><li><a href="canvas-size">各镜头的画布尺寸</a></li><li><a href="playback">播放与录音</a></li></ul></li><li><strong>文件与导出</strong><ul><li><a href="files">打开与保存</a></li><li><a href="media-pool">媒体面板与导入</a></li><li><a href="sheets">摄影表 · 分镜用纸 · 卡袋</a></li><li><a href="export">导出</a></li></ul></li><li><strong>设置</strong><ul><li><a href="settings">项目设置</a></li><li><a href="preferences">偏好设置</a></li><li><a href="shortcuts">快捷键</a></li><li><a href="feedback">发送反馈</a></li></ul></li></ul></li><li><strong>开发者</strong><ul><li><a href="fx-plugins">制作 FX 插件</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="效果与变换"><a href="#效果与变换" class="anchor"><span>效果与变换</span></a></h1>
+<p><img src="img/lanes.png" alt="" width="2376" height="1032"></p>
+<div class="keys-bars"><div class="keys-switch"><button type="button" data-preset="anicel" aria-pressed="false">Anicel</button><button type="button" data-preset="clipStudio" aria-pressed="true">基于 CLIP STUDIO</button><button type="button" data-preset="tvpaint" aria-pressed="false">基于 TVPaint</button></div><div class="keys-switch"><button type="button" data-keys="pc" aria-pressed="true">Windows</button><button type="button" data-keys="mac" aria-pressed="false">Mac</button></div></div>
+<p>按图层行上的 <strong>▸</strong>，打开该图层的 <strong>参数轨</strong>。一条参数轨就是一个数值；在参数轨上放 <strong>关键帧</strong>（◆），这个数值就会随时间变化。</p>
+<h2 id="变换"><a href="#变换" class="anchor"><span>变换</span></a></h2>
+<p>动画 · 分镜 · 图像 · 文件夹图层都有变换。SE 图层的变换在 <strong>名字条</strong> 里面。</p>
+<ul><li><strong>旋转</strong> 有两个框：圈数和角度（450° = <strong>1x</strong> · <strong>+90.00°</strong>）。在它们前面的转盘上拖动也能旋转。</li><li>打开 <strong>位置</strong> 行的 <strong>单独尺寸</strong>，就会分成 <strong>X 位置</strong> · <strong>Y 位置</strong>，可以分别设定关键帧和缓动。关闭后又合为一条。摄影机和名字条的位置也一样。</li><li>表头行的右边：<strong>图表</strong> · <strong>重置</strong>（数值回到初始；关键帧保留） · <strong>fx</strong>（旁通 / 应用）。</li><li>用变换工具抓住该图层，可以在画布上用手改变位置、大小和旋转。</li><li>选中变换或效果的行时，画布会显示关键帧经过的路线（位置 · 锚点 · 效果的中心），可以用它的手柄弯曲路线。路线的显示方式在 <strong>Fx</strong> → <strong>Fx 设置</strong> 的 <strong>运动路径</strong> 里选择，项目与<a href="camera-section">摄影机路径</a>相同。</li></ul>
+<h2 id="效果"><a href="#效果" class="anchor"><span>效果</span></a></h2>
+<p><img src="img/menu-effects.png" alt="" width="192" height="129"></p>
+<p>选中图层，从时间轴的 <strong>Fx</strong> 按钮添加效果。列表分为 <strong>预设</strong> · <strong>音频</strong> · <strong>视频</strong>，<strong>视频</strong> 按 After Effects 的分类（<strong>模糊和锐化</strong> · <strong>颜色校正</strong> · <strong>生成</strong> · <strong>抠像</strong> · <strong>文本</strong>）排列。在 <a href="storyboard">分镜面板</a> 上，分镜行（及其附属行）也从同一个按钮添加 — 加在分镜行上的效果，会出现在该轨道上所有带分镜的镜头里。</p>
+<table>
+<thead><tr><th>效果</th><th>数值</th></tr></thead>
+<tbody>
+<tr><td><strong>亮度和对比度</strong></td><td>亮度 · 对比度（−100–100）</td></tr>
+<tr><td><strong>色相/饱和度</strong></td><td>主色相（−180–180°） · 主饱和度 · 主亮度</td></tr>
+<tr><td><strong>更改颜色</strong></td><td>只更改与所选颜色相近的部分 · 色相变换 · 亮度变换 · 饱和度变换 · 要更改的颜色 · 匹配容差 · 匹配柔和度 · 匹配颜色（使用 RGB / 使用色相 / 使用色度） · 反转颜色校正蒙版</td></tr>
+<tr><td><strong>更改为颜色</strong></td><td>把与所选颜色相近的部分变成另一种颜色 · 自 · 至 · 更改 · 更改方式 · 色相容差 · 亮度容差 · 饱和度容差 · 柔和度</td></tr>
+<tr><td><strong>色调</strong></td><td>把黑色和白色部分换成两种颜色 · 将黑色映射到 · 将白色映射到 · 着色数量</td></tr>
+<tr><td><strong>填充</strong></td><td>用一种颜色填满画出的部分 · 颜色 · 不透明度</td></tr>
+<tr><td><strong>高斯模糊</strong></td><td>模糊度 · 模糊方向（水平和垂直 / 水平 / 垂直） · <strong>Border Type</strong></td></tr>
+<tr><td><strong>径向模糊</strong></td><td>数量 · 类型（<strong>旋转</strong> / <strong>缩放</strong>） · 中心（在画布上拖动十字） · 抗锯齿（最佳 / 草稿） · Border Type</td></tr>
+<tr><td><strong>定向模糊</strong></td><td>方向（角度） · 模糊长度 · Border Type</td></tr>
+<tr><td><strong>摄像机镜头模糊</strong></td><td>模糊半径（0–500） · 形状（三角形 – 十边形；一开始是正方形） · 圆度 · 长宽比 · 旋转 · 衍射条纹（只有边缘发亮的光圈） · Border Type · 模糊图图层</td></tr>
+<tr><td><strong>线性颜色键</strong></td><td>主要操作（<strong>主色</strong>：抠掉选定的颜色 / <strong>保持颜色</strong>：从前一个颜色键抠掉的部分里找回选定的颜色） · 键色（一开始是蓝色） · 容差</td></tr>
+<tr><td><strong>蒙版</strong></td><td>只显示所画形状里的画面 · <strong>创建类型</strong>（矩形 · 椭圆 · 正多边形 · 多边形 · 套索） · <strong>创建</strong>（按下后在画布上画） · 蒙版羽化 · 蒙版扩展 · 蒙版不透明度 · 反转 · 模式（相加 / 相减 / 交集）</td></tr>
+<tr><td><strong>赛璐珞编号</strong></td><td>在画稿上盖赛璐珞编号（A1 …），块开头是中间画标记（○ · ●）的画稿除外 · 位置 · 缩放 · 颜色（仅动画 · 分镜 · 图像）</td></tr>
+</tbody></table>
+<ul><li><strong>Border Type</strong>：模糊把用纸之外读成什么 — <strong>Black</strong>（空白） · <strong>Replicate</strong>（延伸边缘像素） · <strong>Reflect</strong>（镜像翻转） · <strong>Wrap Around</strong>（接上另一侧）。</li><li><strong>效果不透明度</strong>：从亮度和对比度到线性颜色键，每个效果的最下方都有。越低，混入越多加效果之前的画面。</li><li><strong>预设</strong>：选中效果的表头行，在 <strong>Fx</strong> → <strong>预设</strong> → <strong>管理预设</strong> 里按 <strong>用所选效果添加预设</strong> 即可保存。之后在 <strong>预设</strong> 里按名称，就会加到当前行。所有项目都能使用，也可以用文件（<code>.anipreset</code>）交换。</li><li>从上到下依次作用。顺序可以随意调整。</li><li>图层行上的 <strong>fx</strong> 格子会一次性旁通 / 应用该图层的所有效果。</li><li>要去掉一个效果，选中它的表头行，按 <strong>删除</strong>。</li><li>表头行 <strong>fx</strong> 右边的按钮（<strong>栅格化</strong>）会把这个效果连同它上面开启的效果，按当前显示的样子烘焙到画稿里。在变换的表头行上，它会烘焙所有开启的效果和变换；没有可改变的内容时按钮不可用。</li><li>用 <strong>项目</strong> → <strong>打开文件</strong> 打开 FX 插件文件（<code>.anifx</code>），或把它拖到窗口上，会出现 <strong>安装 FX 插件</strong> 窗口；按 <strong>安装</strong> 后，它会列在 <strong>Fx</strong> → <strong>视频</strong> 末尾的 <strong>此设备的插件</strong> 下面。要删除，用那一行的垃圾桶按钮（<strong>删除插件</strong>）。制作方法见<a href="fx-plugins">制作 FX 插件</a>。</li><li>要对下面所有图层加效果，用 <a href="adjustment-layers">调整图层</a>。</li><li>Camera 和 Transition 行没有效果。<a href="attach-layers">附属图层</a> 跟随主图层的变换和效果（分镜图层上的附属图层有自己的）。</li><li><a href="export">导出</a> 里的 <strong>图层 FX</strong>：FX 开 / 仅基础 / FX 关。</li></ul>
+<h2 id="打关键帧"><a href="#打关键帧" class="anchor"><span>打关键帧</span></a></h2>
+<ul><li>在参数轨上按 <strong>◆</strong>，会在播放头所在的帧上用当时的数值打一个关键帧（再按一次删除）。</li><li>在已有关键帧的参数轨上，拖动数值、用铅笔按钮输入数字、或在画布上拖动手柄，也会在那一帧打关键帧。</li><li>选中参数轨的单元格后按 <strong>帧 ＋</strong> 也能打关键帧。</li><li>拖动关键帧可以在时间上移动它。复制 · 粘贴 · 删除与画稿块的操作相同。</li></ul>
+<h2 id="关键帧编辑窗口"><a href="#关键帧编辑窗口" class="anchor"><span>关键帧编辑窗口</span></a></h2>
+<p><img src="img/key-edit.png" alt="" width="400" height="362"></p>
+<p>选中关键帧后按 <strong>编辑</strong> <span data-k="edit-instance" data-k-paren></span>，或双击关键帧。</p>
+<table>
+<thead><tr><th>项目</th><th></th></tr></thead>
+<tbody>
+<tr><td>名称</td><td>在链接镜头之间共用</td></tr>
+<tr><td>进入 · 离开</td><td>从前一个关键帧进来的速度 · 向下一个关键帧出去的速度。<strong>平滑</strong> 会按前后关键帧接续速度，不转折地通过；<strong>保持</strong> 会让数值一直保持到下一个关键帧</td></tr>
+<tr><td>影响</td><td>速度变化覆盖区间的多少</td></tr>
+<tr><td>路径 · 漂浮（位置关键帧）</td><td>关键帧之间的路线 · 释放关键帧的时间，让它以均匀的速度通过（第一个和最后一个关键帧除外）</td></tr>
+</tbody></table>
+<p>关键帧标记的形状会随所选的速度而变化。</p>
+<h2 id="图表"><a href="#图表" class="anchor"><span>图表</span></a></h2>
+<p><img src="img/lane-graph.png" alt="" width="2376" height="1032"></p>
+<p>表头行或参数轨上的 <strong>图表</strong> 按钮会在参数轨下面打开图表。</p>
+<ul><li><strong>值 / 速度</strong>：在数值曲线和速度曲线之间切换。</li><li>拖动关键帧可以移动它的数值和时间；用手柄调整缓动。选中关键帧后会显示手柄。两侧以相同速度通过的关键帧，两个手柄会一起移动；按住 <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> 再抓住手柄，就只移动一侧。按住 <kbd class="k-pc">Shift</kbd><kbd class="k-mac">⇧</kbd> 时，在值图表里手柄保持水平，在速度图表里会对齐到 0 或其他关键帧的速度。</li><li><strong>钢笔</strong>（开启时，在曲线上点一下就加关键帧 — 关闭时也可以 <kbd class="k-pc">Ctrl</kbd><kbd class="k-mac">⌘</kbd>+点击） · <strong>变换框</strong>（用框来移动和拉伸选中的关键帧） · <strong>吸附</strong> · <strong>放大</strong>。</li><li>拖动 <strong>变换框</strong> 的角或边，可以拉伸选中的关键帧。<kbd class="k-pc">Shift</kbd><kbd class="k-mac">⇧</kbd> = 从角上保持比例 · <kbd class="k-pc">Ctrl</kbd><kbd class="k-mac">⌘</kbd> = 以框内的锚点为中心（锚点可以拖动）。按住 <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> 拖动角，只移动那个角；按住 <kbd class="k-pc">Ctrl+Alt</kbd><kbd class="k-mac">⌘⌥</kbd> 拖动，那一侧的边会张开或收拢而倾斜；按住 <kbd class="k-pc">Ctrl+Alt+Shift</kbd><kbd class="k-mac">⌘⌥⇧</kbd> 拖动，那一侧的边会整体上下移动。</li><li>拖动空白处，可以选中框内的关键帧。</li><li><strong>固定到所有图表</strong>：在看其他图表时，把这条参数轨叠加显示。</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/zhHans/effects.md" target="_blank" rel="noopener">编辑此页</a></p>
+</article></section>
+</main>
+<script type="application/json" id="keymap">{"default":"clipStudio","or":{"zhHans":"或"},"keys":{"edit-instance":{"anicel":[["Shift+F","⇧F"]]}}}</script>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

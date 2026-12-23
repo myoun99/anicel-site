@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>媒体面板与导入 — Anicel 使用指南</title>
+<meta name="description" content="媒体面板（媒体池）存放导入项目的图片、声音、视频和 PDF；导入窗口 是导入文件时决定放到哪里、怎么放的地方。 把文件拖到窗口上，或用 项目 → 打开文件 / 打开文件夹，或媒体面板里的 ＋（导入）打开它。">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/zhHans/media-pool">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/media-pool">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/media-pool">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/media-pool">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/media-pool">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/media-pool">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/media-pool">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/media-pool">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="媒体面板与导入 — Anicel 使用指南">
+<meta property="og:description" content="媒体面板（媒体池）存放导入项目的图片、声音、视频和 PDF；导入窗口 是导入文件时决定放到哪里、怎么放的地方。 把文件拖到窗口上，或用 项目 → 打开文件 / 打开文件夹，或媒体面板里的 ＋（导入）打开它。">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/zhHans/media-pool">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/media-pool" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/media-pool" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/media-pool" hreflang="en" lang="en">English</a></li><li><a href="../fr/media-pool" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/media-pool" hreflang="zh-Hans" lang="zh-Hans" class="active">简体中文</a></li><li><a href="../zhHant/media-pool" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目录"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="未找到结果"><div class="input-wrap"><input type="search" aria-label="搜索" placeholder="搜索"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">简介</a></li><li><a href="start">快速上手</a></li><li><a href="faq">常见问题</a></li><li><a href="screen">界面与面板</a></li><li><strong>工作流程</strong><ul><li><a href="workflow-conte">分镜工作</a></li><li><a href="workflow-layout">设计稿工作</a></li><li><a href="workflow-correction">修正工作</a></li><li><a href="workflow-key">原画工作</a></li></ul></li><li><strong>功能说明</strong><ul><li><strong>绘画</strong><ul><li><a href="tools">工具</a></li><li><a href="brushes">画笔</a></li><li><a href="color">颜色</a></li><li><a href="canvas-view">画布视图</a></li><li><a href="touch-pen">触摸与笔</a></li></ul></li><li><strong>图层</strong><ul><li><a href="layers">图层一览</a></li><li><a href="animation-layers">动画图层</a></li><li><a href="conte-layer">分镜图层</a></li><li><a href="image-layers">图像图层</a></li><li><a href="folders">文件夹</a></li><li><a href="adjustment-layers">调整图层</a></li><li><a href="attach-layers">附属图层</a></li><li><a href="sound-layers">声音（SE）图层</a></li><li><a href="camera-section">Camera · Direction · Transition</a></li><li><a href="effects">效果与变换</a></li><li><a href="layer-labels">颜色标签与镜次</a></li><li><a href="layer-color">图层颜色</a></li><li><a href="onion-skin">洋葱皮</a></li></ul></li><li><strong>时间轴与镜头</strong><ul><li><a href="timeline">时间轴</a></li><li><a href="storyboard">分镜面板</a></li><li><a href="linked-cuts">链接镜头</a></li><li><a href="canvas-size">各镜头的画布尺寸</a></li><li><a href="playback">播放与录音</a></li></ul></li><li><strong>文件与导出</strong><ul><li><a href="files">打开与保存</a></li><li class="active"><a aria-current="page" href="media-pool">媒体面板与导入</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#导入窗口">导入窗口</a></li><li><a class="section-link" href="#digital-sheet">数字摄影表</a></li><li><a class="section-link" href="#媒体面板">媒体面板</a></li><li><a class="section-link" href="#链接的文件找不到时">链接的文件找不到时</a></li><li><a class="section-link" href="#在查看器上书写">在查看器上书写</a></li></ul></li><li><a href="sheets">摄影表 · 分镜用纸 · 卡袋</a></li><li><a href="export">导出</a></li></ul></li><li><strong>设置</strong><ul><li><a href="settings">项目设置</a></li><li><a href="preferences">偏好设置</a></li><li><a href="shortcuts">快捷键</a></li><li><a href="feedback">发送反馈</a></li></ul></li></ul></li><li><strong>开发者</strong><ul><li><a href="fx-plugins">制作 FX 插件</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="媒体面板与导入"><a href="#媒体面板与导入" class="anchor"><span>媒体面板与导入</span></a></h1>
+<p><strong>媒体面板</strong>（媒体池）存放导入项目的图片、声音、视频和 PDF；<strong>导入窗口</strong> 是导入文件时决定放到哪里、怎么放的地方。</p>
+<h2 id="导入窗口"><a href="#导入窗口" class="anchor"><span>导入窗口</span></a></h2>
+<p>把文件拖到窗口上，或用 <strong>项目</strong> → <strong>打开文件</strong> / <strong>打开文件夹</strong>，或媒体面板里的 <strong>＋</strong>（导入）打开它。</p>
+<ul><li>用左下角的 <strong>添加文件</strong> · <strong>添加文件夹</strong> 往打开着的窗口里加行。文件夹会像一次选中其中所有文件那样导入。</li><li>一个文件一行。各列：名称 · 修改时间 · 大小 · 分辨率，以及在每一行上设定的内容：</li></ul>
+<table>
+<thead><tr><th>列</th><th>选择的内容</th></tr></thead>
+<tbody>
+<tr><td><strong>放入</strong></td><td>新图层 · 新镜头 · 新建项目 · SE 行 · 媒体（只登记到面板里） · 已排除 · “行 · 第 n 格”（已有行的那个单元格）</td></tr>
+<tr><td><strong>栅格化</strong></td><td>开（烘焙成画布图片） / 关（指向文件的 <a href="image-layers">链接图像</a>）</td></tr>
+<tr><td><strong>文件</strong></td><td><strong>内嵌</strong>（保存在项目文件里） / <strong>链接</strong>（指向外部文件）</td></tr>
+<tr><td><strong>适配</strong></td><td>原始尺寸 · 保持比例拉伸 · 忽略比例拉伸</td></tr>
+<tr><td><strong>选项</strong></td><td>PSD：保留图层 / 合并图层 · 视频：画面 + 声音 / 仅画面 / 仅声音</td></tr>
+<tr><td>名称左边的 <a href="layer-labels">颜色标签</a></td><td>作为图层导入的行的标签，像在时间轴上一样按下来选。初始值由文件夹名里的工序和文件名里的修改标记决定（<code>_BG</code> · <code>_BOOK</code> 为美术LO），其他情况为 <strong>无标记</strong>。声音、媒体这类不会生成图层的行上是关闭的</td></tr>
+</tbody></table>
+<ul><li>在右边的预览里，设定视频或编号图片的 <strong>IN / OUT</strong>（使用的范围）。由编号图片合成的行，会在名称列里显示范围，如“B1–B5（5张）”。</li><li>如果有问题，底部会出现 <strong>n 条警告</strong>（比如 PSD 的锁定等无法导入的内容）。</li><li>视频的帧率与项目不同时，会询问以哪个为准：保持项目的帧率 / 把视频对齐到项目 / 把项目设为视频的帧率（声音保持其时间）。</li><li>只有一张图片的行会成为图像图层，有多张的会成为动画图层；可以在该行的种类列里更改。</li></ul>
+<h2 id="digital-sheet"><a href="#digital-sheet" class="anchor"><span>数字摄影表</span></a></h2>
+<blockquote><p>从 1.0.1 版起可用。</p></blockquote>
+<p><img src="img/import-sheet.png" alt="" width="1568" height="801"></p>
+<p>打开 <strong>XDTS</strong> · <strong>TDTS</strong> 时，每张摄影表占一行，时间轴会按摄影表排好。和画稿一起打开，或只打开摄影表，都一样。</p>
+<ul><li>会对好的内容：每张画的长度、镜头长度、镜头编号、台词和音效、摄影机指示和运动。</li><li>摄影表的列会放到同名的图层上。和画稿一起打开时，就放到那些画稿上。</li><li><strong>放入</strong>：<strong>当前镜头</strong> · <strong>新镜头</strong> · 与摄影表编号同名的镜头。</li><li><strong>选项</strong>（有摄影表里没有的图层时）：<strong>保留其他图层</strong> · <strong>隐藏其他图层</strong> · <strong>删除其他图层</strong>。</li></ul>
+<h3 id="只打开摄影表来对时间"><a href="#只打开摄影表来对时间" class="anchor"><span>只打开摄影表来对时间</span></a></h3>
+<p>已有画稿的镜头也可以用。用 <strong>打开文件</strong> 只打开一张摄影表，或把它拖到应用里，<strong>放入</strong> 保持 <strong>当前镜头</strong>，然后导入。</p>
+<p><img src="img/sheet-timed.png" alt="" width="2376" height="608"></p>
+<ul><li>画稿保持不变，排列、镜头长度、台词和摄影机会按摄影表改变。</li><li>摄影表的赛璐珞会放到同名的帧上。摄影表里没有出现的帧也不会被删除。</li><li>撤销一次就回到打开之前。</li></ul>
+<h2 id="媒体面板"><a href="#媒体面板" class="anchor"><span>媒体面板</span></a></h2>
+<p><img src="img/media-pool.png" alt="" width="656" height="232"></p>
+<p>用界面右侧栏的 <strong>媒体</strong> 按钮打开。</p>
+<ul><li>每一行显示 <strong>在项目内 / 链接</strong> 标记和使用中标记。按使用中标记会打开一个窗口，列出 <strong>使用位置</strong>，并带有 <strong>同步到预设</strong>。</li><li><strong>放置</strong>：在行上用 <strong>⋮ → 放置</strong>，或把行拖到时间轴、画布、<a href="storyboard">分镜面板</a> 或查看器上。把图片拖到 <a href="sheets">摄影表或分镜用纸</a> 的格子上，会作为照片放进去。</li><li>面板顶行的按钮：<strong>预设视图</strong>（开 / 关） · <strong>图标视图</strong> / <strong>列表视图</strong>。</li><li><strong>⋮</strong> 菜单：在查看器中打开 · 在副查看器中打开 · 放置 · 放置预设 · 重命名媒体 · 重新链接 · 收入项目文件 · 导出为 WAV（声音） · 删除媒体。</li><li>删除正在使用的媒体时会先询问，因为从它放置的内容也会一起删除。</li></ul>
+<h2 id="链接的文件找不到时"><a href="#链接的文件找不到时" class="anchor"><span>链接的文件找不到时</span></a></h2>
+<p>作为链接保存的原文件被移动或删除时，面板顶部会出现 <strong>找不到 n 个媒体文件</strong>。</p>
+<ul><li><strong>在文件夹中查找</strong>：选择文件移到的文件夹；应用会在里面查找，告诉你找到了几个，并询问是否重新链接。</li><li>一个一个处理：在行上用 <strong>⋮ → 重新链接</strong>。</li><li>要把项目带到其他设备上时，用 <strong>收入项目文件</strong> 把原文件保存在项目里比较安全。</li></ul>
+<h2 id="在查看器上书写"><a href="#在查看器上书写" class="anchor"><span>在查看器上书写</span></a></h2>
+<p>打开查看器顶部的 <strong>允许画笔</strong>，就可以直接在项目里保存的图片、视频和 PDF 页面上书写。</p>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/zhHans/media-pool.md" target="_blank" rel="noopener">编辑此页</a></p>
+</article></section>
+</main>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

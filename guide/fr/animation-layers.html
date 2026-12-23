@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calques d'animation — Anicel Guide</title>
+<meta name="description" content="Le calque de base : vous dessinez un dessin dans chaque case pour faire bouger. A dans un nouveau projet est un calque de ce type. Une case…">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/fr/animation-layers">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/animation-layers">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/animation-layers">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/animation-layers">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/animation-layers">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/animation-layers">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/animation-layers">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/animation-layers">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="Calques d'animation — Anicel Guide">
+<meta property="og:description" content="Le calque de base : vous dessinez un dessin dans chaque case pour faire bouger. A dans un nouveau projet est un calque de ce type. Une case…">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/fr/animation-layers">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/animation-layers" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/animation-layers" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/animation-layers" hreflang="en" lang="en">English</a></li><li><a href="../fr/animation-layers" hreflang="fr" lang="fr" class="active">Français</a></li><li><a href="../zhHans/animation-layers" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/animation-layers" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="Sommaire"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="Aucun résultat"><div class="input-wrap"><input type="search" aria-label="Rechercher" placeholder="Rechercher"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">À propos d'Anicel</a></li><li><a href="start">Premiers pas</a></li><li><a href="faq">FAQ</a></li><li><a href="screen">Écran et panneaux</a></li><li><strong>Méthodes de travail</strong><ul><li><a href="workflow-conte">Storyboard</a></li><li><a href="workflow-layout">Layout</a></li><li><a href="workflow-correction">Corrections</a></li><li><a href="workflow-key">Animation clé</a></li></ul></li><li><strong>Fonctions</strong><ul><li><strong>Dessin</strong><ul><li><a href="tools">Outils</a></li><li><a href="brushes">Pinceaux</a></li><li><a href="color">Couleur</a></li><li><a href="canvas-view">Vue du canevas</a></li><li><a href="touch-pen">Tactile et stylet</a></li></ul></li><li><strong>Calques</strong><ul><li><a href="layers">Les calques en bref</a></li><li class="active"><a aria-current="page" href="animation-layers">Calques d'animation</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#blocs-et-cases">Blocs et cases</a></li><li><a class="section-link" href="#faire-des-dessins">Faire des dessins</a></li><li><a class="section-link" href="#même-nom-même-dessin">Même nom = même dessin</a></li><li><a class="section-link" href="#le-＋-en-bout-de-série-maintien-et-répétition">Le ＋ en bout de série, maintien et répétition</a></li><li><a class="section-link" href="#repères-d39intervalle">Repères d'intervalle</a></li><li><a class="section-link" href="#ce-que-ce-calque-peut-faire">Ce que ce calque peut faire</a></li></ul></li><li><a href="conte-layer">Calque storyboard</a></li><li><a href="image-layers">Calques image</a></li><li><a href="folders">Dossiers</a></li><li><a href="adjustment-layers">Calques de réglage</a></li><li><a href="attach-layers">Calques attachés</a></li><li><a href="sound-layers">Calques son (SE)</a></li><li><a href="camera-section">Caméra, direction, transition</a></li><li><a href="effects">Effets et transformation</a></li><li><a href="layer-labels">Étiquettes de couleur et prises</a></li><li><a href="layer-color">Couleur du calque</a></li><li><a href="onion-skin">Pelure d'oignon</a></li></ul></li><li><strong>Timeline et plans</strong><ul><li><a href="timeline">Timeline</a></li><li><a href="storyboard">Panneau Conte</a></li><li><a href="linked-cuts">Plans liés</a></li><li><a href="canvas-size">Taille du canevas par plan</a></li><li><a href="playback">Lecture et enregistrement</a></li></ul></li><li><strong>Fichiers et export</strong><ul><li><a href="files">Ouvrir et enregistrer</a></li><li><a href="media-pool">Panneau Médias et import</a></li><li><a href="sheets">Feuille de temps, feuille de conte, enveloppe de plan</a></li><li><a href="export">Export</a></li></ul></li><li><strong>Paramètres</strong><ul><li><a href="settings">Réglages du projet</a></li><li><a href="preferences">Préférences</a></li><li><a href="shortcuts">Raccourcis</a></li><li><a href="feedback">Envoyer un avis</a></li></ul></li></ul></li><li><strong>Pour les développeurs</strong><ul><li><a href="fx-plugins">Créer des plug-ins FX</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="calques-d39animation"><a href="#calques-d39animation" class="anchor"><span>Calques d'animation</span></a></h1>
+<p>Le calque de base : vous dessinez un dessin dans chaque case pour faire bouger. <strong>A</strong> dans un nouveau projet est un calque de ce type.</p>
+<div class="keys-bars"><div class="keys-switch"><button type="button" data-preset="anicel" aria-pressed="false">Anicel</button><button type="button" data-preset="clipStudio" aria-pressed="true">Base Clip Studio</button><button type="button" data-preset="tvpaint" aria-pressed="false">Base TVPaint</button></div><div class="keys-switch"><button type="button" data-keys="pc" aria-pressed="true">Windows</button><button type="button" data-keys="mac" aria-pressed="false">Mac</button></div></div>
+<p><img src="img/timeline.png" alt="" width="2376" height="608"></p>
+<h2 id="blocs-et-cases"><a href="#blocs-et-cases" class="anchor"><span>Blocs et cases</span></a></h2>
+<ul><li>Une case horizontale = une image. Un <strong>bloc</strong> coloré = un dessin, et la longueur du bloc est le nombre de commas pendant lequel ce dessin s'affiche.</li><li>Le grand nombre dans un bloc est le <strong>nom du dessin</strong> ; le petit nombre au bout du bloc est sa <strong>durée</strong>.</li><li>Une case sans bloc est une <strong>case vide</strong> (rien ne s'affiche ; × sur la feuille).</li><li>Les nouveaux calques s'appellent <strong>A · B · C …</strong>, et leur étiquette de couleur est au départ <strong>Layout › Matériel</strong>. → <a href="layer-labels">Étiquettes de couleur et prises</a></li></ul>
+<h2 id="faire-des-dessins"><a href="#faire-des-dessins" class="anchor"><span>Faire des dessins</span></a></h2>
+<ul><li>Sélectionnez une case et appuyez sur <strong>＋</strong> Nouvelle image <span data-k="frame-new-drawing" data-k-paren></span> dans la pilule <strong>Image</strong> : un nouveau dessin dans cette case. Appuyez au milieu d'un bloc et le bloc se coupe en deux à cet endroit.</li><li>Avec <strong>Création auto d'images</strong> activé dans la liste <strong>Image</strong>, il suffit de dessiner dans une case vide pour créer un dessin.</li><li>Faites glisser le triangle au bout d'un bloc pour changer sa durée. Réglez d'un coup la durée de tous les blocs sélectionnés avec <strong>1 · 2 · 3 · 4 · N</strong> commas <span data-k="timeline-comma-1 timeline-comma-2 timeline-comma-3 timeline-comma-4 timeline-comma-n" data-k-paren></span>. Les blocs suivants se resserrent ou se décalent d'autant.</li><li><strong>Pousser (ouvrir des images) / Tirer (fermer des images)</strong> ouvre ou ferme des cases vides à l'endroit sélectionné.</li><li><strong>×</strong> (Vider) transforme les cases sélectionnées en cases vides.</li></ul>
+<h2 id="même-nom-même-dessin"><a href="#même-nom-même-dessin" class="anchor"><span>Même nom = même dessin</span></a></h2>
+<ul><li>Les blocs qui portent le même nom de dessin sont <strong>le même dessin</strong>. Corrigez l'un et l'autre change aussi (comme la notation de répétition sur une feuille).</li><li>Renommez un bloc avec un nom qui existe déjà, et l'application vous demande les <strong>Images à lier</strong>.</li><li><strong>Coller lié</strong> <span data-k="edit-paste-linked" data-k-paren>(<kbd class="k-pc">Ctrl+B</kbd><kbd class="k-mac">⌘B</kbd>)</span> colle comme le même dessin ; <strong>Coller indépendant</strong> <span data-k="edit-paste-independent" data-k-paren>(<kbd class="k-pc">Ctrl+V</kbd><kbd class="k-mac">⌘V</kbd> ou <kbd>F4</kbd>)</span> colle comme un nouveau dessin. Pour séparer des dessins liés, utilisez <strong>Rendre indépendant</strong>. → <a href="timeline#pilule-commune">Timeline</a></li><li><strong>Nommer automatiquement</strong> nomme les blocs sélectionnés dans l'ordre, à partir d'un numéro de départ.</li></ul>
+<h2 id="le-＋-en-bout-de-série-maintien-et-répétition"><a href="#le-＋-en-bout-de-série-maintien-et-répétition" class="anchor"><span>Le ＋ en bout de série, maintien et répétition</span></a></h2>
+<p>Aux deux bouts d'une <strong>série</strong> — des blocs alignés sans case vide entre eux — se trouvent un petit <strong>＋</strong> et une marque de fin.</p>
+<ul><li><strong>＋</strong> : appuyez pour ajouter un dessin au bout, ou faites glisser pour en ajouter autant que la distance glissée.</li><li>Appuyez sur la marque de fin pour choisir ce que deviennent les cases vides hors de la série. Le résultat est rempli de <strong>blocs estompés</strong> jusqu'à la fin (ou au début) du plan.</li></ul>
+<table>
+<thead><tr><th>Fin</th><th>Effet</th></tr></thead>
+<tbody>
+<tr><td>Aucun</td><td>Les cases vides restent vides</td></tr>
+<tr><td><strong>Maintien</strong></td><td>Le dessin du bout reste affiché jusqu'à la fin du plan</td></tr>
+<tr><td><strong>Répéter</strong></td><td>Toute la série se répète jusqu'à la fin du plan</td></tr>
+<tr><td><strong>Répéter la sélection</strong></td><td>Seule la partie sélectionnée de la série se répète (quand une plage est sélectionnée)</td></tr>
+</tbody></table>
+<p>Les blocs estompés sont recalculés d'eux-mêmes quand la série change. Modifiez la série ou changez la durée du plan, et ils suivent.</p>
+<h2 id="repères-d39intervalle"><a href="#repères-d39intervalle" class="anchor"><span>Repères d'intervalle</span></a></h2>
+<p>Des marques qui donnent les consignes pour les intervalles (les dessins entre deux). Il y en a deux : ○ et ●.</p>
+<ul><li><strong>○ Repère d'intervalle 1 · ● Repère d'intervalle 2</strong> : posent ou retirent le repère dans les cases sélectionnées.</li><li><strong>Ajout auto de repères d'intervalle</strong> (liste <strong>Image</strong>) : réglez un intervalle n et ○/●, et les blocs sélectionnés reçoivent un repère tous les n commas depuis leur début.</li><li><strong>Un dessin sans nom</strong> affiche un repère à la place d'un nom en tête de son bloc. Le choix entre ○ et ● se fait dans <a href="preferences">Préférences</a> → <strong>Display</strong> → <strong>Mark of an unnamed block</strong> (la fenêtre d'ajout auto s'ouvre aussi sur ce repère au départ).</li></ul>
+<h2 id="ce-que-ce-calque-peut-faire"><a href="#ce-que-ce-calque-peut-faire" class="anchor"><span>Ce que ce calque peut faire</span></a></h2>
+<p>Servir de calque de base à des calques attachés · écrêtage · <a href="onion-skin">pelure d'oignon</a> · <a href="effects">effets et transformation</a> · fusion · opacité.</p>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/fr/animation-layers.md" target="_blank" rel="noopener">Modifier cette page</a></p>
+</article></section>
+</main>
+<script type="application/json" id="keymap">{"default":"clipStudio","or":{"fr":"ou"},"keys":{"frame-new-drawing":{"anicel":[["Shift+I","⇧I"]],"tvpaint":[["I","I"]]},"timeline-comma-1":{"anicel":[["1","1"]]},"timeline-comma-2":{"anicel":[["2","2"]]},"timeline-comma-3":{"anicel":[["3","3"]]},"timeline-comma-4":{"anicel":[["4","4"]]},"timeline-comma-n":{"anicel":[["5","5"]]},"edit-paste-linked":{"anicel":[["Ctrl+B","⌘B"]],"clipStudio":[["Ctrl+B","⌘B"]],"tvpaint":[["Ctrl+B","⌘B"]]},"edit-paste-independent":{"anicel":[["Ctrl+V","⌘V"]],"clipStudio":[["Ctrl+V","⌘V"],["F4","F4"]],"tvpaint":[["Ctrl+V","⌘V"]]}}}</script>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>畫布檢視 — Anicel 使用指南</title>
+<meta name="description" content="畫布底部的膠囊。空間不夠時，部分按鈕會收進 ⚙ 裡。 左右拖曳縮放或角度的數字可以平滑地改變；點鉛筆可以直接輸入。縮放範圍是 10 到 1600%。 按鍵和…">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/zhHant/canvas-view">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/canvas-view">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/canvas-view">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/canvas-view">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/canvas-view">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/canvas-view">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/canvas-view">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/canvas-view">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="畫布檢視 — Anicel 使用指南">
+<meta property="og:description" content="畫布底部的膠囊。空間不夠時，部分按鈕會收進 ⚙ 裡。 左右拖曳縮放或角度的數字可以平滑地改變；點鉛筆可以直接輸入。縮放範圍是 10 到 1600%。 按鍵和…">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/zhHant/canvas-view">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/canvas-view" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/canvas-view" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/canvas-view" hreflang="en" lang="en">English</a></li><li><a href="../fr/canvas-view" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/canvas-view" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/canvas-view" hreflang="zh-Hant" lang="zh-Hant" class="active">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目錄"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="找不到結果"><div class="input-wrap"><input type="search" aria-label="搜尋" placeholder="搜尋"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">簡介</a></li><li><a href="start">快速上手</a></li><li><a href="faq">常見問題</a></li><li><a href="screen">介面與面板</a></li><li><strong>工作流程</strong><ul><li><a href="workflow-conte">分鏡工作</a></li><li><a href="workflow-layout">設計稿工作</a></li><li><a href="workflow-correction">修正工作</a></li><li><a href="workflow-key">原畫工作</a></li></ul></li><li><strong>功能說明</strong><ul><li><strong>繪畫</strong><ul><li><a href="tools">工具</a></li><li><a href="brushes">筆刷</a></li><li><a href="color">顏色</a></li><li class="active"><a aria-current="page" href="canvas-view">畫布檢視</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#檢視膠囊">檢視膠囊</a></li><li><a class="section-link" href="#手動移動">手動移動</a></li><li><a class="section-link" href="#底板">底板</a></li><li><a class="section-link" href="#顏色">顏色</a></li><li><a class="section-link" href="#攝影機檢視">攝影機檢視</a></li><li><a class="section-link" href="#游標">游標</a></li></ul></li><li><a href="touch-pen">觸控與筆</a></li></ul></li><li><strong>圖層</strong><ul><li><a href="layers">圖層一覽</a></li><li><a href="animation-layers">動畫圖層</a></li><li><a href="conte-layer">分鏡圖層</a></li><li><a href="image-layers">影像圖層</a></li><li><a href="folders">資料夾</a></li><li><a href="adjustment-layers">調整圖層</a></li><li><a href="attach-layers">附屬圖層</a></li><li><a href="sound-layers">聲音（SE）圖層</a></li><li><a href="camera-section">Camera · Direction · Transition</a></li><li><a href="effects">效果與變形</a></li><li><a href="layer-labels">顏色標籤與鏡次</a></li><li><a href="layer-color">圖層顏色</a></li><li><a href="onion-skin">洋蔥皮</a></li></ul></li><li><strong>時間軸與鏡頭</strong><ul><li><a href="timeline">時間軸</a></li><li><a href="storyboard">分鏡面板</a></li><li><a href="linked-cuts">連結鏡頭</a></li><li><a href="canvas-size">各鏡頭的畫布尺寸</a></li><li><a href="playback">播放與錄音</a></li></ul></li><li><strong>檔案與匯出</strong><ul><li><a href="files">開啟與儲存</a></li><li><a href="media-pool">媒體面板與匯入</a></li><li><a href="sheets">攝影表 · 分鏡用紙 · 卡袋</a></li><li><a href="export">匯出</a></li></ul></li><li><strong>設定</strong><ul><li><a href="settings">專案設定</a></li><li><a href="preferences">偏好設定</a></li><li><a href="shortcuts">快速鍵</a></li><li><a href="feedback">傳送意見回饋</a></li></ul></li></ul></li><li><strong>開發者</strong><ul><li><a href="fx-plugins">製作 FX 外掛程式</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="畫布檢視"><a href="#畫布檢視" class="anchor"><span>畫布檢視</span></a></h1>
+<div class="keys-bars"><div class="keys-switch"><button type="button" data-preset="anicel" aria-pressed="false">Anicel</button><button type="button" data-preset="clipStudio" aria-pressed="true">基於 CLIP STUDIO</button><button type="button" data-preset="tvpaint" aria-pressed="false">基於 TVPaint</button></div><div class="keys-switch"><button type="button" data-keys="pc" aria-pressed="true">Windows</button><button type="button" data-keys="mac" aria-pressed="false">Mac</button></div></div>
+<h2 id="檢視膠囊"><a href="#檢視膠囊" class="anchor"><span>檢視膠囊</span></a></h2>
+<p><img src="img/view-pill.png" alt="" width="1016" height="72"></p>
+<p>畫布底部的膠囊。空間不夠時，部分按鈕會收進 <strong>⚙</strong> 裡。</p>
+<table>
+<thead><tr><th></th><th>按鈕</th><th>按鍵</th></tr></thead>
+<tbody>
+<tr><td><img src="img/icon-canvas-viewport-fit.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>符合視窗</td><td><span data-k="canvas-fit"><kbd class="k-pc">Ctrl+0</kbd><kbd class="k-mac">⌘0</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-viewport-reset.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>重設縮放（100%）</td><td><span data-k="canvas-reset-view"><kbd class="k-pc">Ctrl+Alt+0</kbd><kbd class="k-mac">⌥⌘0</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-viewport-zoom-out.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>縮小</td><td><span data-k="canvas-zoom-out"><kbd class="k-pc">Ctrl+Numpad Subtract</kbd><kbd class="k-mac">⌘Numpad Subtract</kbd> 或 <kbd class="k-pc">Ctrl+-</kbd><kbd class="k-mac">⌘-</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-viewport-zoom-in.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>放大</td><td><span data-k="canvas-zoom-in"><kbd class="k-pc">Ctrl+Numpad Add</kbd><kbd class="k-mac">⌘Numpad Add</kbd> 或 <kbd class="k-pc">Ctrl+;</kbd><kbd class="k-mac">⌘;</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-viewport-rotate-ccw.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>檢視向左旋轉</td><td><span data-k="canvas-rotate-ccw"><kbd>-</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-viewport-rotate-cw.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>檢視向右旋轉</td><td><span data-k="canvas-rotate-cw"><kbd>^</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-viewport-rotate-reset.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>轉正檢視（0°）</td><td><span data-k="canvas-straighten"><kbd class="k-pc">Ctrl+@</kbd><kbd class="k-mac">⌘@</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-viewport-flip.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>檢視水平翻轉</td><td><span data-k="canvas-flip-horizontal"><kbd class="k-none">—</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-viewport-flip-vertical.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>檢視垂直翻轉</td><td><span data-k="canvas-flip-vertical"><kbd class="k-none">—</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-paper-color-button.png" alt="" width="36" height="36" class="icon" data-no-zoom> <img src="img/icon-canvas-pasteboard-color-button.png" alt="" width="36" height="36" class="icon" data-no-zoom> <img src="img/icon-canvas-backdrop-color-button.png" alt="" width="36" height="36" class="icon" data-no-zoom></td><td><a href="canvas-view#顏色">畫布顏色 · 底板顏色 · 背景顏色</a></td><td></td></tr>
+</tbody></table>
+<ul><li>左右拖曳縮放或角度的數字可以平滑地改變；點鉛筆可以直接輸入。縮放範圍是 10 到 1600%。</li><li>按鍵和 ± 按固定檔位變化（10 · 25 · 50 · 75 · 100 · 125 · 150 · 200 · 300 · 400 · 800 · 1600%），旋轉鍵每次轉 15°。滑鼠滾輪以游標為中心縮放。</li><li>翻轉只翻轉檢視（畫稿本身不變）。</li></ul>
+<h2 id="手動移動"><a href="#手動移動" class="anchor"><span>手動移動</span></a></h2>
+<table>
+<thead><tr><th>按住並拖曳</th><th></th></tr></thead>
+<tbody>
+<tr><td><span data-k="canvas-pan-hold"><kbd>Space</kbd></span></td><td>平移檢視</td></tr>
+<tr><td><span data-k="canvas-rotate-hold"><kbd class="k-pc">Shift+Space</kbd><kbd class="k-mac">⇧Space</kbd></span></td><td>旋轉檢視</td></tr>
+</tbody></table>
+<ul><li>拖曳畫布邊緣的捲動條也可以平移。</li><li>觸控和筆的操作見 <a href="touch-pen">觸控與筆</a>。</li></ul>
+<h2 id="底板"><a href="#底板" class="anchor"><span>底板</span></a></h2>
+<ul><li>紙張外面也可以畫。外面那一圈就是 <strong>底板</strong>。匯出時會裁成紙張大小。</li><li>在 <strong>底板顏色</strong> 視窗裡選擇是否使用（預設為使用）以及它的大小（紙張的 1.5×、2× 或 3×，預設 3×）。</li></ul>
+<h2 id="顏色"><a href="#顏色" class="anchor"><span>顏色</span></a></h2>
+<ul><li><strong>畫布顏色</strong>：紙張的底色（僅用於顯示，不會進入畫稿）。</li><li><strong>底板顏色</strong>：紙張外面的顏色。</li><li><strong>背景顏色</strong>：再外面一圈視窗的顏色。</li></ul>
+<h2 id="攝影機檢視"><a href="#攝影機檢視" class="anchor"><span>攝影機檢視</span></a></h2>
+<ul><li>開啟時間軸播放按鈕旁邊的 <strong>攝影機檢視</strong>，攝影機框以外的部分會變暗。播放時也會按攝影機框顯示。</li><li>變暗的程度就是 Camera 列的不透明度。→ <a href="camera-section">Camera · Direction · Transition</a></li></ul>
+<h2 id="游標"><a href="#游標" class="anchor"><span>游標</span></a></h2>
+<ul><li>在 <a href="preferences">偏好設定</a> → <strong>Display</strong> 裡選擇 <strong>Brush / Pen / Crosshair</strong>（預設 Crosshair）。選 <strong>Brush</strong> 時，用滑鼠懸停會顯示筆尖的形狀。</li><li>用手指觸控時游標會消失。</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/zhHant/canvas-view.md" target="_blank" rel="noopener">編輯此頁</a></p>
+</article></section>
+</main>
+<script type="application/json" id="keymap">{"default":"clipStudio","or":{"zhHant":"或"},"keys":{"canvas-fit":{"clipStudio":[["Ctrl+0","⌘0"]],"tvpaint":[["Shift+V","⇧V"],["Shift+F11","⇧F11"]]},"canvas-reset-view":{"clipStudio":[["Ctrl+Alt+0","⌥⌘0"]],"tvpaint":[["Ctrl+Numpad 0","⌘Numpad 0"]]},"canvas-zoom-out":{"anicel":[["Shift+Q","⇧Q"]],"clipStudio":[["Ctrl+Numpad Subtract","⌘Numpad Subtract"],["Ctrl+-","⌘-"]],"tvpaint":[["\u003c","\u003c"]]},"canvas-zoom-in":{"anicel":[["Shift+E","⇧E"]],"clipStudio":[["Ctrl+Numpad Add","⌘Numpad Add"],["Ctrl+;","⌘;"]],"tvpaint":[[">",">"]]},"canvas-rotate-ccw":{"anicel":[["R","R"]],"clipStudio":[["-","-"]],"tvpaint":[["Shift+Page Up","⇧Page Up"]]},"canvas-rotate-cw":{"anicel":[["Shift+R","⇧R"]],"clipStudio":[["^","^"]],"tvpaint":[["Shift+Page Down","⇧Page Down"]]},"canvas-straighten":{"clipStudio":[["Ctrl+@","⌘@"]],"tvpaint":[["Insert","Insert"]]},"canvas-flip-horizontal":{"anicel":[["H","H"]],"tvpaint":[["[","["]]},"canvas-flip-vertical":{"tvpaint":[["]","]"]]},"canvas-pan-hold":{"anicel":[["Space","Space"]],"clipStudio":[["Space","Space"]],"tvpaint":[["Alt","⌥"]]},"canvas-rotate-hold":{"anicel":[["Shift+Space","⇧Space"]],"clipStudio":[["Shift+Space","⇧Space"]],"tvpaint":[["Ctrl+Alt","⌥⌘"]]}}}</script>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

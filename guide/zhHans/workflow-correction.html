@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>修正工作 — Anicel 使用指南</title>
+<meta name="description" content="从导入收到的镜头、排到时间轴，到画好修正并交回。 与收到的画稿保持相同尺寸。如果收到的是 CLIP STUDIO 或 TVPaint 文件，从第 2 步开始。 镜头 › 画布尺寸 → 各镜头的画布尺寸">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/zhHans/workflow-correction">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/workflow-correction">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/workflow-correction">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/workflow-correction">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/workflow-correction">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/workflow-correction">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/workflow-correction">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/workflow-correction">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="修正工作 — Anicel 使用指南">
+<meta property="og:description" content="从导入收到的镜头、排到时间轴，到画好修正并交回。 与收到的画稿保持相同尺寸。如果收到的是 CLIP STUDIO 或 TVPaint 文件，从第 2 步开始。 镜头 › 画布尺寸 → 各镜头的画布尺寸">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/zhHans/workflow-correction">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/workflow-correction" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/workflow-correction" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/workflow-correction" hreflang="en" lang="en">English</a></li><li><a href="../fr/workflow-correction" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/workflow-correction" hreflang="zh-Hans" lang="zh-Hans" class="active">简体中文</a></li><li><a href="../zhHant/workflow-correction" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目录"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="未找到结果"><div class="input-wrap"><input type="search" aria-label="搜索" placeholder="搜索"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">简介</a></li><li><a href="start">快速上手</a></li><li><a href="faq">常见问题</a></li><li><a href="screen">界面与面板</a></li><li><strong>工作流程</strong><ul><li><a href="workflow-conte">分镜工作</a></li><li><a href="workflow-layout">设计稿工作</a></li><li class="active"><a aria-current="page" href="workflow-correction">修正工作</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#_1-画布尺寸">1. 画布尺寸</a></li><li><a class="section-link" href="#_2-导入素材">2. 导入素材</a></li><li><a class="section-link" href="#_3-导入窗口">3. 导入窗口</a></li><li><a class="section-link" href="#_4-删除空行">4. 删除空行</a></li><li><a class="section-link" href="#_5-时间">5. 时间</a></li><li><a class="section-link" href="#_6-播放">6. 播放</a></li><li><a class="section-link" href="#_7-修正">7. 修正</a></li><li><a class="section-link" href="#_8-只导出修正">8. 只导出修正</a></li></ul></li><li><a href="workflow-key">原画工作</a></li></ul></li><li><strong>功能说明</strong><ul><li><strong>绘画</strong><ul><li><a href="tools">工具</a></li><li><a href="brushes">画笔</a></li><li><a href="color">颜色</a></li><li><a href="canvas-view">画布视图</a></li><li><a href="touch-pen">触摸与笔</a></li></ul></li><li><strong>图层</strong><ul><li><a href="layers">图层一览</a></li><li><a href="animation-layers">动画图层</a></li><li><a href="conte-layer">分镜图层</a></li><li><a href="image-layers">图像图层</a></li><li><a href="folders">文件夹</a></li><li><a href="adjustment-layers">调整图层</a></li><li><a href="attach-layers">附属图层</a></li><li><a href="sound-layers">声音（SE）图层</a></li><li><a href="camera-section">Camera · Direction · Transition</a></li><li><a href="effects">效果与变换</a></li><li><a href="layer-labels">颜色标签与镜次</a></li><li><a href="layer-color">图层颜色</a></li><li><a href="onion-skin">洋葱皮</a></li></ul></li><li><strong>时间轴与镜头</strong><ul><li><a href="timeline">时间轴</a></li><li><a href="storyboard">分镜面板</a></li><li><a href="linked-cuts">链接镜头</a></li><li><a href="canvas-size">各镜头的画布尺寸</a></li><li><a href="playback">播放与录音</a></li></ul></li><li><strong>文件与导出</strong><ul><li><a href="files">打开与保存</a></li><li><a href="media-pool">媒体面板与导入</a></li><li><a href="sheets">摄影表 · 分镜用纸 · 卡袋</a></li><li><a href="export">导出</a></li></ul></li><li><strong>设置</strong><ul><li><a href="settings">项目设置</a></li><li><a href="preferences">偏好设置</a></li><li><a href="shortcuts">快捷键</a></li><li><a href="feedback">发送反馈</a></li></ul></li></ul></li><li><strong>开发者</strong><ul><li><a href="fx-plugins">制作 FX 插件</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="修正工作"><a href="#修正工作" class="anchor"><span>修正工作</span></a></h1>
+<p>从导入收到的镜头、排到时间轴，到画好修正并交回。</p>
+<h2 id="_1-画布尺寸"><a href="#_1-画布尺寸" class="anchor"><span>1. 画布尺寸</span></a></h2>
+<p>与收到的画稿保持相同尺寸。如果收到的是 CLIP STUDIO 或 TVPaint 文件，从第 2 步开始。</p>
+<p><img src="img/icon-cut-menu-button.png" alt="" width="71" height="48" class="icon" data-no-zoom> <strong>镜头</strong> › <strong>画布尺寸</strong> → <a href="canvas-size">各镜头的画布尺寸</a></p>
+<h2 id="_2-导入素材"><a href="#_2-导入素材" class="anchor"><span>2. 导入素材</span></a></h2>
+<h3 id="有-clip-studio-或-tvpaint-文件时"><a href="#有-clip-studio-或-tvpaint-文件时" class="anchor"><span>有 CLIP STUDIO 或 TVPaint 文件时</span></a></h3>
+<p>如果有 <code>.clip</code> 或 <code>.tvpp</code>，直接打开那个文件。它会作为新项目打开，图层、时间和画布尺寸都与文件相同，所以跳过第 3～5 步，直接到第 6 步。原文件不会改变。</p>
+<p><img src="img/icon-top-strip-project-button.png" alt="" width="84" height="84" class="icon" data-no-zoom> <strong>项目</strong> › <strong>打开文件</strong> › <strong>文件</strong> → <a href="files#other-apps">TVPaint 和 CLIP STUDIO 文件</a></p>
+<h3 id="打开镜头文件夹"><a href="#打开镜头文件夹" class="anchor"><span>打开镜头文件夹</span></a></h3>
+<p>镜头通常以装有画稿的文件夹送来。里面有数字摄影表（<strong>XDTS</strong> · <strong>TDTS</strong>）时会一起导入。</p>
+<p><img src="img/icon-top-strip-project-button.png" alt="" width="84" height="84" class="icon" data-no-zoom> <strong>项目</strong> › <strong>打开文件夹</strong> → <a href="media-pool">媒体面板与导入</a></p>
+<h3 id="自己选择文件打开"><a href="#自己选择文件打开" class="anchor"><span>自己选择文件打开</span></a></h3>
+<p><img src="img/icon-top-strip-project-button.png" alt="" width="84" height="84" class="icon" data-no-zoom> <strong>项目</strong> › <strong>打开文件</strong> › <strong>文件</strong> → <a href="media-pool">媒体面板与导入</a></p>
+<h2 id="_3-导入窗口"><a href="#_3-导入窗口" class="anchor"><span>3. 导入窗口</span></a></h2>
+<p><img src="img/import-folder.png" alt="" width="1568" height="801"></p>
+<ul><li>像 <strong>A1 · A2 · A3</strong> 这样只有编号不同的图片会合成一行，成为 <strong>A</strong> 图层的第 1 · 2 · 3 张。</li><li>颜色标签按文件夹名里的工序（<code>_lo</code> · <code>_gen</code> …）决定。</li></ul>
+<p><img src="img/icon-top-strip-project-button.png" alt="" width="84" height="84" class="icon" data-no-zoom> <strong>放入</strong> › <strong>新图层</strong> · <strong>图层标记</strong> · <strong>导入</strong> → <a href="media-pool">媒体面板与导入</a></p>
+<h2 id="_4-删除空行"><a href="#_4-删除空行" class="anchor"><span>4. 删除空行</span></a></h2>
+<p>一开始就有的空 <strong>A</strong> 行，拖动名称选中后删除。</p>
+<p><img src="img/icon-shared-delete-button.png" alt="" width="52" height="48" class="icon" data-no-zoom> <strong>删除</strong> → <a href="layers">图层一览</a></p>
+<h2 id="_5-时间"><a href="#_5-时间" class="anchor"><span>5. 时间</span></a></h2>
+<h3 id="有数字摄影表时"><a href="#有数字摄影表时" class="anchor"><span>有数字摄影表时</span></a></h3>
+<p><img src="img/sheet-timed.png" alt="" width="2376" height="608"></p>
+<p>每张画的长度、镜头长度、台词和摄影机都已按摄影表排好。→ <a href="media-pool#digital-sheet">数字摄影表</a></p>
+<h3 id="没有时"><a href="#没有时" class="anchor"><span>没有时</span></a></h3>
+<p><img src="img/material-timed.png" alt="" width="2376" height="608"></p>
+<p>先统一整行的长度，长度不同的画稿再拖动块的末端调整。</p>
+<p><img src="img/icon-set-comma-3-button.png" alt="" width="26" height="36" class="icon" data-no-zoom> <strong>帧</strong> › <strong>选择整行</strong> · <strong>设为 3 格</strong> → <a href="timeline">时间轴</a></p>
+<p><img src="img/icon-cut-menu-button.png" alt="" width="71" height="48" class="icon" data-no-zoom> <strong>镜头</strong> › <strong>镜头时长</strong> → <a href="timeline">时间轴</a></p>
+<h2 id="_6-播放"><a href="#_6-播放" class="anchor"><span>6. 播放</span></a></h2>
+<p><img src="img/icon-playback-play-button.png" alt="" width="52" height="48" class="icon" data-no-zoom> <strong>播放 / 暂停</strong> → <a href="playback">播放与录音</a></p>
+<h2 id="_7-修正"><a href="#_7-修正" class="anchor"><span>7. 修正</span></a></h2>
+<p><img src="img/correction-drawn.png" alt="" width="1920" height="1080"></p>
+<p>选中要修正的行，在上方附上修正图层。如果是作画监督的修正，标签也选作画监督。</p>
+<p><img src="img/icon-add-layer-attach-above.png" alt="" width="448" height="64" class="icon" data-no-zoom> <strong>新建图层</strong> › <strong>在上方添加同步附属图层</strong> · <strong>图层标记</strong> › <strong>设计稿</strong> › <strong>演出</strong> → <a href="attach-layers">附属图层</a></p>
+<p><img src="img/icon-tool-brush-button.png" alt="" width="84" height="84" class="icon" data-no-zoom> <strong>画笔工具</strong> → <a href="brushes">画笔</a></p>
+<h2 id="_8-只导出修正"><a href="#_8-只导出修正" class="anchor"><span>8. 只导出修正</span></a></h2>
+<p><img src="img/export-correction.png" alt="" width="1568" height="835"></p>
+<p>标签选为修正后，只有修正过的画稿作为赛璐珞导出。没有改过摄影表时，在 <strong>导出种类</strong> 里关掉 <strong>摄影表</strong>，需要时也导出摄影表。</p>
+<p><img src="img/icon-top-strip-project-button.png" alt="" width="84" height="84" class="icon" data-no-zoom> <strong>项目</strong> › <strong>导出</strong> › <strong>赛璐珞 · 摄影表</strong> · <strong>标签</strong> › <strong>设计稿</strong> › <strong>演出</strong> · <strong>导出种类</strong> › <strong>摄影表</strong> → <a href="export">导出</a></p>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/zhHans/workflow-correction.md" target="_blank" rel="noopener">编辑此页</a></p>
+</article></section>
+</main>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

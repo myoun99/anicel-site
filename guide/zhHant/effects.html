@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>效果與變形 — Anicel 使用指南</title>
+<meta name="description" content="按圖層列上的 ▸，開啟該圖層的 參數軌。一條參數軌就是一個數值；在參數軌上放 關鍵影格（◆），這個數值就會隨時間變化。 動畫 · 分鏡 · 影像 · 資料夾圖層都有變形。SE 圖層的變形在 名字條 裡面。">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/zhHant/effects">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/effects">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/effects">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/effects">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/effects">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/effects">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/effects">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/effects">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="效果與變形 — Anicel 使用指南">
+<meta property="og:description" content="按圖層列上的 ▸，開啟該圖層的 參數軌。一條參數軌就是一個數值；在參數軌上放 關鍵影格（◆），這個數值就會隨時間變化。 動畫 · 分鏡 · 影像 · 資料夾圖層都有變形。SE 圖層的變形在 名字條 裡面。">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/zhHant/effects">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/effects" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/effects" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/effects" hreflang="en" lang="en">English</a></li><li><a href="../fr/effects" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/effects" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/effects" hreflang="zh-Hant" lang="zh-Hant" class="active">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目錄"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="找不到結果"><div class="input-wrap"><input type="search" aria-label="搜尋" placeholder="搜尋"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">簡介</a></li><li><a href="start">快速上手</a></li><li><a href="faq">常見問題</a></li><li><a href="screen">介面與面板</a></li><li><strong>工作流程</strong><ul><li><a href="workflow-conte">分鏡工作</a></li><li><a href="workflow-layout">設計稿工作</a></li><li><a href="workflow-correction">修正工作</a></li><li><a href="workflow-key">原畫工作</a></li></ul></li><li><strong>功能說明</strong><ul><li><strong>繪畫</strong><ul><li><a href="tools">工具</a></li><li><a href="brushes">筆刷</a></li><li><a href="color">顏色</a></li><li><a href="canvas-view">畫布檢視</a></li><li><a href="touch-pen">觸控與筆</a></li></ul></li><li><strong>圖層</strong><ul><li><a href="layers">圖層一覽</a></li><li><a href="animation-layers">動畫圖層</a></li><li><a href="conte-layer">分鏡圖層</a></li><li><a href="image-layers">影像圖層</a></li><li><a href="folders">資料夾</a></li><li><a href="adjustment-layers">調整圖層</a></li><li><a href="attach-layers">附屬圖層</a></li><li><a href="sound-layers">聲音（SE）圖層</a></li><li><a href="camera-section">Camera · Direction · Transition</a></li><li class="active"><a aria-current="page" href="effects">效果與變形</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#變形">變形</a></li><li><a class="section-link" href="#效果">效果</a></li><li><a class="section-link" href="#設定關鍵影格">設定關鍵影格</a></li><li><a class="section-link" href="#關鍵影格編輯視窗">關鍵影格編輯視窗</a></li><li><a class="section-link" href="#圖表">圖表</a></li></ul></li><li><a href="layer-labels">顏色標籤與鏡次</a></li><li><a href="layer-color">圖層顏色</a></li><li><a href="onion-skin">洋蔥皮</a></li></ul></li><li><strong>時間軸與鏡頭</strong><ul><li><a href="timeline">時間軸</a></li><li><a href="storyboard">分鏡面板</a></li><li><a href="linked-cuts">連結鏡頭</a></li><li><a href="canvas-size">各鏡頭的畫布尺寸</a></li><li><a href="playback">播放與錄音</a></li></ul></li><li><strong>檔案與匯出</strong><ul><li><a href="files">開啟與儲存</a></li><li><a href="media-pool">媒體面板與匯入</a></li><li><a href="sheets">攝影表 · 分鏡用紙 · 卡袋</a></li><li><a href="export">匯出</a></li></ul></li><li><strong>設定</strong><ul><li><a href="settings">專案設定</a></li><li><a href="preferences">偏好設定</a></li><li><a href="shortcuts">快速鍵</a></li><li><a href="feedback">傳送意見回饋</a></li></ul></li></ul></li><li><strong>開發者</strong><ul><li><a href="fx-plugins">製作 FX 外掛程式</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="效果與變形"><a href="#效果與變形" class="anchor"><span>效果與變形</span></a></h1>
+<p><img src="img/lanes.png" alt="" width="2376" height="1032"></p>
+<div class="keys-bars"><div class="keys-switch"><button type="button" data-preset="anicel" aria-pressed="false">Anicel</button><button type="button" data-preset="clipStudio" aria-pressed="true">基於 CLIP STUDIO</button><button type="button" data-preset="tvpaint" aria-pressed="false">基於 TVPaint</button></div><div class="keys-switch"><button type="button" data-keys="pc" aria-pressed="true">Windows</button><button type="button" data-keys="mac" aria-pressed="false">Mac</button></div></div>
+<p>按圖層列上的 <strong>▸</strong>，開啟該圖層的 <strong>參數軌</strong>。一條參數軌就是一個數值；在參數軌上放 <strong>關鍵影格</strong>（◆），這個數值就會隨時間變化。</p>
+<h2 id="變形"><a href="#變形" class="anchor"><span>變形</span></a></h2>
+<p>動畫 · 分鏡 · 影像 · 資料夾圖層都有變形。SE 圖層的變形在 <strong>名字條</strong> 裡面。</p>
+<ul><li><strong>旋轉</strong> 有兩個框：圈數和角度（450° = <strong>1x</strong> · <strong>+90.00°</strong>）。在它們前面的轉盤上拖曳也能旋轉。</li><li>開啟 <strong>位置</strong> 列的 <strong>分離維度</strong>，就會分成 <strong>X 位置</strong> · <strong>Y 位置</strong>，可以分別設定關鍵影格和緩動。關閉後又合為一條。攝影機和名字條的位置也一樣。</li><li>表頭列的右邊：<strong>圖表</strong> · <strong>重設</strong>（數值回到初始；關鍵影格保留） · <strong>fx</strong>（略過 / 套用）。</li><li>用變形工具抓住該圖層，可以在畫布上用手改變位置、大小和旋轉。</li><li>選取變形或效果的列時，畫布會顯示關鍵影格經過的路線（位置 · 錨點 · 效果的中心），可以用它的控制桿彎曲路線。路線的顯示方式在 <strong>Fx</strong> → <strong>Fx 設定</strong> 的 <strong>移動路徑</strong> 裡選擇，項目與<a href="camera-section">攝影機路徑</a>相同。</li></ul>
+<h2 id="效果"><a href="#效果" class="anchor"><span>效果</span></a></h2>
+<p><img src="img/menu-effects.png" alt="" width="192" height="114"></p>
+<p>選取圖層，從時間軸的 <strong>Fx</strong> 按鈕新增效果。清單分為 <strong>預設集</strong> · <strong>音訊</strong> · <strong>影片</strong>，<strong>影片</strong> 依 After Effects 的分類（<strong>模糊和銳利化</strong> · <strong>顏色校正</strong> · <strong>產生</strong> · <strong>去背</strong> · <strong>文字</strong>）排列。在 <a href="storyboard">分鏡面板</a> 上，分鏡列（及其附屬列）也從同一個按鈕新增 — 加在分鏡列上的效果，會出現在該軌道上所有帶分鏡的鏡頭裡。</p>
+<table>
+<thead><tr><th>效果</th><th>數值</th></tr></thead>
+<tbody>
+<tr><td><strong>亮度和對比</strong></td><td>亮度 · 對比（−100–100）</td></tr>
+<tr><td><strong>色相/飽和度</strong></td><td>主色相（−180–180°） · 主飽和度 · 主亮度</td></tr>
+<tr><td><strong>變更顏色</strong></td><td>只變更與所選顏色相近的部分 · 色相變換 · 亮度變換 · 飽和度變換 · 要變更的顏色 · 比對容許度 · 比對柔和度 · 比對顏色（使用 RGB / 使用色相 / 使用色度） · 反轉顏色校正遮罩</td></tr>
+<tr><td><strong>變更為顏色</strong></td><td>把與所選顏色相近的部分變成另一種顏色 · 自 · 至 · 變更 · 變更方式 · 色相容許度 · 亮度容許度 · 飽和度容許度 · 柔和度</td></tr>
+<tr><td><strong>色調</strong></td><td>把黑色和白色部分換成兩種顏色 · 將黑色對應至 · 將白色對應至 · 著色數量</td></tr>
+<tr><td><strong>填充</strong></td><td>用一種顏色填滿畫出的部分 · 顏色 · 不透明度</td></tr>
+<tr><td><strong>高斯模糊</strong></td><td>模糊度 · 模糊方向（水平和垂直 / 水平 / 垂直） · <strong>Border Type</strong></td></tr>
+<tr><td><strong>放射狀模糊</strong></td><td>數量 · 類型（<strong>旋轉</strong> / <strong>縮放</strong>） · 中心（在畫布上拖曳十字） · 消除鋸齒（最佳 / 草稿） · Border Type</td></tr>
+<tr><td><strong>方向性模糊</strong></td><td>方向（角度） · 模糊長度 · Border Type</td></tr>
+<tr><td><strong>相機鏡頭模糊</strong></td><td>模糊半徑（0–500） · 形狀（三角形 – 十邊形；一開始是正方形） · 圓度 · 長寬比 · 旋轉 · 繞射條紋（只有邊緣發亮的光圈） · Border Type · 模糊圖圖層</td></tr>
+<tr><td><strong>線性色鍵</strong></td><td>主要操作（<strong>主色</strong>：去掉選定的顏色 / <strong>保持顏色</strong>：從前一個色鍵去掉的部分裡找回選定的顏色） · 鍵色（一開始是藍色） · 容許度</td></tr>
+<tr><td><strong>遮罩</strong></td><td>只顯示所畫形狀裡的畫面 · <strong>建立類型</strong>（矩形 · 橢圓 · 正多邊形 · 多邊形 · 套索） · <strong>建立</strong>（按下後在畫布上畫） · 遮罩羽化 · 遮罩擴展 · 遮罩不透明度 · 反轉 · 模式（相加 / 相減 / 交集）</td></tr>
+<tr><td><strong>賽璐珞編號</strong></td><td>在畫稿上蓋賽璐珞編號（A1 …），區塊開頭是中間畫標記（○ · ●）的畫稿除外 · 位置 · 縮放 · 顏色（僅動畫 · 分鏡 · 影像）</td></tr>
+</tbody></table>
+<ul><li><strong>Border Type</strong>：模糊把用紙之外讀成什麼 — <strong>Black</strong>（空白） · <strong>Replicate</strong>（延伸邊緣像素） · <strong>Reflect</strong>（鏡像翻轉） · <strong>Wrap Around</strong>（接上另一側）。</li><li><strong>效果不透明度</strong>：從亮度和對比到線性色鍵，每個效果的最下方都有。越低，混入越多加效果之前的畫面。</li><li><strong>預設集</strong>：選取效果的表頭列，在 <strong>Fx</strong> → <strong>預設集</strong> → <strong>管理預設集</strong> 裡按 <strong>以所選效果新增預設集</strong> 即可儲存。之後在 <strong>預設集</strong> 裡按名稱，就會加到目前列。所有專案都能使用，也可以用檔案（<code>.anipreset</code>）交換。</li><li>從上到下依次作用。順序可以隨意調整。</li><li>圖層列上的 <strong>fx</strong> 格子會一次性略過 / 套用該圖層的所有效果。</li><li>要去掉一個效果，選取它的表頭列，按 <strong>刪除</strong>。</li><li>表頭列 <strong>fx</strong> 右邊的按鈕（<strong>點陣化</strong>）會把這個效果連同它上面開啟的效果，按目前顯示的樣子烘焙到畫稿裡。在變形的表頭列上，它會烘焙所有開啟的效果和變形；沒有可改變的內容時按鈕不可用。</li><li>用 <strong>專案</strong> → <strong>開啟檔案</strong> 開啟 FX 外掛程式檔案（<code>.anifx</code>），或把它拖到視窗上，會出現 <strong>安裝 FX 外掛程式</strong> 視窗；按 <strong>安裝</strong> 後，它會列在 <strong>Fx</strong> → <strong>影片</strong> 末尾的 <strong>此裝置的外掛程式</strong> 下面。要刪除，用那一列的垃圾桶按鈕（<strong>刪除外掛程式</strong>）。製作方法見<a href="fx-plugins">製作 FX 外掛程式</a>。</li><li>要對下面所有圖層加效果，用 <a href="adjustment-layers">調整圖層</a>。</li><li>Camera 和 Transition 列沒有效果。<a href="attach-layers">附屬圖層</a> 跟隨主圖層的變形和效果（分鏡圖層上的附屬圖層有自己的）。</li><li><a href="export">匯出</a> 裡的 <strong>圖層 FX</strong>：FX 開 / 僅基礎 / FX 關。</li></ul>
+<h2 id="設定關鍵影格"><a href="#設定關鍵影格" class="anchor"><span>設定關鍵影格</span></a></h2>
+<ul><li>在參數軌上按 <strong>◆</strong>，會在播放頭所在的影格上用當時的數值設定一個關鍵影格（再按一次刪除）。</li><li>在已有關鍵影格的參數軌上，拖曳數值、用鉛筆按鈕輸入數字、或在畫布上拖曳控制桿，也會在那一影格設定關鍵影格。</li><li>選取參數軌的儲存格後按 <strong>影格 ＋</strong> 也能設定關鍵影格。</li><li>拖曳關鍵影格可以在時間上移動它。複製 · 貼上 · 刪除與畫稿區塊的操作相同。</li></ul>
+<h2 id="關鍵影格編輯視窗"><a href="#關鍵影格編輯視窗" class="anchor"><span>關鍵影格編輯視窗</span></a></h2>
+<p><img src="img/key-edit.png" alt="" width="400" height="362"></p>
+<p>選取關鍵影格後按 <strong>編輯</strong> <span data-k="edit-instance" data-k-paren></span>，或按兩下關鍵影格。</p>
+<table>
+<thead><tr><th>項目</th><th></th></tr></thead>
+<tbody>
+<tr><td>名稱</td><td>在連結鏡頭之間共用</td></tr>
+<tr><td>進入 · 離開</td><td>從前一個關鍵影格進來的速度 · 向下一個關鍵影格出去的速度。<strong>平滑</strong> 會依前後關鍵影格接續速度，不轉折地通過；<strong>保持</strong> 會讓數值一直保持到下一個關鍵影格</td></tr>
+<tr><td>影響</td><td>速度變化覆蓋區間的多少</td></tr>
+<tr><td>路徑 · 漂浮（位置關鍵影格）</td><td>關鍵影格之間的路線 · 釋放關鍵影格的時間，讓它以均勻的速度透過（第一個和最後一個關鍵影格除外）</td></tr>
+</tbody></table>
+<p>關鍵影格標記的形狀會隨所選的速度而變化。</p>
+<h2 id="圖表"><a href="#圖表" class="anchor"><span>圖表</span></a></h2>
+<p><img src="img/lane-graph.png" alt="" width="2376" height="1032"></p>
+<p>表頭列或參數軌上的 <strong>圖表</strong> 按鈕會在參數軌下面開啟圖表。</p>
+<ul><li><strong>值 / 速度</strong>：在數值曲線和速度曲線之間切換。</li><li>拖曳關鍵影格可以移動它的數值和時間；用控制桿調整緩動。選取關鍵影格後會顯示控制桿。兩側以相同速度通過的關鍵影格，兩個控制桿會一起移動；按住 <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> 再抓住控制桿，就只移動一側。按住 <kbd class="k-pc">Shift</kbd><kbd class="k-mac">⇧</kbd> 時，在值圖表裡控制桿保持水平，在速度圖表裡會對齊到 0 或其他關鍵影格的速度。</li><li><strong>鋼筆</strong>（開啟時，在曲線上點一下就加關鍵影格 — 關閉時也可以 <kbd class="k-pc">Ctrl</kbd><kbd class="k-mac">⌘</kbd>+點按） · <strong>變形框</strong>（用框來移動和拉伸選取的關鍵影格） · <strong>貼齊</strong> · <strong>放大</strong>。</li><li>拖曳 <strong>變形框</strong> 的角或邊，可以拉伸選取的關鍵影格。<kbd class="k-pc">Shift</kbd><kbd class="k-mac">⇧</kbd> = 從角上保持比例 · <kbd class="k-pc">Ctrl</kbd><kbd class="k-mac">⌘</kbd> = 以框內的錨點為中心（錨點可以拖曳）。按住 <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> 拖曳角，只移動那個角；按住 <kbd class="k-pc">Ctrl+Alt</kbd><kbd class="k-mac">⌘⌥</kbd> 拖曳，那一側的邊會張開或收攏而傾斜；按住 <kbd class="k-pc">Ctrl+Alt+Shift</kbd><kbd class="k-mac">⌘⌥⇧</kbd> 拖曳，那一側的邊會整體上下移動。</li><li>拖曳空白處，可以選取框內的關鍵影格。</li><li><strong>固定到所有圖表</strong>：在看其他圖表時，把這條參數軌覆蓋顯示。</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/zhHant/effects.md" target="_blank" rel="noopener">編輯此頁</a></p>
+</article></section>
+</main>
+<script type="application/json" id="keymap">{"default":"clipStudio","or":{"zhHant":"或"},"keys":{"edit-instance":{"anicel":[["Shift+F","⇧F"]]}}}</script>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

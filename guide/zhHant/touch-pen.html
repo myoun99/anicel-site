@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>觸控與筆 — Anicel 使用指南</title>
+<meta name="description" content="以下全部在 偏好設定 → 輸入 裡變更。 拖曳中 再放下一根手指，操作會變細一檔：翻頁一次移動一個儲存格，畫面的縮放和旋轉按檔位貼齊，筆刷大小貼齊到 工具大小（加指輔助鍵，預設開啟）。">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/zhHant/touch-pen">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/touch-pen">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/touch-pen">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/touch-pen">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/touch-pen">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/touch-pen">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/touch-pen">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/touch-pen">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="觸控與筆 — Anicel 使用指南">
+<meta property="og:description" content="以下全部在 偏好設定 → 輸入 裡變更。 拖曳中 再放下一根手指，操作會變細一檔：翻頁一次移動一個儲存格，畫面的縮放和旋轉按檔位貼齊，筆刷大小貼齊到 工具大小（加指輔助鍵，預設開啟）。">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/zhHant/touch-pen">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/touch-pen" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/touch-pen" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/touch-pen" hreflang="en" lang="en">English</a></li><li><a href="../fr/touch-pen" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/touch-pen" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/touch-pen" hreflang="zh-Hant" lang="zh-Hant" class="active">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目錄"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="找不到結果"><div class="input-wrap"><input type="search" aria-label="搜尋" placeholder="搜尋"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">簡介</a></li><li><a href="start">快速上手</a></li><li><a href="faq">常見問題</a></li><li><a href="screen">介面與面板</a></li><li><strong>工作流程</strong><ul><li><a href="workflow-conte">分鏡工作</a></li><li><a href="workflow-layout">設計稿工作</a></li><li><a href="workflow-correction">修正工作</a></li><li><a href="workflow-key">原畫工作</a></li></ul></li><li><strong>功能說明</strong><ul><li><strong>繪畫</strong><ul><li><a href="tools">工具</a></li><li><a href="brushes">筆刷</a></li><li><a href="color">顏色</a></li><li><a href="canvas-view">畫布檢視</a></li><li class="active"><a aria-current="page" href="touch-pen">觸控與筆</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#手指（在畫布上）">手指（在畫布上）</a></li><li><a class="section-link" href="#用手指代替按鍵">用手指代替按鍵</a></li><li><a class="section-link" href="#筆和滑鼠按鍵">筆和滑鼠按鍵</a></li><li><a class="section-link" href="#筆壓">筆壓</a></li></ul></li></ul></li><li><strong>圖層</strong><ul><li><a href="layers">圖層一覽</a></li><li><a href="animation-layers">動畫圖層</a></li><li><a href="conte-layer">分鏡圖層</a></li><li><a href="image-layers">影像圖層</a></li><li><a href="folders">資料夾</a></li><li><a href="adjustment-layers">調整圖層</a></li><li><a href="attach-layers">附屬圖層</a></li><li><a href="sound-layers">聲音（SE）圖層</a></li><li><a href="camera-section">Camera · Direction · Transition</a></li><li><a href="effects">效果與變形</a></li><li><a href="layer-labels">顏色標籤與鏡次</a></li><li><a href="layer-color">圖層顏色</a></li><li><a href="onion-skin">洋蔥皮</a></li></ul></li><li><strong>時間軸與鏡頭</strong><ul><li><a href="timeline">時間軸</a></li><li><a href="storyboard">分鏡面板</a></li><li><a href="linked-cuts">連結鏡頭</a></li><li><a href="canvas-size">各鏡頭的畫布尺寸</a></li><li><a href="playback">播放與錄音</a></li></ul></li><li><strong>檔案與匯出</strong><ul><li><a href="files">開啟與儲存</a></li><li><a href="media-pool">媒體面板與匯入</a></li><li><a href="sheets">攝影表 · 分鏡用紙 · 卡袋</a></li><li><a href="export">匯出</a></li></ul></li><li><strong>設定</strong><ul><li><a href="settings">專案設定</a></li><li><a href="preferences">偏好設定</a></li><li><a href="shortcuts">快速鍵</a></li><li><a href="feedback">傳送意見回饋</a></li></ul></li></ul></li><li><strong>開發者</strong><ul><li><a href="fx-plugins">製作 FX 外掛程式</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="觸控與筆"><a href="#觸控與筆" class="anchor"><span>觸控與筆</span></a></h1>
+<p>以下全部在 <a href="preferences">偏好設定</a> → <strong>輸入</strong> 裡變更。</p>
+<p><img src="img/prefs-input.png" alt="" width="720" height="932"></p>
+<h2 id="手指（在畫布上）"><a href="#手指（在畫布上）" class="anchor"><span>手指（在畫布上）</span></a></h2>
+<table>
+<thead><tr><th>手指</th><th>預設</th><th>可選</th></tr></thead>
+<tbody>
+<tr><td>單指拖曳</td><td><strong>翻頁</strong> — 左右是上一張、下一張畫稿，上下是上面、下面的圖層</td><td>翻頁（影格 / 圖層） · 畫面（平移·縮放·旋轉） · 筆刷大小 · 觸控繪製 · 無</td></tr>
+<tr><td>雙指拖曳</td><td><strong>畫面</strong> — 平移 · 縮放 · 旋轉</td><td>翻頁（影格 / 圖層） · 畫面（平移·縮放·旋轉） · 筆刷大小 · 無</td></tr>
+<tr><td>三指拖曳</td><td><strong>筆刷大小</strong> — 上下拖曳</td><td>翻頁（影格 / 圖層） · 畫面（平移·縮放·旋轉） · 筆刷大小 · 無</td></tr>
+</tbody></table>
+<ul><li>拖曳中 <strong>再放下一根手指</strong>，操作會變細一檔：翻頁一次移動一個儲存格，畫面的縮放和旋轉按檔位貼齊，筆刷大小貼齊到 <a href="brushes#工具大小">工具大小</a>（<strong>加指輔助鍵</strong>，預設開啟）。</li><li><strong>觸控繪製</strong> 只能指派給單指。在沒有筆的裝置上用手指畫畫時使用。</li><li>開啟 <strong>忽略所有觸控</strong> 後，畫布不再回應手指（只回應筆）。</li></ul>
+<h3 id="點按"><a href="#點按" class="anchor"><span>點按</span></a></h3>
+<table>
+<thead><tr><th>點按</th><th>動作</th></tr></thead>
+<tbody>
+<tr><td>雙指點按</td><td>復原</td></tr>
+<tr><td>三指點按</td><td>重做</td></tr>
+<tr><td>四指點按</td><td>播放 / 停止</td></tr>
+</tbody></table>
+<p>雙指或三指的 <strong>長按</strong> 可以分配任意動作。</p>
+<h3 id="其他項目"><a href="#其他項目" class="anchor"><span>其他項目</span></a></h3>
+<table>
+<thead><tr><th>項目</th><th>內容</th></tr></thead>
+<tbody>
+<tr><td>翻頁震動</td><td>每次翻頁落到另一張畫稿上時短促震動一下（只在有振動馬達的裝置上）</td></tr>
+<tr><td>雙指旋轉</td><td>關閉時，雙指只做平移和縮放（旋轉按鈕和按鍵仍然有效）</td></tr>
+<tr><td>修飾鍵鎖定旋轉</td><td>開啟時，多放的手指會鎖住角度（平移 + 按檔縮放）。關閉時（預設），角度按檔位貼齊</td></tr>
+<tr><td>旋轉貼齊 · 縮放貼齊</td><td>各檔位的數值</td></tr>
+<tr><td>鎖定最大縮放</td><td>不會放大超過這個值（符合視窗也停在這裡）</td></tr>
+</tbody></table>
+<h2 id="用手指代替按鍵"><a href="#用手指代替按鍵" class="anchor"><span>用手指代替按鍵</span></a></h2>
+<p>在沒有鍵盤的平板上用筆工作時，<strong>放在螢幕任意位置的另一根手指</strong> 可以代替 <kbd class="k-pc">Shift</kbd><kbd class="k-mac">⇧</kbd> 和 <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd>。</p>
+<ul><li>用筆拖曳時放下一根手指，就相當於 <kbd class="k-pc">Shift</kbd><kbd class="k-mac">⇧</kbd> — 移動只沿一個方向，形狀的鎖定比例會切換。要把筆畫拉直到 45°，請開啟 <strong>手指筆畫輔助鍵</strong>（預設關閉）。</li><li>拖曳變形框的角時放下一根手指，就相當於 <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> — 以對角為基準改變大小。</li></ul>
+<h2 id="筆和滑鼠按鍵"><a href="#筆和滑鼠按鍵" class="anchor"><span>筆和滑鼠按鍵</span></a></h2>
+<table>
+<thead><tr><th>按鍵</th><th>預設</th><th>可選</th></tr></thead>
+<tbody>
+<tr><td>右鍵 / 筆側鍵</td><td>滴管</td><td>滴管 · 橡皮 · 抓手 · 復原 · 重做 · 無</td></tr>
+<tr><td>滾輪點按 / 筆上鍵</td><td>無</td><td>〃</td></tr>
+<tr><td>筆尾（把筆倒過來）</td><td>橡皮</td><td>〃</td></tr>
+</tbody></table>
+<ul><li>選擇鬆開按鍵後是回到原來的工具（<strong>返回原工具</strong>），還是留在那個工具上（<strong>保持</strong>）。</li><li>Apple Pencil 的按兩下（筆刷 ⇄ 橡皮）按 iPad 的系統設定執行。</li></ul>
+<h2 id="筆壓"><a href="#筆壓" class="anchor"><span>筆壓</span></a></h2>
+<ul><li><strong>筆壓曲線</strong>：整個應用程式的筆壓反應。每支筆刷自己的影響來源見 <a href="brushes#大小與不透明度">筆刷</a>。</li><li><strong>數位板服務</strong>：標準 / Wintab。如果筆壓不起作用或不正常，試著切換一下。</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/zhHant/touch-pen.md" target="_blank" rel="noopener">編輯此頁</a></p>
+</article></section>
+</main>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

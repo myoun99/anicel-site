@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>兼用カット — Anicel 使い方</title>
+<meta name="description" content="複数のカットが同じ絵をいっしょに使うカットです。あるカットで絵を直すと、つながったカットにもそのまま反映され、タイミングはカットごとに決めます。…">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/ja/linked-cuts">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/linked-cuts">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/linked-cuts">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/linked-cuts">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/linked-cuts">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/linked-cuts">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/linked-cuts">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/linked-cuts">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="兼用カット — Anicel 使い方">
+<meta property="og:description" content="複数のカットが同じ絵をいっしょに使うカットです。あるカットで絵を直すと、つながったカットにもそのまま反映され、タイミングはカットごとに決めます。…">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/ja/linked-cuts">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/linked-cuts" hreflang="ja" lang="ja" class="active">日本語</a></li><li><a href="../ko/linked-cuts" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/linked-cuts" hreflang="en" lang="en">English</a></li><li><a href="../fr/linked-cuts" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/linked-cuts" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/linked-cuts" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目次"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="見つかりません"><div class="input-wrap"><input type="search" aria-label="検索" placeholder="検索"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">Anicel について</a></li><li><a href="start">はじめて描いてみる</a></li><li><a href="faq">よくある質問</a></li><li><a href="screen">画面とパネル</a></li><li><strong>作業の流れ</strong><ul><li><a href="workflow-conte">絵コンテ作業</a></li><li><a href="workflow-layout">レイアウト作業</a></li><li><a href="workflow-correction">修正作業</a></li><li><a href="workflow-key">原画作業</a></li></ul></li><li><strong>機能の説明</strong><ul><li><strong>描く</strong><ul><li><a href="tools">ツール</a></li><li><a href="brushes">ブラシ</a></li><li><a href="color">色</a></li><li><a href="canvas-view">カンバスの表示</a></li><li><a href="touch-pen">タッチとペン</a></li></ul></li><li><strong>レイヤー</strong><ul><li><a href="layers">レイヤーの概要</a></li><li><a href="animation-layers">アニメーションレイヤー</a></li><li><a href="conte-layer">絵コンテレイヤー</a></li><li><a href="image-layers">画像レイヤー</a></li><li><a href="folders">フォルダー</a></li><li><a href="adjustment-layers">調整レイヤー</a></li><li><a href="attach-layers">アタッチレイヤー</a></li><li><a href="sound-layers">サウンド(SE)レイヤー</a></li><li><a href="camera-section">カメラ・ディレクション・トランジション</a></li><li><a href="effects">エフェクトとトランスフォーム</a></li><li><a href="layer-labels">カラーラベルとテイク</a></li><li><a href="layer-color">レイヤーカラー</a></li><li><a href="onion-skin">オニオンスキン</a></li></ul></li><li><strong>タイムラインとカット</strong><ul><li><a href="timeline">タイムライン</a></li><li><a href="storyboard">コンテパネル</a></li><li class="active"><a aria-current="page" href="linked-cuts">兼用カット</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#作る">作る</a></li><li><a class="section-link" href="#いっしょに使うもの、別々のもの">いっしょに使うもの、別々のもの</a></li><li><a class="section-link" href="#見分ける・切り離す">見分ける・切り離す</a></li></ul></li><li><a href="canvas-size">カットごとのカンバスサイズ</a></li><li><a href="playback">再生と録音</a></li></ul></li><li><strong>ファイルと書き出し</strong><ul><li><a href="files">開く・保存</a></li><li><a href="media-pool">メディアパネルとインポート</a></li><li><a href="sheets">タイムシート・コンテ用紙・カット袋</a></li><li><a href="export">書き出し</a></li></ul></li><li><strong>設定</strong><ul><li><a href="settings">プロジェクト設定</a></li><li><a href="preferences">環境設定</a></li><li><a href="shortcuts">ショートカット</a></li><li><a href="feedback">フィードバックを送る</a></li></ul></li></ul></li><li><strong>開発者向け</strong><ul><li><a href="fx-plugins">FX プラグインを作る</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="兼用カット"><a href="#兼用カット" class="anchor"><span>兼用カット</span></a></h1>
+<p>複数のカットが同じ絵をいっしょに使うカットです。あるカットで絵を直すと、つながったカットにもそのまま反映され、タイミングはカットごとに決めます。</p>
+<h2 id="作る"><a href="#作る" class="anchor"><span>作る</span></a></h2>
+<p><img src="img/menu-cut.png" alt="" width="820" height="294"></p>
+<ul><li>タイムライン上部の <strong>カット</strong> を押し → <strong>兼用カットを作成</strong>:いまのカットと絵をいっしょに使う新しいカットを、すぐ後ろに作ります。タイミングとカメラのキーは空のまま始まり、ガイド・カットのカラーラベル・シートの長さ・スタッフ名は引き継ぎます。画面では <strong>名前</strong> だけを決め、カンバスサイズはいまのカットと同じに固定されます。</li><li>タイムライン上部の <strong>カット</strong> を押し → <strong>兼用カットに変換</strong>:すでにあるカットを、いまのカット(原本)とつなぎます。<ul><li>同じ名前のレイヤーどうしが1枚の共有画になり、同じ名前の絵は原本のものに置き換わります。片方にしかないレイヤーは、もう片方に空のタイミングでできます。</li><li>原本がすでにほかのカットとつながっていれば、そのカットもいっしょにつながります。選んだカットがほかの兼用カットとつながっていれば、ふたつのまとまりがひとつになります。</li><li>カンバスサイズが違えば、原本のサイズに合わせます。</li><li>一度の取り消しで、変換が触れたカットがすべて元に戻ります。</li></ul></li><li>タイミングまで同じにして始めるなら、カットを複製してから兼用カットに変換します。<a href="storyboard">コンテパネル</a>でカットブロックを <strong>コピー</strong> し、同じタイムラインの中に <strong>リンクして貼り付け</strong> すれば一度で済みます — 長さ・タイミング・カメラのキー・コンテまで今のとおりの兼用カットができます。</li></ul>
+<h2 id="いっしょに使うもの、別々のもの"><a href="#いっしょに使うもの、別々のもの" class="anchor"><span>いっしょに使うもの、別々のもの</span></a></h2>
+<ul><li><strong>いっしょに使う</strong>:絵、レイヤー(追加・削除・順番・名前・<a href="layer-labels">カラーラベル</a>・不透明度・合成モード・シートのボタン・クリッピング・トラックマット・オニオンスキン)、フォルダーとアタッチ(フォルダーの折りたたみ・レーンの展開を含む)、FX の構成(種類・順番・オン/オフ)、<a href="canvas-size">カンバスサイズ</a>、作画ガイド、カットのカラーラベル・シートの長さ・スタッフ名</li><li><strong>カットごとに別</strong>:タイミング、カットの長さ、レイヤーの表示、カメラと FX のキー・値</li><li>SE とトランジションはカットではなくトラックのものなので、どのカットから見ても同じ行です。</li><li>キーに名前を付けると(<a href="timeline#編集">編集ボタン</a>)、同じ名前のキーは兼用カットどうしで値をいっしょに使います。</li><li>画像レイヤーは、絵の名前が同じときだけいっしょに使います。</li><li>兼用カットにインポートしたり、貼り付けたり、複製して入れたりしたレイヤーは、つながったカットにも入ります。つながったカットでは、タイミングが空の状態から始まります。</li></ul>
+<h2 id="見分ける・切り離す"><a href="#見分ける・切り離す" class="anchor"><span>見分ける・切り離す</span></a></h2>
+<p><img src="img/linked-cut.png" alt="" width="1188" height="270"></p>
+<ul><li><a href="storyboard">コンテ</a>パネルでは、兼用カットのカット名の横に 🔗 が付きます。押すとつながったカット(<strong>兼用先</strong>)が見え、<strong>兼用を解除</strong> でそのカットを切り離します。</li><li>コンテパネルでカットを選び、上部の <strong>リンクから独立</strong> ボタンを押しても切り離せます。絵はそのまま残り、そこからカットごとに別々に変わります。</li><li>タイムラインのレイヤー名の欄の右端の 🔗 は、そのレイヤーがほかとつながっている印です。兼用カットのレイヤーはひとつだけ切り離すことはできず、カットごと切り離します。</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/ja/linked-cuts.md" target="_blank" rel="noopener">このページを編集</a></p>
+</article></section>
+</main>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

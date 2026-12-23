@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Canvas view — Anicel Guide</title>
+<meta name="description" content="The pill at the bottom of the canvas. When there isn't enough room, some buttons go inside ⚙. Drag the zoom or angle number left and right to change…">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/en/canvas-view">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/canvas-view">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/canvas-view">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/canvas-view">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/canvas-view">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/canvas-view">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/canvas-view">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/canvas-view">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="Canvas view — Anicel Guide">
+<meta property="og:description" content="The pill at the bottom of the canvas. When there isn't enough room, some buttons go inside ⚙. Drag the zoom or angle number left and right to change…">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/en/canvas-view">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/canvas-view" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/canvas-view" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/canvas-view" hreflang="en" lang="en" class="active">English</a></li><li><a href="../fr/canvas-view" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/canvas-view" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/canvas-view" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="Contents"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="No results"><div class="input-wrap"><input type="search" aria-label="Search" placeholder="Search"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">About Anicel</a></li><li><a href="start">Getting started</a></li><li><a href="faq">FAQ</a></li><li><a href="screen">Screen and panels</a></li><li><strong>Workflows</strong><ul><li><a href="workflow-conte">Storyboard</a></li><li><a href="workflow-layout">Layout</a></li><li><a href="workflow-correction">Corrections</a></li><li><a href="workflow-key">Key animation</a></li></ul></li><li><strong>Features</strong><ul><li><strong>Drawing</strong><ul><li><a href="tools">Tools</a></li><li><a href="brushes">Brushes</a></li><li><a href="color">Color</a></li><li class="active"><a aria-current="page" href="canvas-view">Canvas view</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#the-view-pill">The view pill</a></li><li><a class="section-link" href="#moving-it-by-hand">Moving it by hand</a></li><li><a class="section-link" href="#pasteboard">Pasteboard</a></li><li><a class="section-link" href="#colors">Colors</a></li><li><a class="section-link" href="#camera-view">Camera view</a></li><li><a class="section-link" href="#cursor">Cursor</a></li></ul></li><li><a href="touch-pen">Touch and pen</a></li></ul></li><li><strong>Layers</strong><ul><li><a href="layers">Layers at a glance</a></li><li><a href="animation-layers">Animation layers</a></li><li><a href="conte-layer">Storyboard layer</a></li><li><a href="image-layers">Image layers</a></li><li><a href="folders">Folders</a></li><li><a href="adjustment-layers">Adjustment layers</a></li><li><a href="attach-layers">Attach layers</a></li><li><a href="sound-layers">Sound (SE) layers</a></li><li><a href="camera-section">Camera, direction, transition</a></li><li><a href="effects">Effects and transform</a></li><li><a href="layer-labels">Color labels and takes</a></li><li><a href="layer-color">Layer color</a></li><li><a href="onion-skin">Onion skin</a></li></ul></li><li><strong>Timeline and cuts</strong><ul><li><a href="timeline">Timeline</a></li><li><a href="storyboard">Conte panel</a></li><li><a href="linked-cuts">Linked cuts</a></li><li><a href="canvas-size">Canvas size per cut</a></li><li><a href="playback">Playback and recording</a></li></ul></li><li><strong>Files and export</strong><ul><li><a href="files">Opening and saving</a></li><li><a href="media-pool">Media panel and import</a></li><li><a href="sheets">Timesheet, conte sheet, cut envelope</a></li><li><a href="export">Export</a></li></ul></li><li><strong>Settings</strong><ul><li><a href="settings">Project settings</a></li><li><a href="preferences">Preferences</a></li><li><a href="shortcuts">Shortcuts</a></li><li><a href="feedback">Send Feedback</a></li></ul></li></ul></li><li><strong>For developers</strong><ul><li><a href="fx-plugins">Making FX plugins</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="canvas-view"><a href="#canvas-view" class="anchor"><span>Canvas view</span></a></h1>
+<div class="keys-bars"><div class="keys-switch"><button type="button" data-preset="anicel" aria-pressed="false">Anicel</button><button type="button" data-preset="clipStudio" aria-pressed="true">Clip Studio based</button><button type="button" data-preset="tvpaint" aria-pressed="false">TVPaint based</button></div><div class="keys-switch"><button type="button" data-keys="pc" aria-pressed="true">Windows</button><button type="button" data-keys="mac" aria-pressed="false">Mac</button></div></div>
+<h2 id="the-view-pill"><a href="#the-view-pill" class="anchor"><span>The view pill</span></a></h2>
+<p><img src="img/view-pill.png" alt="" width="1016" height="72"></p>
+<p>The pill at the bottom of the canvas. When there isn't enough room, some buttons go inside <strong>⚙</strong>.</p>
+<table>
+<thead><tr><th></th><th>Button</th><th>Key</th></tr></thead>
+<tbody>
+<tr><td><img src="img/icon-canvas-viewport-fit.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Fit to View</td><td><span data-k="canvas-fit"><kbd class="k-pc">Ctrl+0</kbd><kbd class="k-mac">⌘0</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-viewport-reset.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Reset Zoom (100%)</td><td><span data-k="canvas-reset-view"><kbd class="k-pc">Ctrl+Alt+0</kbd><kbd class="k-mac">⌥⌘0</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-viewport-zoom-out.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Zoom Out</td><td><span data-k="canvas-zoom-out"><kbd class="k-pc">Ctrl+Numpad Subtract</kbd><kbd class="k-mac">⌘Numpad Subtract</kbd> or <kbd class="k-pc">Ctrl+-</kbd><kbd class="k-mac">⌘-</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-viewport-zoom-in.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Zoom In</td><td><span data-k="canvas-zoom-in"><kbd class="k-pc">Ctrl+Numpad Add</kbd><kbd class="k-mac">⌘Numpad Add</kbd> or <kbd class="k-pc">Ctrl+;</kbd><kbd class="k-mac">⌘;</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-viewport-rotate-ccw.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Rotate View Left</td><td><span data-k="canvas-rotate-ccw"><kbd>-</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-viewport-rotate-cw.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Rotate View Right</td><td><span data-k="canvas-rotate-cw"><kbd>^</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-viewport-rotate-reset.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Straighten View (0°)</td><td><span data-k="canvas-straighten"><kbd class="k-pc">Ctrl+@</kbd><kbd class="k-mac">⌘@</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-viewport-flip.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Flip View Horizontal</td><td><span data-k="canvas-flip-horizontal"><kbd class="k-none">—</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-viewport-flip-vertical.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Flip View Vertical</td><td><span data-k="canvas-flip-vertical"><kbd class="k-none">—</kbd></span></td></tr>
+<tr><td><img src="img/icon-canvas-paper-color-button.png" alt="" width="36" height="36" class="icon" data-no-zoom> <img src="img/icon-canvas-pasteboard-color-button.png" alt="" width="36" height="36" class="icon" data-no-zoom> <img src="img/icon-canvas-backdrop-color-button.png" alt="" width="36" height="36" class="icon" data-no-zoom></td><td><a href="canvas-view#colors">Canvas color · Pasteboard color · Backdrop color</a></td><td></td></tr>
+</tbody></table>
+<ul><li>Drag the zoom or angle number left and right to change it smoothly; press the pencil to type it. Zoom runs from 10 to 1600%.</li><li>The keys and ± move along set steps (10 · 25 · 50 · 75 · 100 · 125 · 150 · 200 · 300 · 400 · 800 · 1600%), the rotate keys 15° at a time. The mouse wheel zooms around the cursor.</li><li>Flipping turns the view only (the drawing stays as it is).</li></ul>
+<h2 id="moving-it-by-hand"><a href="#moving-it-by-hand" class="anchor"><span>Moving it by hand</span></a></h2>
+<table>
+<thead><tr><th>Hold and drag</th><th></th></tr></thead>
+<tbody>
+<tr><td><span data-k="canvas-pan-hold"><kbd>Space</kbd></span></td><td>Pans the view</td></tr>
+<tr><td><span data-k="canvas-rotate-hold"><kbd class="k-pc">Shift+Space</kbd><kbd class="k-mac">⇧Space</kbd></span></td><td>Rotates the view</td></tr>
+</tbody></table>
+<ul><li>Dragging the bars at the edges of the canvas pans too.</li><li>Touch and pen controls are in <a href="touch-pen">Touch and pen</a>.</li></ul>
+<h2 id="pasteboard"><a href="#pasteboard" class="anchor"><span>Pasteboard</span></a></h2>
+<ul><li>You can draw outside the paper too. That outer area is the <strong>Pasteboard</strong>. On export, it is cropped to the paper size.</li><li>In the <strong>Pasteboard color</strong> window, choose whether to use it (In use by default) and its size (1.5×, 2× or 3× the paper, 3× by default).</li></ul>
+<h2 id="colors"><a href="#colors" class="anchor"><span>Colors</span></a></h2>
+<ul><li><strong>Canvas color</strong>: the paper's base color (for viewing only; it does not go into the drawing).</li><li><strong>Pasteboard color</strong>: the color outside the paper.</li><li><strong>Backdrop color</strong>: the color of the window around that.</li></ul>
+<h2 id="camera-view"><a href="#camera-view" class="anchor"><span>Camera view</span></a></h2>
+<ul><li>Turn on <strong>Camera view</strong> next to the timeline's play button, and everything outside the camera frame is darkened. Playback fits the camera frame too.</li><li>How dark it gets is the camera row's opacity. → <a href="camera-section">Camera, direction, transition</a></li></ul>
+<h2 id="cursor"><a href="#cursor" class="anchor"><span>Cursor</span></a></h2>
+<ul><li>In <a href="preferences">Preferences</a> → <strong>Display</strong>, choose <strong>Brush / Pen / Crosshair</strong> (Crosshair by default). <strong>Brush</strong> shows the brush tip's shape when you hover with the mouse.</li><li>The cursor disappears when you touch with a finger.</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/en/canvas-view.md" target="_blank" rel="noopener">Edit this page</a></p>
+</article></section>
+</main>
+<script type="application/json" id="keymap">{"default":"clipStudio","or":{"en":"or"},"keys":{"canvas-fit":{"clipStudio":[["Ctrl+0","⌘0"]],"tvpaint":[["Shift+V","⇧V"],["Shift+F11","⇧F11"]]},"canvas-reset-view":{"clipStudio":[["Ctrl+Alt+0","⌥⌘0"]],"tvpaint":[["Ctrl+Numpad 0","⌘Numpad 0"]]},"canvas-zoom-out":{"anicel":[["Shift+Q","⇧Q"]],"clipStudio":[["Ctrl+Numpad Subtract","⌘Numpad Subtract"],["Ctrl+-","⌘-"]],"tvpaint":[["\u003c","\u003c"]]},"canvas-zoom-in":{"anicel":[["Shift+E","⇧E"]],"clipStudio":[["Ctrl+Numpad Add","⌘Numpad Add"],["Ctrl+;","⌘;"]],"tvpaint":[[">",">"]]},"canvas-rotate-ccw":{"anicel":[["R","R"]],"clipStudio":[["-","-"]],"tvpaint":[["Shift+Page Up","⇧Page Up"]]},"canvas-rotate-cw":{"anicel":[["Shift+R","⇧R"]],"clipStudio":[["^","^"]],"tvpaint":[["Shift+Page Down","⇧Page Down"]]},"canvas-straighten":{"clipStudio":[["Ctrl+@","⌘@"]],"tvpaint":[["Insert","Insert"]]},"canvas-flip-horizontal":{"anicel":[["H","H"]],"tvpaint":[["[","["]]},"canvas-flip-vertical":{"tvpaint":[["]","]"]]},"canvas-pan-hold":{"anicel":[["Space","Space"]],"clipStudio":[["Space","Space"]],"tvpaint":[["Alt","⌥"]]},"canvas-rotate-hold":{"anicel":[["Shift+Space","⇧Space"]],"clipStudio":[["Shift+Space","⇧Space"]],"tvpaint":[["Ctrl+Alt","⌥⌘"]]}}}</script>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

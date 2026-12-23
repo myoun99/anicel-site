@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>快速上手 — Anicel 使用指南</title>
+<meta name="description" content="一步一步来：新建项目，画几张画，播放，然后保存。 应用启动时，会打开一个名为 未命名 1 的新项目。要再新建一个项目，请点左上角的 项目（文件夹图标）→…">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/zhHans/start">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/start">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/start">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/start">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/start">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/start">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/start">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/start">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="快速上手 — Anicel 使用指南">
+<meta property="og:description" content="一步一步来：新建项目，画几张画，播放，然后保存。 应用启动时，会打开一个名为 未命名 1 的新项目。要再新建一个项目，请点左上角的 项目（文件夹图标）→…">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/zhHans/start">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/start" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/start" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/start" hreflang="en" lang="en">English</a></li><li><a href="../fr/start" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/start" hreflang="zh-Hans" lang="zh-Hans" class="active">简体中文</a></li><li><a href="../zhHant/start" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目录"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="未找到结果"><div class="input-wrap"><input type="search" aria-label="搜索" placeholder="搜索"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">简介</a></li><li class="active"><a aria-current="page" href="start">快速上手</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#_1-新建项目">1. 新建项目</a></li><li><a class="section-link" href="#_2-绘画">2. 绘画</a></li><li><a class="section-link" href="#_3-画下一张">3. 画下一张</a></li><li><a class="section-link" href="#_4-选择、移动、改名">4. 选择、移动、改名</a></li><li><a class="section-link" href="#_5-播放">5. 播放</a></li><li><a class="section-link" href="#_6-保存">6. 保存</a></li><li><a class="section-link" href="#接下来">接下来</a></li></ul></li><li><a href="faq">常见问题</a></li><li><a href="screen">界面与面板</a></li><li><strong>工作流程</strong><ul><li><a href="workflow-conte">分镜工作</a></li><li><a href="workflow-layout">设计稿工作</a></li><li><a href="workflow-correction">修正工作</a></li><li><a href="workflow-key">原画工作</a></li></ul></li><li><strong>功能说明</strong><ul><li><strong>绘画</strong><ul><li><a href="tools">工具</a></li><li><a href="brushes">画笔</a></li><li><a href="color">颜色</a></li><li><a href="canvas-view">画布视图</a></li><li><a href="touch-pen">触摸与笔</a></li></ul></li><li><strong>图层</strong><ul><li><a href="layers">图层一览</a></li><li><a href="animation-layers">动画图层</a></li><li><a href="conte-layer">分镜图层</a></li><li><a href="image-layers">图像图层</a></li><li><a href="folders">文件夹</a></li><li><a href="adjustment-layers">调整图层</a></li><li><a href="attach-layers">附属图层</a></li><li><a href="sound-layers">声音（SE）图层</a></li><li><a href="camera-section">Camera · Direction · Transition</a></li><li><a href="effects">效果与变换</a></li><li><a href="layer-labels">颜色标签与镜次</a></li><li><a href="layer-color">图层颜色</a></li><li><a href="onion-skin">洋葱皮</a></li></ul></li><li><strong>时间轴与镜头</strong><ul><li><a href="timeline">时间轴</a></li><li><a href="storyboard">分镜面板</a></li><li><a href="linked-cuts">链接镜头</a></li><li><a href="canvas-size">各镜头的画布尺寸</a></li><li><a href="playback">播放与录音</a></li></ul></li><li><strong>文件与导出</strong><ul><li><a href="files">打开与保存</a></li><li><a href="media-pool">媒体面板与导入</a></li><li><a href="sheets">摄影表 · 分镜用纸 · 卡袋</a></li><li><a href="export">导出</a></li></ul></li><li><strong>设置</strong><ul><li><a href="settings">项目设置</a></li><li><a href="preferences">偏好设置</a></li><li><a href="shortcuts">快捷键</a></li><li><a href="feedback">发送反馈</a></li></ul></li></ul></li><li><strong>开发者</strong><ul><li><a href="fx-plugins">制作 FX 插件</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="快速上手"><a href="#快速上手" class="anchor"><span>快速上手</span></a></h1>
+<p>一步一步来：新建项目，画几张画，播放，然后保存。</p>
+<div class="keys-bars"><div class="keys-switch"><button type="button" data-preset="anicel" aria-pressed="false">Anicel</button><button type="button" data-preset="clipStudio" aria-pressed="true">基于 CLIP STUDIO</button><button type="button" data-preset="tvpaint" aria-pressed="false">基于 TVPaint</button></div><div class="keys-switch"><button type="button" data-keys="pc" aria-pressed="true">Windows</button><button type="button" data-keys="mac" aria-pressed="false">Mac</button></div></div>
+<p><img src="img/overview.png" alt="" width="1920" height="1080"></p>
+<h2 id="_1-新建项目"><a href="#_1-新建项目" class="anchor"><span>1. 新建项目</span></a></h2>
+<ul><li>应用启动时，会打开一个名为 <strong>未命名 1</strong> 的新项目。要再新建一个项目，请点左上角的 <strong>项目</strong>（文件夹图标）→ <strong>新建项目</strong>。第一次启动时，会先弹出 <strong>初始设置</strong> 窗口，在里面选择语言、外观、界面大小、<strong>单指拖动</strong> 等，并可以在纸上试笔（之后可以在偏好设置里更改）。</li><li>新项目里已经有一个镜头、一个绘画图层 <strong>A</strong>，以及它第一个单元格里的一张画稿，所以马上就能开始画。</li><li>屏幕中间是 <strong>画布</strong>，下方是 <strong>时间轴</strong>，左侧的竖条是 <strong>工具</strong>。各部分的名称见 <a href="screen">界面与面板</a>。</li></ul>
+<h2 id="_2-绘画"><a href="#_2-绘画" class="anchor"><span>2. 绘画</span></a></h2>
+<ul><li>在左侧工具条上选 <strong>画笔工具</strong> <span data-k="tool-brush" data-k-paren>(<kbd>B</kbd> 或 <kbd>P</kbd>)</span>，在画布上画。</li><li>在左上角的 <strong>工具库</strong> 面板里选画笔种类（基础 · 铅笔 · 笔 · 水彩 …）。详见 <a href="brushes">画笔</a>。</li><li>在画布左边缘的竖向胶囊上调整画笔的 <strong>大小</strong> 和 <strong>不透明度</strong>。拖动滑条或按 ±，也可以用旁边的铅笔按钮输入数值。</li><li>橡皮是 <strong>橡皮工具</strong> <span data-k="tool-eraser" data-k-paren>(<kbd>E</kbd>)</span>。要撤销，按 <span data-k="edit-undo"><kbd class="k-pc">Ctrl+Z</kbd><kbd class="k-mac">⌘Z</kbd></span> 或工具条顶部的箭头。</li><li>选颜色时，按右边缘的颜色按钮（两个重叠的圆），打开 <a href="color">颜色面板</a> 选取。</li></ul>
+<h2 id="_3-画下一张"><a href="#_3-画下一张" class="anchor"><span>3. 画下一张</span></a></h2>
+<p><img src="img/toolbar.png" alt="" width="1316" height="84"></p>
+<p>在时间轴上，一行是一个图层，横向是时间（帧）。一个彩色的 <strong>块</strong> 就是一张画稿。</p>
+<ul><li>在图层 <strong>A</strong> 的行上，点要放新画稿的单元格，再点时间轴顶部 <strong>帧</strong> 的 <strong>＋</strong>：那个单元格里会出现一张新画稿。</li><li>在 <strong>帧</strong> 列表里打开 <strong>自动创建帧</strong> 后，只要在空单元格里画，就会生成画稿。</li><li>想一边画一边透看上一张，请打开工具条上方的 <strong>切换洋葱皮</strong> <span data-k="onion-skin-toggle" data-k-paren>(<kbd class="k-pc">Ctrl+L</kbd><kbd class="k-mac">⌘L</kbd>)</span>。→ <a href="onion-skin">洋葱皮</a></li></ul>
+<h2 id="_4-选择、移动、改名"><a href="#_4-选择、移动、改名" class="anchor"><span>4. 选择、移动、改名</span></a></h2>
+<p><strong>先选择，再拖动选中的内容就会移动。</strong> 第一次拖动是选择，不是移动。图层 · 画稿的块 · 关键帧 · 镜头都一样。</p>
+<p><img src="img/select-then-move.png" alt="" width="1596" height="428"></p>
+<ol><li>第一次拖动是 <strong>选择。</strong> 拖一点是一个，拖得更远就是多个。</li><li>再拖动选中的内容就是 <strong>移动。</strong> 看到行与行之间出现线时，再放下图层。放到另一个图层的正中间，就会附属到那个图层（→ <a href="attach-layers">附属图层</a>）。</li></ol>
+<p>只点一下并不是选择。选中之后再点一下，选择就会取消。</p>
+<table>
+<thead><tr><th>想做的事</th><th>方法</th></tr></thead>
+<tbody>
+<tr><td>改变图层顺序</td><td>拖动图层名称来选中，再上下拖动选中的行</td></tr>
+<tr><td>移动画稿</td><td>拖动块来选中，再拖动选中的块</td></tr>
+<tr><td>一次移动多个</td><td>第一次拖动时选中多行 · 多个单元格，再拖动一次</td></tr>
+<tr><td>给图层改名</td><td>双击图层名称</td></tr>
+<tr><td>给画稿（帧）改名</td><td>双击块</td></tr>
+<tr><td>改变画稿显示的长度（格数）</td><td>拖动块的末端</td></tr>
+<tr><td>删除</td><td>选中后，点时间轴顶部 <strong>共用</strong> 的 <img src="img/icon-shared-delete-button.png" alt="" width="52" height="48" class="icon" data-no-zoom> <strong>删除</strong><span data-k="edit-delete" data-k-paren>(<kbd class="k-pc">Delete</kbd><kbd class="k-mac">⌦</kbd> 或 <kbd class="k-pc">Shift+F5</kbd><kbd class="k-mac">⇧F5</kbd>)</span></td></tr>
+</tbody></table>
+<ul><li>用手指拖动时，一开始会滚动时间轴。想用手指选择和移动，请把 <strong>单指拖动</strong> 改为 <strong>触摸绘制</strong>。→ <a href="touch-pen">触摸与笔</a></li><li>更多内容见 <a href="timeline#选择与移动">时间轴</a>。</li></ul>
+<h2 id="_5-播放"><a href="#_5-播放" class="anchor"><span>5. 播放</span></a></h2>
+<ul><li>点时间轴底部的 <strong>▶</strong>（播放）开始播放，再点一次停止。循环、摄影机视图和录音按钮也在那里。→ <a href="playback">播放与录音</a></li></ul>
+<h2 id="_6-保存"><a href="#_6-保存" class="anchor"><span>6. 保存</span></a></h2>
+<ul><li>用 <strong>项目</strong> → <strong>保存</strong> <span data-k="file-save" data-k-paren>(<kbd class="k-pc">Ctrl+S</kbd><kbd class="k-mac">⌘S</kbd>)</span> 保存。第一次会让你选位置和名称；项目保存为一个 <code>.anicel</code> 文件。</li><li><strong>自动保存一开始是关闭的。</strong> 关闭时，没保存就关掉的工作不会保留。打开后，项目文件本身会按你设的间隔（3–60 分钟）保存。→ <a href="preferences">偏好设置</a> → <strong>自动保存</strong></li><li>要再次打开，用 <strong>项目</strong> → <strong>打开文件</strong> 或 <strong>最近的项目</strong>。把文件拖到窗口上也能打开。→ <a href="files">打开与保存</a></li></ul>
+<h2 id="接下来"><a href="#接下来" class="anchor"><span>接下来</span></a></h2>
+<ul><li>图层的种类和用法：<a href="layers">图层一览</a></li><li>排列镜头、制作分镜：<a href="storyboard">分镜面板</a></li><li>导出视频和赛璐珞：<a href="export">导出</a></li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/zhHans/start.md" target="_blank" rel="noopener">编辑此页</a></p>
+</article></section>
+</main>
+<script type="application/json" id="keymap">{"default":"clipStudio","or":{"zhHans":"或"},"keys":{"tool-brush":{"anicel":[["B","B"]],"clipStudio":[["B","B"],["P","P"]],"tvpaint":[["D","D"]]},"tool-eraser":{"anicel":[["E","E"]],"clipStudio":[["E","E"]],"tvpaint":[["E","E"]]},"edit-undo":{"anicel":[["Ctrl+Z","⌘Z"]],"clipStudio":[["Ctrl+Z","⌘Z"]],"tvpaint":[["Ctrl+Z","⌘Z"],["U","U"]]},"onion-skin-toggle":{"anicel":[["T","T"]],"clipStudio":[["Ctrl+L","⌘L"]],"tvpaint":[["Ctrl+L","⌘L"]]},"edit-delete":{"anicel":[["Delete","⌦"]],"clipStudio":[["Delete","⌦"],["Shift+F5","⇧F5"]],"tvpaint":[["Delete","⌦"],["Shift+F5","⇧F5"]]},"file-save":{"anicel":[["Ctrl+S","⌘S"]],"clipStudio":[["Ctrl+S","⌘S"]],"tvpaint":[["Ctrl+S","⌘S"],["Shift+S","⇧S"]]}}}</script>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

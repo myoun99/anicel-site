@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Les calques en bref — Anicel Guide</title>
+<meta name="description" content="Dans la timeline, une ligne = un calque. Les lignes se répartissent en trois sections, et la bande verticale à gauche nomme chaque section. Les noms…">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/fr/layers">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/layers">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/layers">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/layers">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/layers">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/layers">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/layers">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/layers">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="Les calques en bref — Anicel Guide">
+<meta property="og:description" content="Dans la timeline, une ligne = un calque. Les lignes se répartissent en trois sections, et la bande verticale à gauche nomme chaque section. Les noms…">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/fr/layers">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/layers" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/layers" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/layers" hreflang="en" lang="en">English</a></li><li><a href="../fr/layers" hreflang="fr" lang="fr" class="active">Français</a></li><li><a href="../zhHans/layers" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/layers" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="Sommaire"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="Aucun résultat"><div class="input-wrap"><input type="search" aria-label="Rechercher" placeholder="Rechercher"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">À propos d'Anicel</a></li><li><a href="start">Premiers pas</a></li><li><a href="faq">FAQ</a></li><li><a href="screen">Écran et panneaux</a></li><li><strong>Méthodes de travail</strong><ul><li><a href="workflow-conte">Storyboard</a></li><li><a href="workflow-layout">Layout</a></li><li><a href="workflow-correction">Corrections</a></li><li><a href="workflow-key">Animation clé</a></li></ul></li><li><strong>Fonctions</strong><ul><li><strong>Dessin</strong><ul><li><a href="tools">Outils</a></li><li><a href="brushes">Pinceaux</a></li><li><a href="color">Couleur</a></li><li><a href="canvas-view">Vue du canevas</a></li><li><a href="touch-pen">Tactile et stylet</a></li></ul></li><li><strong>Calques</strong><ul><li class="active"><a aria-current="page" href="layers">Les calques en bref</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#types-de-calques">Types de calques</a></li><li><a class="section-link" href="#créer-un-calque">Créer un calque</a></li><li><a class="section-link" href="#les-cases-d39une-ligne-de-calque">Les cases d'une ligne de calque</a></li><li><a class="section-link" href="#sélectionner-déplacer-supprimer">Sélectionner, déplacer, supprimer</a></li><li><a class="section-link" href="#ce-que-les-calques-n39ont-pas">Ce que les calques n'ont pas</a></li></ul></li><li><a href="animation-layers">Calques d'animation</a></li><li><a href="conte-layer">Calque storyboard</a></li><li><a href="image-layers">Calques image</a></li><li><a href="folders">Dossiers</a></li><li><a href="adjustment-layers">Calques de réglage</a></li><li><a href="attach-layers">Calques attachés</a></li><li><a href="sound-layers">Calques son (SE)</a></li><li><a href="camera-section">Caméra, direction, transition</a></li><li><a href="effects">Effets et transformation</a></li><li><a href="layer-labels">Étiquettes de couleur et prises</a></li><li><a href="layer-color">Couleur du calque</a></li><li><a href="onion-skin">Pelure d'oignon</a></li></ul></li><li><strong>Timeline et plans</strong><ul><li><a href="timeline">Timeline</a></li><li><a href="storyboard">Panneau Conte</a></li><li><a href="linked-cuts">Plans liés</a></li><li><a href="canvas-size">Taille du canevas par plan</a></li><li><a href="playback">Lecture et enregistrement</a></li></ul></li><li><strong>Fichiers et export</strong><ul><li><a href="files">Ouvrir et enregistrer</a></li><li><a href="media-pool">Panneau Médias et import</a></li><li><a href="sheets">Feuille de temps, feuille de conte, enveloppe de plan</a></li><li><a href="export">Export</a></li></ul></li><li><strong>Paramètres</strong><ul><li><a href="settings">Réglages du projet</a></li><li><a href="preferences">Préférences</a></li><li><a href="shortcuts">Raccourcis</a></li><li><a href="feedback">Envoyer un avis</a></li></ul></li></ul></li><li><strong>Pour les développeurs</strong><ul><li><a href="fx-plugins">Créer des plug-ins FX</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="les-calques-en-bref"><a href="#les-calques-en-bref" class="anchor"><span>Les calques en bref</span></a></h1>
+<p>Dans la timeline, <strong>une ligne = un calque</strong>. Les lignes se répartissent en trois sections, et la bande verticale à gauche nomme chaque section.</p>
+<div class="keys-bars"><div class="keys-switch"><button type="button" data-preset="anicel" aria-pressed="false">Anicel</button><button type="button" data-preset="clipStudio" aria-pressed="true">Base Clip Studio</button><button type="button" data-preset="tvpaint" aria-pressed="false">Base TVPaint</button></div><div class="keys-switch"><button type="button" data-keys="pc" aria-pressed="true">Windows</button><button type="button" data-keys="mac" aria-pressed="false">Mac</button></div></div>
+<table>
+<thead><tr><th>Section</th><th>Place à l'écran</th><th>Calques qui y vont</th></tr></thead>
+<tbody>
+<tr><td><strong>CAM</strong> (caméra)</td><td>Haut</td><td>Caméra · Transition · Direction</td></tr>
+<tr><td><strong>SE</strong> (bruitages · dialogues)</td><td>Milieu</td><td>SE</td></tr>
+<tr><td><strong>ACTION</strong> (dessins)</td><td>Bas</td><td>Animation · Storyboard · Image · Dossier · Calque de réglage</td></tr>
+</tbody></table>
+<p>Les noms des sections sont les noms des colonnes d'une feuille de temps papier. Passez à la <a href="timeline#feuille-dexposition">feuille d'exposition</a> : comme sur une feuille papier, elles deviennent des colonnes verticales, ACTION · SE · CAM depuis la gauche.</p>
+<h2 id="types-de-calques"><a href="#types-de-calques" class="anchor"><span>Types de calques</span></a></h2>
+<table>
+<thead><tr><th>Type</th><th>En une ligne</th><th>Plus</th></tr></thead>
+<tbody>
+<tr><td><strong>Animation</strong></td><td>Le calque de base : un dessin dans chaque case</td><td><a href="animation-layers">Calques d'animation</a></td></tr>
+<tr><td><strong>Storyboard</strong></td><td>Les dessins du conte. Un bloc = une case de la feuille de conte</td><td><a href="conte-layer">Calque storyboard</a></td></tr>
+<tr><td><strong>Image</strong></td><td>Une seule image, comme un décor, sur tout le plan</td><td><a href="image-layers">Calques image</a></td></tr>
+<tr><td><strong>Dossier</strong></td><td>Regroupe des calques pour les afficher, masquer et déplacer ensemble</td><td><a href="folders">Dossiers</a></td></tr>
+<tr><td><strong>Calque de réglage</strong></td><td>Un effet sur tous les calques en dessous (luminosité · teinte · flou …)</td><td><a href="adjustment-layers">Calques de réglage</a></td></tr>
+<tr><td><strong>SE</strong></td><td>Son et dialogues. Calez-les sur la forme d'onde</td><td><a href="sound-layers">Calques son (SE)</a></td></tr>
+<tr><td><strong>Direction</strong></td><td>Écrit sur la feuille des indications caméra comme PAN et FIX</td><td><a href="camera-section">Caméra, direction, transition</a></td></tr>
+<tr><td><strong>Caméra</strong></td><td>Le mouvement de caméra (position · échelle · rotation). Un par plan, présent d'office</td><td>〃</td></tr>
+<tr><td><strong>Transition</strong></td><td>Les changements de scène comme FI · FO · O.L. Un par piste, présent d'office</td><td>〃</td></tr>
+<tr><td><strong>Attache</strong> (pas un type, une façon d'attacher)</td><td>Un calque attaché à un calque de base, qui suit son mouvement et ses effets (ombres, lumières)</td><td><a href="attach-layers">Calques attachés</a></td></tr>
+</tbody></table>
+<blockquote><p>Noms par défaut des nouveaux calques : animation <strong>A · B · C …</strong>, image <strong>BG</strong> (<strong>BOOK</strong> s'il y en a déjà un), storyboard <strong>Conte</strong>, réglage <strong>FX1</strong>, SE <strong>S1 · S2</strong>, direction <strong>Direction 1</strong>, dossier <strong>Folder 1</strong>, caméra et transition <strong>Camera</strong> · <strong>Transition</strong>. Ils suivent l'usage du métier : ils sont les mêmes quelle que soit la langue de l'application.</p></blockquote>
+<h2 id="créer-un-calque"><a href="#créer-un-calque" class="anchor"><span>Créer un calque</span></a></h2>
+<p>Créez-le depuis la pilule <strong>Calque</strong> en haut de la timeline.</p>
+<ul><li><strong>＋</strong> Nouveau calque <span data-k="layer-add" data-k-paren>(<kbd class="k-pc">Ctrl+Shift+N</kbd><kbd class="k-mac">⇧⌘N</kbd>)</span> : un calque d'animation. Dans le <a href="storyboard">panneau Conte</a>, un calque SE.</li><li><strong>＋ ▾</strong> : choisissez le type à créer — Animation · Storyboard · Image · SE · Direction · Calque de réglage · Dossier, plus <strong>Calque attaché libre / synchronisé</strong> au-dessus ou en dessous du calque courant.</li></ul>
+<p><img src="img/add-layer.png" alt="" width="1640" height="900"></p>
+<h2 id="les-cases-d39une-ligne-de-calque"><a href="#les-cases-d39une-ligne-de-calque" class="anchor"><span>Les cases d'une ligne de calque</span></a></h2>
+<p><img src="img/layer-row.png" alt="" width="465" height="32"></p>
+<p>La gauche d'une ligne (l'en-tête) contient ces cases, de gauche à droite. Une case qui ne convient pas au type reste vide.</p>
+<table>
+<thead><tr><th>Case</th><th>Effet</th></tr></thead>
+<tbody>
+<tr><td><strong>Étiquette de couleur</strong></td><td>L'étape (Storyboard · Animation clé · Intervalles …). → <a href="layer-labels">Étiquettes de couleur et prises</a></td></tr>
+<tr><td><strong>Prise</strong></td><td>T1–T9</td></tr>
+<tr><td><strong>▸</strong></td><td>Ouvre les pistes (transformation · effets …). → <a href="effects">Effets et transformation</a></td></tr>
+<tr><td><strong>Bouton de feuille</strong></td><td>Si ce calque va sur la <a href="sheets">feuille de temps</a> ou en sort. Une ligne attachée a ici sa <a href="attach-layers">flèche synchronisé / libre</a></td></tr>
+<tr><td><strong>Icône du type · nom</strong></td><td>Sur une ligne animation, storyboard ou image (sauf un calque attaché synchronisé), appuyez sur l'icône du type pour la faire passer à <strong>Image</strong>, <strong>Animation</strong> ou <strong>Storyboard</strong>. Un type que la ligne ne peut pas prendre est grisé (un seul storyboard par plan ; image seulement pour une ligne d'un bloc au plus). <strong>Double-cliquez</strong> sur le nom pour le changer. De petits boutons comme le lien 🔗, le graphique et le repli peuvent se trouver à côté du nom</td></tr>
+<tr><td><strong>Écrêtage</strong></td><td>Masque d’écrêtage sur le calque inférieur (n'apparaît qu'à l'intérieur du dessin du calque en dessous)</td></tr>
+<tr><td><strong>Cache par piste</strong></td><td>Affiche ce calque à travers la forme de l'image d'un autre. Appuyez et choisissez le calque qui prête sa forme, ou tirez une ligne du bouton jusqu'à lui. <strong>Découper par alpha</strong> / <strong>Découper par luminance</strong> · <strong>Inverser</strong>. Le calque qui prête sa forme peut être masqué</td></tr>
+<tr><td><strong>FX</strong></td><td>Contourne / applique d'un coup tous les effets de ce calque</td></tr>
+<tr><td><strong>Pelure d'oignon</strong></td><td>La pelure d'oignon de ce calque. → <a href="onion-skin">Pelure d'oignon</a></td></tr>
+<tr><td><strong>Œil</strong></td><td>Masquer / afficher</td></tr>
+<tr><td><strong>Opacité</strong></td><td>Faites glisser la barre, 0–100 %. Double-cliquez pour saisir un nombre</td></tr>
+<tr><td><strong>Fusion</strong></td><td>Le mode de fusion (Normal · Produit · Superposition · Incrustation …). Les dossiers sont en <strong>Transfert</strong> par défaut</td></tr>
+</tbody></table>
+<ul><li>Pour les cases marche/arrêt comme l'œil, la pelure d'oignon, l'écrêtage, FX et la feuille, <strong>appuyez et balayez vers le haut ou le bas</strong> : chaque ligne traversée prend le même état.</li></ul>
+<h3 id="la-ligne-du-haut-tous-les-calques-à-la-fois"><a href="#la-ligne-du-haut-tous-les-calques-à-la-fois" class="anchor"><span>La ligne du haut (tous les calques à la fois)</span></a></h3>
+<p>Appuyez sur une case de la ligne du haut de l'en-tête pour ouvrir le menu de cette case.</p>
+<table>
+<thead><tr><th>Case</th><th>Menu</th></tr></thead>
+<tbody>
+<tr><td>Section</td><td>Afficher les lignes SE · Afficher les lignes caméra</td></tr>
+<tr><td>Feuille</td><td>Tout mettre sur la feuille / Tout retirer de la feuille · Solo des lignes sur la feuille</td></tr>
+<tr><td>Étiquette de couleur</td><td>Solo par couleur · Effacer le filtre de repères</td></tr>
+<tr><td>Prise</td><td>Solo par prise · Effacer le solo de prise</td></tr>
+<tr><td>Type</td><td>Solo par type</td></tr>
+<tr><td>Écrêtage</td><td>Libérer tous les masques d’écrêtage · Solo des calques écrêtés</td></tr>
+<tr><td>FX</td><td>Appliquer tous les FX / Contourner tous les FX · Solo des lignes avec FX</td></tr>
+<tr><td>Pelure d'oignon</td><td>Appliquer la pelure d'oignon aux calques affichés / Retirer la pelure d'oignon des calques affichés · Ouvrir le panneau pelure d'oignon</td></tr>
+<tr><td>Œil</td><td>Tout afficher / Tout masquer</td></tr>
+<tr><td>Opacité · Fusion</td><td>Pour chaque calque affiché</td></tr>
+</tbody></table>
+<p><strong>Solo</strong> ne garde que les lignes qui correspondent et masque les autres pour le moment. Appuyez de nouveau pour l'annuler. Basculer un œil à la main met fin au solo, en gardant ce qui était affiché.</p>
+<h2 id="sélectionner-déplacer-supprimer"><a href="#sélectionner-déplacer-supprimer" class="anchor"><span>Sélectionner, déplacer, supprimer</span></a></h2>
+<ul><li>Appuyez sur un nom et ce calque devient le <strong>calque courant</strong> (celui où l'on dessine). Faites glisser pour sélectionner plusieurs lignes.</li><li>Faites glisser de nouveau les lignes sélectionnées et <strong>l'ordre change.</strong> Déposez-les sur un dossier et elles y entrent.</li><li>On ne peut pas déplacer un calque d'une section à l'autre (un calque de dessin dans la section SE, par exemple). Dans la section CAM, l'ordre est fixe — caméra, transition, direction depuis le haut — et seules les lignes de direction peuvent échanger leur ordre entre elles.</li><li>Dupliquer · Couper · Copier · Coller · Supprimer sont dans la pilule commune. → <a href="timeline#pilule-commune">Timeline</a></li><li>Vous pouvez aussi renommer un calque avec <strong>Modifier</strong> <span data-k="edit-instance" data-k-paren></span>. Sélectionnez plusieurs lignes et modifiez : elles changent toutes d'un coup.</li></ul>
+<h2 id="ce-que-les-calques-n39ont-pas"><a href="#ce-que-les-calques-n39ont-pas" class="anchor"><span>Ce que les calques n'ont pas</span></a></h2>
+<ul><li>Il n'y a pas de <strong>verrouillage de calque</strong>.</li><li>Il n'y a pas de <strong>table lumineuse</strong>. Pour voir d'autres dessins en transparence, utilisez la <a href="onion-skin">pelure d'oignon</a>.</li><li>Il n'y a pas de <strong>calque texte</strong>. Posez les lettres dans un dessin avec l'<a href="tools#texte">outil texte</a>.</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/fr/layers.md" target="_blank" rel="noopener">Modifier cette page</a></p>
+</article></section>
+</main>
+<script type="application/json" id="keymap">{"default":"clipStudio","or":{"fr":"ou"},"keys":{"layer-add":{"anicel":[["Ctrl+N","⌘N"]],"clipStudio":[["Ctrl+Shift+N","⇧⌘N"]],"tvpaint":[["Ctrl+N","⌘N"]]},"edit-instance":{"anicel":[["Shift+F","⇧F"]]}}}</script>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

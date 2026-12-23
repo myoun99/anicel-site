@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tools — Anicel Guide</title>
+<meta name="description" content="The vertical strip at the left of the canvas. When you pick a tool, the Tool library (its kinds) and Tool settings (its values) change to that…">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/en/tools">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/tools">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/tools">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/tools">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/tools">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/tools">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/tools">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/tools">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="Tools — Anicel Guide">
+<meta property="og:description" content="The vertical strip at the left of the canvas. When you pick a tool, the Tool library (its kinds) and Tool settings (its values) change to that…">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/en/tools">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/tools" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/tools" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/tools" hreflang="en" lang="en" class="active">English</a></li><li><a href="../fr/tools" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/tools" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/tools" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="Contents"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="No results"><div class="input-wrap"><input type="search" aria-label="Search" placeholder="Search"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">About Anicel</a></li><li><a href="start">Getting started</a></li><li><a href="faq">FAQ</a></li><li><a href="screen">Screen and panels</a></li><li><strong>Workflows</strong><ul><li><a href="workflow-conte">Storyboard</a></li><li><a href="workflow-layout">Layout</a></li><li><a href="workflow-correction">Corrections</a></li><li><a href="workflow-key">Key animation</a></li></ul></li><li><strong>Features</strong><ul><li><strong>Drawing</strong><ul><li class="active"><a aria-current="page" href="tools">Tools</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#brush">Brush</a></li><li><a class="section-link" href="#eraser">Eraser</a></li><li><a class="section-link" href="#eyedropper">Eyedropper</a></li><li><a class="section-link" href="#fill">Fill</a></li><li><a class="section-link" href="#text">Text</a></li><li><a class="section-link" href="#shape">Shape</a></li><li><a class="section-link" href="#guide">Guide</a></li><li><a class="section-link" href="#select">Select</a></li><li><a class="section-link" href="#transform">Transform</a></li><li><a class="section-link" href="#cut">Cut</a></li><li><a class="section-link" href="#confirm-and-cancel">Confirm and cancel</a></li></ul></li><li><a href="brushes">Brushes</a></li><li><a href="color">Color</a></li><li><a href="canvas-view">Canvas view</a></li><li><a href="touch-pen">Touch and pen</a></li></ul></li><li><strong>Layers</strong><ul><li><a href="layers">Layers at a glance</a></li><li><a href="animation-layers">Animation layers</a></li><li><a href="conte-layer">Storyboard layer</a></li><li><a href="image-layers">Image layers</a></li><li><a href="folders">Folders</a></li><li><a href="adjustment-layers">Adjustment layers</a></li><li><a href="attach-layers">Attach layers</a></li><li><a href="sound-layers">Sound (SE) layers</a></li><li><a href="camera-section">Camera, direction, transition</a></li><li><a href="effects">Effects and transform</a></li><li><a href="layer-labels">Color labels and takes</a></li><li><a href="layer-color">Layer color</a></li><li><a href="onion-skin">Onion skin</a></li></ul></li><li><strong>Timeline and cuts</strong><ul><li><a href="timeline">Timeline</a></li><li><a href="storyboard">Conte panel</a></li><li><a href="linked-cuts">Linked cuts</a></li><li><a href="canvas-size">Canvas size per cut</a></li><li><a href="playback">Playback and recording</a></li></ul></li><li><strong>Files and export</strong><ul><li><a href="files">Opening and saving</a></li><li><a href="media-pool">Media panel and import</a></li><li><a href="sheets">Timesheet, conte sheet, cut envelope</a></li><li><a href="export">Export</a></li></ul></li><li><strong>Settings</strong><ul><li><a href="settings">Project settings</a></li><li><a href="preferences">Preferences</a></li><li><a href="shortcuts">Shortcuts</a></li><li><a href="feedback">Send Feedback</a></li></ul></li></ul></li><li><strong>For developers</strong><ul><li><a href="fx-plugins">Making FX plugins</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="tools"><a href="#tools" class="anchor"><span>Tools</span></a></h1>
+<p>The vertical strip at the left of the canvas.</p>
+<div class="keys-bars"><div class="keys-switch"><button type="button" data-preset="anicel" aria-pressed="false">Anicel</button><button type="button" data-preset="clipStudio" aria-pressed="true">Clip Studio based</button><button type="button" data-preset="tvpaint" aria-pressed="false">TVPaint based</button></div><div class="keys-switch"><button type="button" data-keys="pc" aria-pressed="true">Windows</button><button type="button" data-keys="mac" aria-pressed="false">Mac</button></div></div>
+<table>
+<thead><tr><th></th><th>Button</th><th>Key</th></tr></thead>
+<tbody>
+<tr><td><img src="img/icon-undo-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td>Undo</td><td><span data-k="edit-undo"><kbd class="k-pc">Ctrl+Z</kbd><kbd class="k-mac">⌘Z</kbd></span></td></tr>
+<tr><td><img src="img/icon-redo-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td>Redo</td><td><span data-k="edit-redo"><kbd class="k-pc">Ctrl+Y</kbd><kbd class="k-mac">⌘Y</kbd> or <kbd class="k-pc">Ctrl+Shift+Z</kbd><kbd class="k-mac">⇧⌘Z</kbd></span></td></tr>
+<tr><td><img src="img/icon-rail-onion-skin-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="onion-skin">Toggle Onion Skin</a></td><td><span data-k="onion-skin-toggle"><kbd class="k-pc">Ctrl+L</kbd><kbd class="k-mac">⌘L</kbd></span></td></tr>
+<tr><td><img src="img/icon-rail-deselect-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td>Deselect</td><td><span data-k="selection-deselect"><kbd class="k-pc">Ctrl+D</kbd><kbd class="k-mac">⌘D</kbd></span></td></tr>
+<tr><td><img src="img/icon-rail-confirm-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="tools#confirm-and-cancel">Confirm</a></td><td><span data-k="edit-confirm"><kbd class="k-pc">Enter</kbd><kbd class="k-mac">↩</kbd></span></td></tr>
+<tr><td><img src="img/icon-rail-visibility-solo-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td>Solo active layer</td><td><span data-k="layer-visibility-solo"><kbd>=</kbd></span></td></tr>
+<tr><td><img src="img/icon-tool-brush-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="tools#brush">Brush</a></td><td><span data-k="tool-brush"><kbd>B</kbd> or <kbd>P</kbd></span></td></tr>
+<tr><td><img src="img/icon-tool-eraser-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="tools#eraser">Eraser</a></td><td><span data-k="tool-eraser"><kbd>E</kbd></span></td></tr>
+<tr><td><img src="img/icon-tool-eyedropper-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="tools#eyedropper">Eyedropper</a></td><td><span data-k="tool-eyedropper"><kbd>I</kbd></span></td></tr>
+<tr><td><img src="img/icon-tool-fill-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="tools#fill">Fill</a></td><td><span data-k="tool-fill"><kbd>G</kbd></span></td></tr>
+<tr><td><img src="img/icon-tool-text-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="tools#text">Text</a></td><td><span data-k="tool-text"><kbd>T</kbd></span></td></tr>
+<tr><td><img src="img/icon-tool-shape-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="tools#shape">Shape</a></td><td><span data-k="tool-shape"><kbd>U</kbd></span></td></tr>
+<tr><td><img src="img/icon-tool-guide-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="tools#guide">Guide</a></td><td><span data-k="tool-guide"><kbd class="k-none">—</kbd></span></td></tr>
+<tr><td><img src="img/icon-tool-select-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="tools#select">Select</a></td><td><span data-k="tool-select"><kbd>M</kbd></span></td></tr>
+<tr><td><img src="img/icon-tool-move-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="tools#transform">Transform</a></td><td><span data-k="tool-transform-normal"><kbd class="k-pc">Ctrl+T</kbd><kbd class="k-mac">⌘T</kbd></span></td></tr>
+<tr><td><img src="img/icon-tool-cut-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><a href="tools#cut">Cut</a></td><td><span data-k="tool-cut"><kbd class="k-none">—</kbd></span></td></tr>
+</tbody></table>
+<p>When you pick a tool, the <strong>Tool library</strong> (its kinds) and <strong>Tool settings</strong> (its values) change to that tool's. A tool button reopens with the kind you used last.</p>
+<h2 id="brush"><a href="#brush" class="anchor"><span>Brush</span></a></h2>
+<table>
+<thead><tr><th>Tool library</th><th>Tool settings</th></tr></thead>
+<tbody>
+<tr><td><img src="img/tool-brush-library.png" alt="" width="656" height="640" class="panel"></td><td><img src="img/tool-brush-settings.png" alt="" width="656" height="640" class="panel"></td></tr>
+</tbody></table>
+<ul><li>Size · opacity · blend mode are on the vertical pill at the left edge of the canvas. Making and editing brushes → <a href="brushes">Brushes</a></li></ul>
+<table>
+<thead><tr><th>Action</th><th>Key</th></tr></thead>
+<tbody>
+<tr><td>Straight, in 45° steps (while drawing)</td><td><kbd class="k-pc">Shift</kbd><kbd class="k-mac">⇧</kbd></td></tr>
+<tr><td>A straight line from the end of the last stroke (tap while holding)</td><td><span data-k="canvas-line-hold"><kbd>V</kbd></span></td></tr>
+</tbody></table>
+<h2 id="eraser"><a href="#eraser" class="anchor"><span>Eraser</span></a></h2>
+<ul><li>The Tool library and Tool settings are the <a href="tools#brush">brush</a>'s. It remembers its own brush and size.</li></ul>
+<h2 id="eyedropper"><a href="#eyedropper" class="anchor"><span>Eyedropper</span></a></h2>
+<table>
+<thead><tr><th>Tool settings</th></tr></thead>
+<tbody>
+<tr><td><img src="img/tool-eyedropper-settings.png" alt="" width="656" height="640" class="panel"></td></tr>
+</tbody></table>
+<ul><li>While using another tool, hold <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> and it becomes the eyedropper.</li></ul>
+<h2 id="fill"><a href="#fill" class="anchor"><span>Fill</span></a></h2>
+<table>
+<thead><tr><th>Tool library</th><th>Tool settings</th></tr></thead>
+<tbody>
+<tr><td><img src="img/tool-fill-library.png" alt="" width="656" height="640" class="panel"></td><td><img src="img/tool-fill-settings.png" alt="" width="656" height="714" class="panel"></td></tr>
+</tbody></table>
+<ul><li><strong>Expand</strong> — widens the filled area to fill under the line.</li><li><strong>Gap Close</strong> — treats a line with small breaks as closed.</li><li><strong>Fill Beyond Canvas</strong> — when on, an area that crosses the canvas's edge is filled past it too. One that nothing closes outside the canvas is not filled.</li><li><strong>Continuous Fill</strong> — press and drag to fill every area you pass through.</li><li><strong>Gradient</strong> — when on, fills the area with a gradient.</li></ul>
+<h2 id="text"><a href="#text" class="anchor"><span>Text</span></a></h2>
+<table>
+<thead><tr><th>Tool settings</th></tr></thead>
+<tbody>
+<tr><td><img src="img/tool-text-settings.png" alt="" width="656" height="1006" class="panel"></td></tr>
+</tbody></table>
+<ul><li>Press to put letters there, or drag for a text box that wide. Press existing text to edit it again.</li><li>The text goes <strong>inside the drawing of that cell</strong> (there is no separate text layer).</li><li>A font brought in with <strong>Import a font file</strong> (.ttf · .otf · .ttc) travels with the project file.</li></ul>
+<h2 id="shape"><a href="#shape" class="anchor"><span>Shape</span></a></h2>
+<table>
+<thead><tr><th>Tool library</th><th>Tool settings</th></tr></thead>
+<tbody>
+<tr><td><img src="img/tool-shape-library.png" alt="" width="656" height="640" class="panel"></td><td><img src="img/tool-shape-settings.png" alt="" width="656" height="640" class="panel"></td></tr>
+</tbody></table>
+<ul><li>It is drawn with the current brush. Hold <kbd class="k-pc">Shift</kbd><kbd class="k-mac">⇧</kbd> to flip <strong>Lock ratio</strong>.</li></ul>
+<h2 id="guide"><a href="#guide" class="anchor"><span>Guide</span></a></h2>
+<table>
+<thead><tr><th>Tool library</th><th>Tool settings</th></tr></thead>
+<tbody>
+<tr><td><img src="img/tool-guide-library.png" alt="" width="656" height="640" class="panel"></td><td><img src="img/tool-guide-settings.png" alt="" width="656" height="1006" class="panel"></td></tr>
+</tbody></table>
+<ul><li><strong>Each cut</strong> has its own. One symmetry guide acts at a time; several perspective guides can act together.</li><li>Drag the handles on the canvas to move the origin, angle, vanishing points and eye level.</li><li>Set a guide's color and opacity on its row in the tool library. Lines stay the same when you move to another tool.</li><li>In a perspective guide's tool settings, set the eye level's display, color and position, and each vanishing point's position and line density (up to 192).</li></ul>
+<h2 id="select"><a href="#select" class="anchor"><span>Select</span></a></h2>
+<table>
+<thead><tr><th>Tool library</th><th>Tool settings</th></tr></thead>
+<tbody>
+<tr><td><img src="img/tool-select-library.png" alt="" width="656" height="640" class="panel"></td><td><img src="img/tool-select-settings.png" alt="" width="656" height="640" class="panel"></td></tr>
+</tbody></table>
+<table>
+<thead><tr><th>Key</th><th>Mode</th></tr></thead>
+<tbody>
+<tr><td>As you press: <kbd class="k-pc">Shift</kbd><kbd class="k-mac">⇧</kbd></td><td>Add</td></tr>
+<tr><td>After the drag begins: <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> (until you let go)</td><td>Subtract</td></tr>
+<tr><td>Both</td><td>Intersect (only the overlap)</td></tr>
+</tbody></table>
+<ul><li>The keys used while dragging are changed under <strong>Tool modifiers</strong> in <strong>Settings</strong> (⚙) → <strong>Keyboard shortcuts</strong>. A key the canvas uses too (to pan, or for the eyedropper), such as <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd>, is the canvas's when held before you press, and the tool's when pressed during the drag.</li><li>Close a polygon by pressing its first point or <span data-k="edit-confirm"><kbd class="k-pc">Enter</kbd><kbd class="k-mac">↩</kbd></span>. A single press without dragging clears the selection.</li><li>The selection stays when you move to another cell or layer.</li><li>A finished selection gets a pill below it with <strong>Deselect</strong> · <strong>Invert Selection in Canvas</strong> · <strong>Invert Selection Beyond Canvas</strong> · <strong>Anti-alias</strong>.</li></ul>
+<h2 id="transform"><a href="#transform" class="anchor"><span>Transform</span></a></h2>
+<table>
+<thead><tr><th>Tool library</th><th>Tool settings</th></tr></thead>
+<tbody>
+<tr><td><img src="img/tool-move-library.png" alt="" width="656" height="640" class="panel"></td><td><img src="img/tool-move-settings.png" alt="" width="656" height="856" class="panel"></td></tr>
+</tbody></table>
+<table>
+<thead><tr><th>Mode</th><th>Key</th></tr></thead>
+<tbody>
+<tr><td>Normal Transform</td><td><span data-k="tool-transform-normal"><kbd class="k-pc">Ctrl+T</kbd><kbd class="k-mac">⌘T</kbd></span></td></tr>
+<tr><td>Free Transform</td><td><span data-k="tool-transform-free"><kbd class="k-pc">Ctrl+Shift+T</kbd><kbd class="k-mac">⇧⌘T</kbd></span></td></tr>
+</tbody></table>
+<ul><li>Drag inside the box to move, outside to rotate, a corner to scale (<kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> during the drag = from the opposite corner), the middle of a side to scale one way.</li><li>With no selection, the whole drawing transforms.</li><li>Transform with <strong>many cells and layers</strong> selected on the timeline, and every drawing in that range gets the same transform (hidden layers and empty cells are skipped).</li><li>With the transform tool, a pill below the box holds <strong>Anti-alias</strong> · <strong>Flip Horizontal</strong> · <strong>Flip Vertical</strong> · ✓ (<strong>Apply</strong>) · ✕ (<strong>Cancel</strong>).</li></ul>
+<h2 id="cut"><a href="#cut" class="anchor"><span>Cut</span></a></h2>
+<table>
+<thead><tr><th>Tool library</th><th>Tool settings</th></tr></thead>
+<tbody>
+<tr><td><img src="img/tool-cut-library.png" alt="" width="656" height="646" class="panel"></td><td><img src="img/tool-cut-settings.png" alt="" width="656" height="640" class="panel"></td></tr>
+</tbody></table>
+<ul><li>Lifts the part you circle so you can move it. Turn off <strong>Delete original</strong> to copy instead. <strong>Reference</strong> picks what it reads: <strong>Display</strong> / <strong>Layer</strong>.</li><li><strong>Stamp</strong> — press to stamp what you hold once, drag to stamp it again and again. How far apart a drag stamps is <strong>Spacing</strong> in the tool settings (a % of the held drawing's size; 100% at first). <strong>Register as Tip</strong> makes it a brush tip.</li></ul>
+<h2 id="confirm-and-cancel"><a href="#confirm-and-cancel" class="anchor"><span>Confirm and cancel</span></a></h2>
+<table>
+<thead><tr><th></th><th>Key</th></tr></thead>
+<tbody>
+<tr><td>Confirm <img src="img/icon-rail-confirm-button.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td><span data-k="edit-confirm"><kbd class="k-pc">Enter</kbd><kbd class="k-mac">↩</kbd></span></td></tr>
+<tr><td>Cancel</td><td><span data-k="selection-transform-cancel"><kbd class="k-pc">Escape</kbd><kbd class="k-mac">⎋</kbd></span></td></tr>
+</tbody></table>
+<ul><li>Before you apply, undo steps back one action at a time; after you apply, the whole transform undoes at once.</li><li>Switching to another tool applies an open transform.</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/en/tools.md" target="_blank" rel="noopener">Edit this page</a></p>
+</article></section>
+</main>
+<script type="application/json" id="keymap">{"default":"clipStudio","or":{"en":"or"},"keys":{"edit-undo":{"anicel":[["Ctrl+Z","⌘Z"]],"clipStudio":[["Ctrl+Z","⌘Z"]],"tvpaint":[["Ctrl+Z","⌘Z"],["U","U"]]},"edit-redo":{"anicel":[["Ctrl+Shift+Z","⇧⌘Z"]],"clipStudio":[["Ctrl+Y","⌘Y"],["Ctrl+Shift+Z","⇧⌘Z"]],"tvpaint":[["Ctrl+Y","⌘Y"],["Shift+U","⇧U"]]},"onion-skin-toggle":{"anicel":[["T","T"]],"clipStudio":[["Ctrl+L","⌘L"]],"tvpaint":[["Ctrl+L","⌘L"]]},"selection-deselect":{"anicel":[["Ctrl+D","⌘D"]],"clipStudio":[["Ctrl+D","⌘D"]],"tvpaint":[["Ctrl+D","⌘D"]]},"edit-confirm":{"anicel":[["Enter","↩"],["Numpad Enter","Numpad Enter"]],"clipStudio":[["Enter","↩"]],"tvpaint":[["Enter","↩"]]},"layer-visibility-solo":{"anicel":[["Q","Q"]],"clipStudio":[["=","="]],"tvpaint":[["=","="]]},"tool-brush":{"anicel":[["B","B"]],"clipStudio":[["B","B"],["P","P"]],"tvpaint":[["D","D"]]},"tool-eraser":{"anicel":[["E","E"]],"clipStudio":[["E","E"]],"tvpaint":[["E","E"]]},"tool-eyedropper":{"anicel":[["I","I"]],"clipStudio":[["I","I"]],"tvpaint":[[";",";"]]},"tool-fill":{"clipStudio":[["G","G"]],"tvpaint":[["G","G"]]},"tool-text":{"clipStudio":[["T","T"]],"tvpaint":[["T","T"]]},"tool-shape":{"clipStudio":[["U","U"]]},"tool-guide":{"anicel":[["G","G"]]},"tool-select":{"clipStudio":[["M","M"]],"tvpaint":[["M","M"]]},"tool-transform-normal":{"anicel":[["Ctrl+T","⌘T"]],"clipStudio":[["Ctrl+T","⌘T"]],"tvpaint":[["Ctrl+T","⌘T"]]},"tool-cut":{"tvpaint":[["B","B"]]},"canvas-line-hold":{"anicel":[["V","V"]],"clipStudio":[["V","V"]],"tvpaint":[["V","V"]]},"tool-transform-free":{"anicel":[["Ctrl+Y","⌘Y"]],"clipStudio":[["Ctrl+Shift+T","⇧⌘T"]],"tvpaint":[["Ctrl+Shift+T","⇧⌘T"]]},"selection-transform-cancel":{"anicel":[["Escape","⎋"]],"clipStudio":[["Escape","⎋"]],"tvpaint":[["Escape","⎋"]]}}}</script>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

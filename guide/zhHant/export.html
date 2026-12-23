@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>匯出 — Anicel 使用指南</title>
+<meta name="description" content="所有匯出都在一個視窗裡完成：左上角的 專案（資料夾圖示）→ 匯出。 本裝置不能用的轉碼器會顯示為關閉。如果這台電腦的 PATH 裡有 FFmpeg，就可以用它匯出。">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/zhHant/export">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/export">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/export">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/export">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/export">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/export">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/export">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/export">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="匯出 — Anicel 使用指南">
+<meta property="og:description" content="所有匯出都在一個視窗裡完成：左上角的 專案（資料夾圖示）→ 匯出。 本裝置不能用的轉碼器會顯示為關閉。如果這台電腦的 PATH 裡有 FFmpeg，就可以用它匯出。">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/zhHant/export">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/export" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/export" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/export" hreflang="en" lang="en">English</a></li><li><a href="../fr/export" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/export" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/export" hreflang="zh-Hant" lang="zh-Hant" class="active">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目錄"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="找不到結果"><div class="input-wrap"><input type="search" aria-label="搜尋" placeholder="搜尋"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">簡介</a></li><li><a href="start">快速上手</a></li><li><a href="faq">常見問題</a></li><li><a href="screen">介面與面板</a></li><li><strong>工作流程</strong><ul><li><a href="workflow-conte">分鏡工作</a></li><li><a href="workflow-layout">設計稿工作</a></li><li><a href="workflow-correction">修正工作</a></li><li><a href="workflow-key">原畫工作</a></li></ul></li><li><strong>功能說明</strong><ul><li><strong>繪畫</strong><ul><li><a href="tools">工具</a></li><li><a href="brushes">筆刷</a></li><li><a href="color">顏色</a></li><li><a href="canvas-view">畫布檢視</a></li><li><a href="touch-pen">觸控與筆</a></li></ul></li><li><strong>圖層</strong><ul><li><a href="layers">圖層一覽</a></li><li><a href="animation-layers">動畫圖層</a></li><li><a href="conte-layer">分鏡圖層</a></li><li><a href="image-layers">影像圖層</a></li><li><a href="folders">資料夾</a></li><li><a href="adjustment-layers">調整圖層</a></li><li><a href="attach-layers">附屬圖層</a></li><li><a href="sound-layers">聲音（SE）圖層</a></li><li><a href="camera-section">Camera · Direction · Transition</a></li><li><a href="effects">效果與變形</a></li><li><a href="layer-labels">顏色標籤與鏡次</a></li><li><a href="layer-color">圖層顏色</a></li><li><a href="onion-skin">洋蔥皮</a></li></ul></li><li><strong>時間軸與鏡頭</strong><ul><li><a href="timeline">時間軸</a></li><li><a href="storyboard">分鏡面板</a></li><li><a href="linked-cuts">連結鏡頭</a></li><li><a href="canvas-size">各鏡頭的畫布尺寸</a></li><li><a href="playback">播放與錄音</a></li></ul></li><li><strong>檔案與匯出</strong><ul><li><a href="files">開啟與儲存</a></li><li><a href="media-pool">媒體面板與匯入</a></li><li><a href="sheets">攝影表 · 分鏡用紙 · 卡袋</a></li><li class="active"><a aria-current="page" href="export">匯出</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#分頁">分頁</a></li><li><a class="section-link" href="#序列（影片）">序列（影片）</a></li><li><a class="section-link" href="#賽璐珞">賽璐珞</a></li><li><a class="section-link" href="#分鏡用紙">分鏡用紙</a></li><li><a class="section-link" href="#預設集與佇列">預設集與佇列</a></li><li><a class="section-link" href="#儲存位置">儲存位置</a></li><li><a class="section-link" href="#快速儲存一張圖">快速儲存一張圖</a></li></ul></li></ul></li><li><strong>設定</strong><ul><li><a href="settings">專案設定</a></li><li><a href="preferences">偏好設定</a></li><li><a href="shortcuts">快速鍵</a></li><li><a href="feedback">傳送意見回饋</a></li></ul></li></ul></li><li><strong>開發者</strong><ul><li><a href="fx-plugins">製作 FX 外掛程式</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="匯出"><a href="#匯出" class="anchor"><span>匯出</span></a></h1>
+<p>所有匯出都在一個視窗裡完成：左上角的 <strong>專案</strong>（資料夾圖示）→ <strong>匯出</strong>。</p>
+<p><img src="img/export.png" alt="" width="1568" height="835"></p>
+<h2 id="分頁"><a href="#分頁" class="anchor"><span>分頁</span></a></h2>
+<table>
+<thead><tr><th>分頁</th><th>匯出的內容</th></tr></thead>
+<tbody>
+<tr><td><strong>序列</strong></td><td>影片（MP4 · MOV · GIF）或編號圖片</td></tr>
+<tr><td><strong>影像</strong></td><td>只匯出目前這一影格（PNG · JPG · PSD · BMP · TGA · TIFF · WEBP）</td></tr>
+<tr><td><strong>賽璐珞 · 攝影表</strong></td><td>一張畫稿 = 一個檔案，以及攝影表和卡袋</td></tr>
+<tr><td><strong>分鏡用紙</strong></td><td>把分鏡用紙匯出為 PDF（向量）或 PNG · JPG</td></tr>
+<tr><td><strong>AE 腳本</strong></td><td>賽璐珞，以及把它們排進 After Effects 的腳本（.jsx）。圖層顏色也與應用程式裡看到的一致。含有開啟圖層顏色的列或自由附屬圖層的賽璐珞，會每列輸出一個檔案</td></tr>
+</tbody></table>
+<h2 id="序列（影片）"><a href="#序列（影片）" class="anchor"><span>序列（影片）</span></a></h2>
+<table>
+<thead><tr><th>項目</th><th>內容</th></tr></thead>
+<tbody>
+<tr><td>命名</td><td>檔名（編號圖片則是命名規則）</td></tr>
+<tr><td>格式</td><td>編號圖片 · <strong>MP4</strong>（H.264 · H.265） · <strong>MOV</strong>（H.264 · ProRes Proxy · LT · 422 · HQ · 4444） · <strong>GIF</strong>（無聲音）</td></tr>
+<tr><td>轉碼器設定</td><td>位元率 · 品質 · 聲道 · 背景（白色 / 黑色等）</td></tr>
+<tr><td>範圍</td><td><strong>鏡頭</strong>（目前鏡頭） / <strong>專案</strong>（所有鏡頭）</td></tr>
+<tr><td>尺寸</td><td><strong>攝影機</strong>（攝影機框） / <strong>畫布</strong> / <strong>畫布（依鏡頭）</strong></td></tr>
+<tr><td>音訊</td><td><strong>將 SE 混音封裝進影片</strong> — 把 SE 列的聲音也放進去（靜音的列除外）</td></tr>
+<tr><td>選項 · 圖層 FX</td><td>FX 開 / 僅基礎 / FX 關</td></tr>
+<tr><td>IN / OUT</td><td>要匯出的區間，在預覽裡設定</td></tr>
+</tbody></table>
+<ul><li>本裝置不能用的轉碼器會顯示為關閉。如果這台電腦的 PATH 裡有 <strong>FFmpeg</strong>，就可以用它匯出。</li><li>匯出期間，視窗的設定會鎖定，只能按 <strong>取消</strong>。取消時，到那時為止的影片會保留。</li></ul>
+<h2 id="賽璐珞"><a href="#賽璐珞" class="anchor"><span>賽璐珞</span></a></h2>
+<p>一張畫稿匯出為一個檔案。攝影表和卡袋也在這裡匯出。</p>
+<p><img src="img/export-cels.png" alt="" width="1568" height="835"></p>
+<table>
+<thead><tr><th>項目</th><th>內容</th></tr></thead>
+<tbody>
+<tr><td>賽璐珞格式</td><td>PNG · JPG …</td></tr>
+<tr><td>攝影表格式</td><td>PNG · JPG · XDTS · TDTS。XDTS 每個鏡頭分為原畫（ACTION 欄）和中割（CELL 欄）兩個檔案，在 <strong>對象</strong> 裡用 <strong>原畫</strong> · <strong>中割</strong> 選擇要匯出哪個（初始兩個都選）。TDTS 把兩者放在一個檔案裡。選擇 <strong>現有檔案的分頁</strong>，會作為新分頁加入收到的 TDTS 中同一鏡頭的攝影表，並另存為新檔案</td></tr>
+<tr><td>卡袋格式</td><td>影像：PNG · JPG … / 用紙：<strong>鏡頭尺寸</strong> · <strong>實際紙張</strong></td></tr>
+<tr><td>影片格式 · 尺寸</td><td>每個鏡頭一個影片：MP4 · MOV · GIF（與序列分頁相同的轉碼器） / <strong>攝影機</strong>（初始） · <strong>畫布</strong></td></tr>
+<tr><td>賽璐珞尺寸</td><td><strong>攝影機</strong> · <strong>畫布</strong>（初始）</td></tr>
+<tr><td>匯出種類</td><td>賽璐珞 · 分鏡 · 美術 · 指示 · 攝影表 · 卡袋 · 影片</td></tr>
+<tr><td>標籤</td><td>按 <a href="layer-labels">顏色標籤</a> 和鏡次選擇（最新 / 鏡次 n）— 例如只匯出原畫的最新鏡次</td></tr>
+<tr><td>套用 · 用紙</td><td>開啟時（初始）把與標籤階段對應的<a href="layer-labels">用紙</a>列墊在每張賽璐珞下面 — 原畫對應用紙-原畫，設計稿對應用紙-設計稿，作畫監督對應用紙-作畫監督。沒有對應的用紙列就什麼都不墊，用紙列本身不會作為賽璐珞匯出</td></tr>
+<tr><td>圖層</td><td><strong>基準</strong>（主圖層） · <strong>附屬</strong> · <strong>僅律表</strong>（放上攝影表的列） · 自訂</td></tr>
+<tr><td>命名</td><td>建立資料夾（專案 / 鏡頭 / 圖層） · 字首 · 位數 · 字尾（自己輸入，或選 <strong>工序標籤</strong> — 每種修正各自的字母：LO 為 <code>A1.png</code>，LO 的演出修正為 <code>A1e.png</code>）</td></tr>
+<tr><td>範圍</td><td>選擇鏡頭（在鏡頭格裡逐個開關）</td></tr>
+<tr><td>選項 · 圖層 FX</td><td>FX 開 / 僅基礎 / FX 關</td></tr>
+</tbody></table>
+<ul><li>在預覽下面的清單裡，可以逐個關閉或開啟列和畫稿。</li><li>在清單上方的欄裡，可以在匯出時把指示、攝影機路徑和參考線覆蓋到畫稿上。</li><li>檔名是圖層名加畫稿編號（例如 <code>A1.png</code>）。</li><li><a href="attach-layers">附屬圖層</a> 會和主圖層合成一張圖匯出。</li><li><strong>美術</strong>（BOOK）列只在設計稿 · 粗原畫標籤下作為美術設計稿、在作畫監督標籤下作為美術作畫監督匯出，原畫 · 中割標籤下不匯出。</li><li><a href="linked-cuts">連結鏡頭</a> 作為一個鏡頭處理。攝影表按每個連結鏡頭分別匯出。</li></ul>
+<h2 id="分鏡用紙"><a href="#分鏡用紙" class="anchor"><span>分鏡用紙</span></a></h2>
+<ul><li><strong>向量 PDF</strong>：放大後文字和線條也不會變粗糙的 PDF。用於列印和分發。</li><li><strong>頁面影像</strong>：PNG · JPG，每頁一張。</li></ul>
+<h2 id="預設集與佇列"><a href="#預設集與佇列" class="anchor"><span>預設集與佇列</span></a></h2>
+<ul><li><strong>預設集</strong>：在視窗旁邊的預設集抽屜裡，用 <strong>+ 儲存目前設定</strong> 給目前設定命名，之後點一下就能讀取。</li><li><strong>佇列</strong>：用 <strong>加入佇列</strong> 覆蓋多組設定，再在 <strong>算圖佇列</strong> 抽屜裡用 <strong>全部算圖</strong> 一次性匯出（例如鏡頭影片 + 賽璐珞 + 攝影表）。</li></ul>
+<h2 id="儲存位置"><a href="#儲存位置" class="anchor"><span>儲存位置</span></a></h2>
+<p>儲存位置會在 <strong>按下匯出時</strong> 詢問。開啟哪個視窗、什麼時候開啟，取決於 <strong>裝置</strong> 和 <strong>輸出的檔案數量</strong>。匯出按鈕左邊的那一列就是按目前設定匯出時的順序：「先指定位置，再匯出」 / 「匯出後再指定位置」。在 iPad · iPhone 上匯出多個檔案 · 資料夾時，顯示「先指定位置，再匯出 · 無法匯出到 Google 雲端硬碟」。</p>
+<table>
+<thead><tr><th>裝置</th><th>一個檔案<br>（影像 · 影片 · 分鏡 PDF …）</th><th>多個檔案 · 資料夾<br>（賽璐珞 · 序列 · 分鏡頁面影像 …）</th></tr></thead>
+<tbody>
+<tr><td><strong>Windows · Mac · Linux</strong></td><td>先出現 <strong>儲存視窗</strong> → 匯出</td><td>先出現 <strong>資料夾視窗</strong> → 匯出</td></tr>
+<tr><td><strong>iPad · iPhone</strong></td><td>匯出 → 然後出現 <strong>匯出視窗</strong></td><td>先出現 <strong>資料夾視窗</strong> → 匯出</td></tr>
+<tr><td><strong>Android</strong></td><td>匯出 → 然後出現 <strong>儲存視窗</strong></td><td>先出現 <strong>資料夾視窗</strong> → 匯出</td></tr>
+</tbody></table>
+<ul><li><strong>資料夾視窗</strong> 是系統裡用來選一個資料夾（而不是檔案）的視窗。</li><li>命名規則會為每個鏡頭或圖層建資料夾時，即使只有一個檔案也算作「多個 · 資料夾」。</li><li>取消匯出後開啟的視窗，結果仍會保留：會詢問 <strong>[重新選擇] · [捨棄]</strong>。</li><li><strong>佇列</strong>：先詢問的設定在 <strong>加入佇列</strong> 時詢問；後詢問的設定（iPad · iPhone · Android 上的一個檔案）在 <strong>全部算圖</strong> 結束後一起詢問一次。</li></ul>
+<h3 id="直接匯出到-google-drive"><a href="#直接匯出到-google-drive" class="anchor"><span>直接匯出到 Google Drive</span></a></h3>
+<table>
+<thead><tr><th>裝置</th><th>一個檔案</th><th>多個檔案 · 資料夾</th></tr></thead>
+<tbody>
+<tr><td><strong>Windows · Mac</strong></td><td>可以 — 選 Google Drive 桌面應用程式在電腦上建立的 Drive 資料夾（Windows 上通常是 <strong>G:</strong> 盤）</td><td>可以 — 同一個資料夾</td></tr>
+<tr><td><strong>Linux</strong></td><td>選同步工具建立的 Drive 資料夾</td><td>同左</td></tr>
+<tr><td><strong>iPad · iPhone</strong></td><td>可以 — 匯出視窗裡的 Drive</td><td><strong>不可以</strong> — 資料夾視窗裡無法選擇 Drive。請匯出到 iCloud Drive、Dropbox 或本機的資料夾</td></tr>
+<tr><td><strong>Android</strong></td><td>可以 — 儲存視窗裡的 Drive</td><td>可以 — 在資料夾視窗裡選擇「我的雲端硬碟」中的資料夾（視窗不允許直接選「我的雲端硬碟」本身）</td></tr>
+</tbody></table>
+<h2 id="快速儲存一張圖"><a href="#快速儲存一張圖" class="anchor"><span>快速儲存一張圖</span></a></h2>
+<p>也可以用 <strong>專案</strong> → <strong>另存新檔</strong> → <strong>PNG · JPG …</strong> 只儲存目前這一影格。→ <a href="files">開啟與儲存</a></p>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/zhHant/export.md" target="_blank" rel="noopener">編輯此頁</a></p>
+</article></section>
+</main>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

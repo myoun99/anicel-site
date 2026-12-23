@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>声音（SE）图层 — Anicel 使用指南</title>
+<meta name="description" content="放音效和台词的图层。对着波形和画稿对时间；名称和台词会直接写到 摄影表和分镜用纸 上。 时间轴的 SE 区段一开始就有两行 S1 · S2。要更多，用 图层…">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/zhHans/sound-layers">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/sound-layers">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/sound-layers">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/sound-layers">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/sound-layers">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/sound-layers">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/sound-layers">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/sound-layers">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="声音（SE）图层 — Anicel 使用指南">
+<meta property="og:description" content="放音效和台词的图层。对着波形和画稿对时间；名称和台词会直接写到 摄影表和分镜用纸 上。 时间轴的 SE 区段一开始就有两行 S1 · S2。要更多，用 图层…">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/zhHans/sound-layers">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/sound-layers" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/sound-layers" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/sound-layers" hreflang="en" lang="en">English</a></li><li><a href="../fr/sound-layers" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/sound-layers" hreflang="zh-Hans" lang="zh-Hans" class="active">简体中文</a></li><li><a href="../zhHant/sound-layers" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目录"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="未找到结果"><div class="input-wrap"><input type="search" aria-label="搜索" placeholder="搜索"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">简介</a></li><li><a href="start">快速上手</a></li><li><a href="faq">常见问题</a></li><li><a href="screen">界面与面板</a></li><li><strong>工作流程</strong><ul><li><a href="workflow-conte">分镜工作</a></li><li><a href="workflow-layout">设计稿工作</a></li><li><a href="workflow-correction">修正工作</a></li><li><a href="workflow-key">原画工作</a></li></ul></li><li><strong>功能说明</strong><ul><li><strong>绘画</strong><ul><li><a href="tools">工具</a></li><li><a href="brushes">画笔</a></li><li><a href="color">颜色</a></li><li><a href="canvas-view">画布视图</a></li><li><a href="touch-pen">触摸与笔</a></li></ul></li><li><strong>图层</strong><ul><li><a href="layers">图层一览</a></li><li><a href="animation-layers">动画图层</a></li><li><a href="conte-layer">分镜图层</a></li><li><a href="image-layers">图像图层</a></li><li><a href="folders">文件夹</a></li><li><a href="adjustment-layers">调整图层</a></li><li><a href="attach-layers">附属图层</a></li><li class="active"><a aria-current="page" href="sound-layers">声音（SE）图层</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#se-行">SE 行</a></li><li><a class="section-link" href="#一个块-一段声音">一个块 = 一段声音</a></li><li><a class="section-link" href="#导入声音">导入声音</a></li><li><a class="section-link" href="#波形与音频参数轨">波形与音频参数轨</a></li><li><a class="section-link" href="#音量与静音（图层音频）">音量与静音（图层音频）</a></li><li><a class="section-link" href="#名字条">名字条</a></li><li><a class="section-link" href="#须知">须知</a></li></ul></li><li><a href="camera-section">Camera · Direction · Transition</a></li><li><a href="effects">效果与变换</a></li><li><a href="layer-labels">颜色标签与镜次</a></li><li><a href="layer-color">图层颜色</a></li><li><a href="onion-skin">洋葱皮</a></li></ul></li><li><strong>时间轴与镜头</strong><ul><li><a href="timeline">时间轴</a></li><li><a href="storyboard">分镜面板</a></li><li><a href="linked-cuts">链接镜头</a></li><li><a href="canvas-size">各镜头的画布尺寸</a></li><li><a href="playback">播放与录音</a></li></ul></li><li><strong>文件与导出</strong><ul><li><a href="files">打开与保存</a></li><li><a href="media-pool">媒体面板与导入</a></li><li><a href="sheets">摄影表 · 分镜用纸 · 卡袋</a></li><li><a href="export">导出</a></li></ul></li><li><strong>设置</strong><ul><li><a href="settings">项目设置</a></li><li><a href="preferences">偏好设置</a></li><li><a href="shortcuts">快捷键</a></li><li><a href="feedback">发送反馈</a></li></ul></li></ul></li><li><strong>开发者</strong><ul><li><a href="fx-plugins">制作 FX 插件</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="声音（se）图层"><a href="#声音（se）图层" class="anchor"><span>声音（SE）图层</span></a></h1>
+<p>放音效和台词的图层。对着波形和画稿对时间；名称和台词会直接写到 <a href="sheets">摄影表和分镜用纸</a> 上。</p>
+<div class="keys-bars"><div class="keys-switch"><button type="button" data-preset="anicel" aria-pressed="false">Anicel</button><button type="button" data-preset="clipStudio" aria-pressed="true">基于 CLIP STUDIO</button><button type="button" data-preset="tvpaint" aria-pressed="false">基于 TVPaint</button></div><div class="keys-switch"><button type="button" data-keys="pc" aria-pressed="true">Windows</button><button type="button" data-keys="mac" aria-pressed="false">Mac</button></div></div>
+<p><img src="img/sound.png" alt="" width="2376" height="720"></p>
+<h2 id="se-行"><a href="#se-行" class="anchor"><span>SE 行</span></a></h2>
+<ul><li>时间轴的 <strong>SE</strong> 区段一开始就有两行 <strong>S1 · S2</strong>。要更多，用 <strong>图层 ＋ ▾ → SE</strong>（在分镜面板上，只要按 <strong>＋</strong> 就会新建 SE 行）。</li><li>SE 行 <strong>属于整条轨道</strong>。跨镜头的声音是一个块，从哪个镜头看都是同一行。</li></ul>
+<h2 id="一个块-一段声音"><a href="#一个块-一段声音" class="anchor"><span>一个块 = 一段声音</span></a></h2>
+<p>新建一个块（<strong>帧 ＋</strong>），用 <strong>编辑</strong> <span data-k="edit-instance" data-k-paren></span> 或双击打开它的窗口。</p>
+<p><img src="img/se-edit.png" alt="" width="1120" height="930"></p>
+<table>
+<thead><tr><th>项目</th><th>内容</th></tr></thead>
+<tbody>
+<tr><td>名称</td><td>说话者的名字等。留空时，画布上的名字条会隐藏。输入框旁的 <strong>▾</strong> 可以选择项目中用过的名称</td></tr>
+<tr><td>类型</td><td><strong>ON</strong>（画面内） · <strong>OFF</strong>（画面外） · <strong>MONO</strong>（独白）</td></tr>
+<tr><td>台词</td><td>写进摄影表 SE 栏的文字</td></tr>
+<tr><td>已链接音频</td><td>这个块播放的声音文件。每个声音都可以拖动或输入 <strong>偏移</strong>，调整它在块里开始的位置，并用 <strong>增益</strong> 定它的音量</td></tr>
+</tbody></table>
+<h2 id="导入声音"><a href="#导入声音" class="anchor"><span>导入声音</span></a></h2>
+<ul><li><strong>从文件</strong>：把声音文件拖到窗口上，或 <strong>项目</strong> → <strong>打开文件</strong> → 在导入窗口里把放入设为 <strong>SE 行</strong>。</li><li><strong>从媒体面板</strong>：那段声音的菜单 → <strong>放置</strong>。→ <a href="media-pool">媒体面板与导入</a></li><li><strong>录音</strong>：按播放按钮旁边的 <strong>麦克风</strong> <span data-k="voice-record-toggle" data-k-paren></span>，从播放头开始录音；再按一次停止，录下的内容会作为 SE 块放上去。因输入过大而削波的录音，块的角会变红。→ <a href="playback">播放与录音</a></li></ul>
+<h2 id="波形与音频参数轨"><a href="#波形与音频参数轨" class="anchor"><span>波形与音频参数轨</span></a></h2>
+<ul><li>SE 块上总会淡淡地显示波形。</li><li>在用 <strong>▸</strong> 展开的 <strong>音频</strong> 下面，给 <strong>音量</strong> 和 <strong>声像</strong> 参数轨打关键帧，做出淡入淡出和左右移动。</li></ul>
+<h2 id="音量与静音（图层音频）"><a href="#音量与静音（图层音频）" class="anchor"><span>音量与静音（图层音频）</span></a></h2>
+<p>SE 行的混合格子里有 <strong>扬声器</strong> 按钮和一条总音量滑条。扬声器按钮（<strong>静音</strong>）让这一行静音或恢复，滑条（0–200%）决定整行声音的大小。</p>
+<h2 id="名字条"><a href="#名字条" class="anchor"><span>名字条</span></a></h2>
+<p>块的名称也会作为 <strong>名字条</strong> 显示在画布上。名字条会保持在摄影机框内的位置。</p>
+<ul><li><strong>名字条</strong> 参数轨：大小 · 字距 · 加粗 · 倾斜 · 下划线 · 删除线 · 名字颜色 · 底框颜色 · 台词颜色 · 显示台词。</li><li>名字条的 <strong>变换</strong> 参数轨在 <strong>名字条</strong> 里面。SE 行的 <strong>Fx</strong> 只能加音频效果（均衡器 · 压缩器 · 降噪）。</li></ul>
+<h2 id="须知"><a href="#须知" class="anchor"><span>须知</span></a></h2>
+<ul><li>不能在 SE 行上画画。也没有剪贴。</li><li>SE 行本身不能复制粘贴。</li><li>导出视频或序列时，在 <strong>音频</strong> 下选择 <strong>将 SE 混音封装进视频</strong>，声音就会一起导出。→ <a href="export">导出</a></li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/zhHans/sound-layers.md" target="_blank" rel="noopener">编辑此页</a></p>
+</article></section>
+</main>
+<script type="application/json" id="keymap">{"default":"clipStudio","or":{"zhHans":"或"},"keys":{"edit-instance":{"anicel":[["Shift+F","⇧F"]]},"voice-record-toggle":{"anicel":[["Ctrl+R","⌘R"]]}}}</script>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>사운드(SE) 레이어 — Anicel 사용법</title>
+<meta name="description" content="효과음 · 대사를 놓는 레이어입니다. 파형을 보며 그림과 타이밍을 맞추고, 이름과 대사는 타임시트 · 콘티 용지에 그대로 찍힙니다. 타임라인의…">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/ko/sound-layers">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/sound-layers">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/sound-layers">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/sound-layers">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/sound-layers">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/sound-layers">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/sound-layers">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/sound-layers">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="사운드(SE) 레이어 — Anicel 사용법">
+<meta property="og:description" content="효과음 · 대사를 놓는 레이어입니다. 파형을 보며 그림과 타이밍을 맞추고, 이름과 대사는 타임시트 · 콘티 용지에 그대로 찍힙니다. 타임라인의…">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/ko/sound-layers">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/sound-layers" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/sound-layers" hreflang="ko" lang="ko" class="active">한국어</a></li><li><a href="../en/sound-layers" hreflang="en" lang="en">English</a></li><li><a href="../fr/sound-layers" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/sound-layers" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/sound-layers" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="목차"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="결과 없음"><div class="input-wrap"><input type="search" aria-label="검색" placeholder="검색"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">소개</a></li><li><a href="start">처음 그려 보기</a></li><li><a href="faq">자주 묻는 것</a></li><li><a href="screen">화면과 패널</a></li><li><strong>작업 순서</strong><ul><li><a href="workflow-conte">콘티 작업</a></li><li><a href="workflow-layout">레이아웃 작업</a></li><li><a href="workflow-correction">수정 작업</a></li><li><a href="workflow-key">원화 작업</a></li></ul></li><li><strong>기능 설명</strong><ul><li><strong>그리기</strong><ul><li><a href="tools">도구</a></li><li><a href="brushes">브러시</a></li><li><a href="color">색</a></li><li><a href="canvas-view">캔버스 보기</a></li><li><a href="touch-pen">터치와 펜</a></li></ul></li><li><strong>레이어</strong><ul><li><a href="layers">레이어 한눈에</a></li><li><a href="animation-layers">애니메이션 레이어</a></li><li><a href="conte-layer">콘티 레이어</a></li><li><a href="image-layers">이미지 레이어</a></li><li><a href="folders">폴더</a></li><li><a href="adjustment-layers">조정 레이어</a></li><li><a href="attach-layers">어태치 레이어</a></li><li class="active"><a aria-current="page" href="sound-layers">사운드(SE) 레이어</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#se-줄">SE 줄</a></li><li><a class="section-link" href="#블록-하나-소리-하나">블록 하나 = 소리 하나</a></li><li><a class="section-link" href="#소리-넣기">소리 넣기</a></li><li><a class="section-link" href="#파형과-오디오-레인">파형과 오디오 레인</a></li><li><a class="section-link" href="#소리-크기-·-음소거-레이어-오디오">소리 크기 · 음소거 (레이어 오디오)</a></li><li><a class="section-link" href="#이름표">이름표</a></li><li><a class="section-link" href="#알아-둘-것">알아 둘 것</a></li></ul></li><li><a href="camera-section">카메라 · 디렉션 · 트랜지션</a></li><li><a href="effects">이펙트와 변형</a></li><li><a href="layer-labels">색 라벨과 테이크</a></li><li><a href="layer-color">레이어 컬러</a></li><li><a href="onion-skin">어니언 스킨</a></li></ul></li><li><strong>타임라인과 컷</strong><ul><li><a href="timeline">타임라인</a></li><li><a href="storyboard">콘티 패널</a></li><li><a href="linked-cuts">겸용컷</a></li><li><a href="canvas-size">컷별 캔버스 크기</a></li><li><a href="playback">재생과 녹음</a></li></ul></li><li><strong>파일과 출력</strong><ul><li><a href="files">열기와 저장</a></li><li><a href="media-pool">미디어 패널과 임포트</a></li><li><a href="sheets">타임시트 · 콘티 용지 · 컷 봉투</a></li><li><a href="export">출력</a></li></ul></li><li><strong>설정</strong><ul><li><a href="settings">프로젝트 설정</a></li><li><a href="preferences">환경설정</a></li><li><a href="shortcuts">단축키</a></li><li><a href="feedback">의견 보내기</a></li></ul></li></ul></li><li><strong>개발자용</strong><ul><li><a href="fx-plugins">FX 플러그인 만들기</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="사운드se-레이어"><a href="#사운드se-레이어" class="anchor"><span>사운드(SE) 레이어</span></a></h1>
+<p>효과음 · 대사를 놓는 레이어입니다. 파형을 보며 그림과 타이밍을 맞추고, 이름과 대사는 <a href="sheets">타임시트 · 콘티 용지</a>에 그대로 찍힙니다.</p>
+<div class="keys-bars"><div class="keys-switch"><button type="button" data-preset="anicel" aria-pressed="false">Anicel</button><button type="button" data-preset="clipStudio" aria-pressed="true">클립 스튜디오 기반</button><button type="button" data-preset="tvpaint" aria-pressed="false">TVPaint 기반</button></div><div class="keys-switch"><button type="button" data-keys="pc" aria-pressed="true">Windows</button><button type="button" data-keys="mac" aria-pressed="false">Mac</button></div></div>
+<p><img src="img/sound.png" alt="" width="2376" height="720"></p>
+<h2 id="se-줄"><a href="#se-줄" class="anchor"><span>SE 줄</span></a></h2>
+<ul><li>타임라인의 <strong>SE</strong> 구역에 <strong>S1 · S2</strong> 두 줄이 처음부터 있습니다. 더 필요하면 <strong>레이어 ＋ ▾ → SE</strong>(콘티 패널에서는 <strong>＋</strong> 만 눌러도 SE).</li><li>SE 줄은 <strong>트랙 전체의 것</strong> 입니다. 컷을 넘어 이어지는 소리도 한 블록으로 놓이고, 어느 컷에서 보든 같은 줄입니다.</li></ul>
+<h2 id="블록-하나-소리-하나"><a href="#블록-하나-소리-하나" class="anchor"><span>블록 하나 = 소리 하나</span></a></h2>
+<p>블록을 만들고(<strong>프레임 ＋</strong>) <strong>편집</strong><span data-k="edit-instance" data-k-paren></span> 또는 더블클릭으로 창을 엽니다.</p>
+<p><img src="img/se-edit.png" alt="" width="1120" height="930"></p>
+<table>
+<thead><tr><th>항목</th><th>내용</th></tr></thead>
+<tbody>
+<tr><td>이름</td><td>화자 이름 등. 비우면 캔버스의 이름표 상자가 숨겨집니다. 칸 옆의 <strong>▾</strong> 에서 프로젝트에 쓴 이름을 고를 수 있습니다</td></tr>
+<tr><td>타입</td><td><strong>ON</strong>(화면 안) · <strong>OFF</strong>(화면 밖) · <strong>MONO</strong>(모놀로그)</td></tr>
+<tr><td>대사</td><td>시트의 SE 칸에 적힐 글</td></tr>
+<tr><td>링크된 오디오</td><td>이 블록이 울릴 소리 파일. 소리마다 <strong>오프셋</strong> 을 끌거나 적어 블록 안에서 시작하는 자리를 맞추고, <strong>게인</strong> 으로 그 소리의 크기를 정합니다</td></tr>
+</tbody></table>
+<h2 id="소리-넣기"><a href="#소리-넣기" class="anchor"><span>소리 넣기</span></a></h2>
+<ul><li><strong>파일에서</strong>: 소리 파일을 창에 끌어다 놓거나 <strong>프로젝트</strong> → <strong>파일 열기</strong> → 임포트 창에서 넣을 곳을 <strong>SE 행</strong> 으로.</li><li><strong>미디어 패널에서</strong>: 그 소리의 메뉴 → <strong>배치</strong>. → <a href="media-pool">미디어 패널과 임포트</a></li><li><strong>녹음</strong>: 재생 버튼 옆의 <strong>마이크</strong><span data-k="voice-record-toggle" data-k-paren></span>를 누르면 플레이헤드 자리부터 녹음하고, 다시 누르면 멈추며 그 테이크가 SE 블록으로 놓입니다. 입력이 너무 커서 깨진 테이크는 블록 모서리가 빨갛게 표시됩니다. → <a href="playback">재생과 녹음</a></li></ul>
+<h2 id="파형과-오디오-레인"><a href="#파형과-오디오-레인" class="anchor"><span>파형과 오디오 레인</span></a></h2>
+<ul><li>파형은 SE 블록 위에 늘 옅게 보입니다.</li><li><strong>▸</strong> 로 펼친 <strong>오디오</strong> 아래의 <strong>볼륨</strong> · <strong>팬</strong> 레인에 키를 찍어 페이드와 좌우 움직임을 만듭니다.</li></ul>
+<h2 id="소리-크기-·-음소거-레이어-오디오"><a href="#소리-크기-·-음소거-레이어-오디오" class="anchor"><span>소리 크기 · 음소거 (레이어 오디오)</span></a></h2>
+<p>SE 줄의 블렌드 칸에 <strong>스피커</strong> 버튼과 총 볼륨 막대가 있습니다. 스피커 버튼은 그 줄을 <strong>음소거</strong> 하거나 풀고, 막대(0~200%)는 줄 전체의 소리 크기를 정합니다.</p>
+<h2 id="이름표"><a href="#이름표" class="anchor"><span>이름표</span></a></h2>
+<p>블록의 이름은 캔버스에 <strong>이름표</strong> 로도 보입니다. 이름표는 카메라 틀 안의 자리를 지킵니다.</p>
+<ul><li><strong>이름표</strong> 레인: 크기 · 자간 · 굵게 · 기울임 · 밑줄 · 취소선 · 이름 잉크 · 박스 색 · 대사 잉크 · 대사 표시.</li><li>이름표의 <strong>변형</strong> 레인은 <strong>이름표</strong> 안에 있습니다. SE 줄의 <strong>Fx</strong> 에는 오디오 이펙트(이퀄라이저 · 컴프레서 · 노이즈 제거)만 걸립니다.</li></ul>
+<h2 id="알아-둘-것"><a href="#알아-둘-것" class="anchor"><span>알아 둘 것</span></a></h2>
+<ul><li>SE 줄에는 그림을 그리지 않습니다. 클리핑도 없습니다.</li><li>SE 줄 자체는 복사 · 붙여넣기가 되지 않습니다.</li><li>동영상 · 시퀀스를 출력할 때 <strong>오디오</strong> 를 <strong>SE 믹스를 영상에 먹싱</strong> 으로 고르면 소리가 함께 들어갑니다. → <a href="export">출력</a></li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/ko/sound-layers.md" target="_blank" rel="noopener">이 페이지 편집</a></p>
+</article></section>
+</main>
+<script type="application/json" id="keymap">{"default":"clipStudio","or":{"ko":"또는"},"keys":{"edit-instance":{"anicel":[["Shift+F","⇧F"]]},"voice-record-toggle":{"anicel":[["Ctrl+R","⌘R"]]}}}</script>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

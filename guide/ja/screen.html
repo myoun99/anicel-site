@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>画面とパネル — Anicel 使い方</title>
+<meta name="description" content="左右のバーのボタンひとつが パネルグループ ひとつです。押すと開き、もう一度押すと閉じます。複数のグループを同時に開けて、開いたグループは上から下へ積み重なります。">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/ja/screen">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/screen">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/screen">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/screen">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/screen">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/screen">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/screen">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/screen">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="画面とパネル — Anicel 使い方">
+<meta property="og:description" content="左右のバーのボタンひとつが パネルグループ ひとつです。押すと開き、もう一度押すと閉じます。複数のグループを同時に開けて、開いたグループは上から下へ積み重なります。">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/ja/screen">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/screen" hreflang="ja" lang="ja" class="active">日本語</a></li><li><a href="../ko/screen" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/screen" hreflang="en" lang="en">English</a></li><li><a href="../fr/screen" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/screen" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/screen" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目次"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="見つかりません"><div class="input-wrap"><input type="search" aria-label="検索" placeholder="検索"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">Anicel について</a></li><li><a href="start">はじめて描いてみる</a></li><li><a href="faq">よくある質問</a></li><li class="active"><a aria-current="page" href="screen">画面とパネル</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#画面の5つの部分">画面の5つの部分</a></li><li><a class="section-link" href="#パネルを開く・閉じる">パネルを開く・閉じる</a></li><li><a class="section-link" href="#パネルを動かす">パネルを動かす</a></li><li><a class="section-link" href="#大きさを変える">大きさを変える</a></li><li><a class="section-link" href="#中央カンバスとビューア">中央:カンバスとビューア</a></li><li><a class="section-link" href="#配置を変える-設定-→-パネル">配置を変える (設定 → パネル)</a></li><li><a class="section-link" href="#プロジェクトのタブ">プロジェクトのタブ</a></li><li><a class="section-link" href="#メニューの一覧">メニューの一覧</a></li></ul></li><li><strong>作業の流れ</strong><ul><li><a href="workflow-conte">絵コンテ作業</a></li><li><a href="workflow-layout">レイアウト作業</a></li><li><a href="workflow-correction">修正作業</a></li><li><a href="workflow-key">原画作業</a></li></ul></li><li><strong>機能の説明</strong><ul><li><strong>描く</strong><ul><li><a href="tools">ツール</a></li><li><a href="brushes">ブラシ</a></li><li><a href="color">色</a></li><li><a href="canvas-view">カンバスの表示</a></li><li><a href="touch-pen">タッチとペン</a></li></ul></li><li><strong>レイヤー</strong><ul><li><a href="layers">レイヤーの概要</a></li><li><a href="animation-layers">アニメーションレイヤー</a></li><li><a href="conte-layer">絵コンテレイヤー</a></li><li><a href="image-layers">画像レイヤー</a></li><li><a href="folders">フォルダー</a></li><li><a href="adjustment-layers">調整レイヤー</a></li><li><a href="attach-layers">アタッチレイヤー</a></li><li><a href="sound-layers">サウンド(SE)レイヤー</a></li><li><a href="camera-section">カメラ・ディレクション・トランジション</a></li><li><a href="effects">エフェクトとトランスフォーム</a></li><li><a href="layer-labels">カラーラベルとテイク</a></li><li><a href="layer-color">レイヤーカラー</a></li><li><a href="onion-skin">オニオンスキン</a></li></ul></li><li><strong>タイムラインとカット</strong><ul><li><a href="timeline">タイムライン</a></li><li><a href="storyboard">コンテパネル</a></li><li><a href="linked-cuts">兼用カット</a></li><li><a href="canvas-size">カットごとのカンバスサイズ</a></li><li><a href="playback">再生と録音</a></li></ul></li><li><strong>ファイルと書き出し</strong><ul><li><a href="files">開く・保存</a></li><li><a href="media-pool">メディアパネルとインポート</a></li><li><a href="sheets">タイムシート・コンテ用紙・カット袋</a></li><li><a href="export">書き出し</a></li></ul></li><li><strong>設定</strong><ul><li><a href="settings">プロジェクト設定</a></li><li><a href="preferences">環境設定</a></li><li><a href="shortcuts">ショートカット</a></li><li><a href="feedback">フィードバックを送る</a></li></ul></li></ul></li><li><strong>開発者向け</strong><ul><li><a href="fx-plugins">FX プラグインを作る</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="画面とパネル"><a href="#画面とパネル" class="anchor"><span>画面とパネル</span></a></h1>
+<p><img src="img/overview.png" alt="" width="1920" height="1080"></p>
+<h2 id="画面の5つの部分"><a href="#画面の5つの部分" class="anchor"><span>画面の5つの部分</span></a></h2>
+<table>
+<thead><tr><th>場所</th><th>あるもの</th></tr></thead>
+<tbody>
+<tr><td><strong>上部のバー</strong></td><td><strong>プロジェクト</strong>(フォルダーのアイコン)メニュー・<strong>設定</strong>(⚙)メニュー・カンバス/ビューアの切り替え・開いているプロジェクトのタブ</td></tr>
+<tr><td><strong>左の縦のバー</strong></td><td>元に戻す・やり直す・オニオンスキン・選択解除・確定・ソロのボタン、その下に<a href="tools">ツール</a></td></tr>
+<tr><td><strong>左右のバー</strong></td><td>パネルのボタン。押すとそのパネルがカンバスの横に開きます</td></tr>
+<tr><td><strong>中央</strong></td><td><strong>カンバス</strong>(描く場所)または <strong>ビューア</strong>(動画・画像ファイルを見る場所)</td></tr>
+<tr><td><strong>下部</strong></td><td><strong>タイムライン</strong> パネルと <strong>コンテ</strong> パネル</td></tr>
+</tbody></table>
+<h2 id="パネルを開く・閉じる"><a href="#パネルを開く・閉じる" class="anchor"><span>パネルを開く・閉じる</span></a></h2>
+<ul><li>左右のバーのボタンひとつが <strong>パネルグループ</strong> ひとつです。押すと開き、もう一度押すと閉じます。複数のグループを同時に開けて、開いたグループは上から下へ積み重なります。</li><li>ボタンにマウスを乗せると、そのグループに入っているパネルの名前が表示されます。</li><li>最初にインストールしたときに開いているのは、左の <strong>ツールライブラリ</strong> と右の <strong>タイムシート・コンテ用紙・カット袋</strong> です。</li><li>パネルを画面から完全に外したり、また入れたりするには、<strong>設定</strong>(⚙) → <strong>パネル</strong> でチェックします。</li></ul>
+<p>最初の配置は次のとおりです。</p>
+<table>
+<thead><tr><th>ボタン</th><th>場所</th><th>パネル</th></tr></thead>
+<tbody>
+<tr><td><img src="img/icon-rail-group-rail-L1.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td>左 1</td><td><a href="tools">ツールライブラリ</a></td></tr>
+<tr><td><img src="img/icon-rail-group-rail-L2.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td>左 2</td><td><a href="tools">ツール設定</a></td></tr>
+<tr><td><img src="img/icon-rail-group-rail-L3.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td>左 3</td><td><a href="brushes#ツールサイズ">ツールサイズ</a></td></tr>
+<tr><td><img src="img/icon-rail-group-rail-L4.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td>左 4</td><td><a href="effects">エフェクト</a></td></tr>
+<tr><td><img src="img/icon-rail-group-rail-L5.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td>左 5</td><td>仕上げ</td></tr>
+<tr><td><img src="img/icon-rail-group-rail-R1.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td>右 1</td><td><a href="color">カラー・パレット</a></td></tr>
+<tr><td><img src="img/icon-rail-group-rail-R2.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td>右 2</td><td><a href="sheets">タイムシート・コンテ用紙・カット袋</a>・ストップウォッチ</td></tr>
+<tr><td><img src="img/icon-rail-group-rail-R3.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td>右 3</td><td><a href="media-pool">メディア</a></td></tr>
+<tr><td><img src="img/icon-rail-group-rail-R4.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td>右 4</td><td><a href="onion-skin">オニオンスキン</a></td></tr>
+<tr><td><img src="img/icon-rail-group-rail-R5.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td>右 5</td><td>サブビューア</td></tr>
+<tr><td></td><td>中央</td><td>カンバス・ビューア</td></tr>
+<tr><td></td><td>下</td><td><a href="timeline">タイムライン</a>・<a href="storyboard">コンテ</a></td></tr>
+</tbody></table>
+<h2 id="パネルを動かす"><a href="#パネルを動かす" class="anchor"><span>パネルを動かす</span></a></h2>
+<ul><li>パネル上部の <strong>タブ</strong>(アイコン)をドラッグして別のグループのタブの列に置くと、そのグループへ移ります。同じ列の中でドラッグすると順番が変わります。</li><li>タブを左右のバーの <strong>＋</strong>(新しいパネルグループ)の欄に置くと、そのパネルだけが入った新しいグループができます。ひとつのバーに置けるグループは8つまでです。</li><li>タブが列に収まりきらないと、末尾に <strong>+N</strong> が付きます。押すと残りが見えます。</li><li>カンバスのタブは固定されていて動かせません。</li><li>配置を最初の状態に戻すには、<strong>設定</strong>(⚙) → <strong>パネル</strong> → <strong>ワークスペース配置をリセット</strong> です。</li></ul>
+<h2 id="大きさを変える"><a href="#大きさを変える" class="anchor"><span>大きさを変える</span></a></h2>
+<p><img src="img/resize-side.png" alt="" width="1090" height="616"></p>
+<ul><li>開いたパネルのカンバス側の縁をドラッグすると幅が、パネルどうしの境目をドラッグすると高さが変わります。角をドラッグすると両方が変わります。</li></ul>
+<p><img src="img/resize-bottom.png" alt="" width="1520" height="310"></p>
+<ul><li>下部のタイムライン・コンテの領域も、上の縁をドラッグして高さを変えます。タブの列の端の <strong>折りたたむ</strong> を押すと低く畳まれ、<strong>広げる</strong> で元に戻ります(ショートカット <strong>タイムライン領域を畳む / 開く</strong>)。</li></ul>
+<h2 id="中央カンバスとビューア"><a href="#中央カンバスとビューア" class="anchor"><span>中央:カンバスとビューア</span></a></h2>
+<ul><li>上部のバーの <strong>カンバス / ビューア</strong> の切り替えで、中央に何を置くかを選びます。別のパネルを中央にドラッグして置いた場合は、そのパネルもここに出ます。</li><li><strong>ビューア</strong> は、動画・画像ファイルを絵とは別に表示して見る場所です(参考映像など)。<strong>サブビューア</strong> は同じことを横のパネルで行います。ファイルはビューアにドラッグ&amp;ドロップするか、<a href="media-pool">メディアパネル</a>の <strong>ビューアで開く</strong> で開きます。</li></ul>
+<h2 id="配置を変える-設定-→-パネル"><a href="#配置を変える-設定-→-パネル" class="anchor"><span>配置を変える (設定 → パネル)</span></a></h2>
+<p><img src="img/menu-window-panels.png" alt="" width="496" height="871"></p>
+<table>
+<thead><tr><th>項目</th><th>すること</th></tr></thead>
+<tbody>
+<tr><td><strong>ツールバーを右端に</strong></td><td>ツールバーをカンバスの右側に移します</td></tr>
+<tr><td><strong>タイムライン領域を上に</strong></td><td>タイムライン・コンテの領域を画面の上部に置きます</td></tr>
+<tr><td><strong>ブラシの値を上部のバーに</strong></td><td>カンバスの左にあるブラシのサイズ・不透明度のピルを上部のバーに移します</td></tr>
+<tr><td><strong>全画面表示</strong></td><td>(デスクトップ)ウィンドウを画面全体で使います</td></tr>
+<tr><td><strong>ワークスペース配置をリセット</strong></td><td>パネルの配置を最初の状態に</td></tr>
+</tbody></table>
+<h2 id="プロジェクトのタブ"><a href="#プロジェクトのタブ" class="anchor"><span>プロジェクトのタブ</span></a></h2>
+<ul><li>プロジェクトを複数開くと、上部のバーにタブとして並びます。タブを押して切り替え、<strong>✕</strong> で閉じます。</li></ul>
+<h2 id="メニューの一覧"><a href="#メニューの一覧" class="anchor"><span>メニューの一覧</span></a></h2>
+<p><strong>プロジェクト</strong>(フォルダーのアイコン)</p>
+<p><img src="img/menu-project.png" alt="" width="245" height="296"></p>
+<p>新規プロジェクト・ファイルを開く…・フォルダを開く・保存・名前を付けて保存・最近使ったプロジェクト・書き出し → <a href="files">開く・保存</a>・<a href="export">書き出し</a></p>
+<p><strong>設定</strong>(⚙)</p>
+<p><img src="img/menu-settings.png" alt="" width="296" height="291"></p>
+<table>
+<thead><tr><th>項目</th><th>内容</th></tr></thead>
+<tbody>
+<tr><td>作品設定</td><td>タイトル・話数・会社ロゴ・表紙の絵・スタッフ → <a href="sheets">タイムシート・コンテ用紙・カット袋</a></td></tr>
+<tr><td>プロジェクト設定</td><td>FPS・サンプルレート・カメラサイズ・再生方式 → <a href="settings">プロジェクト設定</a></td></tr>
+<tr><td>キーボードショートカット</td><td>→ <a href="shortcuts">ショートカット</a></td></tr>
+<tr><td>環境設定</td><td>入力・自動保存・オーディオ・言語・表示・メモリ → <a href="preferences">環境設定</a></td></tr>
+<tr><td>パネル</td><td>上のパネル一覧と配置</td></tr>
+<tr><td>Anicel について</td><td>バージョン</td></tr>
+<tr><td>フィードバックを送る</td><td>文章だけ、またはスクリーンショット・動画を添えて送る — 端末とビルドの情報はあらかじめ入る</td></tr>
+</tbody></table>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/ja/screen.md" target="_blank" rel="noopener">このページを編集</a></p>
+</article></section>
+</main>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>미디어 패널과 임포트 — Anicel 사용법</title>
+<meta name="description" content="미디어 패널(미디어 풀)은 프로젝트에 가져온 이미지 · 소리 · 영상 · PDF 를 모아 두는 곳이고, 임포트 창 은 파일을 들여올 때 어디에 어떻게 넣을지 정하는 창입니다.">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/ko/media-pool">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/media-pool">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/media-pool">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/media-pool">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/media-pool">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/media-pool">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/media-pool">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/media-pool">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="미디어 패널과 임포트 — Anicel 사용법">
+<meta property="og:description" content="미디어 패널(미디어 풀)은 프로젝트에 가져온 이미지 · 소리 · 영상 · PDF 를 모아 두는 곳이고, 임포트 창 은 파일을 들여올 때 어디에 어떻게 넣을지 정하는 창입니다.">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/ko/media-pool">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/media-pool" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/media-pool" hreflang="ko" lang="ko" class="active">한국어</a></li><li><a href="../en/media-pool" hreflang="en" lang="en">English</a></li><li><a href="../fr/media-pool" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/media-pool" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/media-pool" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="목차"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="결과 없음"><div class="input-wrap"><input type="search" aria-label="검색" placeholder="검색"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">소개</a></li><li><a href="start">처음 그려 보기</a></li><li><a href="faq">자주 묻는 것</a></li><li><a href="screen">화면과 패널</a></li><li><strong>작업 순서</strong><ul><li><a href="workflow-conte">콘티 작업</a></li><li><a href="workflow-layout">레이아웃 작업</a></li><li><a href="workflow-correction">수정 작업</a></li><li><a href="workflow-key">원화 작업</a></li></ul></li><li><strong>기능 설명</strong><ul><li><strong>그리기</strong><ul><li><a href="tools">도구</a></li><li><a href="brushes">브러시</a></li><li><a href="color">색</a></li><li><a href="canvas-view">캔버스 보기</a></li><li><a href="touch-pen">터치와 펜</a></li></ul></li><li><strong>레이어</strong><ul><li><a href="layers">레이어 한눈에</a></li><li><a href="animation-layers">애니메이션 레이어</a></li><li><a href="conte-layer">콘티 레이어</a></li><li><a href="image-layers">이미지 레이어</a></li><li><a href="folders">폴더</a></li><li><a href="adjustment-layers">조정 레이어</a></li><li><a href="attach-layers">어태치 레이어</a></li><li><a href="sound-layers">사운드(SE) 레이어</a></li><li><a href="camera-section">카메라 · 디렉션 · 트랜지션</a></li><li><a href="effects">이펙트와 변형</a></li><li><a href="layer-labels">색 라벨과 테이크</a></li><li><a href="layer-color">레이어 컬러</a></li><li><a href="onion-skin">어니언 스킨</a></li></ul></li><li><strong>타임라인과 컷</strong><ul><li><a href="timeline">타임라인</a></li><li><a href="storyboard">콘티 패널</a></li><li><a href="linked-cuts">겸용컷</a></li><li><a href="canvas-size">컷별 캔버스 크기</a></li><li><a href="playback">재생과 녹음</a></li></ul></li><li><strong>파일과 출력</strong><ul><li><a href="files">열기와 저장</a></li><li class="active"><a aria-current="page" href="media-pool">미디어 패널과 임포트</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#임포트-창">임포트 창</a></li><li><a class="section-link" href="#digital-sheet">디지털 타임시트</a></li><li><a class="section-link" href="#미디어-패널">미디어 패널</a></li><li><a class="section-link" href="#참조-파일을-못-찾을-때">참조 파일을 못 찾을 때</a></li><li><a class="section-link" href="#뷰어에-필기하기">뷰어에 필기하기</a></li></ul></li><li><a href="sheets">타임시트 · 콘티 용지 · 컷 봉투</a></li><li><a href="export">출력</a></li></ul></li><li><strong>설정</strong><ul><li><a href="settings">프로젝트 설정</a></li><li><a href="preferences">환경설정</a></li><li><a href="shortcuts">단축키</a></li><li><a href="feedback">의견 보내기</a></li></ul></li></ul></li><li><strong>개발자용</strong><ul><li><a href="fx-plugins">FX 플러그인 만들기</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="미디어-패널과-임포트"><a href="#미디어-패널과-임포트" class="anchor"><span>미디어 패널과 임포트</span></a></h1>
+<p><strong>미디어 패널</strong>(미디어 풀)은 프로젝트에 가져온 이미지 · 소리 · 영상 · PDF 를 모아 두는 곳이고, <strong>임포트 창</strong> 은 파일을 들여올 때 어디에 어떻게 넣을지 정하는 창입니다.</p>
+<h2 id="임포트-창"><a href="#임포트-창" class="anchor"><span>임포트 창</span></a></h2>
+<p>파일을 창에 끌어다 놓거나 <strong>프로젝트</strong> → <strong>파일 열기</strong> / <strong>폴더 열기</strong>, 또는 미디어 패널의 <strong>＋</strong>(임포트)로 엽니다.</p>
+<ul><li>창 아래 왼쪽의 <strong>파일 추가</strong> · <strong>폴더 추가</strong> 로 열려 있는 창에 줄을 더합니다. 폴더는 그 안의 파일을 한꺼번에 고른 것과 같게 들어옵니다.</li><li>파일 하나가 한 줄입니다. 열: 이름 · 수정일 · 크기 · 해상도, 그리고 줄마다 정하는 것:</li></ul>
+<table>
+<thead><tr><th>열</th><th>고르는 것</th></tr></thead>
+<tbody>
+<tr><td><strong>넣을 곳</strong></td><td>새 레이어 · 새 컷 · 새 프로젝트 · SE 행 · 미디어(패널에 등록만) · 제외 · 「줄 · n번 칸」(이미 있는 줄의 그 칸)</td></tr>
+<tr><td><strong>래스터라이즈</strong></td><td>켬(캔버스 그림으로 굽기) / 끔(파일을 가리키는 <a href="image-layers">참조 이미지</a>)</td></tr>
+<tr><td><strong>파일</strong></td><td><strong>품기</strong>(프로젝트 파일 안에 담기) / <strong>참조</strong>(바깥 파일을 가리키기)</td></tr>
+<tr><td><strong>맞춤</strong></td><td>원본 크기 · 비율 유지 늘림 · 비율 무시 늘림</td></tr>
+<tr><td><strong>옵션</strong></td><td>PSD: 레이어 보존 / 합치기 · 동영상: 그림+소리 / 그림만 / 소리만</td></tr>
+<tr><td>이름 왼쪽의 <a href="layer-labels">색 라벨</a></td><td>레이어로 들어갈 줄의 라벨. 타임라인처럼 눌러서 고릅니다. 처음 값은 폴더 이름의 공정과 파일 이름의 수정 표시로 정해지고(<code>_BG</code> · <code>_BOOK</code> 은 미술 LO), 그 밖에는 <strong>라벨 없음</strong> 입니다. 소리 · 미디어처럼 레이어가 안 생기는 줄에서는 꺼져 있습니다</td></tr>
+</tbody></table>
+<ul><li>오른쪽 미리보기에서 동영상 · 연번 그림의 <strong>IN / OUT</strong>(쓸 범위)을 정합니다. 연번으로 묶인 줄은 이름 칸에 「B1–B5 (5장)」처럼 범위가 보입니다.</li><li>문제가 있으면 아래에 <strong>경고 n가지</strong> 가 뜹니다(예: PSD 의 잠금처럼 가져오지 못한 것).</li><li>동영상의 프레임레이트가 프로젝트와 다르면 무엇에 맞출지 묻습니다: 프로젝트 그대로 두기 / 영상을 프로젝트에 맞추기 / 프로젝트를 동영상에 맞추기(소리 타이밍은 유지).</li><li>그림이 한 장인 줄은 이미지 레이어, 여러 장이면 애니메이션 레이어로 정해지고, 줄의 종류 칸에서 바꿀 수 있습니다.</li></ul>
+<h2 id="digital-sheet"><a href="#digital-sheet" class="anchor"><span>디지털 타임시트</span></a></h2>
+<blockquote><p>버전 1.0.1 부터 쓸 수 있습니다.</p></blockquote>
+<p><img src="img/import-sheet.png" alt="" width="1568" height="801"></p>
+<p><strong>XDTS</strong> · <strong>TDTS</strong> 를 열면 시트마다 한 줄이 서고, 타임라인이 시트대로 맞춰집니다. 그림과 함께 열어도, 시트만 열어도 같습니다.</p>
+<ul><li>맞춰지는 것: 그림의 길이 · 컷 길이 · 컷 번호 · 대사와 효과음 · 카메라 지시와 움직임.</li><li>시트의 열은 이름이 같은 레이어에 놓입니다. 그림과 함께 열면 그 그림에 놓입니다.</li><li><strong>넣을 곳</strong>: <strong>현재 컷</strong> · <strong>새 컷</strong> · 시트의 번호와 이름이 같은 컷.</li><li><strong>옵션</strong>: 시트에 없는 레이어가 있을 때 — <strong>나머지 레이어 그대로</strong> · <strong>나머지 레이어 숨기기</strong> · <strong>나머지 레이어 지우기</strong>.</li></ul>
+<h3 id="시트만-열어-타이밍-맞추기"><a href="#시트만-열어-타이밍-맞추기" class="anchor"><span>시트만 열어 타이밍 맞추기</span></a></h3>
+<p>그림이 이미 있는 컷에서도 됩니다. <strong>파일 열기</strong> 로 시트 하나만 열거나 앱에 끌어다 놓고, <strong>넣을 곳</strong> 을 <strong>현재 컷</strong> 으로 둔 채 임포트합니다.</p>
+<p><img src="img/sheet-timed.png" alt="" width="2376" height="608"></p>
+<ul><li>그림은 그대로 두고, 배치 · 컷 길이 · 대사 · 카메라가 시트대로 바뀝니다.</li><li>시트의 셀은 이름이 같은 프레임에 놓입니다. 시트에 나오지 않는 프레임도 지워지지 않습니다.</li><li>되돌리기 한 번으로 열기 전으로 돌아갑니다.</li></ul>
+<h2 id="미디어-패널"><a href="#미디어-패널" class="anchor"><span>미디어 패널</span></a></h2>
+<p><img src="img/media-pool.png" alt="" width="656" height="232"></p>
+<p>화면 오른쪽 띠의 <strong>미디어</strong> 버튼으로 엽니다.</p>
+<ul><li>줄마다 <strong>품음 / 참조</strong> 표시와 쓰는 중 표시가 보입니다. 쓰는 중 표시를 누르면 <strong>쓰는 곳</strong> 목록과 <strong>프리셋에 동기화</strong> 가 든 창이 열립니다.</li><li><strong>배치</strong>: 줄의 <strong>⋮ → 배치</strong>, 또는 줄을 끌어다 타임라인 · 캔버스 · <a href="storyboard">콘티 패널</a> · 뷰어에 놓습니다. 그림을 <a href="sheets">타임시트 · 콘티 용지</a>의 칸에 놓으면 사진으로 들어갑니다.</li><li>패널 위 줄의 버튼: <strong>프리셋 보기</strong>(켜고 끄기) · <strong>아이콘 보기</strong> / <strong>리스트 보기</strong>.</li><li><strong>⋮</strong> 메뉴: 뷰어에서 열기 · 서브 뷰어에서 열기 · 배치 · 배치 프리셋 · 이름 변경 · 다시 연결 · 프로젝트 파일에 품기 · WAV로 내보내기(소리) · 미디어 삭제.</li><li>쓰이고 있는 미디어를 지우면, 배치한 것도 함께 지워진다고 먼저 묻습니다.</li></ul>
+<h2 id="참조-파일을-못-찾을-때"><a href="#참조-파일을-못-찾을-때" class="anchor"><span>참조 파일을 못 찾을 때</span></a></h2>
+<p>참조로 둔 원본 파일이 옮겨지거나 지워지면 패널 위에 <strong>못 찾은 파일 n개</strong> 가 뜹니다.</p>
+<ul><li><strong>폴더에서 찾기</strong>: 파일이 옮겨 간 폴더를 고르면 그 안에서 찾아 몇 개를 찾았는지 알려 주고, 다시 이을지 묻습니다.</li><li>하나씩은 줄의 <strong>⋮ → 다시 연결</strong>.</li><li>다른 기기로 옮길 프로젝트는 <strong>프로젝트 파일에 품기</strong> 로 원본을 담아 두면 안전합니다.</li></ul>
+<h2 id="뷰어에-필기하기"><a href="#뷰어에-필기하기" class="anchor"><span>뷰어에 필기하기</span></a></h2>
+<p>뷰어 위쪽의 <strong>브러시 허용</strong> 을 켜면, 품은 그림 · 동영상 · PDF 페이지 위에 바로 필기할 수 있습니다.</p>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/ko/media-pool.md" target="_blank" rel="noopener">이 페이지 편집</a></p>
+</article></section>
+</main>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

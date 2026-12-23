@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>打开与保存 — Anicel 使用指南</title>
+<meta name="description" content="在左上角的 项目（文件夹图标）菜单里操作。 一个 Anicel 项目就是 一个 .anicel 文件。画稿、摄影表、声音和设置全都在里面（以“链接”方式导入的声音和视频仍然需要原文件 → 媒体面板与导入）。">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/zhHans/files">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/files">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/files">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/files">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/files">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/files">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/files">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/files">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="打开与保存 — Anicel 使用指南">
+<meta property="og:description" content="在左上角的 项目（文件夹图标）菜单里操作。 一个 Anicel 项目就是 一个 .anicel 文件。画稿、摄影表、声音和设置全都在里面（以“链接”方式导入的声音和视频仍然需要原文件 → 媒体面板与导入）。">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/zhHans/files">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/files" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/files" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/files" hreflang="en" lang="en">English</a></li><li><a href="../fr/files" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/files" hreflang="zh-Hans" lang="zh-Hans" class="active">简体中文</a></li><li><a href="../zhHant/files" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目录"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="未找到结果"><div class="input-wrap"><input type="search" aria-label="搜索" placeholder="搜索"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">简介</a></li><li><a href="start">快速上手</a></li><li><a href="faq">常见问题</a></li><li><a href="screen">界面与面板</a></li><li><strong>工作流程</strong><ul><li><a href="workflow-conte">分镜工作</a></li><li><a href="workflow-layout">设计稿工作</a></li><li><a href="workflow-correction">修正工作</a></li><li><a href="workflow-key">原画工作</a></li></ul></li><li><strong>功能说明</strong><ul><li><strong>绘画</strong><ul><li><a href="tools">工具</a></li><li><a href="brushes">画笔</a></li><li><a href="color">颜色</a></li><li><a href="canvas-view">画布视图</a></li><li><a href="touch-pen">触摸与笔</a></li></ul></li><li><strong>图层</strong><ul><li><a href="layers">图层一览</a></li><li><a href="animation-layers">动画图层</a></li><li><a href="conte-layer">分镜图层</a></li><li><a href="image-layers">图像图层</a></li><li><a href="folders">文件夹</a></li><li><a href="adjustment-layers">调整图层</a></li><li><a href="attach-layers">附属图层</a></li><li><a href="sound-layers">声音（SE）图层</a></li><li><a href="camera-section">Camera · Direction · Transition</a></li><li><a href="effects">效果与变换</a></li><li><a href="layer-labels">颜色标签与镜次</a></li><li><a href="layer-color">图层颜色</a></li><li><a href="onion-skin">洋葱皮</a></li></ul></li><li><strong>时间轴与镜头</strong><ul><li><a href="timeline">时间轴</a></li><li><a href="storyboard">分镜面板</a></li><li><a href="linked-cuts">链接镜头</a></li><li><a href="canvas-size">各镜头的画布尺寸</a></li><li><a href="playback">播放与录音</a></li></ul></li><li><strong>文件与导出</strong><ul><li class="active"><a aria-current="page" href="files">打开与保存</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#项目文件">项目文件</a></li><li><a class="section-link" href="#打开">打开</a></li><li><a class="section-link" href="#保存">保存</a></li><li><a class="section-link" href="#自动保存">自动保存</a></li><li><a class="section-link" href="#保存失败时（失败副本）">保存失败时（失败副本）</a></li><li><a class="section-link" href="#云存储与平板">云存储与平板</a></li></ul></li><li><a href="media-pool">媒体面板与导入</a></li><li><a href="sheets">摄影表 · 分镜用纸 · 卡袋</a></li><li><a href="export">导出</a></li></ul></li><li><strong>设置</strong><ul><li><a href="settings">项目设置</a></li><li><a href="preferences">偏好设置</a></li><li><a href="shortcuts">快捷键</a></li><li><a href="feedback">发送反馈</a></li></ul></li></ul></li><li><strong>开发者</strong><ul><li><a href="fx-plugins">制作 FX 插件</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="打开与保存"><a href="#打开与保存" class="anchor"><span>打开与保存</span></a></h1>
+<p>在左上角的 <strong>项目</strong>（文件夹图标）菜单里操作。</p>
+<div class="keys-bars"><div class="keys-switch"><button type="button" data-preset="anicel" aria-pressed="false">Anicel</button><button type="button" data-preset="clipStudio" aria-pressed="true">基于 CLIP STUDIO</button><button type="button" data-preset="tvpaint" aria-pressed="false">基于 TVPaint</button></div><div class="keys-switch"><button type="button" data-keys="pc" aria-pressed="true">Windows</button><button type="button" data-keys="mac" aria-pressed="false">Mac</button></div></div>
+<h2 id="项目文件"><a href="#项目文件" class="anchor"><span>项目文件</span></a></h2>
+<ul><li>一个 Anicel 项目就是 <strong>一个 <code>.anicel</code> 文件</strong>。画稿、摄影表、声音和设置全都在里面（以“链接”方式导入的声音和视频仍然需要原文件 → <a href="media-pool">媒体面板与导入</a>）。</li><li>打开多个项目时，它们会作为标签页并排在顶部栏上。</li></ul>
+<h2 id="打开"><a href="#打开" class="anchor"><span>打开</span></a></h2>
+<p><img src="img/menu-project.png" alt="" width="245" height="384"></p>
+<p><strong>项目</strong> → <strong>打开文件</strong>（或把文件拖到窗口上）。打开到哪里取决于打开的是什么。</p>
+<table>
+<thead><tr><th>文件</th><th>打开到</th></tr></thead>
+<tbody>
+<tr><td><code>.anicel</code> · <code>.tvpp</code>（TVPaint） · <code>.clip</code>（CLIP STUDIO PAINT）</td><td>新的项目标签页</td></tr>
+<tr><td>图片 · 视频 · 声音 · PDF</td><td><a href="media-pool">导入窗口</a></td></tr>
+<tr><td><code>.abr</code> · <code>.sut</code> · <code>.sutg</code> · <code>.tvpx</code> · <code>.anibrush</code></td><td><a href="brushes">画笔</a> 库</td></tr>
+<tr><td><code>.ttf</code> · <code>.otf</code> · <code>.ttc</code></td><td>字体（<a href="tools">文字工具</a>）</td></tr>
+<tr><td>其他应用的快捷键文件</td><td><a href="shortcuts">快捷键</a> 预设</td></tr>
+<tr><td><code>.anipreset</code></td><td>按里面的种类 — <a href="color">颜色</a> 的色板 · <a href="shortcuts">快捷键</a> · 公司<a href="sheets">用纸</a> · <a href="effects">效果</a> 和图层颜色预设 · <a href="layer-labels">颜色标签设置</a></td></tr>
+<tr><td><code>.anisettings</code></td><td><a href="media-pool">导入窗口</a>（文件里的设置作为行）</td></tr>
+<tr><td><code>.anifx</code></td><td><strong>安装 FX 插件</strong> 窗口（<a href="effects">效果</a>）</td></tr>
+</tbody></table>
+<ul><li><strong>打开文件夹</strong>：在导入窗口里打开文件夹里的文件，和一次选中它们一样。</li><li><strong>最近的项目</strong>：最近打开过的文件。文件被移动而找不到时，用 <strong>重新连接</strong> 告诉应用它的新位置。</li><li>把文件拖到 <a href="screen">查看器</a> 上，会在那个查看器里显示，而不是作为项目打开。</li><li>在 iPad 的“文件”应用或 Mac 的访达（Finder）里打开 <code>.anicel</code> 文件，会在 Anicel 里打开，和把它拖到窗口上一样。从 Microsoft Store 安装的 Windows 版，在资源管理器里双击文件也能打开。</li></ul>
+<h3 id="other-apps"><a href="#other-apps" class="anchor"><span>TVPaint 和 CLIP STUDIO 文件</span></a></h3>
+<ul><li>打开 <code>.tvpp</code>，它的图层、时间和中间画标记会变成 Anicel 的图层、块和标记。</li><li>打开 <code>.clip</code>，它的动画赛璐珞会作为图层和块导入，赛璐珞里的图层会作为 <a href="attach-layers">附属图层</a>（A · A-1 …）导入。</li><li>没有放在任何时间轴上的赛璐珞不会导入。如果有没导入的内容，打开后的通知会显示名称和张数。</li><li>原文件不会改变。保存时保存为 <code>.anicel</code>。</li></ul>
+<h2 id="保存"><a href="#保存" class="anchor"><span>保存</span></a></h2>
+<table>
+<thead><tr><th>菜单</th><th>按键</th><th>内容</th></tr></thead>
+<tbody>
+<tr><td>保存</td><td><span data-k="file-save"><kbd class="k-pc">Ctrl+S</kbd><kbd class="k-mac">⌘S</kbd></span></td><td>只有第一次会询问位置和名称</td></tr>
+<tr><td>另存为 → 项目(.anicel)</td><td><span data-k="file-save-as"><kbd class="k-pc">Alt+Shift+S</kbd><kbd class="k-mac">⌥⇧S</kbd> 或 <kbd class="k-pc">Ctrl+Shift+S</kbd><kbd class="k-mac">⇧⌘S</kbd> 或 <kbd class="k-pc">Ctrl+Alt+S</kbd><kbd class="k-mac">⌥⌘S</kbd></span></td><td>存为另一个文件</td></tr>
+<tr><td>另存为 → PNG · JPG · PSD · BMP · TGA · TIFF …</td><td></td><td>把 <strong>当前这一帧</strong> 存为画布大小的图片</td></tr>
+</tbody></table>
+<p>导出多张图片、视频或赛璐珞，请看 <a href="export">导出</a>。</p>
+<h2 id="自动保存"><a href="#自动保存" class="anchor"><span>自动保存</span></a></h2>
+<p><strong>自动保存一开始是关闭的。</strong> 关闭时，项目只在你保存时改变；如果应用意外退出，上次保存之后的工作会丢失。</p>
+<ul><li>打开 <a href="preferences">偏好设置</a> → <strong>自动保存</strong> 并设定间隔（<strong>间隔</strong>：3–60 分钟，初始 10 分钟），项目文件就会按这个间隔保存。</li></ul>
+<h2 id="保存失败时（失败副本）"><a href="#保存失败时（失败副本）" class="anchor"><span>保存失败时（失败副本）</span></a></h2>
+<p>当其他程序正在使用该文件、文件是只读的、空间不足或驱动器被拔出时，保存会失败，并显示原因。</p>
+<ul><li>到那时为止的工作会保存在应用内的 <strong>失败副本</strong> 里。<strong>关闭应用后失败副本会消失。</strong></li><li>要保留它，用 <strong>项目</strong> → <strong>备份失败副本</strong> 保存到想要的位置，或者用 <strong>另存为</strong>。</li><li>原因消除后再保存一次，就会保存到原文件。</li><li>如果打开中的项目文件被删除或移动，应用会通知你。如果在回收站里，请到那时再恢复。</li><li>如果在 <strong>另存为</strong> 的过程中应用关闭并留下了文件，下次启动时会在 <strong>未保存的项目</strong> 窗口里询问是否打开它。<strong>是</strong> 会在新标签页里打开（因为没有保存位置，下一次 <strong>保存</strong> 会先询问位置），<strong>否</strong> 会丢弃这个文件。</li></ul>
+<h2 id="云存储与平板"><a href="#云存储与平板" class="anchor"><span>云存储与平板</span></a></h2>
+<p>一个文件只能在一个标签页里打开。不会覆盖保存另一个标签页中打开着的文件。</p>
+<table>
+<thead><tr><th></th><th>电脑<br>（Windows · Mac · Linux）</th><th>iPad · iPhone</th><th>Android</th></tr></thead>
+<tbody>
+<tr><td><strong>打开 Drive 或 Dropbox 里的文件</strong></td><td>从桌面应用（Linux 上是同步工具）在电脑上建立的文件夹打开</td><td>从“文件”应用里的 Drive · Dropbox · iCloud Drive 打开 — 下载期间显示“Downloading from the cloud · Ns”</td><td>从文件窗口里的 Drive · Dropbox 打开 — 会作为 <strong>工作副本</strong> 打开，每次保存都会重新上传整个文件</td></tr>
+<tr><td><strong>在文件夹窗口里选 Google Drive</strong></td><td>可以选（桌面应用的 Drive 文件夹）</td><td><strong>不能选</strong> — 打开没有反应。请用 iCloud Drive、Dropbox 或本机</td><td>可以选（“我的云端硬盘”中的文件夹 — 窗口不允许直接选“我的云端硬盘”本身）</td></tr>
+<tr><td><strong>权限</strong></td><td>不需要</td><td>只有选中的那个文件或文件夹，在选的那一刻</td><td>选任何文件或文件夹之前，都必须先打开 <strong>所有文件访问权限</strong></td></tr>
+</tbody></table>
+<ul><li>会打开 <strong>文件夹窗口</strong> 的地方：<strong>打开文件夹</strong> · 导入窗口里的 <strong>添加文件夹</strong> · 媒体面板里的 <strong>在文件夹中查找</strong> · 导出多个文件时。</li><li>导出到 Drive → <a href="export#直接导出到-google-drive">导出 › 直接导出到 Google Drive</a></li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/zhHans/files.md" target="_blank" rel="noopener">编辑此页</a></p>
+</article></section>
+</main>
+<script type="application/json" id="keymap">{"default":"clipStudio","or":{"zhHans":"或"},"keys":{"file-save":{"anicel":[["Ctrl+S","⌘S"]],"clipStudio":[["Ctrl+S","⌘S"]],"tvpaint":[["Ctrl+S","⌘S"],["Shift+S","⇧S"]]},"file-save-as":{"anicel":[["Ctrl+Shift+S","⇧⌘S"]],"clipStudio":[["Alt+Shift+S","⌥⇧S"],["Ctrl+Shift+S","⇧⌘S"],["Ctrl+Alt+S","⌥⌘S"]],"tvpaint":[["Ctrl+Shift+S","⇧⌘S"]]}}}</script>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

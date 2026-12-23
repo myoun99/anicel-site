@@ -1,0 +1,201 @@
+/* The guide's pages, over docsify's own theme (vue.css), whose class names
+   build.mjs writes. */
+/* GitHub's editor pastes a screenshot as <img width height>; the theme
+   caps only the width, so a wide one came out squashed. */
+.markdown-section img[height] { height: auto; }
+/* The shortcut pages write keys as <kbd>; the theme leaves it plain,
+   so a key would read as ordinary text in the table. */
+.markdown-section kbd {
+  display: inline-block;
+  min-width: 1.6em;
+  padding: 0 .4em;
+  border: 1px solid #c9ced3;
+  border-bottom-width: 2px;
+  border-radius: 4px;
+  background: #f6f8fa;
+  color: #34495e;
+  font-family: inherit;
+  font-size: .85em;
+  line-height: 1.7;
+  text-align: center;
+  white-space: nowrap;
+}
+/* The shortcut pages' tables, one per group of keys, are the tables whose
+   last column holds the keys: given the same column widths they line up
+   and read as one list. Every other page's tables size to their words. */
+.markdown-section table:has(td:last-child > :is(kbd, [data-k]:not([data-k-paren])):first-child) th:first-child,
+.markdown-section table:has(td:last-child > :is(kbd, [data-k]:not([data-k-paren])):first-child) td:first-child { width: 14em; }
+.markdown-section table:has(td:last-child > :is(kbd, [data-k]:not([data-k-paren])):first-child) th:last-child,
+.markdown-section table:has(td:last-child > :is(kbd, [data-k]:not([data-k-paren])):first-child) td:last-child { width: 17em; }
+/* A phone is narrower than the two widths together: there each table
+   fits its own words instead of scrolling sideways. */
+@media (max-width: 640px) {
+  .markdown-section table th,
+  .markdown-section table td { width: auto; }
+}
+/* The app's shortcut list writes each key twice, as a PC and as a Mac or
+   an iPad spells it; a class on <html> shows the reader's own (guide.js).
+   With no script the PC spelling stays. */
+html:not(.keys-mac) .markdown-section .k-mac,
+html.keys-mac .markdown-section .k-pc { display: none; }
+.keys-bars { display: flex; flex-wrap: wrap; gap: .5em; margin: 0 0 1em; }
+.markdown-section kbd.k-none { border-style: dashed; color: #9aa5ae; }
+/* A button's face in a table row or a workflow step's line: the picture
+   is the button itself, at the size it stands in the app. */
+.markdown-section td img.icon,
+.markdown-section p img.icon { height: 34px; width: auto; max-width: none; vertical-align: middle; border-radius: 6px; }
+/* Buttons that stand side by side in the app (1 2 3 4 N) stay in a row. */
+.markdown-section td:has(> img.icon + img.icon) { white-space: nowrap; }
+/* Two panels side by side, each shot at twice its size: shown at its own
+   size, and the shorter one hangs from the top beside the taller. */
+.markdown-section td { vertical-align: top; }
+.markdown-section img.panel { display: block; width: 328px; max-width: 100%; }
+.keys-switch {
+  display: inline-flex;
+  margin: 0;
+  border: 1px solid #c9ced3;
+  border-radius: 6px;
+  overflow: hidden;
+}
+.keys-switch button {
+  padding: .3em 1em;
+  border: 0;
+  background: #fff;
+  color: #34495e;
+  font: inherit;
+  font-size: .85em;
+  cursor: pointer;
+}
+.keys-switch button + button { border-left: 1px solid #c9ced3; }
+.keys-switch button[aria-pressed="true"] { background: #42b983; color: #fff; }
+/* The front page's production line (README, 유저 10-29): the steps a cut
+   goes through in Anicel, one project file under them all. A dashed step
+   is usable and still growing. Where the boxes would be squeezed (a phone, the
+   sidebar open, longer words) the line runs downward. */
+.pipeline { margin: 1em 0 1.2em; container-type: inline-size; }
+.pipeline-steps { display: flex; align-items: stretch; gap: 1.4em; }
+.markdown-section .pipeline .step {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  padding: .6em .7em;
+  border: 2px solid #42b983;
+  border-radius: 8px;
+  background: #f3fbf7;
+  color: #2c3e50;
+  font-weight: normal;
+  text-decoration: none;
+}
+.pipeline .step b { display: block; font-size: 1.05em; }
+.pipeline .step span { display: block; margin-top: .2em; font-size: .78em; line-height: 1.4; color: #5d6b78; overflow-wrap: anywhere; }
+/* Korean breaks between its words; Japanese and Chinese have none to keep. */
+.pipeline .step span:lang(ko) { word-break: keep-all; }
+.markdown-section .pipeline .step.growing { border-style: dashed; background: #fff; }
+.pipeline .step:not(:last-child)::after {
+  content: '→';
+  position: absolute;
+  top: 50%;
+  right: -1.15em;
+  transform: translateY(-50%);
+  color: #9aa5ae;
+  font-weight: 600;
+}
+.pipeline-span {
+  margin-top: .5em;
+  padding: .35em;
+  border-radius: 6px;
+  background: #42b983;
+  color: #fff;
+  font-size: .85em;
+  font-weight: 600;
+  text-align: center;
+}
+.markdown-section p.pipeline-legend { display: flex; flex-wrap: wrap; gap: .4em 1.2em; margin: .5em 0 0; font-size: .8em; color: #5d6b78; }
+.pipeline-legend i {
+  display: inline-block;
+  width: 1.2em;
+  height: .8em;
+  margin-right: .35em;
+  vertical-align: -.05em;
+  border: 2px solid #42b983;
+  border-radius: 3px;
+  background: #f3fbf7;
+}
+.pipeline-legend i.growing { border-style: dashed; background: #fff; }
+@container (max-width: 720px) {
+  .pipeline-steps { flex-direction: column; gap: 1.1em; }
+  .pipeline .step:not(:last-child)::after {
+    content: '↓';
+    top: auto;
+    right: auto;
+    bottom: -1.2em;
+    left: 50%;
+    transform: translateX(-50%);
+  }
+}
+/* The search box at the top of the menu. */
+.search { margin-bottom: 20px; padding: 6px; border-bottom: 1px solid #eee; }
+.search .input-wrap { display: flex; align-items: center; }
+.search .results-panel { display: none; }
+.search .results-panel.show { display: block; }
+.search input {
+  width: 100%;
+  padding: .6em 7px;
+  border: 1px solid transparent;
+  outline: none;
+  font: inherit;
+  appearance: none;
+}
+.search input:focus { border-color: #42b983; box-shadow: 0 0 5px #42b983; }
+.search input::-webkit-search-cancel-button { appearance: none; }
+/* Its place is kept while there is nothing to clear. */
+.search .clear-button { width: 36px; text-align: right; cursor: pointer; visibility: hidden; }
+.search .clear-button.show { visibility: visible; }
+.search .clear-button svg { transform: scale(.5); }
+.search a { color: inherit; text-decoration: none; }
+.search h2 { margin: 10px 0; font-size: 17px; }
+.search p { display: -webkit-box; overflow: hidden; font-size: 14px; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.search p.empty { display: block; text-align: center; }
+.search .matching-post { border-bottom: 1px solid #eee; }
+.search .matching-post:last-child { border-bottom: 0; }
+.sidebar { padding-top: 0; }
+/* A phone (유저 10-30 「가이드페이지 폰으로여니 왼쪽 항목들이 안보여」):
+   the theme slides the left menu — and the language buttons, which
+   guide.js moves into the menu there — off the screen, behind a see-through ☰ in
+   the bottom-left corner, where a phone browser keeps its own bar. As
+   most guide sites do, the menu opens from a bar across the top, named
+   in the page's language. */
+@media screen and (max-width: 768px) {
+  .sidebar-toggle,
+  body.close .sidebar-toggle {
+    top: 0;
+    bottom: auto;
+    left: 0;
+    right: 0;
+    width: auto;
+    height: 44px;
+    padding: 0 14px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(255, 255, 255, .97);
+    border-bottom: 1px solid #e5e8eb;
+    transition: none;
+  }
+  .sidebar-toggle::after { content: '目次'; color: #34495e; font-size: 15px; }
+  html:lang(ko) .sidebar-toggle::after { content: '목차'; }
+  html:lang(en) .sidebar-toggle::after { content: 'Contents'; }
+  html:lang(fr) .sidebar-toggle::after { content: 'Sommaire'; }
+  html:lang(zh-Hans) .sidebar-toggle::after { content: '目录'; }
+  html:lang(zh-Hant) .sidebar-toggle::after { content: '目錄'; }
+  .sidebar { padding-top: 44px; }
+  /* The theme takes the buttons away while the menu is open; here they are in it. */
+  .sidebar .app-nav,
+  body.close .sidebar .app-nav { position: static; display: block; margin: 0 0 20px; padding: 0 10px; text-align: left; }
+  .sidebar .app-nav li { margin: 0 14px 0 0; }
+  .sidebar .app-nav a { font-size: 14px; }
+  .content { padding-top: 64px; }
+  .markdown-section h1,
+  .markdown-section h2,
+  .markdown-section h3 { scroll-margin-top: 52px; }
+}

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anicel 使用指南</title>
+<meta name="description" content="用于制作手绘动画的应用。一个项目就是一个文件。 同一个文件可以在 Windows、macOS、iPad、Android 和 Linux 上打开。…">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/zhHans/">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="Anicel 使用指南">
+<meta property="og:description" content="用于制作手绘动画的应用。一个项目就是一个文件。 同一个文件可以在 Windows、macOS、iPad、Android 和 Linux 上打开。…">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/zhHans/">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/" hreflang="en" lang="en">English</a></li><li><a href="../fr/" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/" hreflang="zh-Hans" lang="zh-Hans" class="active">简体中文</a></li><li><a href="../zhHant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目录"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="未找到结果"><div class="input-wrap"><input type="search" aria-label="搜索" placeholder="搜索"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li class="active"><a aria-current="page" href="./">简介</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#能做什么">能做什么</a></li><li><a class="section-link" href="#从哪里开始">从哪里开始</a></li></ul></li><li><a href="start">快速上手</a></li><li><a href="faq">常见问题</a></li><li><a href="screen">界面与面板</a></li><li><strong>工作流程</strong><ul><li><a href="workflow-conte">分镜工作</a></li><li><a href="workflow-layout">设计稿工作</a></li><li><a href="workflow-correction">修正工作</a></li><li><a href="workflow-key">原画工作</a></li></ul></li><li><strong>功能说明</strong><ul><li><strong>绘画</strong><ul><li><a href="tools">工具</a></li><li><a href="brushes">画笔</a></li><li><a href="color">颜色</a></li><li><a href="canvas-view">画布视图</a></li><li><a href="touch-pen">触摸与笔</a></li></ul></li><li><strong>图层</strong><ul><li><a href="layers">图层一览</a></li><li><a href="animation-layers">动画图层</a></li><li><a href="conte-layer">分镜图层</a></li><li><a href="image-layers">图像图层</a></li><li><a href="folders">文件夹</a></li><li><a href="adjustment-layers">调整图层</a></li><li><a href="attach-layers">附属图层</a></li><li><a href="sound-layers">声音（SE）图层</a></li><li><a href="camera-section">Camera · Direction · Transition</a></li><li><a href="effects">效果与变换</a></li><li><a href="layer-labels">颜色标签与镜次</a></li><li><a href="layer-color">图层颜色</a></li><li><a href="onion-skin">洋葱皮</a></li></ul></li><li><strong>时间轴与镜头</strong><ul><li><a href="timeline">时间轴</a></li><li><a href="storyboard">分镜面板</a></li><li><a href="linked-cuts">链接镜头</a></li><li><a href="canvas-size">各镜头的画布尺寸</a></li><li><a href="playback">播放与录音</a></li></ul></li><li><strong>文件与导出</strong><ul><li><a href="files">打开与保存</a></li><li><a href="media-pool">媒体面板与导入</a></li><li><a href="sheets">摄影表 · 分镜用纸 · 卡袋</a></li><li><a href="export">导出</a></li></ul></li><li><strong>设置</strong><ul><li><a href="settings">项目设置</a></li><li><a href="preferences">偏好设置</a></li><li><a href="shortcuts">快捷键</a></li><li><a href="feedback">发送反馈</a></li></ul></li></ul></li><li><strong>开发者</strong><ul><li><a href="fx-plugins">制作 FX 插件</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="anicel"><a href="#anicel" class="anchor"><span>Anicel</span></a></h1>
+<p>用于制作手绘动画的应用。一个项目就是一个文件。
+同一个文件可以在 Windows、macOS、iPad、Android 和 Linux 上打开。</p>
+<h2 id="能做什么"><a href="#能做什么" class="anchor"><span>能做什么</span></a></h2>
+<div class="pipeline">
+  <div class="pipeline-steps">
+    <a class="step" href="conte-layer"><b>分镜</b><span>分镜用纸 · 台词录音</span></a>
+    <a class="step" href="sheets"><b>原画</b><span>摄影表 · 中间画标记 · 工序标签</span></a>
+    <a class="step" href="animation-layers"><b>动画</b><span>CELL&nbsp;栏 · 洋葱皮</span></a>
+    <a class="step" href="color"><b>上色</b><span>二值化 · 闭合缝隙 · 替换颜色</span></a>
+    <a class="step growing" href="effects"><b>摄影</b><span>效果 · 关键帧 · 摄影机</span></a>
+  </div>
+  <div class="pipeline-span">在同一个项目文件中连续完成</div>
+  <p class="pipeline-legend"><span><i></i>可以使用</span><span><i class="growing"></i>可以使用 · 功能扩充中</span></p>
+</div>
+<p>从分镜到摄影，同一个镜头可以在一个项目文件中连续完成。摄影 FX 会随每次更新陆续增加，也可以自己用插件制作并添加（<a href="fx-plugins">制作 FX 插件</a>）。如果您有想要的功能或任何意见，请通过<a href="feedback"><strong>发送反馈</strong></a>（⚙ 设置菜单）告诉我们，我们会认真考虑。</p>
+<ul><li>一个项目里放多个镜头，每个镜头有自己的画布尺寸 — <a href="canvas-size">各镜头的画布尺寸</a></li><li>图层：动画、分镜、图像、文件夹、调整、SE、Direction、Camera、Transition，以及附在主图层上的附属图层 — <a href="layers">图层一览</a></li><li>给图层和镜头加上颜色标签和镜次 — <a href="layer-labels">颜色标签与镜次</a></li><li>让图层的画稿以选定的两种颜色显示，并把常用的两种颜色存为预设 — <a href="layer-color">图层颜色</a></li><li>一边工作一边查看摄影表、分镜用纸和卡袋，并导出它们 — <a href="sheets">摄影表 · 分镜用纸 · 卡袋</a></li><li>把声音文件放到 SE 图层上，也可以用麦克风录音 — <a href="sound-layers">声音（SE）图层</a> · <a href="playback">播放与录音</a></li><li>导入 CLIP STUDIO（.sut）和 Photoshop（.abr）画笔 — <a href="brushes">画笔</a></li><li>把 TVPaint（.tvpp）和 CLIP STUDIO（.clip）文件作为项目打开 — <a href="files">打开与保存</a></li><li>导出视频（MP4、MOV）、序列图、赛璐珞、摄影表和分镜用纸（PDF） — <a href="export">导出</a></li></ul>
+<h2 id="从哪里开始"><a href="#从哪里开始" class="anchor"><span>从哪里开始</span></a></h2>
+<ol><li><a href="start">快速上手</a> — 从新建项目到绘画、播放和保存</li><li><a href="faq">常见问题</a> — 遇到问题时先看这里</li><li><a href="screen">界面与面板</a> — 如何打开、关闭和移动面板</li><li><a href="layers">图层一览</a> — 图层的种类和图层行里的各个格子</li></ol>
+<p>不认识的按键请看 <a href="shortcuts">快捷键</a>。</p>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/zhHans/README.md" target="_blank" rel="noopener">编辑此页</a></p>
+</article></section>
+</main>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

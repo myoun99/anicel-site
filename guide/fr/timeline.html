@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Timeline — Anicel Guide</title>
+<meta name="description" content="Le panneau des calques et du temps du plan courant. Une ligne = un calque ; l'horizontale = le temps (images). Les cases et les types d'une ligne de calque sont dans Les calques en bref.">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/fr/timeline">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/timeline">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/timeline">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/timeline">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/timeline">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/timeline">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/timeline">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/timeline">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="Timeline — Anicel Guide">
+<meta property="og:description" content="Le panneau des calques et du temps du plan courant. Une ligne = un calque ; l'horizontale = le temps (images). Les cases et les types d'une ligne de calque sont dans Les calques en bref.">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/fr/timeline">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/timeline" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/timeline" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/timeline" hreflang="en" lang="en">English</a></li><li><a href="../fr/timeline" hreflang="fr" lang="fr" class="active">Français</a></li><li><a href="../zhHans/timeline" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/timeline" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="Sommaire"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="Aucun résultat"><div class="input-wrap"><input type="search" aria-label="Rechercher" placeholder="Rechercher"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">À propos d'Anicel</a></li><li><a href="start">Premiers pas</a></li><li><a href="faq">FAQ</a></li><li><a href="screen">Écran et panneaux</a></li><li><strong>Méthodes de travail</strong><ul><li><a href="workflow-conte">Storyboard</a></li><li><a href="workflow-layout">Layout</a></li><li><a href="workflow-correction">Corrections</a></li><li><a href="workflow-key">Animation clé</a></li></ul></li><li><strong>Fonctions</strong><ul><li><strong>Dessin</strong><ul><li><a href="tools">Outils</a></li><li><a href="brushes">Pinceaux</a></li><li><a href="color">Couleur</a></li><li><a href="canvas-view">Vue du canevas</a></li><li><a href="touch-pen">Tactile et stylet</a></li></ul></li><li><strong>Calques</strong><ul><li><a href="layers">Les calques en bref</a></li><li><a href="animation-layers">Calques d'animation</a></li><li><a href="conte-layer">Calque storyboard</a></li><li><a href="image-layers">Calques image</a></li><li><a href="folders">Dossiers</a></li><li><a href="adjustment-layers">Calques de réglage</a></li><li><a href="attach-layers">Calques attachés</a></li><li><a href="sound-layers">Calques son (SE)</a></li><li><a href="camera-section">Caméra, direction, transition</a></li><li><a href="effects">Effets et transformation</a></li><li><a href="layer-labels">Étiquettes de couleur et prises</a></li><li><a href="layer-color">Couleur du calque</a></li><li><a href="onion-skin">Pelure d'oignon</a></li></ul></li><li><strong>Timeline et plans</strong><ul><li class="active"><a aria-current="page" href="timeline">Timeline</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#la-barre-de-commandes-du-haut">La barre de commandes du haut</a></li><li><a class="section-link" href="#sélectionner-et-déplacer">Sélectionner et déplacer</a></li><li><a class="section-link" href="#pilule-plan">Pilule Plan</a></li><li><a class="section-link" href="#pilule-calque">Pilule Calque</a></li><li><a class="section-link" href="#pilule-image">Pilule Image</a></li><li><a class="section-link" href="#pilule-commune">Pilule commune</a></li><li><a class="section-link" href="#modifier">Modifier</a></li><li><a class="section-link" href="#feuille-dexposition">Feuille d'exposition</a></li><li><a class="section-link" href="#zoom">Zoom</a></li></ul></li><li><a href="storyboard">Panneau Conte</a></li><li><a href="linked-cuts">Plans liés</a></li><li><a href="canvas-size">Taille du canevas par plan</a></li><li><a href="playback">Lecture et enregistrement</a></li></ul></li><li><strong>Fichiers et export</strong><ul><li><a href="files">Ouvrir et enregistrer</a></li><li><a href="media-pool">Panneau Médias et import</a></li><li><a href="sheets">Feuille de temps, feuille de conte, enveloppe de plan</a></li><li><a href="export">Export</a></li></ul></li><li><strong>Paramètres</strong><ul><li><a href="settings">Réglages du projet</a></li><li><a href="preferences">Préférences</a></li><li><a href="shortcuts">Raccourcis</a></li><li><a href="feedback">Envoyer un avis</a></li></ul></li></ul></li><li><strong>Pour les développeurs</strong><ul><li><a href="fx-plugins">Créer des plug-ins FX</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="timeline"><a href="#timeline" class="anchor"><span>Timeline</span></a></h1>
+<p>Le panneau des calques et du temps du plan courant. <strong>Une ligne = un calque ; l'horizontale = le temps (images)</strong>. Les cases et les types d'une ligne de calque sont dans <a href="layers">Les calques en bref</a>.</p>
+<div class="keys-bars"><div class="keys-switch"><button type="button" data-preset="anicel" aria-pressed="false">Anicel</button><button type="button" data-preset="clipStudio" aria-pressed="true">Base Clip Studio</button><button type="button" data-preset="tvpaint" aria-pressed="false">Base TVPaint</button></div><div class="keys-switch"><button type="button" data-keys="pc" aria-pressed="true">Windows</button><button type="button" data-keys="mac" aria-pressed="false">Mac</button></div></div>
+<p><img src="img/timeline.png" alt="" width="2376" height="608"></p>
+<ul><li>Un bloc = un dessin. Le grand nombre est le nom du dessin ; le petit nombre au bout du bloc est sa durée (en images).</li><li>Les onglets en bas du panneau passent de la <strong>Timeline</strong> au <a href="storyboard">panneau Conte</a>.</li><li>Le bouton au bout gauche de la règle (la ligne numérotée du haut) choisit comment elle compte — <strong>Images</strong> · <strong>Secondes+images</strong> · <strong>Pages</strong> (la numérotation repart à chaque page, et le changement de page s'inscrit comme p2). Faites un clic droit ou un double-clic sur une case de la règle et appuyez sur <strong>Ajouter / modifier un marqueur</strong> pour ouvrir la fenêtre <strong>Nouveau marqueur</strong> (un double-clic sur un marqueur ouvre <strong>Modifier le marqueur</strong>, avec <strong>Supprimer</strong> aussi) et régler son <strong>Texte</strong> · sa <strong>Couleur</strong> · sa <strong>Durée</strong> ; faites glisser un marqueur posé pour le déplacer.</li></ul>
+<h2 id="la-barre-de-commandes-du-haut"><a href="#la-barre-de-commandes-du-haut" class="anchor"><span>La barre de commandes du haut</span></a></h2>
+<table>
+<thead><tr><th>Où</th><th>Contenu</th></tr></thead>
+<tbody>
+<tr><td>Gauche</td><td><img src="img/icon-playback-skip-to-start-button.png" alt="" width="52" height="48" class="icon" data-no-zoom> <img src="img/icon-playback-play-button.png" alt="" width="52" height="48" class="icon" data-no-zoom> <img src="img/icon-playback-loop-toggle.png" alt="" width="52" height="48" class="icon" data-no-zoom> <img src="img/icon-timeline-camera-view-button.png" alt="" width="52" height="48" class="icon" data-no-zoom> <img src="img/icon-playback-record-voice-button.png" alt="" width="52" height="48" class="icon" data-no-zoom> → <a href="playback">Lecture et enregistrement</a></td></tr>
+<tr><td>Pilules</td><td><strong>Plan</strong> · <strong>Calque</strong> · <strong>Image</strong> · pilule commune · <strong>Fx</strong></td></tr>
+<tr><td>Droite</td><td>Nom du plan · zoom (glisser à gauche et à droite) · ajuster le zoom · <strong>⇄</strong> (Afficher en feuille d'exposition / Afficher en timeline)</td></tr>
+</tbody></table>
+<h2 id="sélectionner-et-déplacer"><a href="#sélectionner-et-déplacer" class="anchor"><span>Sélectionner et déplacer</span></a></h2>
+<p>Les blocs, les cases, les calques, les clés et les blocs de plan du <a href="storyboard">panneau Conte</a> suivent tous les mêmes règles.</p>
+<ul><li><strong>Le premier glissement sélectionne</strong> (un ou plusieurs, sur plusieurs lignes aussi).</li><li><strong>Faites glisser de nouveau la sélection pour la déplacer.</strong> Une sélection sur plusieurs lignes bouge d'un bloc, quelle que soit la ligne que vous saisissez.</li><li>Faites glisser vers l'arrière le bord avant d'un bloc : le bloc collé devant lui s'allonge avec lui ; au-delà de la fin du bloc, les blocs dépassés sont supprimés. Dans l'autre sens, vers les images précédentes, le bloc s'allonge par-dessus ceux qui le précèdent ; un bloc entièrement recouvert est supprimé. Avec plusieurs blocs sélectionnés, tirer un bord avant vers l'arrière les éclaircit en sautant autant de blocs que d'images tirées (une image garde 1, 3, 5, 7… ; deux gardent 1, 4, 7…).</li><li>Si un dessin déplacé tombe sur un dessin du même nom sur sa ligne, l'application demande s'il faut les lier.</li><li><strong>Double-cliquez</strong> sur un bloc pour ouvrir sa fenêtre de modification (voir « Modifier » ci-dessous).</li></ul>
+<h2 id="pilule-plan"><a href="#pilule-plan" class="anchor"><span>Pilule Plan</span></a></h2>
+<table>
+<thead><tr><th>Action</th><th>Contenu</th></tr></thead>
+<tbody>
+<tr><td>＋ Nouveau plan</td><td>Ouvre une fenêtre pour le nom et la taille du canevas du nouveau plan, puis l'ajoute après le plan courant. La taille part de celle du plan courant ; là où il n'y a pas de plan, de la valeur par défaut</td></tr>
+<tr><td>Repère de calque</td><td>L'étiquette du plan → <a href="layer-labels">Étiquettes de couleur et prises</a></td></tr>
+<tr><td>Équipe du plan</td><td>L'équipe de ce plan</td></tr>
+<tr><td>Taille du canevas</td><td>→ <a href="canvas-size">Taille du canevas par plan</a></td></tr>
+<tr><td>Créer un plan lié · Convertir en plan lié</td><td>→ <a href="linked-cuts">Plans liés</a></td></tr>
+<tr><td>Séparer les plans dans un nouveau projet (tous en un) · Séparer les plans en nouveaux projets (un par plan)</td><td>Copie les plans sélectionnés dans un nouveau projet, dans un nouvel onglet. Le projet d'origine reste tel quel</td></tr>
+</tbody></table>
+<p>Renommez un plan dans le <a href="storyboard">panneau Conte</a> : sélectionnez son bloc de plan et utilisez <strong>Modifier</strong> (ou double-cliquez). Changez la durée d'un plan en faisant glisser la poignée de fin de plan après le dernier bloc.</p>
+<h2 id="pilule-calque"><a href="#pilule-calque" class="anchor"><span>Pilule Calque</span></a></h2>
+<p><img src="img/pill-layer.png" alt="" width="120" height="32"></p>
+<table>
+<thead><tr><th></th><th>Action</th><th>Touche</th><th></th></tr></thead>
+<tbody>
+<tr><td><img src="img/icon-timeline-toolbar-add-layer-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Nouveau calque</td><td><span data-k="layer-add"><kbd class="k-pc">Ctrl+Shift+N</kbd><kbd class="k-mac">⇧⌘N</kbd></span></td><td>Choisissez le type avec le ▾ à côté → <a href="layers">Les calques en bref</a></td></tr>
+</tbody></table>
+<p>Appuyez sur <strong>Calque</strong> pour son menu — <strong>Renommer le calque</strong> · <strong>Détacher de la base</strong>. <strong>Couleur du calque</strong> montre le noir du calque dans sa couleur et le blanc dans sa couleur secondaire, sans changer le dessin.</p>
+<p><img src="img/menu-layer.png" alt="" width="240" height="91"></p>
+<h2 id="pilule-image"><a href="#pilule-image" class="anchor"><span>Pilule Image</span></a></h2>
+<p><img src="img/pill-frame.png" alt="" width="359" height="33"></p>
+<table>
+<thead><tr><th></th><th>Action</th><th>Touche</th><th></th></tr></thead>
+<tbody>
+<tr><td><img src="img/icon-new-frame-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Nouvelle image</td><td><span data-k="frame-new-drawing"><kbd class="k-none">—</kbd></span></td><td>Un nouveau dessin dans la case sélectionnée (une nouvelle clé sur une piste)</td></tr>
+<tr><td><img src="img/icon-blank-exposure-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Vider</td><td><span data-k="frame-blank-exposure"><kbd class="k-none">—</kbd></span></td><td>Transforme les cases sélectionnées en cases vides</td></tr>
+<tr><td><img src="img/icon-toggle-mark-one-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Repère d'intervalle 1</td><td><span data-k="frame-toggle-mark-one"><kbd class="k-none">—</kbd></span></td><td>→ <a href="animation-layers">Calques d'animation</a></td></tr>
+<tr><td><img src="img/icon-toggle-mark-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Repère d'intervalle 2</td><td><span data-k="frame-toggle-mark"><kbd class="k-none">—</kbd></span></td><td></td></tr>
+<tr><td><img src="img/icon-push-blocks-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Pousser (ouvrir des images)</td><td><span data-k="timeline-push-blocks"><kbd class="k-none">—</kbd></span></td><td>Ouvre des cases vides à l'endroit sélectionné</td></tr>
+<tr><td><img src="img/icon-pull-blocks-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Tirer (fermer des images)</td><td><span data-k="timeline-pull-blocks"><kbd class="k-none">—</kbd></span></td><td>Ferme les cases vides à l'endroit sélectionné</td></tr>
+<tr><td><img src="img/icon-set-comma-1-button.png" alt="" width="26" height="32" class="icon" data-no-zoom> <img src="img/icon-set-comma-2-button.png" alt="" width="26" height="32" class="icon" data-no-zoom> <img src="img/icon-set-comma-3-button.png" alt="" width="26" height="32" class="icon" data-no-zoom> <img src="img/icon-set-comma-4-button.png" alt="" width="26" height="32" class="icon" data-no-zoom> <img src="img/icon-set-comma-n-button.png" alt="" width="26" height="32" class="icon" data-no-zoom></td><td>Régler sur 1 · 2 · 3 · 4 · N commas</td><td><span data-k="timeline-comma-1 timeline-comma-2 timeline-comma-3 timeline-comma-4 timeline-comma-n"><kbd class="k-none">—</kbd></span></td><td>Règle d'un coup la durée des blocs sélectionnés (les blocs suivants se resserrent ou se décalent)</td></tr>
+</tbody></table>
+<p>Appuyez sur <strong>Image</strong> pour ouvrir sa liste — <strong>Sélectionner toute la ligne</strong> (tous les blocs de cette ligne) · <strong>Supprimer les zéros initiaux des noms</strong> · <strong>Création auto d'images</strong><span data-k="frame-auto-create" data-k-paren></span> : activé, il suffit de dessiner dans une case vide pour créer un dessin · <strong>Ajout auto de repères d'intervalle</strong><span data-k="frame-mark-every" data-k-paren></span> : un repère tous les n commas.</p>
+<h2 id="pilule-commune"><a href="#pilule-commune" class="anchor"><span>Pilule commune</span></a></h2>
+<p>Quoi que vous ayez sélectionné (blocs · calques · clés · plans), ce sont les mêmes boutons qui répondent.</p>
+<p><img src="img/pill-shared.png" alt="" width="308" height="32"></p>
+<table>
+<thead><tr><th></th><th>Action</th><th>Touche</th><th></th></tr></thead>
+<tbody>
+<tr><td><img src="img/icon-shared-edit-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Modifier</td><td><span data-k="edit-instance"><kbd class="k-none">—</kbd></span></td><td>La fenêtre de modification de ce que vous avez sélectionné (<a href="timeline#modifier">ci-dessous</a>)</td></tr>
+<tr><td><img src="img/icon-shared-auto-name-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Nommer automatiquement</td><td><span data-k="edit-auto-name"><kbd class="k-none">—</kbd></span></td><td>Nomme les blocs sélectionnés dans l'ordre, à partir d'un numéro de départ</td></tr>
+<tr><td><img src="img/icon-shared-cut-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Couper</td><td><span data-k="edit-cut"><kbd class="k-pc">Ctrl+X</kbd><kbd class="k-mac">⌘X</kbd> ou <kbd>F2</kbd></span></td><td></td></tr>
+<tr><td><img src="img/icon-shared-copy-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Copier</td><td><span data-k="edit-copy"><kbd class="k-pc">Ctrl+C</kbd><kbd class="k-mac">⌘C</kbd> ou <kbd>F3</kbd></span></td><td></td></tr>
+<tr><td><img src="img/icon-shared-paste-independent-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Coller indépendant</td><td><span data-k="edit-paste-independent"><kbd class="k-pc">Ctrl+V</kbd><kbd class="k-mac">⌘V</kbd> ou <kbd>F4</kbd></span></td><td>Colle comme un nouveau dessin</td></tr>
+<tr><td><img src="img/icon-shared-paste-linked-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Coller lié</td><td><span data-k="edit-paste-linked"><kbd class="k-pc">Ctrl+B</kbd><kbd class="k-mac">⌘B</kbd></span></td><td>Colle comme le même dessin (corrigez l'un et les deux changent)</td></tr>
+<tr><td><img src="img/icon-shared-unlink-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Rendre indépendant</td><td><span data-k="edit-unlink"><kbd class="k-none">—</kbd></span></td><td>Sépare un dessin lié ou une clé liée</td></tr>
+<tr><td><img src="img/icon-shared-duplicate-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Dupliquer</td><td><span data-k="edit-duplicate"><kbd class="k-none">—</kbd></span></td><td>Duplique le calque sélectionné (dans le panneau Conte, le plan)</td></tr>
+<tr><td><img src="img/icon-shared-merge-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Fusionner</td><td><span data-k="edit-merge"><kbd class="k-pc">Alt+Shift+E</kbd><kbd class="k-mac">⌥⇧E</kbd> ou <kbd class="k-pc">Ctrl+E</kbd><kbd class="k-mac">⌘E</kbd></span></td><td>Ci-dessous</td></tr>
+<tr><td><img src="img/icon-shared-delete-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Supprimer</td><td><span data-k="edit-delete"><kbd class="k-pc">Delete</kbd><kbd class="k-mac">⌦</kbd> ou <kbd class="k-pc">Shift+F5</kbd><kbd class="k-mac">⇧F5</kbd></span></td><td>Supprime ce que vous avez sélectionné (le plus grand de plan &gt; calque &gt; case)</td></tr>
+<tr><td><img src="img/icon-shared-colour-edit-button.png" alt="" width="52" height="48" class="icon" data-no-zoom></td><td>Édition couleur</td><td></td><td>Change ou efface les couleurs des dessins sélectionnés → <a href="color">Couleur</a></td></tr>
+</tbody></table>
+<p><strong>Fusionner</strong> — fait des calques sélectionnés (deux ou plus, ou un dossier) un seul calque — cuit tel qu'il apparaissait, qui devient le calque le plus haut (une seule annulation). Si le rendu risque de changer, l'application demande d'abord. Fusionner un calque qui a des attaches garde attachées au résultat les attaches que vous n'avez pas sélectionnées. Les calques d'un plan lié fusionnent aussi dans les plans auxquels il est lié, et les calques d'image de référence comme les attaches sélectionnées sans leur base sont cuits tels qu'ils apparaissaient. Un calque de conte et ses attaches ne fusionnent qu'entre eux. Ignorés pour l'instant : les calques ayant un bloc qui porte une indication et, dans les plans liés, les calques qui ont des attaches ou qui sont des attaches.</p>
+<p>Quand la sélection d'images contient deux blocs ou plus d'une même ligne, <strong>Fusionner</strong> en fait <strong>un seul bloc</strong>, ligne par ligne — du début du bloc le plus à gauche jusqu'à la fin du dernier (en couvrant les cases vides entre eux), au nom du bloc le plus à gauche, avec le dessin du bloc le plus à gauche par-dessus là où ils se chevauchent (une seule annulation).</p>
+<h2 id="modifier"><a href="#modifier" class="anchor"><span>Modifier</span></a></h2>
+<p>Sélectionnez un bloc et appuyez sur <strong>Modifier</strong> <span data-k="edit-instance" data-k-paren></span>, ou double-cliquez sur le bloc : la fenêtre adaptée à ce que vous avez sélectionné s'ouvre.</p>
+<p><img src="img/se-edit.png" alt="" width="1120" height="930"></p>
+<table>
+<thead><tr><th>Sélection</th><th>Ce que vous réglez dans la fenêtre</th></tr></thead>
+<tbody>
+<tr><td>Un bloc de dessin (animation · storyboard · image)</td><td>Le nom du dessin</td></tr>
+<tr><td>Un bloc SE</td><td>Nom (locuteur) · Type (ON · OFF · MONO) · Dialogue · Audio lié → <a href="sound-layers">Calques son (SE)</a></td></tr>
+<tr><td>Un bloc de direction</td><td>Indication (PAN, etc.) · nom · début · fin → <a href="camera-section">Caméra, direction, transition</a></td></tr>
+<tr><td>Un bloc de transition</td><td>Le type de changement (FI · FO, etc.)</td></tr>
+<tr><td>Une clé sur une piste</td><td>Le nom · la vitesse · la trajectoire · l'itinérance de la clé → <a href="effects">Effets et transformation</a></td></tr>
+<tr><td>Un calque</td><td>Le nom du calque (plusieurs à la fois)</td></tr>
+<tr><td>Un plan dans le panneau Conte</td><td>Le nom du plan</td></tr>
+</tbody></table>
+<h2 id="feuille-dexposition"><a href="#feuille-dexposition" class="anchor"><span>Feuille d'exposition</span></a></h2>
+<p>Appuyez sur <strong>⇄</strong> (Afficher en feuille d'exposition) tout à droite : la timeline devient <strong>verticale</strong> comme une feuille de temps papier (le temps va de haut en bas ; colonnes ACTION · SE · CAM depuis la gauche). Elle fait la même chose que la timeline, et les touches fléchées suivent les directions de la feuille. → <a href="shortcuts">Raccourcis</a></p>
+<h2 id="zoom"><a href="#zoom" class="anchor"><span>Zoom</span></a></h2>
+<ul><li>Faites glisser le nombre de zoom à droite vers la gauche et la droite pour changer la largeur des cases. <strong>Ajuster la timeline à la vue</strong> fait tenir tout le plan dans le panneau.</li><li>Tournez la molette en maintenant Alt pour zoomer autour du curseur (dans la feuille d'exposition et le <a href="storyboard">panneau Conte</a> aussi). Écarter ou pincer deux doigts sur la zone des images zoome aussi, autour du point entre eux (quand <strong>Glissement à 2 doigts</strong> de <a href="touch-pen">Tactile et stylet</a> est sur <strong>Écran (déplacer · zoomer · pivoter)</strong>).</li><li>Activez <a href="preferences">Préférences</a> → <strong>Display</strong> → <strong>Frame lines inside blocks</strong> : un trait vertical est tracé pour chaque image, à l'intérieur des blocs aussi.</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/fr/timeline.md" target="_blank" rel="noopener">Modifier cette page</a></p>
+</article></section>
+</main>
+<script type="application/json" id="keymap">{"default":"clipStudio","or":{"fr":"ou"},"keys":{"layer-add":{"anicel":[["Ctrl+N","⌘N"]],"clipStudio":[["Ctrl+Shift+N","⇧⌘N"]],"tvpaint":[["Ctrl+N","⌘N"]]},"frame-new-drawing":{"anicel":[["Shift+I","⇧I"]],"tvpaint":[["I","I"]]},"timeline-comma-1":{"anicel":[["1","1"]]},"timeline-comma-2":{"anicel":[["2","2"]]},"timeline-comma-3":{"anicel":[["3","3"]]},"timeline-comma-4":{"anicel":[["4","4"]]},"timeline-comma-n":{"anicel":[["5","5"]]},"edit-instance":{"anicel":[["Shift+F","⇧F"]]},"edit-cut":{"anicel":[["Ctrl+X","⌘X"]],"clipStudio":[["Ctrl+X","⌘X"],["F2","F2"]],"tvpaint":[["Ctrl+X","⌘X"]]},"edit-copy":{"anicel":[["Ctrl+C","⌘C"]],"clipStudio":[["Ctrl+C","⌘C"],["F3","F3"]],"tvpaint":[["Ctrl+C","⌘C"]]},"edit-paste-independent":{"anicel":[["Ctrl+V","⌘V"]],"clipStudio":[["Ctrl+V","⌘V"],["F4","F4"]],"tvpaint":[["Ctrl+V","⌘V"]]},"edit-paste-linked":{"anicel":[["Ctrl+B","⌘B"]],"clipStudio":[["Ctrl+B","⌘B"]],"tvpaint":[["Ctrl+B","⌘B"]]},"edit-merge":{"clipStudio":[["Alt+Shift+E","⌥⇧E"],["Ctrl+E","⌘E"]],"tvpaint":[["Alt+Shift+E","⌥⇧E"],["Ctrl+E","⌘E"]]},"edit-delete":{"anicel":[["Delete","⌦"]],"clipStudio":[["Delete","⌦"],["Shift+F5","⇧F5"]],"tvpaint":[["Delete","⌦"],["Shift+F5","⇧F5"]]}}}</script>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

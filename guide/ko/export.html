@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>출력 — Anicel 사용법</title>
+<meta name="description" content="왼쪽 위 프로젝트(폴더 아이콘) → 내보내기 에서 한 창으로 출력합니다. 이 기기에서 못 쓰는 코덱은 꺼진 채 보입니다. 이 컴퓨터의 PATH…">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/ko/export">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/export">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/export">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/export">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/export">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/export">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/export">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/export">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="출력 — Anicel 사용법">
+<meta property="og:description" content="왼쪽 위 프로젝트(폴더 아이콘) → 내보내기 에서 한 창으로 출력합니다. 이 기기에서 못 쓰는 코덱은 꺼진 채 보입니다. 이 컴퓨터의 PATH…">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/ko/export">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/export" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/export" hreflang="ko" lang="ko" class="active">한국어</a></li><li><a href="../en/export" hreflang="en" lang="en">English</a></li><li><a href="../fr/export" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/export" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/export" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="목차"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="결과 없음"><div class="input-wrap"><input type="search" aria-label="검색" placeholder="검색"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">소개</a></li><li><a href="start">처음 그려 보기</a></li><li><a href="faq">자주 묻는 것</a></li><li><a href="screen">화면과 패널</a></li><li><strong>작업 순서</strong><ul><li><a href="workflow-conte">콘티 작업</a></li><li><a href="workflow-layout">레이아웃 작업</a></li><li><a href="workflow-correction">수정 작업</a></li><li><a href="workflow-key">원화 작업</a></li></ul></li><li><strong>기능 설명</strong><ul><li><strong>그리기</strong><ul><li><a href="tools">도구</a></li><li><a href="brushes">브러시</a></li><li><a href="color">색</a></li><li><a href="canvas-view">캔버스 보기</a></li><li><a href="touch-pen">터치와 펜</a></li></ul></li><li><strong>레이어</strong><ul><li><a href="layers">레이어 한눈에</a></li><li><a href="animation-layers">애니메이션 레이어</a></li><li><a href="conte-layer">콘티 레이어</a></li><li><a href="image-layers">이미지 레이어</a></li><li><a href="folders">폴더</a></li><li><a href="adjustment-layers">조정 레이어</a></li><li><a href="attach-layers">어태치 레이어</a></li><li><a href="sound-layers">사운드(SE) 레이어</a></li><li><a href="camera-section">카메라 · 디렉션 · 트랜지션</a></li><li><a href="effects">이펙트와 변형</a></li><li><a href="layer-labels">색 라벨과 테이크</a></li><li><a href="layer-color">레이어 컬러</a></li><li><a href="onion-skin">어니언 스킨</a></li></ul></li><li><strong>타임라인과 컷</strong><ul><li><a href="timeline">타임라인</a></li><li><a href="storyboard">콘티 패널</a></li><li><a href="linked-cuts">겸용컷</a></li><li><a href="canvas-size">컷별 캔버스 크기</a></li><li><a href="playback">재생과 녹음</a></li></ul></li><li><strong>파일과 출력</strong><ul><li><a href="files">열기와 저장</a></li><li><a href="media-pool">미디어 패널과 임포트</a></li><li><a href="sheets">타임시트 · 콘티 용지 · 컷 봉투</a></li><li class="active"><a aria-current="page" href="export">출력</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#탭">탭</a></li><li><a class="section-link" href="#시퀀스동영상">시퀀스(동영상)</a></li><li><a class="section-link" href="#셀">셀</a></li><li><a class="section-link" href="#콘티-용지">콘티 용지</a></li><li><a class="section-link" href="#프리셋과-대기열">프리셋과 대기열</a></li><li><a class="section-link" href="#저장-위치">저장 위치</a></li><li><a class="section-link" href="#한-장만-빠르게">한 장만 빠르게</a></li></ul></li></ul></li><li><strong>설정</strong><ul><li><a href="settings">프로젝트 설정</a></li><li><a href="preferences">환경설정</a></li><li><a href="shortcuts">단축키</a></li><li><a href="feedback">의견 보내기</a></li></ul></li></ul></li><li><strong>개발자용</strong><ul><li><a href="fx-plugins">FX 플러그인 만들기</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="출력"><a href="#출력" class="anchor"><span>출력</span></a></h1>
+<p>왼쪽 위 <strong>프로젝트</strong>(폴더 아이콘) → <strong>내보내기</strong> 에서 한 창으로 출력합니다.</p>
+<p><img src="img/export.png" alt="" width="1568" height="835"></p>
+<h2 id="탭"><a href="#탭" class="anchor"><span>탭</span></a></h2>
+<table>
+<thead><tr><th>탭</th><th>내는 것</th></tr></thead>
+<tbody>
+<tr><td><strong>시퀀스</strong></td><td>동영상(MP4 · MOV · GIF) 또는 연번 그림</td></tr>
+<tr><td><strong>이미지</strong></td><td>지금 프레임 한 장(PNG · JPG · PSD · BMP · TGA · TIFF · WEBP)</td></tr>
+<tr><td><strong>셀 · 타임시트</strong></td><td>그림 한 장 = 파일 한 장, 그리고 타임시트 · 컷 봉투</td></tr>
+<tr><td><strong>콘티 용지</strong></td><td>콘티 용지를 PDF(벡터) 또는 PNG · JPG 로</td></tr>
+<tr><td><strong>AE 스크립트</strong></td><td>셀과, 그 셀을 After Effects 에 늘어놓는 스크립트(.jsx). 레이어 컬러도 앱에서 보이는 대로 걸립니다. 레이어 컬러를 켠 줄이나 프리 어태치가 있는 셀은 줄마다 파일 하나로 나갑니다</td></tr>
+</tbody></table>
+<h2 id="시퀀스동영상"><a href="#시퀀스동영상" class="anchor"><span>시퀀스(동영상)</span></a></h2>
+<table>
+<thead><tr><th>항목</th><th>내용</th></tr></thead>
+<tbody>
+<tr><td>이름</td><td>파일 이름(연번 그림은 이름 규칙)</td></tr>
+<tr><td>형식</td><td>연번 그림 · <strong>MP4</strong>(H.264 · H.265) · <strong>MOV</strong>(H.264 · ProRes Proxy · LT · 422 · HQ · 4444) · <strong>GIF</strong>(소리 없음)</td></tr>
+<tr><td>코덱 설정</td><td>비트레이트 · 품질 · 채널 · 배경(흰색 / 검정 등)</td></tr>
+<tr><td>범위</td><td><strong>컷</strong>(지금 컷) / <strong>프로젝트</strong>(모든 컷)</td></tr>
+<tr><td>크기</td><td><strong>카메라</strong>(카메라 틀) / <strong>캔버스</strong> / <strong>캔버스(컷마다)</strong></td></tr>
+<tr><td>오디오</td><td><strong>SE 믹스를 영상에 먹싱</strong> — SE 줄의 소리를 함께 넣기(음소거한 줄은 빠짐)</td></tr>
+<tr><td>옵션 · 레이어 FX</td><td>FX 켬 / 기본만 켬 / FX 끔</td></tr>
+<tr><td>IN / OUT</td><td>미리보기에서 낼 구간</td></tr>
+</tbody></table>
+<ul><li>이 기기에서 못 쓰는 코덱은 꺼진 채 보입니다. 이 컴퓨터의 PATH 에 <strong>FFmpeg</strong> 가 있으면 그것으로 낼 수 있습니다.</li><li>출력하는 동안에는 창의 설정이 잠기고 <strong>취소</strong> 만 누를 수 있습니다. 취소해도 그때까지의 영상은 남깁니다.</li></ul>
+<h2 id="셀"><a href="#셀" class="anchor"><span>셀</span></a></h2>
+<p>그림 한 장을 파일 한 장으로 냅니다. 타임시트와 컷 봉투도 여기서 냅니다.</p>
+<p><img src="img/export-cels.png" alt="" width="1568" height="835"></p>
+<table>
+<thead><tr><th>항목</th><th>내용</th></tr></thead>
+<tbody>
+<tr><td>셀 형식</td><td>PNG · JPG …</td></tr>
+<tr><td>타임시트 형식</td><td>PNG · JPG · XDTS · TDTS. XDTS 는 컷마다 원화(ACTION 란) · 동화(CELL 란) 두 파일로 나오고, <strong>대상</strong> 의 <strong>원화</strong> · <strong>동화</strong> 로 낼 파일을 고릅니다(처음엔 둘 다). TDTS 는 둘을 파일 하나에 담습니다. <strong>기존 파일에 탭으로</strong> 를 고르면 받은 TDTS 의 같은 컷 시트에 새 탭으로 넣고, 새 파일로 저장합니다</td></tr>
+<tr><td>컷 봉투 형식</td><td>이미지: PNG · JPG … / 용지: <strong>컷 크기</strong> · <strong>실측 용지</strong></td></tr>
+<tr><td>동영상 형식 · 크기</td><td>컷마다 동영상 한 편: MP4 · MOV · GIF(시퀀스 탭과 같은 코덱) / <strong>카메라</strong>(처음 값) · <strong>캔버스</strong></td></tr>
+<tr><td>셀 크기</td><td><strong>카메라</strong> · <strong>캔버스</strong>(처음 값)</td></tr>
+<tr><td>내보낼 종류</td><td>셀 · 콘티 · 미술 · 디렉션 · 타임시트 · 컷 봉투 · 동영상</td></tr>
+<tr><td>라벨</td><td><a href="layer-labels">색 라벨</a>과 테이크(최신 / 테이크 n)로 고르기 — 예: 원화의 최신 테이크만</td></tr>
+<tr><td>적용 · 용지</td><td>켜져 있으면(처음 값) 라벨의 단계와 맞는 <a href="layer-labels">용지</a> 줄을 모든 셀 밑에 깝니다 — 원화면 용지-원화, 레이아웃이면 용지-레이아웃, 작화감독이면 용지-작화감독. 맞는 용지 줄이 없으면 아무것도 깔지 않고, 용지 줄 자체는 셀로 나가지 않습니다</td></tr>
+<tr><td>레이어</td><td><strong>기준</strong>(본 레이어) · <strong>어태치</strong> · <strong>시트만</strong>(타임시트에 올린 줄) · 커스텀</td></tr>
+<tr><td>이름 규칙</td><td>폴더 생성(프로젝트 / 컷 / 레이어) · 접두사 · 자릿수 · 접미사(직접 적거나 <strong>공정 라벨</strong> — 수정마다 제 글자: LO 는 <code>A1.png</code>, LO 의 연출 수정은 <code>A1e.png</code>)</td></tr>
+<tr><td>범위</td><td>컷을 골라서(컷 격자에서 켜고 끄기)</td></tr>
+<tr><td>옵션 · 레이어 FX</td><td>FX 켬 / 기본만 켬 / FX 끔</td></tr>
+</tbody></table>
+<ul><li>미리보기 아래 목록에서 줄마다, 그림마다 끄고 켭니다.</li><li>목록 위 띠에서 그림에 디렉션 · 카메라 경로 · 가이드를 겹쳐 냅니다.</li><li>파일 이름은 레이어 이름과 그림 번호입니다(예: <code>A1.png</code>).</li><li><a href="attach-layers">어태치 레이어</a>는 본 레이어와 합쳐진 한 장으로 나옵니다.</li><li><strong>미술</strong>(북) 줄은 레이아웃 · 러프원화 라벨에서 미술 레이아웃으로, 작화감독 라벨에서 미술 작화감독으로만 나갑니다. 원화 · 동화 라벨로는 나가지 않습니다.</li><li><a href="linked-cuts">겸용컷</a>은 한 컷으로 다룹니다. 타임시트는 이어진 컷마다 나옵니다.</li></ul>
+<h2 id="콘티-용지"><a href="#콘티-용지" class="anchor"><span>콘티 용지</span></a></h2>
+<ul><li><strong>벡터 PDF</strong>: 글자 · 선이 확대해도 깨지지 않는 PDF. 인쇄 · 배포용.</li><li><strong>페이지 이미지</strong>: 페이지마다 PNG · JPG.</li></ul>
+<h2 id="프리셋과-대기열"><a href="#프리셋과-대기열" class="anchor"><span>프리셋과 대기열</span></a></h2>
+<ul><li><strong>프리셋</strong>: 창 옆의 프리셋 서랍에서 <strong>+ 현재 설정 저장</strong> 으로 지금 설정을 이름 붙여 두고, 다음에 눌러 불러옵니다.</li><li><strong>대기열</strong>: <strong>큐에 추가</strong> 로 설정을 여러 개 쌓아 두고, <strong>렌더 대기열</strong> 서랍에서 <strong>모두 렌더</strong> 로 한 번에 냅니다(예: 컷 영상 + 셀 + 타임시트).</li></ul>
+<h2 id="저장-위치"><a href="#저장-위치" class="anchor"><span>저장 위치</span></a></h2>
+<p>저장할 곳은 <strong>[내보내기]</strong> 를 누를 때 묻습니다. 어떤 창이 언제 뜨는지는 <strong>기기</strong> 와 <strong>나오는 파일 수</strong> 가 정합니다. [내보내기] 왼쪽의 한 줄이 지금 설정으로 낼 때의 순서입니다: 「위치를 지정하고 출력합니다」 / 「출력한 후 위치를 지정합니다」. iPad · iPhone 에서 여러 장 · 폴더를 낼 때는 「위치를 지정하고 출력합니다 · 구글 드라이브로는 출력할 수 없습니다」입니다.</p>
+<table>
+<thead><tr><th>기기</th><th>파일 한 장<br>(이미지 · 동영상 · 콘티 PDF …)</th><th>여러 장 · 폴더<br>(셀 · 연번 · 콘티 페이지 이미지 …)</th></tr></thead>
+<tbody>
+<tr><td><strong>Windows · Mac · Linux</strong></td><td>먼저 <strong>파일 저장 창</strong> → 출력</td><td>먼저 <strong>폴더 창</strong> → 출력</td></tr>
+<tr><td><strong>iPad · iPhone</strong></td><td>출력 → 끝나면 <strong>내보내기 창</strong></td><td>먼저 <strong>폴더 창</strong> → 출력</td></tr>
+<tr><td><strong>Android</strong></td><td>출력 → 끝나면 <strong>파일 저장 창</strong></td><td>먼저 <strong>폴더 창</strong> → 출력</td></tr>
+</tbody></table>
+<ul><li><strong>폴더 창</strong> 은 파일이 아니라 폴더 하나를 고르는 OS 의 창입니다.</li><li>이름 규칙이 컷 · 레이어마다 폴더를 만들면 한 장이어도 「여러 장 · 폴더」 쪽입니다.</li><li>끝난 뒤 뜨는 창을 취소하면 결과물을 버리지 않고 <strong>[다시 고르기] · [버리기]</strong> 를 묻습니다.</li><li><strong>큐</strong>: 먼저 묻는 설정은 <strong>큐에 추가</strong> 할 때 묻고, 끝난 뒤 묻는 설정(iPad · iPhone · Android 의 파일 한 장)은 <strong>모두 렌더</strong> 가 다 끝난 뒤 한 번에 묻습니다.</li></ul>
+<h3 id="google-드라이브에-바로-내기"><a href="#google-드라이브에-바로-내기" class="anchor"><span>Google 드라이브에 바로 내기</span></a></h3>
+<table>
+<thead><tr><th>기기</th><th>파일 한 장</th><th>여러 장 · 폴더</th></tr></thead>
+<tbody>
+<tr><td><strong>Windows · Mac</strong></td><td>됩니다 — Google Drive 데스크톱 앱이 PC 에 만든 드라이브 폴더를 창에서 고릅니다(Windows 는 보통 <strong>G:</strong> 드라이브)</td><td>됩니다 — 같은 폴더</td></tr>
+<tr><td><strong>Linux</strong></td><td>동기화 도구가 만든 드라이브 폴더를 고릅니다</td><td>같음</td></tr>
+<tr><td><strong>iPad · iPhone</strong></td><td>됩니다 — 내보내기 창에서 드라이브</td><td><strong>안 됩니다</strong> — 폴더 창에서 드라이브를 고를 수 없습니다. iCloud Drive · Dropbox 나 이 기기의 폴더에 내세요</td></tr>
+<tr><td><strong>Android</strong></td><td>됩니다 — 파일 저장 창에서 드라이브</td><td>됩니다 — 폴더 창에서 내 드라이브 안의 폴더를 고릅니다(내 드라이브 맨 위는 창이 막습니다)</td></tr>
+</tbody></table>
+<h2 id="한-장만-빠르게"><a href="#한-장만-빠르게" class="anchor"><span>한 장만 빠르게</span></a></h2>
+<p>지금 프레임 한 장은 <strong>프로젝트</strong> → <strong>다른 이름으로 저장</strong> → <strong>PNG · JPG …</strong> 로도 남길 수 있습니다. → <a href="files">열기와 저장</a></p>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/ko/export.md" target="_blank" rel="noopener">이 페이지 편집</a></p>
+</article></section>
+</main>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

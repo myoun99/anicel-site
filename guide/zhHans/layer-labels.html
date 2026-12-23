@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>颜色标签与镜次 — Anicel 使用指南</title>
+<meta name="description" content="给每个图层指定 工序（分镜 · 设计稿 · 原画 · 中割 …），它的行和块就会染上该工序的颜色。在时间轴上一眼就能看出每张画稿处在哪一步。 按行最左边的 颜色标签 格子，选择工序。">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/zhHans/layer-labels">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/layer-labels">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/layer-labels">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/layer-labels">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/layer-labels">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/layer-labels">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/layer-labels">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/layer-labels">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="颜色标签与镜次 — Anicel 使用指南">
+<meta property="og:description" content="给每个图层指定 工序（分镜 · 设计稿 · 原画 · 中割 …），它的行和块就会染上该工序的颜色。在时间轴上一眼就能看出每张画稿处在哪一步。 按行最左边的 颜色标签 格子，选择工序。">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/zhHans/layer-labels">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/layer-labels" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/layer-labels" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/layer-labels" hreflang="en" lang="en">English</a></li><li><a href="../fr/layer-labels" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/layer-labels" hreflang="zh-Hans" lang="zh-Hans" class="active">简体中文</a></li><li><a href="../zhHant/layer-labels" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目录"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="未找到结果"><div class="input-wrap"><input type="search" aria-label="搜索" placeholder="搜索"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">简介</a></li><li><a href="start">快速上手</a></li><li><a href="faq">常见问题</a></li><li><a href="screen">界面与面板</a></li><li><strong>工作流程</strong><ul><li><a href="workflow-conte">分镜工作</a></li><li><a href="workflow-layout">设计稿工作</a></li><li><a href="workflow-correction">修正工作</a></li><li><a href="workflow-key">原画工作</a></li></ul></li><li><strong>功能说明</strong><ul><li><strong>绘画</strong><ul><li><a href="tools">工具</a></li><li><a href="brushes">画笔</a></li><li><a href="color">颜色</a></li><li><a href="canvas-view">画布视图</a></li><li><a href="touch-pen">触摸与笔</a></li></ul></li><li><strong>图层</strong><ul><li><a href="layers">图层一览</a></li><li><a href="animation-layers">动画图层</a></li><li><a href="conte-layer">分镜图层</a></li><li><a href="image-layers">图像图层</a></li><li><a href="folders">文件夹</a></li><li><a href="adjustment-layers">调整图层</a></li><li><a href="attach-layers">附属图层</a></li><li><a href="sound-layers">声音（SE）图层</a></li><li><a href="camera-section">Camera · Direction · Transition</a></li><li><a href="effects">效果与变换</a></li><li class="active"><a aria-current="page" href="layer-labels">颜色标签与镜次</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#添加标签">添加标签</a></li><li><a class="section-link" href="#镜头标签">镜头标签</a></li><li><a class="section-link" href="#镜次">镜次</a></li><li><a class="section-link" href="#标签的用处">标签的用处</a></li></ul></li><li><a href="layer-color">图层颜色</a></li><li><a href="onion-skin">洋葱皮</a></li></ul></li><li><strong>时间轴与镜头</strong><ul><li><a href="timeline">时间轴</a></li><li><a href="storyboard">分镜面板</a></li><li><a href="linked-cuts">链接镜头</a></li><li><a href="canvas-size">各镜头的画布尺寸</a></li><li><a href="playback">播放与录音</a></li></ul></li><li><strong>文件与导出</strong><ul><li><a href="files">打开与保存</a></li><li><a href="media-pool">媒体面板与导入</a></li><li><a href="sheets">摄影表 · 分镜用纸 · 卡袋</a></li><li><a href="export">导出</a></li></ul></li><li><strong>设置</strong><ul><li><a href="settings">项目设置</a></li><li><a href="preferences">偏好设置</a></li><li><a href="shortcuts">快捷键</a></li><li><a href="feedback">发送反馈</a></li></ul></li></ul></li><li><strong>开发者</strong><ul><li><a href="fx-plugins">制作 FX 插件</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="颜色标签与镜次"><a href="#颜色标签与镜次" class="anchor"><span>颜色标签与镜次</span></a></h1>
+<p>给每个图层指定 <strong>工序</strong>（分镜 · 设计稿 · 原画 · 中割 …），它的行和块就会染上该工序的颜色。在时间轴上一眼就能看出每张画稿处在哪一步。</p>
+<p><img src="img/labels.png" alt="" width="1640" height="768"></p>
+<h2 id="添加标签"><a href="#添加标签" class="anchor"><span>添加标签</span></a></h2>
+<p>按行最左边的 <strong>颜色标签</strong> 格子，选择工序。</p>
+<table>
+<thead><tr><th>工序</th><th>标签上显示</th><th>可选的修改</th></tr></thead>
+<tbody>
+<tr><td>用纸</td><td>用纸</td><td>它是哪个工序或哪项修改的用纸 — 所有工序（从 LO 起），然后是所有修改</td></tr>
+<tr><td>分镜</td><td>分镜</td><td>导演 · 总导演</td></tr>
+<tr><td>美术</td><td>美术</td><td>演出 · 作画监督 · 总作画监督 · 导演 · 总导演 · 动作作画监督</td></tr>
+<tr><td>设计稿</td><td>LO</td><td>〃</td></tr>
+<tr><td>粗原画</td><td>粗原</td><td>〃</td></tr>
+<tr><td>原画</td><td>原画</td><td>〃</td></tr>
+<tr><td>中割</td><td>中割</td><td>上面六项 + <strong>中割检查</strong></td></tr>
+<tr><td>上色</td><td>上色</td><td>上面六项 + <strong>赛璐珞检查</strong></td></tr>
+</tbody></table>
+<ul><li>选择工序后，旁边会展开它的 <strong>素材</strong>（该工序的工作稿）和 <strong>修改</strong> 各步骤。标签上把两者合在一起显示，如“LO作监”。</li><li>用 <strong>无标记</strong> 清除。</li><li>新图层按种类自带标签：动画 = 设计稿素材，分镜 = 分镜素材，图像 = 美术LO。</li><li><a href="attach-layers">附属图层</a> 继承主图层的标签。</li></ul>
+<h2 id="镜头标签"><a href="#镜头标签" class="anchor"><span>镜头标签</span></a></h2>
+<p>也可以给整个镜头加标签：时间轴顶部的 <strong>镜头</strong> 胶囊菜单 → <strong>图层标记</strong>。<a href="linked-cuts">链接镜头</a> 共用同一个标签。</p>
+<h2 id="镜次"><a href="#镜次" class="anchor"><span>镜次</span></a></h2>
+<p>标签右边的格子是 <strong>镜次</strong>（T1–T9，一开始是 T1）。重画同一道工序时，把数字加一。</p>
+<h2 id="标签的用处"><a href="#标签的用处" class="anchor"><span>标签的用处</span></a></h2>
+<ul><li><strong>按颜色独奏</strong>：轨道头表头行的颜色标签格子 → 只保留所选工序的行（用 <strong>清除标记筛选</strong> 取消）。</li><li><strong>按镜次独奏</strong>：轨道头表头行的镜次格子 → 只保留所选镜次的行（用 <strong>清除镜次独奏</strong> 取消）。</li><li><strong>导出</strong>：在 <a href="export">导出</a> → <strong>赛璐珞 · 摄影表</strong> 里，按标签和镜次选择要导出的行（最新 / 镜次 n）。</li><li><strong>人员设置</strong>：在 <strong>设置</strong> → <strong>作品设置</strong> 以及镜头的 <strong>镜头人员</strong> 里，写下每道工序的负责人。→ <a href="sheets">摄影表 · 分镜用纸 · 卡袋</a></li><li><strong>颜色标签设置</strong>：标签列表最上方的设置按钮。按作品设置工序和修改的 <strong>缩写</strong>（每种语言各自设置），以及每种修改加在文件名上的 <strong>后缀</strong>。后缀可以用逗号写多个：导入时都能识别，导出时加上第一个。可以用文件（<code>.anipreset</code>）交换。</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/zhHans/layer-labels.md" target="_blank" rel="noopener">编辑此页</a></p>
+</article></section>
+</main>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

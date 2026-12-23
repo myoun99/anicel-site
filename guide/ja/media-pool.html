@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>メディアパネルとインポート — Anicel 使い方</title>
+<meta name="description" content="メディアパネル(メディアプール)は、プロジェクトに取り込んだ画像・音・映像・PDF を集めておく場所で、インポート画面 は、ファイルを取り込むときにどこにどう入れるかを決める画面です。">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/ja/media-pool">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/media-pool">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/media-pool">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/media-pool">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/media-pool">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/media-pool">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/media-pool">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/media-pool">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="メディアパネルとインポート — Anicel 使い方">
+<meta property="og:description" content="メディアパネル(メディアプール)は、プロジェクトに取り込んだ画像・音・映像・PDF を集めておく場所で、インポート画面 は、ファイルを取り込むときにどこにどう入れるかを決める画面です。">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/ja/media-pool">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/media-pool" hreflang="ja" lang="ja" class="active">日本語</a></li><li><a href="../ko/media-pool" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/media-pool" hreflang="en" lang="en">English</a></li><li><a href="../fr/media-pool" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/media-pool" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/media-pool" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目次"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="見つかりません"><div class="input-wrap"><input type="search" aria-label="検索" placeholder="検索"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">Anicel について</a></li><li><a href="start">はじめて描いてみる</a></li><li><a href="faq">よくある質問</a></li><li><a href="screen">画面とパネル</a></li><li><strong>作業の流れ</strong><ul><li><a href="workflow-conte">絵コンテ作業</a></li><li><a href="workflow-layout">レイアウト作業</a></li><li><a href="workflow-correction">修正作業</a></li><li><a href="workflow-key">原画作業</a></li></ul></li><li><strong>機能の説明</strong><ul><li><strong>描く</strong><ul><li><a href="tools">ツール</a></li><li><a href="brushes">ブラシ</a></li><li><a href="color">色</a></li><li><a href="canvas-view">カンバスの表示</a></li><li><a href="touch-pen">タッチとペン</a></li></ul></li><li><strong>レイヤー</strong><ul><li><a href="layers">レイヤーの概要</a></li><li><a href="animation-layers">アニメーションレイヤー</a></li><li><a href="conte-layer">絵コンテレイヤー</a></li><li><a href="image-layers">画像レイヤー</a></li><li><a href="folders">フォルダー</a></li><li><a href="adjustment-layers">調整レイヤー</a></li><li><a href="attach-layers">アタッチレイヤー</a></li><li><a href="sound-layers">サウンド(SE)レイヤー</a></li><li><a href="camera-section">カメラ・ディレクション・トランジション</a></li><li><a href="effects">エフェクトとトランスフォーム</a></li><li><a href="layer-labels">カラーラベルとテイク</a></li><li><a href="layer-color">レイヤーカラー</a></li><li><a href="onion-skin">オニオンスキン</a></li></ul></li><li><strong>タイムラインとカット</strong><ul><li><a href="timeline">タイムライン</a></li><li><a href="storyboard">コンテパネル</a></li><li><a href="linked-cuts">兼用カット</a></li><li><a href="canvas-size">カットごとのカンバスサイズ</a></li><li><a href="playback">再生と録音</a></li></ul></li><li><strong>ファイルと書き出し</strong><ul><li><a href="files">開く・保存</a></li><li class="active"><a aria-current="page" href="media-pool">メディアパネルとインポート</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#インポート画面">インポート画面</a></li><li><a class="section-link" href="#digital-sheet">デジタルタイムシート</a></li><li><a class="section-link" href="#メディアパネル">メディアパネル</a></li><li><a class="section-link" href="#リンクしたファイルが見つからないとき">リンクしたファイルが見つからないとき</a></li><li><a class="section-link" href="#ビューアに書き込む">ビューアに書き込む</a></li></ul></li><li><a href="sheets">タイムシート・コンテ用紙・カット袋</a></li><li><a href="export">書き出し</a></li></ul></li><li><strong>設定</strong><ul><li><a href="settings">プロジェクト設定</a></li><li><a href="preferences">環境設定</a></li><li><a href="shortcuts">ショートカット</a></li><li><a href="feedback">フィードバックを送る</a></li></ul></li></ul></li><li><strong>開発者向け</strong><ul><li><a href="fx-plugins">FX プラグインを作る</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="メディアパネルとインポート"><a href="#メディアパネルとインポート" class="anchor"><span>メディアパネルとインポート</span></a></h1>
+<p><strong>メディアパネル</strong>(メディアプール)は、プロジェクトに取り込んだ画像・音・映像・PDF を集めておく場所で、<strong>インポート画面</strong> は、ファイルを取り込むときにどこにどう入れるかを決める画面です。</p>
+<h2 id="インポート画面"><a href="#インポート画面" class="anchor"><span>インポート画面</span></a></h2>
+<p>ファイルをウィンドウにドラッグ&amp;ドロップするか、<strong>プロジェクト</strong> → <strong>ファイルを開く</strong> / <strong>フォルダを開く</strong>、またはメディアパネルの <strong>＋</strong>(インポート)で開きます。</p>
+<ul><li>画面の左下の <strong>ファイルを追加</strong>・<strong>フォルダを追加</strong> で、開いている画面に行を足します。フォルダーは、中のファイルをまとめて選んだのと同じように入ります。</li><li>ファイルひとつが1行です。列:名前・更新日時・サイズ・解像度、それに行ごとに決めるもの:</li></ul>
+<table>
+<thead><tr><th>列</th><th>選ぶもの</th></tr></thead>
+<tbody>
+<tr><td><strong>配置先</strong></td><td>新規レイヤー・新規カット・新規プロジェクト・SE行・メディア(パネルに登録だけ)・除外・「行 · nコマ目」(すでにある行のそのコマ)</td></tr>
+<tr><td><strong>ラスタライズ</strong></td><td>オン(カンバスの絵として焼き込む) / オフ(ファイルを指す<a href="image-layers">参照の画像</a>)</td></tr>
+<tr><td><strong>ファイル</strong></td><td><strong>埋め込み</strong>(プロジェクトファイルの中に入れる) / <strong>リンク</strong>(外のファイルを指す)</td></tr>
+<tr><td><strong>フィット</strong></td><td>原寸・比率を保って伸ばす・比率を無視して伸ばす</td></tr>
+<tr><td><strong>オプション</strong></td><td>PSD:レイヤーを保持 / レイヤーを統合・動画:絵 + 音 / 絵のみ / 音のみ</td></tr>
+<tr><td>名前の左の<a href="layer-labels">カラーラベル</a></td><td>レイヤーとして入る行のラベル。タイムラインと同じように押して選びます。最初の値はフォルダー名の工程とファイル名の修正の印で決まり(<code>_BG</code>・<code>_BOOK</code> は美術LO)、それ以外は <strong>ラベルなし</strong> です。音・メディアのようにレイヤーができない行ではオフになっています</td></tr>
+</tbody></table>
+<ul><li>右のプレビューで、動画・連番画像の <strong>IN / OUT</strong>(使う範囲)を決めます。連番でまとまった行は、名前の欄に「B1–B5（5枚）」のように範囲が出ます。</li><li>問題があると、下に <strong>警告 n 件</strong> が出ます(例:PSD のロックのように、取り込めなかったもの)。</li><li>動画のフレームレートがプロジェクトと違うときは、どちらに合わせるかをたずねます:プロジェクトのまま / 動画をプロジェクトに合わせる / プロジェクトを動画に合わせる(音のタイミングは維持)。</li><li>画像が1枚の行は画像レイヤー、複数枚ならアニメーションレイヤーに決まり、行の種類の欄で変えられます。</li></ul>
+<h2 id="digital-sheet"><a href="#digital-sheet" class="anchor"><span>デジタルタイムシート</span></a></h2>
+<blockquote><p>バージョン 1.0.1 から使えます。</p></blockquote>
+<p><img src="img/import-sheet.png" alt="" width="1568" height="801"></p>
+<p><strong>XDTS</strong>・<strong>TDTS</strong> を開くとシートごとに1行が立ち、タイムラインがシートどおりになります。絵といっしょに開いても、シートだけ開いても同じです。</p>
+<ul><li>合わせるもの: 絵の長さ・カットの長さ・カット番号・セリフと効果音・カメラ指示とカメラの動き。</li><li>シートの列は同じ名前のレイヤーに置かれます。絵といっしょに開けば、その絵に置かれます。</li><li><strong>配置先</strong>: <strong>現在のカット</strong>・<strong>新規カット</strong>・シートの番号と同じ名前のカット。</li><li><strong>オプション</strong>: シートにないレイヤーがあるとき — <strong>他のレイヤーはそのまま</strong>・<strong>他のレイヤーを非表示</strong>・<strong>他のレイヤーを削除</strong>。</li></ul>
+<h3 id="シートだけを開いてタイミングを合わせる"><a href="#シートだけを開いてタイミングを合わせる" class="anchor"><span>シートだけを開いてタイミングを合わせる</span></a></h3>
+<p>絵がすでにあるカットでも使えます。<strong>ファイルを開く</strong> でシートをひとつだけ開くか、アプリにドロップして、<strong>配置先</strong> を <strong>現在のカット</strong> にしたままインポートします。</p>
+<p><img src="img/sheet-timed.png" alt="" width="2376" height="608"></p>
+<ul><li>絵はそのままで、配置・カットの長さ・セリフ・カメラがシートどおりに変わります。</li><li>シートのセルは同じ名前のフレームに置かれます。シートに出てこないフレームも消えません。</li><li>取り消し一回で、開く前に戻ります。</li></ul>
+<h2 id="メディアパネル"><a href="#メディアパネル" class="anchor"><span>メディアパネル</span></a></h2>
+<p><img src="img/media-pool.png" alt="" width="656" height="232"></p>
+<p>画面右のバーの <strong>メディア</strong> ボタンで開きます。</p>
+<ul><li>行ごとに <strong>プロジェクト内 / リンク</strong> の表示と、使用中の表示が見えます。使用中の表示を押すと、<strong>使用箇所</strong> の一覧と <strong>プリセットに同期</strong> のある画面が開きます。</li><li><strong>配置</strong>:行の <strong>⋮ → 配置</strong>、または行をドラッグしてタイムライン・カンバス・<a href="storyboard">コンテパネル</a>・ビューアに置きます。画像を<a href="sheets">タイムシート・コンテ用紙</a>のコマに置くと、写真として入ります。</li><li>パネルの上の行のボタン:<strong>プリセット表示</strong>(オン・オフ)・<strong>アイコン表示</strong> / <strong>リスト表示</strong>。</li><li><strong>⋮</strong> メニュー:ビューアで開く・サブビューアで開く・配置・配置プリセット・名前を変更・再リンク・プロジェクトファイルに取り込む・WAVで書き出す(音)・メディアを削除。</li><li>使用中のメディアを消すと、配置したものもいっしょに消えることを先にたずねます。</li></ul>
+<h2 id="リンクしたファイルが見つからないとき"><a href="#リンクしたファイルが見つからないとき" class="anchor"><span>リンクしたファイルが見つからないとき</span></a></h2>
+<p>リンクにした元のファイルが移動・削除されると、パネルの上に <strong>見つからないファイル n 個</strong> が出ます。</p>
+<ul><li><strong>フォルダーから探す</strong>:ファイルの移った先のフォルダーを選ぶと、その中を探していくつ見つかったかを知らせ、再リンクするかをたずねます。</li><li>ひとつずつなら、行の <strong>⋮ → 再リンク</strong>。</li><li>別の機器に移すプロジェクトは、<strong>プロジェクトファイルに取り込む</strong> で元のファイルを入れておくと安全です。</li></ul>
+<h2 id="ビューアに書き込む"><a href="#ビューアに書き込む" class="anchor"><span>ビューアに書き込む</span></a></h2>
+<p>ビューア上部の <strong>ブラシを許可</strong> をオンにすると、埋め込んだ画像・動画・PDF のページの上に直接書き込めます。</p>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/ja/media-pool.md" target="_blank" rel="noopener">このページを編集</a></p>
+</article></section>
+</main>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

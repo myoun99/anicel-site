@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Making FX plugins — Anicel Guide</title>
+<meta name="description" content="You can write effects of your own and add them to Anicel. A plugin is one compute shader in WGSL (plugin.wgsl) and what it says of itself…">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/en/fx-plugins">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/fx-plugins">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/fx-plugins">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/fx-plugins">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/fx-plugins">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/fx-plugins">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/fx-plugins">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/fx-plugins">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="Making FX plugins — Anicel Guide">
+<meta property="og:description" content="You can write effects of your own and add them to Anicel. A plugin is one compute shader in WGSL (plugin.wgsl) and what it says of itself…">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/en/fx-plugins">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/fx-plugins" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/fx-plugins" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/fx-plugins" hreflang="en" lang="en" class="active">English</a></li><li><a href="../fr/fx-plugins" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/fx-plugins" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/fx-plugins" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="Contents"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="No results"><div class="input-wrap"><input type="search" aria-label="Search" placeholder="Search"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">About Anicel</a></li><li><a href="start">Getting started</a></li><li><a href="faq">FAQ</a></li><li><a href="screen">Screen and panels</a></li><li><strong>Workflows</strong><ul><li><a href="workflow-conte">Storyboard</a></li><li><a href="workflow-layout">Layout</a></li><li><a href="workflow-correction">Corrections</a></li><li><a href="workflow-key">Key animation</a></li></ul></li><li><strong>Features</strong><ul><li><strong>Drawing</strong><ul><li><a href="tools">Tools</a></li><li><a href="brushes">Brushes</a></li><li><a href="color">Color</a></li><li><a href="canvas-view">Canvas view</a></li><li><a href="touch-pen">Touch and pen</a></li></ul></li><li><strong>Layers</strong><ul><li><a href="layers">Layers at a glance</a></li><li><a href="animation-layers">Animation layers</a></li><li><a href="conte-layer">Storyboard layer</a></li><li><a href="image-layers">Image layers</a></li><li><a href="folders">Folders</a></li><li><a href="adjustment-layers">Adjustment layers</a></li><li><a href="attach-layers">Attach layers</a></li><li><a href="sound-layers">Sound (SE) layers</a></li><li><a href="camera-section">Camera, direction, transition</a></li><li><a href="effects">Effects and transform</a></li><li><a href="layer-labels">Color labels and takes</a></li><li><a href="layer-color">Layer color</a></li><li><a href="onion-skin">Onion skin</a></li></ul></li><li><strong>Timeline and cuts</strong><ul><li><a href="timeline">Timeline</a></li><li><a href="storyboard">Conte panel</a></li><li><a href="linked-cuts">Linked cuts</a></li><li><a href="canvas-size">Canvas size per cut</a></li><li><a href="playback">Playback and recording</a></li></ul></li><li><strong>Files and export</strong><ul><li><a href="files">Opening and saving</a></li><li><a href="media-pool">Media panel and import</a></li><li><a href="sheets">Timesheet, conte sheet, cut envelope</a></li><li><a href="export">Export</a></li></ul></li><li><strong>Settings</strong><ul><li><a href="settings">Project settings</a></li><li><a href="preferences">Preferences</a></li><li><a href="shortcuts">Shortcuts</a></li><li><a href="feedback">Send Feedback</a></li></ul></li></ul></li><li><strong>For developers</strong><ul><li class="active"><a aria-current="page" href="fx-plugins">Making FX plugins</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#the-sdk">The SDK</a></li><li><a class="section-link" href="#steps">Steps</a></li><li><a class="section-link" href="#spec-version">Spec version</a></li></ul></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="making-fx-plugins"><a href="#making-fx-plugins" class="anchor"><span>Making FX plugins</span></a></h1>
+<p>You can write effects of your own and add them to Anicel. A plugin is one compute shader in WGSL (<code>plugin.wgsl</code>) and what it says of itself (<code>plugin.json</code>), packed into an <code>.anifx</code>. Anicel runs it on the GPU of every device, in integers alone, so Windows, Mac, Linux, Android, iPad and iPhone draw the same picture.</p>
+<h2 id="the-sdk"><a href="#the-sdk" class="anchor"><span>The SDK</span></a></h2>
+<table>
+<thead><tr><th></th><th></th></tr></thead>
+<tbody>
+<tr><td>Source</td><td><a href="https://github.com/myoun99/anicel-fx-sdk" target="_blank" rel="noopener">github.com/myoun99/anicel-fx-sdk</a> (MIT)</td></tr>
+<tr><td>Download</td><td><a href="https://github.com/myoun99/anicel-fx-sdk/archive/refs/tags/v2.4.0.zip" target="_blank" rel="noopener">anicel-fx-sdk-2.4.0.zip</a> — the one today's Anicel reads</td></tr>
+</tbody></table>
+<ul><li>The <strong><code>anicel-fx</code></strong> command (<code>check</code>, <code>pack</code>). It checks a shader with the same source Anicel checks with, so it refuses what Anicel refuses, in the same words.</li><li>Seven examples — Invert, Shadow, Box blur, Fill from a layer, Iris, Blink and Shared box blur. Between them they call every function Anicel gives and read every kind of value. Copy an example's folder to start your own.</li><li>How to write one (the functions Anicel gives, the shape of the values, the rules) is in the SDK's README; the spec in full is <code>fx_wgsl</code>'s documentation.</li></ul>
+<h2 id="steps"><a href="#steps" class="anchor"><span>Steps</span></a></h2>
+<ol><li>Install Rust 1.88 or later (<a href="https://rustup.rs" target="_blank" rel="noopener">rustup</a>).</li><li>In the folder you unzipped, install the command.</li></ol>
+<pre data-lang="sh"><code class="lang-sh">cargo install --path anicel_fx</code></pre>
+<ol start="3"><li>Check and pack.</li></ol>
+<pre data-lang="sh"><code class="lang-sh">anicel-fx check anicel_fx/examples/shadow
+anicel-fx pack anicel_fx/examples/shadow</code></pre>
+<p>That writes <code>shadow.anifx</code>.</p>
+<ol start="4"><li>Open it in Anicel and the <strong>Install FX plugin</strong> window appears — <a href="effects">Effects and transform</a>.</li></ol>
+<h2 id="spec-version"><a href="#spec-version" class="anchor"><span>Spec version</span></a></h2>
+<p>This SDK is spec 2. A plugin that calls <code>anicel_spends</code> is read from Anicel 1.0.1 on, one that does not from 1.0.0 on. <code>anicel-fx check</code> tells you the first Anicel that reads yours.</p>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/en/fx-plugins.md" target="_blank" rel="noopener">Edit this page</a></p>
+</article></section>
+</main>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

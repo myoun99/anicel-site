@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>エフェクトとトランスフォーム — Anicel 使い方</title>
+<meta name="description" content="レイヤーの行の ▸ を押すと、そのレイヤーの レーン が開きます。レーンひとつが値ひとつで、レーンに キー(◆)を置くと、その値が時間に合わせて変わります。…">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/ja/effects">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/effects">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/effects">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/effects">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/effects">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/effects">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/effects">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/effects">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="エフェクトとトランスフォーム — Anicel 使い方">
+<meta property="og:description" content="レイヤーの行の ▸ を押すと、そのレイヤーの レーン が開きます。レーンひとつが値ひとつで、レーンに キー(◆)を置くと、その値が時間に合わせて変わります。…">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/ja/effects">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/effects" hreflang="ja" lang="ja" class="active">日本語</a></li><li><a href="../ko/effects" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/effects" hreflang="en" lang="en">English</a></li><li><a href="../fr/effects" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/effects" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/effects" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目次"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="見つかりません"><div class="input-wrap"><input type="search" aria-label="検索" placeholder="検索"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">Anicel について</a></li><li><a href="start">はじめて描いてみる</a></li><li><a href="faq">よくある質問</a></li><li><a href="screen">画面とパネル</a></li><li><strong>作業の流れ</strong><ul><li><a href="workflow-conte">絵コンテ作業</a></li><li><a href="workflow-layout">レイアウト作業</a></li><li><a href="workflow-correction">修正作業</a></li><li><a href="workflow-key">原画作業</a></li></ul></li><li><strong>機能の説明</strong><ul><li><strong>描く</strong><ul><li><a href="tools">ツール</a></li><li><a href="brushes">ブラシ</a></li><li><a href="color">色</a></li><li><a href="canvas-view">カンバスの表示</a></li><li><a href="touch-pen">タッチとペン</a></li></ul></li><li><strong>レイヤー</strong><ul><li><a href="layers">レイヤーの概要</a></li><li><a href="animation-layers">アニメーションレイヤー</a></li><li><a href="conte-layer">絵コンテレイヤー</a></li><li><a href="image-layers">画像レイヤー</a></li><li><a href="folders">フォルダー</a></li><li><a href="adjustment-layers">調整レイヤー</a></li><li><a href="attach-layers">アタッチレイヤー</a></li><li><a href="sound-layers">サウンド(SE)レイヤー</a></li><li><a href="camera-section">カメラ・ディレクション・トランジション</a></li><li class="active"><a aria-current="page" href="effects">エフェクトとトランスフォーム</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#トランスフォーム">トランスフォーム</a></li><li><a class="section-link" href="#エフェクト">エフェクト</a></li><li><a class="section-link" href="#キーを作る">キーを作る</a></li><li><a class="section-link" href="#キーの編集画面">キーの編集画面</a></li><li><a class="section-link" href="#グラフ">グラフ</a></li></ul></li><li><a href="layer-labels">カラーラベルとテイク</a></li><li><a href="layer-color">レイヤーカラー</a></li><li><a href="onion-skin">オニオンスキン</a></li></ul></li><li><strong>タイムラインとカット</strong><ul><li><a href="timeline">タイムライン</a></li><li><a href="storyboard">コンテパネル</a></li><li><a href="linked-cuts">兼用カット</a></li><li><a href="canvas-size">カットごとのカンバスサイズ</a></li><li><a href="playback">再生と録音</a></li></ul></li><li><strong>ファイルと書き出し</strong><ul><li><a href="files">開く・保存</a></li><li><a href="media-pool">メディアパネルとインポート</a></li><li><a href="sheets">タイムシート・コンテ用紙・カット袋</a></li><li><a href="export">書き出し</a></li></ul></li><li><strong>設定</strong><ul><li><a href="settings">プロジェクト設定</a></li><li><a href="preferences">環境設定</a></li><li><a href="shortcuts">ショートカット</a></li><li><a href="feedback">フィードバックを送る</a></li></ul></li></ul></li><li><strong>開発者向け</strong><ul><li><a href="fx-plugins">FX プラグインを作る</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="エフェクトとトランスフォーム"><a href="#エフェクトとトランスフォーム" class="anchor"><span>エフェクトとトランスフォーム</span></a></h1>
+<p><img src="img/lanes.png" alt="" width="2376" height="1032"></p>
+<div class="keys-bars"><div class="keys-switch"><button type="button" data-preset="anicel" aria-pressed="false">Anicel</button><button type="button" data-preset="clipStudio" aria-pressed="true">CLIP STUDIO ベース</button><button type="button" data-preset="tvpaint" aria-pressed="false">TVPaint ベース</button></div><div class="keys-switch"><button type="button" data-keys="pc" aria-pressed="true">Windows</button><button type="button" data-keys="mac" aria-pressed="false">Mac</button></div></div>
+<p>レイヤーの行の <strong>▸</strong> を押すと、そのレイヤーの <strong>レーン</strong> が開きます。レーンひとつが値ひとつで、レーンに <strong>キー</strong>(◆)を置くと、その値が時間に合わせて変わります。</p>
+<h2 id="トランスフォーム"><a href="#トランスフォーム" class="anchor"><span>トランスフォーム</span></a></h2>
+<p>アニメーション・絵コンテ・画像・フォルダーのレイヤーにあります。SE のレイヤーでは <strong>ネームタグ</strong> の中にあります。</p>
+<ul><li><strong>回転</strong> は回転数と角度の二つの欄(450° = <strong>1x</strong>・<strong>+90.00°</strong>)。前のダイヤルを円を描くようにドラッグしても回せます。</li><li><strong>位置</strong> の行の <strong>次元に分割</strong> をオンにすると <strong>X 位置</strong>・<strong>Y 位置</strong> に分かれ、キーと緩急を別々に決められます。オフにするとまたひとつになります。カメラとネームタグの位置も同じです。</li><li>見出し行の右:<strong>グラフ</strong>・<strong>リセット</strong>(値を最初に戻す、キーは残る)・<strong>fx</strong>(バイパス / 適用)。</li><li>変形ツールでそのレイヤーをつかむと、カンバスで手で位置・サイズ・回転を変えられます。</li><li>トランスフォームやエフェクトの行に立つと、キーが通る道(位置・アンカーポイント・エフェクトの中心)がカンバスに見え、そのハンドルで道を曲げられます。道の見せ方は <strong>Fx</strong> → <strong>Fx設定</strong> の <strong>モーションパス</strong> で選びます。項目は<a href="camera-section">カメラパス</a>と同じです。</li></ul>
+<h2 id="エフェクト"><a href="#エフェクト" class="anchor"><span>エフェクト</span></a></h2>
+<p><img src="img/menu-effects.png" alt="" width="248" height="132"></p>
+<p>レイヤーを選んで、タイムラインの <strong>Fx</strong> ボタンから追加します。一覧は <strong>プリセット</strong>・<strong>音声</strong>・<strong>映像</strong> で、<strong>映像</strong> の中は After Effects と同じ分類(<strong>ブラー＆シャープ</strong>・<strong>カラー補正</strong>・<strong>描画</strong>・<strong>キーイング</strong>・<strong>テキスト</strong>)です。<a href="storyboard">コンテパネル</a>の絵コンテの行(とそのアタッチの行)でも同じボタンで追加できます — 絵コンテの行に入れると、そのトラックの絵コンテがあるすべてのカットにできます。</p>
+<table>
+<thead><tr><th>エフェクト</th><th>値</th></tr></thead>
+<tbody>
+<tr><td><strong>輝度＆コントラスト</strong></td><td>輝度・コントラスト(−100〜100)</td></tr>
+<tr><td><strong>色相/彩度</strong></td><td>マスターの色相(−180〜180°)・マスターの彩度・マスターの明度</td></tr>
+<tr><td><strong>色を変更</strong></td><td>選んだ色に近いところだけを変えます・色相の変更・明度の変更・彩度の変更・変更するカラー・マッチングの許容度・マッチングの柔軟度・マッチングの適用(RGB 使用 / 色相使用 / クロマ使用)・カラー補正マスク反転</td></tr>
+<tr><td><strong>他のカラーへ変更</strong></td><td>選んだ色に近いところを別の色に変えます・変更するカラー・変更後のカラー・変更するチャンネル・変更オプション・色相の許容量・明度の許容量・彩度の許容量・柔らかさ</td></tr>
+<tr><td><strong>色かぶり補正</strong></td><td>黒いところと白いところを二つの色に置き換えます・ブラックをマップ・ホワイトをマップ・色合いの量</td></tr>
+<tr><td><strong>塗り</strong></td><td>描かれたところを一つの色で塗ります・カラー・不透明度</td></tr>
+<tr><td><strong>ブラー（ガウス）</strong></td><td>ブラー・ブラーの方向(水平および垂直 / 水平 / 垂直)・<strong>境界の種類</strong></td></tr>
+<tr><td><strong>ブラー（放射状）</strong></td><td>適用量・種類(<strong>回転</strong> / <strong>ズーム</strong>)・中心(カンバスの十字をドラッグ)・アンチエイリアス(最高 / ドラフト)・境界の種類</td></tr>
+<tr><td><strong>ブラー（方向）</strong></td><td>方向(角度)・ブラーの長さ・境界の種類</td></tr>
+<tr><td><strong>ブラー（カメラレンズ）</strong></td><td>ブラーの半径(0〜500)・シェイプ(三角形 〜 十角形、最初は四角形)・真円率・縦横比・回転・回折フリンジ(縁だけ明るい輪)・境界の種類・ブラーマップのレイヤー</td></tr>
+<tr><td><strong>リニアカラーキー</strong></td><td>キー操作(<strong>キーカラー</strong>:選んだ色を消す / <strong>カラー維持</strong>:直前のキーが消したもののうち、選んだ色を戻す)・キー色(最初は青)・許容値</td></tr>
+<tr><td><strong>マスク</strong></td><td>描いた形の中の絵だけを見せる・<strong>作成タイプ</strong>(長方形・楕円形・正多角形・多角形・投げ縄)・<strong>作成</strong>(押してカンバスに描く)・マスクの境界のぼかし・マスクの拡張・マスクの不透明度・反転・モード(加算 / 減算 / 交差)</td></tr>
+<tr><td><strong>セル番号</strong></td><td>絵にセル番号(A1 …)を入れる。ブロックの頭が中割りマーク(○・●)の絵には入れない・位置・スケール・色(アニメーション・絵コンテ・画像のみ)</td></tr>
+</tbody></table>
+<ul><li><strong>境界の種類</strong>:ブラーが用紙の外を何として読むか — <strong>ブラック</strong>(何もない)・<strong>複製</strong>(端のピクセルを引き伸ばす)・<strong>反射</strong>(鏡のように折り返す)・<strong>ラップアラウンド</strong>(反対側につなぐ)。</li><li><strong>エフェクトの不透明度</strong>:輝度＆コントラストからリニアカラーキーまで、どのエフェクトにも一番下にあります。下げるほど、エフェクトをかける前の絵が混ざります。</li><li><strong>プリセット</strong>:エフェクトの見出し行を選んで <strong>Fx</strong> → <strong>プリセット</strong> → <strong>プリセットを管理</strong> で <strong>選んだエフェクトでプリセットを追加</strong> を押すと残ります。次からは <strong>プリセット</strong> で名前を押すと今の行に載ります。すべてのプロジェクトで使え、ファイル(<code>.anipreset</code>)でやり取りできます。</li><li>上から順にかかります。順番は自由に変えられます。</li><li>レイヤーの行の <strong>fx</strong> の欄は、そのレイヤーのエフェクト全体をまとめてバイパス / 適用します。</li><li>消すには、そのエフェクトの見出し行を選んで <strong>削除</strong>。</li><li>見出し行の <strong>fx</strong> の右のボタン(<strong>ラスタライズ</strong>)は、そのエフェクトを、その上でオンになっているエフェクトといっしょに、見えているとおりに絵へ焼き込みます。トランスフォームの見出し行ではオンのエフェクト全部とトランスフォームを焼き込み、変わるものがなければ押せません。</li><li>FX プラグインのファイル(<code>.anifx</code>)を <strong>プロジェクト</strong> → <strong>ファイルを開く</strong> で開くかウィンドウにドラッグ&amp;ドロップすると <strong>FXプラグインをインストール</strong> の画面が出て、<strong>インストール</strong> を押すと <strong>Fx</strong> → <strong>映像</strong> の最後の <strong>このデバイスのプラグイン</strong> に入ります。消すには、その行のごみ箱のボタン(<strong>プラグインを削除</strong>)。作り方は<a href="fx-plugins">FX プラグインを作る</a>。</li><li>下のレイヤー全体にかけるには<a href="adjustment-layers">調整レイヤー</a>。</li><li>カメラ・トランジションの行にはありません。<a href="attach-layers">アタッチレイヤー</a>は本体のレイヤーのトランスフォーム・エフェクトに従います(絵コンテレイヤーに付いたアタッチは自分のもの)。</li><li><a href="export">書き出し</a>の <strong>レイヤーFX</strong>:FXオン / 基本のみ / FXオフ。</li></ul>
+<h2 id="キーを作る"><a href="#キーを作る" class="anchor"><span>キーを作る</span></a></h2>
+<ul><li>再生ヘッドを置いたフレームでレーンの <strong>◆</strong> を押すと、その位置の値でキーができます(もう一度押すと消える)。</li><li>キーのあるレーンでは、値をドラッグしても、鉛筆ボタンで数値を入力しても、カンバスでハンドルをドラッグしても、そのフレームにキーができます。</li><li>レーンのコマを選んで <strong>フレーム ＋</strong> でも作れます。</li><li>キーをドラッグすると時間が動きます。コピー・貼り付け・削除は絵のブロックと同じです。</li></ul>
+<h2 id="キーの編集画面"><a href="#キーの編集画面" class="anchor"><span>キーの編集画面</span></a></h2>
+<p><img src="img/key-edit.png" alt="" width="400" height="362"></p>
+<p>キーを選んで <strong>編集</strong><span data-k="edit-instance" data-k-paren></span>を押すか、キーをダブルクリックします。</p>
+<table>
+<thead><tr><th>項目</th><th></th></tr></thead>
+<tbody>
+<tr><td>名前</td><td>兼用カットどうしで共有</td></tr>
+<tr><td>イン・アウト</td><td>前のキーから入る・次のキーへ出る速さ。<strong>スムーズ</strong> は前後のキーに合わせて速さをつなぎ、折れずに通り、<strong>ホールド</strong> は次のキーまで値をそのまま</td></tr>
+<tr><td>影響</td><td>その速さの変化が区間のどれだけにかかるか</td></tr>
+<tr><td>パス・ロービング (位置キー)</td><td>キーの間を通る道・キーの時間を手放して均一な速さで(最初・最後のキーを除く)</td></tr>
+</tbody></table>
+<p>キーのマークの形が、選んだ速さに合わせて変わります。</p>
+<h2 id="グラフ"><a href="#グラフ" class="anchor"><span>グラフ</span></a></h2>
+<p><img src="img/lane-graph.png" alt="" width="2376" height="1032"></p>
+<p>見出し行やレーンの <strong>グラフ</strong> ボタンで、レーンの下に開きます。</p>
+<ul><li><strong>値 / 速度</strong>:値のカーブと速さのカーブを切り替えて見ます。</li><li>キーをドラッグして値・時間を動かし、ハンドルで緩急を調整します。ハンドルはキーを選ぶと見えます。両側が同じ速さでつながったキーは二つのハンドルがいっしょに動き、<kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> を押したままつかむと片側だけが動きます。<kbd class="k-pc">Shift</kbd><kbd class="k-mac">⇧</kbd> を押すと、値のグラフでは水平に、速度のグラフでは 0 かほかのキーの速さにそろいます。</li><li><strong>ペン</strong>(オンにするとカーブを押してキーを足す — オフでも <kbd class="k-pc">Ctrl</kbd><kbd class="k-mac">⌘</kbd>+クリック)・<strong>変形ボックス</strong>(選んだキーをボックスで動かしたり伸ばしたり)・<strong>スナップ</strong>・<strong>拡大表示</strong>。</li><li><strong>変形ボックス</strong> の角や辺をドラッグすると、選んだキーが伸び縮みします。<kbd class="k-pc">Shift</kbd><kbd class="k-mac">⇧</kbd> = 角で比率を保つ・<kbd class="k-pc">Ctrl</kbd><kbd class="k-mac">⌘</kbd> = ボックスの中のアンカーポイントを中心に(アンカーポイントはドラッグで動かせます)。角を <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> でドラッグするとその角だけが動き、<kbd class="k-pc">Ctrl+Alt</kbd><kbd class="k-mac">⌘⌥</kbd> ではその側の辺が開いたり閉じたりして傾き、<kbd class="k-pc">Ctrl+Alt+Shift</kbd><kbd class="k-mac">⌘⌥⇧</kbd> ではその側の辺だけがまるごと上下します。</li><li>空いたところをドラッグすると、ボックスの中のキーが選ばれます。</li><li><strong>すべてのグラフに表示</strong>:ほかのグラフを見ているときも、そのレーンをずっと重ねて表示します。</li></ul>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/ja/effects.md" target="_blank" rel="noopener">このページを編集</a></p>
+</article></section>
+</main>
+<script type="application/json" id="keymap">{"default":"clipStudio","or":{"ja":"または"},"keys":{"edit-instance":{"anicel":[["Shift+F","⇧F"]]}}}</script>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>导出 — Anicel 使用指南</title>
+<meta name="description" content="所有导出都在一个窗口里完成：左上角的 项目（文件夹图标）→ 导出。 本设备不能用的编解码器会显示为关闭。如果这台电脑的 PATH 里有 FFmpeg，就可以用它导出。">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/zhHans/export">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/export">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/export">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/export">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/export">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/export">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/export">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/export">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="导出 — Anicel 使用指南">
+<meta property="og:description" content="所有导出都在一个窗口里完成：左上角的 项目（文件夹图标）→ 导出。 本设备不能用的编解码器会显示为关闭。如果这台电脑的 PATH 里有 FFmpeg，就可以用它导出。">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/zhHans/export">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/export" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/export" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/export" hreflang="en" lang="en">English</a></li><li><a href="../fr/export" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/export" hreflang="zh-Hans" lang="zh-Hans" class="active">简体中文</a></li><li><a href="../zhHant/export" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目录"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="未找到结果"><div class="input-wrap"><input type="search" aria-label="搜索" placeholder="搜索"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">简介</a></li><li><a href="start">快速上手</a></li><li><a href="faq">常见问题</a></li><li><a href="screen">界面与面板</a></li><li><strong>工作流程</strong><ul><li><a href="workflow-conte">分镜工作</a></li><li><a href="workflow-layout">设计稿工作</a></li><li><a href="workflow-correction">修正工作</a></li><li><a href="workflow-key">原画工作</a></li></ul></li><li><strong>功能说明</strong><ul><li><strong>绘画</strong><ul><li><a href="tools">工具</a></li><li><a href="brushes">画笔</a></li><li><a href="color">颜色</a></li><li><a href="canvas-view">画布视图</a></li><li><a href="touch-pen">触摸与笔</a></li></ul></li><li><strong>图层</strong><ul><li><a href="layers">图层一览</a></li><li><a href="animation-layers">动画图层</a></li><li><a href="conte-layer">分镜图层</a></li><li><a href="image-layers">图像图层</a></li><li><a href="folders">文件夹</a></li><li><a href="adjustment-layers">调整图层</a></li><li><a href="attach-layers">附属图层</a></li><li><a href="sound-layers">声音（SE）图层</a></li><li><a href="camera-section">Camera · Direction · Transition</a></li><li><a href="effects">效果与变换</a></li><li><a href="layer-labels">颜色标签与镜次</a></li><li><a href="layer-color">图层颜色</a></li><li><a href="onion-skin">洋葱皮</a></li></ul></li><li><strong>时间轴与镜头</strong><ul><li><a href="timeline">时间轴</a></li><li><a href="storyboard">分镜面板</a></li><li><a href="linked-cuts">链接镜头</a></li><li><a href="canvas-size">各镜头的画布尺寸</a></li><li><a href="playback">播放与录音</a></li></ul></li><li><strong>文件与导出</strong><ul><li><a href="files">打开与保存</a></li><li><a href="media-pool">媒体面板与导入</a></li><li><a href="sheets">摄影表 · 分镜用纸 · 卡袋</a></li><li class="active"><a aria-current="page" href="export">导出</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#标签页">标签页</a></li><li><a class="section-link" href="#序列（视频）">序列（视频）</a></li><li><a class="section-link" href="#赛璐珞">赛璐珞</a></li><li><a class="section-link" href="#分镜用纸">分镜用纸</a></li><li><a class="section-link" href="#预设与队列">预设与队列</a></li><li><a class="section-link" href="#保存位置">保存位置</a></li><li><a class="section-link" href="#快速保存一张图">快速保存一张图</a></li></ul></li></ul></li><li><strong>设置</strong><ul><li><a href="settings">项目设置</a></li><li><a href="preferences">偏好设置</a></li><li><a href="shortcuts">快捷键</a></li><li><a href="feedback">发送反馈</a></li></ul></li></ul></li><li><strong>开发者</strong><ul><li><a href="fx-plugins">制作 FX 插件</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="导出"><a href="#导出" class="anchor"><span>导出</span></a></h1>
+<p>所有导出都在一个窗口里完成：左上角的 <strong>项目</strong>（文件夹图标）→ <strong>导出</strong>。</p>
+<p><img src="img/export.png" alt="" width="1568" height="835"></p>
+<h2 id="标签页"><a href="#标签页" class="anchor"><span>标签页</span></a></h2>
+<table>
+<thead><tr><th>标签页</th><th>导出的内容</th></tr></thead>
+<tbody>
+<tr><td><strong>序列</strong></td><td>视频（MP4 · MOV · GIF）或编号图片</td></tr>
+<tr><td><strong>图像</strong></td><td>只导出当前这一帧（PNG · JPG · PSD · BMP · TGA · TIFF · WEBP）</td></tr>
+<tr><td><strong>赛璐珞 · 摄影表</strong></td><td>一张画稿 = 一个文件，以及摄影表和卡袋</td></tr>
+<tr><td><strong>分镜用纸</strong></td><td>把分镜用纸导出为 PDF（矢量）或 PNG · JPG</td></tr>
+<tr><td><strong>AE 脚本</strong></td><td>赛璐珞，以及把它们排进 After Effects 的脚本（.jsx）。图层颜色也与应用里看到的一致。含有开启图层颜色的行或自由附属图层的赛璐珞，会每行输出一个文件</td></tr>
+</tbody></table>
+<h2 id="序列（视频）"><a href="#序列（视频）" class="anchor"><span>序列（视频）</span></a></h2>
+<table>
+<thead><tr><th>项目</th><th>内容</th></tr></thead>
+<tbody>
+<tr><td>命名</td><td>文件名（编号图片则是命名规则）</td></tr>
+<tr><td>格式</td><td>编号图片 · <strong>MP4</strong>（H.264 · H.265） · <strong>MOV</strong>（H.264 · ProRes Proxy · LT · 422 · HQ · 4444） · <strong>GIF</strong>（无声音）</td></tr>
+<tr><td>编解码器设置</td><td>码率 · 质量 · 声道 · 背景（白色 / 黑色等）</td></tr>
+<tr><td>范围</td><td><strong>镜头</strong>（当前镜头） / <strong>项目</strong>（所有镜头）</td></tr>
+<tr><td>尺寸</td><td><strong>摄影机</strong>（摄影机框） / <strong>画布</strong> / <strong>画布（按镜头）</strong></td></tr>
+<tr><td>音频</td><td><strong>将 SE 混音封装进视频</strong> — 把 SE 行的声音也放进去（静音的行除外）</td></tr>
+<tr><td>选项 · 图层 FX</td><td>FX 开 / 仅基础 / FX 关</td></tr>
+<tr><td>IN / OUT</td><td>要导出的区间，在预览里设定</td></tr>
+</tbody></table>
+<ul><li>本设备不能用的编解码器会显示为关闭。如果这台电脑的 PATH 里有 <strong>FFmpeg</strong>，就可以用它导出。</li><li>导出期间，窗口的设置会锁定，只能按 <strong>取消</strong>。取消时，到那时为止的视频会保留。</li></ul>
+<h2 id="赛璐珞"><a href="#赛璐珞" class="anchor"><span>赛璐珞</span></a></h2>
+<p>一张画稿导出为一个文件。摄影表和卡袋也在这里导出。</p>
+<p><img src="img/export-cels.png" alt="" width="1568" height="835"></p>
+<table>
+<thead><tr><th>项目</th><th>内容</th></tr></thead>
+<tbody>
+<tr><td>赛璐珞格式</td><td>PNG · JPG …</td></tr>
+<tr><td>摄影表格式</td><td>PNG · JPG · XDTS · TDTS。XDTS 每个镜头分为原画（ACTION 栏）和中割（CELL 栏）两个文件，在 <strong>对象</strong> 里用 <strong>原画</strong> · <strong>中割</strong> 选择要导出哪个（初始两个都选）。TDTS 把两者放在一个文件里。选择 <strong>现有文件的标签页</strong>，会作为新标签页加入收到的 TDTS 中同一镜头的摄影表，并另存为新文件</td></tr>
+<tr><td>卡袋格式</td><td>图像：PNG · JPG … / 用纸：<strong>镜头尺寸</strong> · <strong>实际纸张</strong></td></tr>
+<tr><td>视频格式 · 尺寸</td><td>每个镜头一个视频：MP4 · MOV · GIF（与序列标签页相同的编解码器） / <strong>摄影机</strong>（初始） · <strong>画布</strong></td></tr>
+<tr><td>赛璐珞尺寸</td><td><strong>摄影机</strong> · <strong>画布</strong>（初始）</td></tr>
+<tr><td>导出种类</td><td>赛璐珞 · 分镜 · 美术 · 指示 · 摄影表 · 卡袋 · 视频</td></tr>
+<tr><td>标签</td><td>按 <a href="layer-labels">颜色标签</a> 和镜次选择（最新 / 镜次 n）— 例如只导出原画的最新镜次</td></tr>
+<tr><td>应用 · 用纸</td><td>开启时（初始）把与标签阶段对应的<a href="layer-labels">用纸</a>行垫在每张赛璐珞下面 — 原画对应用纸-原画，设计稿对应用纸-设计稿，作画监督对应用纸-作画监督。没有对应的用纸行就什么都不垫，用纸行本身不会作为赛璐珞导出</td></tr>
+<tr><td>图层</td><td><strong>基准</strong>（主图层） · <strong>附属</strong> · <strong>仅律表</strong>（放上摄影表的行） · 自定义</td></tr>
+<tr><td>命名</td><td>创建文件夹（项目 / 镜头 / 图层） · 前缀 · 位数 · 后缀（自己输入，或选 <strong>工序标签</strong> — 每种修正各自的字母：LO 为 <code>A1.png</code>，LO 的演出修正为 <code>A1e.png</code>）</td></tr>
+<tr><td>范围</td><td>选择镜头（在镜头格里逐个开关）</td></tr>
+<tr><td>选项 · 图层 FX</td><td>FX 开 / 仅基础 / FX 关</td></tr>
+</tbody></table>
+<ul><li>在预览下面的列表里，可以逐个关闭或打开行和画稿。</li><li>在列表上方的栏里，可以在导出时把指示、摄影机路径和参考线叠加到画稿上。</li><li>文件名是图层名加画稿编号（例如 <code>A1.png</code>）。</li><li><a href="attach-layers">附属图层</a> 会和主图层合成一张图导出。</li><li><strong>美术</strong>（BOOK）行只在设计稿 · 粗原画标签下作为美术设计稿、在作画监督标签下作为美术作画监督导出，原画 · 中割标签下不导出。</li><li><a href="linked-cuts">链接镜头</a> 作为一个镜头处理。摄影表按每个链接镜头分别导出。</li></ul>
+<h2 id="分镜用纸"><a href="#分镜用纸" class="anchor"><span>分镜用纸</span></a></h2>
+<ul><li><strong>矢量 PDF</strong>：放大后文字和线条也不会变粗糙的 PDF。用于打印和分发。</li><li><strong>页面图像</strong>：PNG · JPG，每页一张。</li></ul>
+<h2 id="预设与队列"><a href="#预设与队列" class="anchor"><span>预设与队列</span></a></h2>
+<ul><li><strong>预设</strong>：在窗口旁边的预设抽屉里，用 <strong>+ 保存当前设置</strong> 给当前设置命名，之后点一下就能读取。</li><li><strong>队列</strong>：用 <strong>加入队列</strong> 叠加多组设置，再在 <strong>渲染队列</strong> 抽屉里用 <strong>全部渲染</strong> 一次性导出（例如镜头视频 + 赛璐珞 + 摄影表）。</li></ul>
+<h2 id="保存位置"><a href="#保存位置" class="anchor"><span>保存位置</span></a></h2>
+<p>保存位置会在 <strong>按下导出时</strong> 询问。打开哪个窗口、什么时候打开，取决于 <strong>设备</strong> 和 <strong>输出的文件数量</strong>。导出按钮左边的那一行就是按当前设置导出时的顺序：“先指定位置，再导出” / “导出后再指定位置”。在 iPad · iPhone 上导出多个文件 · 文件夹时，显示“先指定位置，再导出 · 无法导出到 Google 云端硬盘”。</p>
+<table>
+<thead><tr><th>设备</th><th>一个文件<br>（图像 · 视频 · 分镜 PDF …）</th><th>多个文件 · 文件夹<br>（赛璐珞 · 序列 · 分镜页面图像 …）</th></tr></thead>
+<tbody>
+<tr><td><strong>Windows · Mac · Linux</strong></td><td>先出现 <strong>保存窗口</strong> → 导出</td><td>先出现 <strong>文件夹窗口</strong> → 导出</td></tr>
+<tr><td><strong>iPad · iPhone</strong></td><td>导出 → 然后出现 <strong>导出窗口</strong></td><td>先出现 <strong>文件夹窗口</strong> → 导出</td></tr>
+<tr><td><strong>Android</strong></td><td>导出 → 然后出现 <strong>保存窗口</strong></td><td>先出现 <strong>文件夹窗口</strong> → 导出</td></tr>
+</tbody></table>
+<ul><li><strong>文件夹窗口</strong> 是系统里用来选一个文件夹（而不是文件）的窗口。</li><li>命名规则会为每个镜头或图层建文件夹时，即使只有一个文件也算作“多个 · 文件夹”。</li><li>取消导出后打开的窗口，结果仍会保留：会询问 <strong>[重新选择] · [丢弃]</strong>。</li><li><strong>队列</strong>：先询问的设置在 <strong>加入队列</strong> 时询问；后询问的设置（iPad · iPhone · Android 上的一个文件）在 <strong>全部渲染</strong> 结束后一起询问一次。</li></ul>
+<h3 id="直接导出到-google-drive"><a href="#直接导出到-google-drive" class="anchor"><span>直接导出到 Google Drive</span></a></h3>
+<table>
+<thead><tr><th>设备</th><th>一个文件</th><th>多个文件 · 文件夹</th></tr></thead>
+<tbody>
+<tr><td><strong>Windows · Mac</strong></td><td>可以 — 选 Google Drive 桌面应用在电脑上建立的 Drive 文件夹（Windows 上通常是 <strong>G:</strong> 盘）</td><td>可以 — 同一个文件夹</td></tr>
+<tr><td><strong>Linux</strong></td><td>选同步工具建立的 Drive 文件夹</td><td>同左</td></tr>
+<tr><td><strong>iPad · iPhone</strong></td><td>可以 — 导出窗口里的 Drive</td><td><strong>不可以</strong> — 文件夹窗口里无法选择 Drive。请导出到 iCloud Drive、Dropbox 或本机的文件夹</td></tr>
+<tr><td><strong>Android</strong></td><td>可以 — 保存窗口里的 Drive</td><td>可以 — 在文件夹窗口里选择“我的云端硬盘”中的文件夹（窗口不允许直接选“我的云端硬盘”本身）</td></tr>
+</tbody></table>
+<h2 id="快速保存一张图"><a href="#快速保存一张图" class="anchor"><span>快速保存一张图</span></a></h2>
+<p>也可以用 <strong>项目</strong> → <strong>另存为</strong> → <strong>PNG · JPG …</strong> 只保存当前这一帧。→ <a href="files">打开与保存</a></p>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/zhHans/export.md" target="_blank" rel="noopener">编辑此页</a></p>
+</article></section>
+</main>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

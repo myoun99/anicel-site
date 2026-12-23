@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>アタッチレイヤー — Anicel 使い方</title>
+<meta name="description" content="本体のレイヤーにくっついて 動きにいっしょに従い、絵は別に持つレイヤーです。影・ハイライトのように、本体の絵といつもいっしょに動くものに使います。…">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/ja/attach-layers">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/attach-layers">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/attach-layers">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/attach-layers">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/attach-layers">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/attach-layers">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/attach-layers">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/attach-layers">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="アタッチレイヤー — Anicel 使い方">
+<meta property="og:description" content="本体のレイヤーにくっついて 動きにいっしょに従い、絵は別に持つレイヤーです。影・ハイライトのように、本体の絵といつもいっしょに動くものに使います。…">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/ja/attach-layers">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/attach-layers" hreflang="ja" lang="ja" class="active">日本語</a></li><li><a href="../ko/attach-layers" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/attach-layers" hreflang="en" lang="en">English</a></li><li><a href="../fr/attach-layers" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/attach-layers" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/attach-layers" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目次"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="見つかりません"><div class="input-wrap"><input type="search" aria-label="検索" placeholder="検索"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">Anicel について</a></li><li><a href="start">はじめて描いてみる</a></li><li><a href="faq">よくある質問</a></li><li><a href="screen">画面とパネル</a></li><li><strong>作業の流れ</strong><ul><li><a href="workflow-conte">絵コンテ作業</a></li><li><a href="workflow-layout">レイアウト作業</a></li><li><a href="workflow-correction">修正作業</a></li><li><a href="workflow-key">原画作業</a></li></ul></li><li><strong>機能の説明</strong><ul><li><strong>描く</strong><ul><li><a href="tools">ツール</a></li><li><a href="brushes">ブラシ</a></li><li><a href="color">色</a></li><li><a href="canvas-view">カンバスの表示</a></li><li><a href="touch-pen">タッチとペン</a></li></ul></li><li><strong>レイヤー</strong><ul><li><a href="layers">レイヤーの概要</a></li><li><a href="animation-layers">アニメーションレイヤー</a></li><li><a href="conte-layer">絵コンテレイヤー</a></li><li><a href="image-layers">画像レイヤー</a></li><li><a href="folders">フォルダー</a></li><li><a href="adjustment-layers">調整レイヤー</a></li><li class="active"><a aria-current="page" href="attach-layers">アタッチレイヤー</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#付ける">付ける</a></li><li><a class="section-link" href="#シンクとフリー">シンクとフリー</a></li><li><a class="section-link" href="#本体に従うもの">本体に従うもの</a></li><li><a class="section-link" href="#アタッチフォルダー">アタッチフォルダー</a></li><li><a class="section-link" href="#切り取り・貼り付け">切り取り・貼り付け</a></li><li><a class="section-link" href="#外す">外す</a></li></ul></li><li><a href="sound-layers">サウンド(SE)レイヤー</a></li><li><a href="camera-section">カメラ・ディレクション・トランジション</a></li><li><a href="effects">エフェクトとトランスフォーム</a></li><li><a href="layer-labels">カラーラベルとテイク</a></li><li><a href="layer-color">レイヤーカラー</a></li><li><a href="onion-skin">オニオンスキン</a></li></ul></li><li><strong>タイムラインとカット</strong><ul><li><a href="timeline">タイムライン</a></li><li><a href="storyboard">コンテパネル</a></li><li><a href="linked-cuts">兼用カット</a></li><li><a href="canvas-size">カットごとのカンバスサイズ</a></li><li><a href="playback">再生と録音</a></li></ul></li><li><strong>ファイルと書き出し</strong><ul><li><a href="files">開く・保存</a></li><li><a href="media-pool">メディアパネルとインポート</a></li><li><a href="sheets">タイムシート・コンテ用紙・カット袋</a></li><li><a href="export">書き出し</a></li></ul></li><li><strong>設定</strong><ul><li><a href="settings">プロジェクト設定</a></li><li><a href="preferences">環境設定</a></li><li><a href="shortcuts">ショートカット</a></li><li><a href="feedback">フィードバックを送る</a></li></ul></li></ul></li><li><strong>開発者向け</strong><ul><li><a href="fx-plugins">FX プラグインを作る</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="アタッチレイヤー"><a href="#アタッチレイヤー" class="anchor"><span>アタッチレイヤー</span></a></h1>
+<p><strong>本体のレイヤーにくっついて</strong> 動きにいっしょに従い、絵は別に持つレイヤーです。影・ハイライトのように、本体の絵といつもいっしょに動くものに使います。</p>
+<p><img src="img/add-layer.png" alt="" width="1640" height="900"></p>
+<h2 id="付ける"><a href="#付ける" class="anchor"><span>付ける</span></a></h2>
+<ul><li>本体のレイヤーを選んで、<strong>レイヤー ＋ ▾</strong> から <strong>上に / 下に</strong> × <strong>フリー / シンクのアタッチレイヤー</strong> を選びます。</li><li>すでにあるレイヤーをドラッグして本体のレイヤーの <strong>上に</strong> 置いても付きます(「{名前} にアタッチ（シンク/フリー）」と表示されます)。すでに付いているレイヤーどうしの間に置いても、その本体のレイヤーに付きます。</li><li>本体になれるもの:アニメーション・絵コンテ・画像・ディレクションのレイヤー(アタッチレイヤーにさらに付けることはできません)。</li><li>名前は、本体のレイヤーの名前に番号が付きます — 上に付けば <strong>A+1</strong>、下に付けば <strong>A-1</strong>。番号は、その本体に付いたものどうしで数えます。</li></ul>
+<h2 id="シンクとフリー"><a href="#シンクとフリー" class="anchor"><span>シンクとフリー</span></a></h2>
+<table>
+<thead><tr><th></th><th>シンク</th><th>フリー</th></tr></thead>
+<tbody>
+<tr><td>タイミング</td><td>本体のレイヤーのブロックに <strong>そのまま従う</strong></td><td><strong>別に</strong> 決める</td></tr>
+<tr><td>ブロックの長さ・マーク</td><td>直せない(本体を直すと合わせて変わる)</td><td>自由</td></tr>
+<tr><td>使う場面</td><td>絵1枚ごとに影が1枚ずつあるとき</td><td>影が本体の絵より少なく変わるときなど</td></tr>
+</tbody></table>
+<ul><li>行の矢印を押すと、シンクとフリーが入れ替わります。フリーにすると見えていたブロックをそのまま持って始まり、シンクには、ブロックが本体と同じときだけ変えられます。</li><li>フリーアタッチは、種類のアイコンで <strong>画像</strong> と <strong>アニメーション</strong> を切り替えます。シンクアタッチの種類は本体に従います。</li></ul>
+<h2 id="本体に従うもの"><a href="#本体に従うもの" class="anchor"><span>本体に従うもの</span></a></h2>
+<ul><li><strong>トランスフォーム・エフェクト</strong>:アタッチレイヤーは自分のトランスフォーム・エフェクトを持たず、本体のもの(位置・スケール・回転・不透明度・エフェクト)をそのまま受けます。すでにエフェクトのあるレイヤーを付けると、そのエフェクトがなくなることを先に知らせます。</li><li><strong>例外 — <a href="conte-layer">絵コンテレイヤー</a>に付いたアタッチ</strong>:自分のトランスフォーム・エフェクトを別に持ち、絵コンテレイヤーのものは受けません。コンテ作業中に、一部の絵にだけ別の動きやエフェクトを付けるときに使います。</li><li><strong>カラーラベル</strong> は本体のものを引き継ぎます。</li><li>本体を畳むといっしょに畳まれ、本体を消すといっしょに消えます。</li><li><a href="sheets">タイムシート</a>には載りません。</li></ul>
+<h2 id="アタッチフォルダー"><a href="#アタッチフォルダー" class="anchor"><span>アタッチフォルダー</span></a></h2>
+<p>ひとつの本体に付いたアタッチレイヤーを、フォルダーにまとめられます。演出・作監のように工程ごとに分けておくときに使います。</p>
+<ul><li>フォルダーもレイヤーと同じくドラッグで付けます — 本体のレイヤーの行の上に置くか、すでに付いているアタッチレイヤーどうしの間に置きます。空のフォルダーでも付きます。そのあと、アタッチレイヤーをフォルダーの行の上に置いて入れます。</li><li>アタッチフォルダーは本体に従って動きます。フォルダーの行にあるのは <strong>目・不透明度・合成モード・折りたたみ</strong> だけで、トランスフォーム・エフェクトはありません。</li><li>フォルダーの中にフォルダーを入れられます。ふつうのレイヤーを入れると、その本体のアタッチになります。</li><li><a href="conte-layer">絵コンテレイヤー</a>のアタッチもフォルダーにまとめられ、<a href="storyboard">コンテパネル</a>にもタイムラインと同じように表示されます(折りたたみ・字下げ・ドラッグで入れる)。</li></ul>
+<h2 id="切り取り・貼り付け"><a href="#切り取り・貼り付け" class="anchor"><span>切り取り・貼り付け</span></a></h2>
+<ul><li>本体のレイヤーを切り取るとアタッチも一緒に入り、貼り付けると上下とシンクの別はそのままです。</li><li>アタッチをひとつだけ切り取ると、本体は残ります。</li><li>フレームブロックをシンクの行に貼り付けると、ブロックはそのままで絵だけが替わります。リンク貼り付けはシンクの行を飛ばします。</li><li>シンクの行で絵のあるブロックを <strong>切り取り</strong>・<strong>削除</strong> すると、ブロックはそのままで、そのブロックの絵だけが空になります。</li><li>シンクの行で選んだブロックをドラッグしてほかのブロックの上に置くと、ブロックはそのままで、つかんだブロックとカーソルの下のブロックの絵が入れ替わります。ほかの行のブロックをシンクの行のブロックの上にドラッグしても同じです。</li></ul>
+<h2 id="外す"><a href="#外す" class="anchor"><span>外す</span></a></h2>
+<p><strong>レイヤー</strong> のピルのメニュー → <strong>アタッチを解除</strong>。外したレイヤーは普通のレイヤーになります。<a href="conte-layer">絵コンテレイヤー</a>のアタッチは外せません。</p>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/ja/attach-layers.md" target="_blank" rel="noopener">このページを編集</a></p>
+</article></section>
+</main>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>介面與面板 — Anicel 使用指南</title>
+<meta name="description" content="兩側欄上的一個按鈕就是一個 面板群組。按一下開啟該組，再按一下關閉。可以同時開啟多個組；開啟的組從上往下疊放。 把滑鼠停在按鈕上，可以看到該組裡的面板名稱。…">
+<link rel="canonical" href="https://myoun99.github.io/anicel-site/guide/zhHant/screen">
+<link rel="alternate" hreflang="ja" href="https://myoun99.github.io/anicel-site/guide/ja/screen">
+<link rel="alternate" hreflang="ko" href="https://myoun99.github.io/anicel-site/guide/ko/screen">
+<link rel="alternate" hreflang="en" href="https://myoun99.github.io/anicel-site/guide/en/screen">
+<link rel="alternate" hreflang="fr" href="https://myoun99.github.io/anicel-site/guide/fr/screen">
+<link rel="alternate" hreflang="zh-Hans" href="https://myoun99.github.io/anicel-site/guide/zhHans/screen">
+<link rel="alternate" hreflang="zh-Hant" href="https://myoun99.github.io/anicel-site/guide/zhHant/screen">
+<link rel="alternate" hreflang="x-default" href="https://myoun99.github.io/anicel-site/guide/en/screen">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Anicel">
+<meta property="og:title" content="介面與面板 — Anicel 使用指南">
+<meta property="og:description" content="兩側欄上的一個按鈕就是一個 面板群組。按一下開啟該組，再按一下關閉。可以同時開啟多個組；開啟的組從上往下疊放。 把滑鼠停在按鈕上，可以看到該組裡的面板名稱。…">
+<meta property="og:url" content="https://myoun99.github.io/anicel-site/guide/zhHant/screen">
+<meta property="og:image" content="https://myoun99.github.io/anicel-site/media/card.jpg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/docsify@4/lib/themes/vue.css">
+<link rel="stylesheet" href="../guide.css?v=eb87ecd4">
+<script src="../guide.js?v=4011d89b"></script>
+</head>
+<body class="ready sticky">
+<nav class="app-nav no-badge"><ul><li><a href="../ja/screen" hreflang="ja" lang="ja">日本語</a></li><li><a href="../ko/screen" hreflang="ko" lang="ko">한국어</a></li><li><a href="../en/screen" hreflang="en" lang="en">English</a></li><li><a href="../fr/screen" hreflang="fr" lang="fr">Français</a></li><li><a href="../zhHans/screen" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></li><li><a href="../zhHant/screen" hreflang="zh-Hant" lang="zh-Hant" class="active">繁體中文</a></li></ul></nav>
+<main>
+<button class="sidebar-toggle" aria-label="目錄"><div class="sidebar-toggle-button"><span></span><span></span><span></span></div></button>
+<aside class="sidebar">
+<div class="search" data-none="找不到結果"><div class="input-wrap"><input type="search" aria-label="搜尋" placeholder="搜尋"><div class="clear-button"><svg width="26" height="24"><circle cx="12" cy="12" r="11" fill="#ccc"/><path stroke="white" stroke-width="2" d="M8.25,8.25,15.75,15.75"/><path stroke="white" stroke-width="2" d="M8.25,15.75,15.75,8.25"/></svg></div></div><div class="results-panel"></div></div>
+<h1 class="app-name"><a class="app-name-link" href="../../">Anicel</a></h1>
+<div class="sidebar-nav"><ul><li><a href="./">簡介</a></li><li><a href="start">快速上手</a></li><li><a href="faq">常見問題</a></li><li class="active"><a aria-current="page" href="screen">介面與面板</a><ul class="app-sub-sidebar"><li><a class="section-link" href="#介面的五個部分">介面的五個部分</a></li><li><a class="section-link" href="#開啟和關閉面板">開啟和關閉面板</a></li><li><a class="section-link" href="#移動面板">移動面板</a></li><li><a class="section-link" href="#調整大小">調整大小</a></li><li><a class="section-link" href="#中間：畫布與檢視器">中間：畫布與檢視器</a></li><li><a class="section-link" href="#變更配置（設定-→-面板）">變更配置（設定 → 面板）</a></li><li><a class="section-link" href="#專案分頁">專案分頁</a></li><li><a class="section-link" href="#選單一覽">選單一覽</a></li></ul></li><li><strong>工作流程</strong><ul><li><a href="workflow-conte">分鏡工作</a></li><li><a href="workflow-layout">設計稿工作</a></li><li><a href="workflow-correction">修正工作</a></li><li><a href="workflow-key">原畫工作</a></li></ul></li><li><strong>功能說明</strong><ul><li><strong>繪畫</strong><ul><li><a href="tools">工具</a></li><li><a href="brushes">筆刷</a></li><li><a href="color">顏色</a></li><li><a href="canvas-view">畫布檢視</a></li><li><a href="touch-pen">觸控與筆</a></li></ul></li><li><strong>圖層</strong><ul><li><a href="layers">圖層一覽</a></li><li><a href="animation-layers">動畫圖層</a></li><li><a href="conte-layer">分鏡圖層</a></li><li><a href="image-layers">影像圖層</a></li><li><a href="folders">資料夾</a></li><li><a href="adjustment-layers">調整圖層</a></li><li><a href="attach-layers">附屬圖層</a></li><li><a href="sound-layers">聲音（SE）圖層</a></li><li><a href="camera-section">Camera · Direction · Transition</a></li><li><a href="effects">效果與變形</a></li><li><a href="layer-labels">顏色標籤與鏡次</a></li><li><a href="layer-color">圖層顏色</a></li><li><a href="onion-skin">洋蔥皮</a></li></ul></li><li><strong>時間軸與鏡頭</strong><ul><li><a href="timeline">時間軸</a></li><li><a href="storyboard">分鏡面板</a></li><li><a href="linked-cuts">連結鏡頭</a></li><li><a href="canvas-size">各鏡頭的畫布尺寸</a></li><li><a href="playback">播放與錄音</a></li></ul></li><li><strong>檔案與匯出</strong><ul><li><a href="files">開啟與儲存</a></li><li><a href="media-pool">媒體面板與匯入</a></li><li><a href="sheets">攝影表 · 分鏡用紙 · 卡袋</a></li><li><a href="export">匯出</a></li></ul></li><li><strong>設定</strong><ul><li><a href="settings">專案設定</a></li><li><a href="preferences">偏好設定</a></li><li><a href="shortcuts">快速鍵</a></li><li><a href="feedback">傳送意見回饋</a></li></ul></li></ul></li><li><strong>開發者</strong><ul><li><a href="fx-plugins">製作 FX 外掛程式</a></li></ul></li></ul></div>
+</aside>
+<script>AnicelGuide.sidebar();</script>
+<section class="content"><article class="markdown-section" id="main">
+<h1 id="介面與面板"><a href="#介面與面板" class="anchor"><span>介面與面板</span></a></h1>
+<p><img src="img/overview.png" alt="" width="1920" height="1080"></p>
+<h2 id="介面的五個部分"><a href="#介面的五個部分" class="anchor"><span>介面的五個部分</span></a></h2>
+<table>
+<thead><tr><th>位置</th><th>內容</th></tr></thead>
+<tbody>
+<tr><td><strong>頂部欄</strong></td><td><strong>專案</strong>（資料夾圖示）選單 · <strong>設定</strong>（⚙）選單 · 畫布/檢視器切換 · 已開啟專案的分頁</td></tr>
+<tr><td><strong>左側豎條</strong></td><td>復原 · 重做 · 洋蔥皮 · 取消選擇 · 確認 · 獨奏按鈕，下面是各個 <a href="tools">工具</a></td></tr>
+<tr><td><strong>兩側欄</strong></td><td>面板按鈕。按一下，對應面板會在畫布旁開啟</td></tr>
+<tr><td><strong>中間</strong></td><td><strong>畫布</strong>（畫畫的地方）或 <strong>檢視器</strong>（看影片和圖片檔案的地方）</td></tr>
+<tr><td><strong>下方</strong></td><td><strong>時間軸</strong> 面板和 <strong>分鏡</strong> 面板</td></tr>
+</tbody></table>
+<h2 id="開啟和關閉面板"><a href="#開啟和關閉面板" class="anchor"><span>開啟和關閉面板</span></a></h2>
+<ul><li>兩側欄上的一個按鈕就是一個 <strong>面板群組</strong>。按一下開啟該組，再按一下關閉。可以同時開啟多個組；開啟的組從上往下疊放。</li><li>把滑鼠停在按鈕上，可以看到該組裡的面板名稱。</li><li>剛安裝時，左邊的 <strong>工具庫</strong> 和右邊的 <strong>攝影表 · 分鏡用紙 · 卡袋</strong> 是開啟的。</li><li>要把某個面板從介面上完全拿掉或放回來，在 <strong>設定</strong>（⚙）→ <strong>面板</strong> 裡勾選。</li></ul>
+<p>面板一開始的位置如下。</p>
+<table>
+<thead><tr><th>按鈕</th><th>位置</th><th>面板</th></tr></thead>
+<tbody>
+<tr><td><img src="img/icon-rail-group-rail-L1.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td>左 1</td><td><a href="tools">工具庫</a></td></tr>
+<tr><td><img src="img/icon-rail-group-rail-L2.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td>左 2</td><td><a href="tools">工具設定</a></td></tr>
+<tr><td><img src="img/icon-rail-group-rail-L3.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td>左 3</td><td><a href="brushes#工具大小">工具大小</a></td></tr>
+<tr><td><img src="img/icon-rail-group-rail-L4.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td>左 4</td><td><a href="effects">效果</a></td></tr>
+<tr><td><img src="img/icon-rail-group-rail-L5.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td>左 5</td><td>上色收尾</td></tr>
+<tr><td><img src="img/icon-rail-group-rail-R1.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td>右 1</td><td><a href="color">顏色 · 色票</a></td></tr>
+<tr><td><img src="img/icon-rail-group-rail-R2.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td>右 2</td><td><a href="sheets">攝影表 · 分鏡用紙 · 卡袋</a> · 秒表</td></tr>
+<tr><td><img src="img/icon-rail-group-rail-R3.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td>右 3</td><td><a href="media-pool">媒體</a></td></tr>
+<tr><td><img src="img/icon-rail-group-rail-R4.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td>右 4</td><td><a href="onion-skin">洋蔥皮</a></td></tr>
+<tr><td><img src="img/icon-rail-group-rail-R5.png" alt="" width="84" height="84" class="icon" data-no-zoom></td><td>右 5</td><td>副檢視器</td></tr>
+<tr><td></td><td>中間</td><td>畫布 · 檢視器</td></tr>
+<tr><td></td><td>下方</td><td><a href="timeline">時間軸</a> · <a href="storyboard">分鏡</a></td></tr>
+</tbody></table>
+<h2 id="移動面板"><a href="#移動面板" class="anchor"><span>移動面板</span></a></h2>
+<ul><li>把面板的 <strong>分頁</strong>（面板頂部的圖示）拖到另一個組的標籤列上，面板就會移進那個組。在同一列裡拖曳可以改變順序。</li><li>把分頁放到兩側欄的 <strong>＋</strong>（新增面板群組）位置，會出現一個只有這個面板的新組。一條側欄最多放八個組。</li><li>標籤在一列裡放不下時，末尾會出現 <strong>+N</strong>。按它可以看到其餘的標籤。</li><li>畫布分頁是固定的，不能移動。</li><li>要把配置恢復到最初的樣子，用 <strong>設定</strong>（⚙）→ <strong>面板</strong> → <strong>重設工作區配置</strong>。</li></ul>
+<h2 id="調整大小"><a href="#調整大小" class="anchor"><span>調整大小</span></a></h2>
+<p><img src="img/resize-side.png" alt="" width="1090" height="616"></p>
+<ul><li>拖曳已開啟面板靠畫布一側的邊緣可以改變寬度，拖曳面板之間的分界線可以改變高度。拖曳角可以同時改變兩者。</li></ul>
+<p><img src="img/resize-bottom.png" alt="" width="1520" height="310"></p>
+<ul><li>下方時間軸/分鏡區域的上邊緣也可以拖曳來改變高度。按標籤列末尾的 <strong>摺疊</strong> 可以把它收低，按 <strong>展開</strong> 恢復（快速鍵 <strong>折疊 / 展開時間軸區域</strong>）。</li></ul>
+<h2 id="中間：畫布與檢視器"><a href="#中間：畫布與檢視器" class="anchor"><span>中間：畫布與檢視器</span></a></h2>
+<ul><li>用頂部欄的 <strong>畫布 / 檢視器</strong> 切換來選擇中間顯示什麼。如果您把別的面板拖到了中間，它也會出現在這裡。</li><li><strong>檢視器</strong> 在您的畫之外單獨顯示影片和圖片檔案（參考影像等）。<strong>副檢視器</strong> 在側邊面板裡做同樣的事。把檔案拖到檢視器上，或在 <a href="media-pool">媒體面板</a> 裡用 <strong>在檢視器中開啟</strong> 來開啟檔案。</li></ul>
+<h2 id="變更配置（設定-→-面板）"><a href="#變更配置（設定-→-面板）" class="anchor"><span>變更配置（設定 → 面板）</span></a></h2>
+<p><img src="img/menu-window-panels.png" alt="" width="496" height="1082"></p>
+<table>
+<thead><tr><th>項目</th><th>作用</th></tr></thead>
+<tbody>
+<tr><td><strong>工具列在右側</strong></td><td>把工具列移到畫布右邊</td></tr>
+<tr><td><strong>時間軸區域置頂</strong></td><td>把時間軸/分鏡區域放到介面頂部</td></tr>
+<tr><td><strong>筆刷數值放在頂部欄</strong></td><td>把筆刷大小和不透明度的膠囊從畫布左邊移到頂部欄</td></tr>
+<tr><td><strong>全螢幕</strong></td><td>（桌面版）視窗佔滿整個螢幕</td></tr>
+<tr><td><strong>重設工作區配置</strong></td><td>把面板恢復到最初的位置</td></tr>
+</tbody></table>
+<h2 id="專案分頁"><a href="#專案分頁" class="anchor"><span>專案分頁</span></a></h2>
+<ul><li>開啟多個專案時，它們會作為分頁並排在頂部欄上。按分頁切換，按 <strong>✕</strong> 關閉。</li></ul>
+<h2 id="選單一覽"><a href="#選單一覽" class="anchor"><span>選單一覽</span></a></h2>
+<p><strong>專案</strong>（資料夾圖示）</p>
+<p><img src="img/menu-project.png" alt="" width="245" height="384"></p>
+<p>新增專案 · 開啟檔案 · 開啟資料夾 · 儲存 · 另存新檔 · 最近的專案 · 匯出 → <a href="files">開啟與儲存</a> · <a href="export">匯出</a></p>
+<p><strong>設定</strong>（⚙）</p>
+<p><img src="img/menu-settings.png" alt="" width="296" height="427"></p>
+<table>
+<thead><tr><th>項目</th><th>內容</th></tr></thead>
+<tbody>
+<tr><td>作品設定</td><td>標題 · 集數 · 公司標誌 · 封面圖 · 人員設定 → <a href="sheets">攝影表 · 分鏡用紙 · 卡袋</a></td></tr>
+<tr><td>專案設定</td><td>FPS · 取樣率 · 攝影機尺寸 · 播放方式 → <a href="settings">專案設定</a></td></tr>
+<tr><td>鍵盤快速鍵</td><td>→ <a href="shortcuts">快速鍵</a></td></tr>
+<tr><td>偏好設定</td><td>輸入 · 自動儲存 · 音訊 · 語言 · Display · 記憶體 → <a href="preferences">偏好設定</a></td></tr>
+<tr><td>面板</td><td>上面說的面板清單和配置</td></tr>
+<tr><td>關於 Anicel</td><td>版本</td></tr>
+<tr><td>傳送意見回饋</td><td>只發文字，或附上截圖和影片 — 裝置和版本資訊會預先填好</td></tr>
+</tbody></table>
+<hr>
+<p><a href="https://github.com/myoun99/anicel-site/edit/main/guide/zhHant/screen.md" target="_blank" rel="noopener">編輯此頁</a></p>
+</article></section>
+</main>
+<script src="../../picture-view.js"></script>
+<script>AnicelGuide.page();</script>
+</body>
+</html>
