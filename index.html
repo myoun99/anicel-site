@@ -131,9 +131,13 @@ nav svg,.btn svg,footer svg{width:20px;height:20px;display:block}
 .stage{margin:clamp(40px,6vw,64px) auto 0;max-width:1100px;border-radius:18px;overflow:hidden;background:var(--teal);box-shadow:0 40px 120px -40px rgba(73,166,158,.55)}
 .stage video{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover}
 
-.badges{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.badges{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 12px}
 /* Our own buttons (the site's APK and tar.gz) stand beside the stores' badges
    in the badges' own height, black, grey rim and corner. */
+/* What each hands out now, a moment later, by stores.json and build.json: its
+   line is kept, and is as wide as its button whatever it says. */
+.way{display:flex;flex-direction:column;align-items:stretch}
+.way>small{display:flex;justify-content:center;width:0;min-width:100%;height:1.7em;margin-top:6px;color:var(--mute);font-size:12px;line-height:1.7;white-space:nowrap}
 .badge{display:flex;align-items:center;gap:10px;height:52px;padding:0 18px 0 14px;border-radius:9px;background:#000;color:#fff;text-decoration:none;border:1px solid #a6a6a6;white-space:nowrap}
 .store{display:block;line-height:0;border-radius:9px}
 .store img{display:block;height:52px;width:auto}
@@ -232,7 +236,9 @@ footer .w{display:flex;gap:8px 20px;flex-wrap:wrap;align-items:center}
 footer a{text-decoration:none}footer a:hover{color:var(--ink)}
 footer .copy{margin-left:auto}
 .brand,.badge{white-space:nowrap}
-@media(max-width:600px){.hero .sub br{display:none}.brand .maker{display:none}.lang button{padding:4px 5px}.store img,.badge{height:44px}}
+@media(max-width:600px){.hero .sub br{display:none}.brand .maker{display:none}.lang button{padding:4px 5px}.store img,.badge{height:44px}.way>small{font-size:11px}}
+/* The six languages in one row on a 360 px phone, with nothing past its edge. */
+@media(max-width:380px){.lang button{padding:4px}}
 </style>
 </head>
 <body>
@@ -288,11 +294,11 @@ footer .copy{margin-left:auto}
     <p class="sub"><span data-lang="ja">タイムシートは手で書かず、サイズの違うカットはひとつのプロジェクトで、<br>コンテと原画はひとつのソフトで。</span><span data-lang="ko">타임시트는 손으로 쓰지 않고, 크기가 다른 컷은 한 프로젝트에서, <br>콘티와 원화는 한 프로그램에서.</span><span data-lang="en">No more timesheets by hand. Cuts of different sizes in one project. <br>Storyboard and key animation in one program.</span><span data-lang="fr">Plus de feuilles de temps écrites à la main. Des plans de tailles différentes dans un même projet. <br>Le storyboard et l'animation clé dans un seul logiciel.</span><span data-lang="zhHans">摄影表不再手写，尺寸不同的镜头放在一个项目里，<br>分镜和原画在一个软件里完成。</span><span data-lang="zhHant">攝影表不再手寫，尺寸不同的鏡頭放在一個專案裡，<br>分鏡和原畫在一個軟體裡完成。</span></p>
     <div id="download">
       <div class="badges">
-        <a class="store" data-get="appstore"><img data-lang="ja" src="badges/appstore-ja.svg" alt="App Store" width="142" height="52" loading="lazy" decoding="async"><img data-lang="ko" src="badges/appstore-ko.svg" alt="App Store" width="169" height="52" loading="lazy" decoding="async"><img data-lang="en" src="badges/appstore-en.svg" alt="App Store" width="156" height="52" loading="lazy" decoding="async"><img data-lang="fr" src="badges/appstore-fr.svg" alt="App Store" width="164" height="52" loading="lazy" decoding="async"><img data-lang="zhHans" src="badges/appstore-zhHans.svg" alt="App Store" width="142" height="52" loading="lazy" decoding="async"><img data-lang="zhHant" src="badges/appstore-zhHant.svg" alt="App Store" width="142" height="52" loading="lazy" decoding="async"></a>
-        <a class="store" data-get="macappstore"><img data-lang="ja" src="badges/macappstore-ja.svg" alt="Mac App Store" width="182" height="52" loading="lazy" decoding="async"><img data-lang="ko" src="badges/macappstore-ko.svg" alt="Mac App Store" width="209" height="52" loading="lazy" decoding="async"><img data-lang="en" src="badges/macappstore-en.svg" alt="Mac App Store" width="203" height="52" loading="lazy" decoding="async"><img data-lang="fr" src="badges/macappstore-fr.svg" alt="Mac App Store" width="203" height="52" loading="lazy" decoding="async"><img data-lang="zhHans" src="badges/macappstore-zhHans.svg" alt="Mac App Store" width="182" height="52" loading="lazy" decoding="async"><img data-lang="zhHant" src="badges/macappstore-zhHant.svg" alt="Mac App Store" width="182" height="52" loading="lazy" decoding="async"></a>
-        <a class="store" data-get="msstore"><img data-lang="ja" src="badges/msstore-ja.svg" alt="Microsoft Store" width="190" height="52" loading="lazy" decoding="async"><img data-lang="ko" src="badges/msstore-ko.svg" alt="Microsoft Store" width="190" height="52" loading="lazy" decoding="async"><img data-lang="en" src="badges/msstore-en.svg" alt="Microsoft Store" width="190" height="52" loading="lazy" decoding="async"><img data-lang="fr" src="badges/msstore-fr.svg" alt="Microsoft Store" width="190" height="52" loading="lazy" decoding="async"><img data-lang="zhHans" src="badges/msstore-zhHans.svg" alt="Microsoft Store" width="190" height="52" loading="lazy" decoding="async"><img data-lang="zhHant" src="badges/msstore-zhHant.svg" alt="Microsoft Store" width="190" height="52" loading="lazy" decoding="async"></a>
-        <a class="badge" data-get="android"><svg aria-hidden="true"><use href="#b-android"/></svg><span><small><span data-lang="ja">ダウンロード</span><span data-lang="ko">다운로드</span><span data-lang="en">Download</span><span data-lang="fr">Télécharger</span><span data-lang="zhHans">下载</span><span data-lang="zhHant">下載</span> · APK</small><b>Android</b></span></a>
-        <a class="badge" data-get="linux"><svg aria-hidden="true"><use href="#b-linux"/></svg><span><small><span data-lang="ja">ダウンロード</span><span data-lang="ko">다운로드</span><span data-lang="en">Download</span><span data-lang="fr">Télécharger</span><span data-lang="zhHans">下载</span><span data-lang="zhHant">下載</span> · tar.gz</small><b>Linux</b></span></a>
+        <span class="way"><a class="store" data-get="appstore"><img data-lang="ja" src="badges/appstore-ja.svg" alt="App Store" width="142" height="52" loading="lazy" decoding="async"><img data-lang="ko" src="badges/appstore-ko.svg" alt="App Store" width="169" height="52" loading="lazy" decoding="async"><img data-lang="en" src="badges/appstore-en.svg" alt="App Store" width="156" height="52" loading="lazy" decoding="async"><img data-lang="fr" src="badges/appstore-fr.svg" alt="App Store" width="164" height="52" loading="lazy" decoding="async"><img data-lang="zhHans" src="badges/appstore-zhHans.svg" alt="App Store" width="142" height="52" loading="lazy" decoding="async"><img data-lang="zhHant" src="badges/appstore-zhHant.svg" alt="App Store" width="142" height="52" loading="lazy" decoding="async"></a><small data-ver="appstore"></small></span>
+        <span class="way"><a class="store" data-get="macappstore"><img data-lang="ja" src="badges/macappstore-ja.svg" alt="Mac App Store" width="182" height="52" loading="lazy" decoding="async"><img data-lang="ko" src="badges/macappstore-ko.svg" alt="Mac App Store" width="209" height="52" loading="lazy" decoding="async"><img data-lang="en" src="badges/macappstore-en.svg" alt="Mac App Store" width="203" height="52" loading="lazy" decoding="async"><img data-lang="fr" src="badges/macappstore-fr.svg" alt="Mac App Store" width="203" height="52" loading="lazy" decoding="async"><img data-lang="zhHans" src="badges/macappstore-zhHans.svg" alt="Mac App Store" width="182" height="52" loading="lazy" decoding="async"><img data-lang="zhHant" src="badges/macappstore-zhHant.svg" alt="Mac App Store" width="182" height="52" loading="lazy" decoding="async"></a><small data-ver="macappstore"></small></span>
+        <span class="way"><a class="store" data-get="msstore"><img data-lang="ja" src="badges/msstore-ja.svg" alt="Microsoft Store" width="190" height="52" loading="lazy" decoding="async"><img data-lang="ko" src="badges/msstore-ko.svg" alt="Microsoft Store" width="190" height="52" loading="lazy" decoding="async"><img data-lang="en" src="badges/msstore-en.svg" alt="Microsoft Store" width="190" height="52" loading="lazy" decoding="async"><img data-lang="fr" src="badges/msstore-fr.svg" alt="Microsoft Store" width="190" height="52" loading="lazy" decoding="async"><img data-lang="zhHans" src="badges/msstore-zhHans.svg" alt="Microsoft Store" width="190" height="52" loading="lazy" decoding="async"><img data-lang="zhHant" src="badges/msstore-zhHant.svg" alt="Microsoft Store" width="190" height="52" loading="lazy" decoding="async"></a><small data-ver="msstore"></small></span>
+        <span class="way"><a class="badge" data-get="android"><svg aria-hidden="true"><use href="#b-android"/></svg><span><small><span data-lang="ja">ダウンロード</span><span data-lang="ko">다운로드</span><span data-lang="en">Download</span><span data-lang="fr">Télécharger</span><span data-lang="zhHans">下载</span><span data-lang="zhHant">下載</span> · APK</small><b>Android</b></span></a><small data-ver="android"></small></span>
+        <span class="way"><a class="badge" data-get="linux"><svg aria-hidden="true"><use href="#b-linux"/></svg><span><small><span data-lang="ja">ダウンロード</span><span data-lang="ko">다운로드</span><span data-lang="en">Download</span><span data-lang="fr">Télécharger</span><span data-lang="zhHans">下载</span><span data-lang="zhHant">下載</span> · tar.gz</small><b>Linux</b></span></a><small data-ver="linux"></small></span>
       </div>
       <p class="ask"><span data-lang="ja">Android 版は、Google Play の<a href="#play-test">テスターに参加</a>していただくと、Play での公開に直接つながります。</span><span data-lang="ko">안드로이드 판은 Google Play <a href="#play-test">테스터로 참가</a>해 주시면 Play 출시에 직접 도움이 됩니다.</span><span data-lang="en"><a href="#play-test">Join the Google Play test</a> and you directly help the Android version get onto Google Play.</span><span data-lang="fr"><a href="#play-test">Participez au test Google Play</a> : vous contribuez directement à la publication de la version Android sur Google Play.</span><span data-lang="zhHans"><a href="#play-test">参加 Google Play 测试</a>，会直接帮助 Android 版在 Google Play 上架。</span><span data-lang="zhHant"><a href="#play-test">參加 Google Play 測試</a>，會直接幫助 Android 版在 Google Play 上架。</span></p>
       <p class="meta" data-home="meta">Windows · macOS · iPad · iPhone · Android · Linux · <span data-lang="ja">無料</span><span data-lang="ko">무료</span><span data-lang="en">Free</span><span data-lang="fr">Gratuit</span><span data-lang="zhHans">免费</span><span data-lang="zhHant">免費</span><span class="latest" id="latest"></span></p>
@@ -695,7 +701,22 @@ footer .copy{margin-left:auto}
   // round (launch/latest/build.json): a number alone says nothing to a
   // reader about how new it is.
   const { LANGS, fileUrl } = window.AnicelLaunch;
-  const LATEST = { ja: '現在のビルド', ko: '지금 빌드', en: 'Current build', fr: 'Build actuel', zhHans: '当前版本', zhHant: '目前版本' };
+  const LATEST = {"ja":"最新バージョン","ko":"최신 버전","en":"Latest version","fr":"Dernière version","zhHans":"最新版本","zhHant":"最新版本"};
+  const REVIEW = {"ja":"審査中","ko":"심사 중","en":"in review","fr":"en validation","zhHans":"审核中","zhHant":"審核中"};
+  // A store that has not taken the newest one yet says which it hands out
+  // and which waits. One nobody could be asked of says nothing.
+  const says = (way, v, review) => {
+    const el = document.querySelector(`[data-ver="${way}"]`);
+    if (el && v) el.innerHTML = v + (review ? LANGS.map((l) => `<span data-lang="${l}">&nbsp;· ${review} ${REVIEW[l]}</span>`).join('') : '');
+  };
+  const versionIn = (name) => (/-(\d+\.\d+\.\d+)-/.exec(name || '') || [])[1];
+  (async () => {
+    try {
+      const r = await fetch('launch/latest/stores.json', { cache: 'no-cache' });
+      if (!r.ok) return;
+      for (const [way, { v, review }] of Object.entries(await r.json())) says(way, v, review);
+    } catch (_) {}
+  })();
   const DATE = { ja: 'ja-JP', ko: 'ko-KR', en: 'en-GB', fr: 'fr-FR', zhHans: 'zh-Hans-CN', zhHant: 'zh-Hant-TW' };
   (async () => {
     try {
@@ -706,9 +727,11 @@ footer .copy{margin-left:auto}
         if (platform in GET) GET[platform] = fileUrl(b, name);
       }
       link();
+      for (const way of ['android', 'linux']) says(way, versionIn((b.files || {})[way]));
+      const version = versionIn(Object.values(b.files || {})[0]);
       const when = new Date(`${b.date}T00:00:00`);
       document.getElementById('latest').innerHTML = LANGS.map((l) =>
-        `<span data-lang="${l}">${LATEST[l]} ${b.n} · ${when.toLocaleDateString(DATE[l], { year: 'numeric', month: 'long', day: 'numeric' })}</span>`).join('');
+        `<span data-lang="${l}">${LATEST[l]} ${version ? `${version} (${b.n})` : b.n} · ${when.toLocaleDateString(DATE[l], { year: 'numeric', month: 'long', day: 'numeric' })}</span>`).join('');
     } catch (_) {}
   })();
 
