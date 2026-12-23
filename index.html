@@ -16,7 +16,7 @@
 <meta name="theme-color" content="#0d1112">
 <link rel="icon" href="media/icon.png">
 <link rel="apple-touch-icon" href="media/icon.png">
-<link rel="preload" as="image" href="media/hero.webp" fetchpriority="high" media="(min-width: 701px)">
+<link rel="preload" as="image" href="media/intro.webp" fetchpriority="high" media="(min-width: 701px)">
 <script>
 {
   // The reader's language, set before the page draws so no other language
@@ -128,8 +128,25 @@ nav svg,.btn svg,footer svg{width:20px;height:20px;display:block}
 .hero .meta{color:var(--mute);font-size:13px;margin:16px 0 0;line-height:1.7}
 /* The build line comes from build.json a moment later: its line is kept. */
 .latest{display:block;min-height:1.7em}
-.stage{margin:clamp(40px,6vw,64px) auto 0;max-width:1100px;border-radius:18px;overflow:hidden;background:var(--teal);box-shadow:0 40px 120px -40px rgba(73,166,158,.55)}
-.stage video{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover}
+/* The films stand in one place, by their titles (유저 12-24, card
+   the-homes-films-stand-in-one-place): every title in sight, and one frame
+   all three fill, so a change moves nothing below it. */
+.films{margin:clamp(34px,5vw,54px) auto 0;max-width:1100px}
+.films .tabs{justify-content:center;margin-bottom:18px}
+.films .tabs button{text-align:center}
+.stage{position:relative;aspect-ratio:16/9;border-radius:18px;overflow:hidden;background:var(--teal);box-shadow:0 40px 120px -40px rgba(73,166,158,.55);touch-action:pan-y}
+.stage video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.play{all:unset;cursor:pointer;position:absolute;inset:0;display:grid;place-items:center;background:rgba(0,0,0,.28)}
+.play i{display:grid;place-items:center;width:84px;height:84px;border-radius:50%;background:var(--ink);color:var(--bg)}
+.play i svg{width:30px;height:30px;margin-left:5px}
+.play:focus-visible i{outline:3px solid var(--teal2);outline-offset:4px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+/* The three lines lie in one place: the room is the longest one's. */
+.film-notes{display:grid;margin:16px auto 0;max-width:62em;color:var(--mute);font-size:14px;line-height:1.7}
+.film-notes p{grid-area:1/1;margin:0;visibility:hidden}
+.film-notes p.on{visibility:visible}
+.film-notes a{color:var(--teal2);white-space:nowrap;margin-left:.6em}
+@media(max-width:600px){.films .tabs{display:grid;grid-template-columns:repeat(3,minmax(0,auto));gap:6px;margin-bottom:14px}.films .tabs button{display:grid;place-items:center;box-sizing:border-box;padding:7px 10px;font-size:13px;line-height:1.35}.play i{width:64px;height:64px}}
 
 .badges{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 12px}
 /* Our own buttons (the site's APK and tar.gz) stand beside the stores' badges
@@ -192,18 +209,6 @@ h2{font-size:clamp(26px,3.4vw,38px);line-height:1.2;margin:0 0 12px}
 .tile{display:flex;align-items:center;gap:12px;padding:16px;border-radius:12px;background:var(--band);border:1px solid var(--line);font-size:15px;font-weight:700;line-height:1.3}
 .tile svg{width:26px;height:26px;flex:none;color:var(--teal2)}
 
-.reel{position:relative;border-radius:18px;overflow:hidden;background:#000}
-.reel video{display:block;width:100%;height:auto;aspect-ratio:16/9}
-.reel button{all:unset;cursor:pointer;position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(transparent 40%,rgba(0,0,0,.55))}
-.reel button[hidden]{display:none}
-.reel button i{display:grid;place-items:center;width:84px;height:84px;border-radius:50%;background:var(--ink);color:var(--bg)}
-.reel button i svg{width:30px;height:30px;margin-left:5px}
-.reel button em{position:absolute;left:24px;bottom:20px;font-style:normal;font-weight:700}
-.reel button:focus-visible i{outline:3px solid var(--teal2);outline-offset:4px}
-.shows{margin:18px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:8px 24px}
-.shows li{padding-left:16px;position:relative}
-.shows li::before{content:"";position:absolute;left:0;top:.7em;width:6px;height:6px;border-radius:50%;background:var(--teal2)}
-.all{margin:14px 0 0}
 
 .other{text-align:left;margin:20px auto 0;max-width:680px;background:var(--band);border:1px solid var(--line);border-radius:14px;padding:6px 18px}
 .other table{width:100%;border-collapse:collapse;font-size:15px}
@@ -374,7 +379,24 @@ footer .copy{margin-left:auto}
         </table>
       </div>
     </div>
-    <div class="stage"><video id="hero" muted loop playsinline preload="none" poster="media/hero.webp" width="1600" height="800"><source src="media/hero-s.mp4" type="video/mp4" media="(max-width: 700px)"><source src="media/hero.mp4" type="video/mp4"></video></div>
+    <div class="films">
+      <div class="tabs" role="tablist" aria-label="Video">
+        <button type="button" role="tab" id="intro" data-film-tab="intro" aria-controls="stage" aria-selected="true"><span data-lang="ja">紹介</span><span data-lang="ko">소개</span><span data-lang="en">Intro</span><span data-lang="fr">Présentation</span><span data-lang="zhHans">介绍</span><span data-lang="zhHant">介紹</span></button>
+        <button type="button" role="tab" id="latest-update" data-film-tab="new" aria-controls="stage" aria-selected="false" tabindex="-1"><span data-lang="ja">1.0.1 の新機能</span><span data-lang="ko">1.0.1의 새 기능</span><span data-lang="en">New in 1.0.1</span><span data-lang="fr">Nouveautés 1.0.1</span><span data-lang="zhHans">1.0.1 的新功能</span><span data-lang="zhHant">1.0.1 的新功能</span></button>
+        <button type="button" role="tab" id="reel" data-film-tab="reel" aria-controls="stage" aria-selected="false" tabindex="-1"><span data-lang="ja">3分で見る</span><span data-lang="ko">3분으로 보기</span><span data-lang="en">In 3 minutes</span><span data-lang="fr">En 3 minutes</span><span data-lang="zhHans">3 分钟看完</span><span data-lang="zhHant">3 分鐘看完</span></button>
+      </div>
+      <div class="stage" id="stage" role="tabpanel" aria-labelledby="intro">
+        <video id="hero" muted loop playsinline preload="none" poster="media/intro.webp" width="1600" height="900"><source src="media/intro-s.mp4" type="video/mp4" media="(max-width: 700px)"><source src="media/intro.mp4" type="video/mp4"></video>
+        <video data-film="new" data-at="media/film-1.0.1/" playsinline preload="none" width="1280" height="720" hidden></video>
+        <video data-film="reel" data-at="media/reel-" playsinline preload="none" width="1280" height="720" hidden></video>
+        <button type="button" class="play" id="play" hidden><i><svg aria-hidden="true"><use href="#i-play"/></svg></i><span class="sr"><span data-lang="ja">再生</span><span data-lang="ko">재생</span><span data-lang="en">Play</span><span data-lang="fr">Lire</span><span data-lang="zhHans">播放</span><span data-lang="zhHant">播放</span></span></button>
+      </div>
+      <div class="film-notes">
+        <p data-note="intro"><span data-lang="ja">フレーム一括変形・作業スペース・コンテ用紙をリアルタイムで・アタッチレイヤー・タイムシート自動記入・レイヤーエフェクト・サイズの違うカット</span><span data-lang="ko">프레임 일괄 변형 · 작업 공간 · 콘티 용지 실시간 · 어태치 레이어 · 타임시트 자동 기입 · 레이어 이펙트 · 크기 다른 컷</span><span data-lang="en">Transform frames at once · Workspace · Live conte sheet · Attached layers · Timesheet fills itself in · Layer effects · Cuts of different sizes</span><span data-lang="fr">Transformer des images d'un coup · Espace de travail · Feuille de conte en direct · Calques attachés · Feuille de temps remplie seule · Effets de calque · Plans de tailles différentes</span><span data-lang="zhHans">批量变换帧 · 工作区 · 分镜用纸实时更新 · 附属图层 · 摄影表自动填写 · 图层效果 · 不同尺寸的镜头</span><span data-lang="zhHant">批次變形影格 · 工作區 · 分鏡用紙即時更新 · 附屬圖層 · 攝影表自動填寫 · 圖層效果 · 不同尺寸的鏡頭</span></p>
+        <p data-note="new"><span data-lang="ja">タイムシートだけを開く・レイヤーカラー・トラックマット・マスク・エフェクトプリセット・TDTS で書き出し</span><span data-lang="ko">타임시트만 열기 · 레이어 컬러 · 트랙 매트 · 마스크 · 이펙트 프리셋 · TDTS 로 내보내기</span><span data-lang="en">Open a timesheet by itself · Layer color · Track matte · Masks · Effect presets · Export as TDTS</span><span data-lang="fr">Ouvrir une feuille de temps seule · Couleur du calque · Cache par piste · Masques · Préréglages d'effets · Export en TDTS</span><span data-lang="zhHans">只打开摄影表 · 图层颜色 · 轨道遮罩 · 蒙版 · 效果预设 · 导出为 TDTS</span><span data-lang="zhHant">只開啟攝影表 · 圖層顏色 · 軌道遮罩 · 遮罩 · 效果預設集 · 匯出為 TDTS</span> <a href="updates.html"><span data-lang="ja">すべての変更</span><span data-lang="ko">모든 변경 내역</span><span data-lang="en">All changes</span><span data-lang="fr">Tous les changements</span><span data-lang="zhHans">全部变化</span><span data-lang="zhHant">全部變更</span></a></p>
+        <p data-note="reel"><span data-lang="ja">紹介動画・13シーン</span><span data-lang="ko">소개 영상 · 13장면</span><span data-lang="en">Intro video · 13 scenes</span><span data-lang="fr">Vidéo de présentation · 13 scènes</span><span data-lang="zhHans">介绍视频 · 13 个场景</span><span data-lang="zhHant">介紹影片 · 13 個場景</span></p>
+      </div>
+    </div>
   </div>
 
   <section id="features" class="w">
@@ -452,24 +474,6 @@ footer .copy{margin-left:auto}
         <dt><span data-lang="ja">端末</span><span data-lang="ko">기기</span><span data-lang="en">Devices</span><span data-lang="fr">Appareils</span><span data-lang="zhHans">设备</span><span data-lang="zhHant">裝置</span></dt>
         <dd><span data-lang="ja">Windows・macOS・iPad・iPhone・Android・Linux で同じファイルを開けます。</span><span data-lang="ko">Windows · macOS · iPad · iPhone · Android · Linux 에서 같은 파일을 엽니다.</span><span data-lang="en">The same file opens on Windows, macOS, iPad, iPhone, Android and Linux.</span><span data-lang="fr">Le même fichier s'ouvre sur Windows, macOS, iPad, iPhone, Android et Linux.</span><span data-lang="zhHans">同一个文件可在 Windows、macOS、iPad、iPhone、Android 和 Linux 上打开。</span><span data-lang="zhHant">同一個檔案可在 Windows、macOS、iPad、iPhone、Android 和 Linux 上開啟。</span></dd>
       </dl></div>
-  </section>
-
-  <section id="reel" class="w">
-    <h2><span data-lang="ja">3分で見る</span><span data-lang="ko">3분으로 보기</span><span data-lang="en">Anicel in 3 minutes</span><span data-lang="fr">Anicel en 3 minutes</span><span data-lang="zhHans">3 分钟看 Anicel</span><span data-lang="zhHant">3 分鐘看 Anicel</span></h2>
-    <div class="reel">
-      <video data-film="media/reel-" playsinline preload="none" width="1280" height="720"></video>
-      <button type="button"><i><svg aria-hidden="true"><use href="#i-play"/></svg></i><em><span data-lang="ja">紹介動画・13シーン</span><span data-lang="ko">소개 영상 · 13장면</span><span data-lang="en">Intro video · 13 scenes</span><span data-lang="fr">Vidéo de présentation · 13 scènes</span><span data-lang="zhHans">介绍视频 · 13 个场景</span><span data-lang="zhHant">介紹影片 · 13 個場景</span></em></button>
-    </div>
-  </section>
-
-  <section id="latest-update" class="w">
-    <h2><span data-lang="ja">最近の主なアップデート</span><span data-lang="ko">최근 주요 업데이트</span><span data-lang="en">Latest update</span><span data-lang="fr">Dernière mise à jour</span><span data-lang="zhHans">最近的主要更新</span><span data-lang="zhHant">最近的主要更新</span></h2>
-    <div class="reel">
-      <video data-film="media/film-1.0.1/" playsinline preload="none" width="1280" height="720"></video>
-      <button type="button"><i><svg aria-hidden="true"><use href="#i-play"/></svg></i><em>Anicel 1.0.1</em></button>
-    </div>
-    <ul class="shows"><li><span data-lang="ja">タイムシートだけを開いて今のカットのタイミングを合わせる</span><span data-lang="ko">타임시트만 열어 지금 컷의 타이밍 맞추기</span><span data-lang="en">Open a timesheet by itself to retime the current cut</span><span data-lang="fr">Ouvrez une feuille de temps seule pour recaler le plan actuel</span><span data-lang="zhHans">只打开摄影表，就能调整当前镜头的时间</span><span data-lang="zhHant">只開啟攝影表，就能調整目前鏡頭的時間</span></li><li><span data-lang="ja">レイヤーを決めた色で見せるレイヤーカラー</span><span data-lang="ko">레이어를 정한 색으로 보여 주는 레이어 컬러</span><span data-lang="en">Layer color: see a layer in the color you pick</span><span data-lang="fr">Couleur du calque : voyez un calque dans la couleur choisie</span><span data-lang="zhHans">图层颜色：用指定的颜色显示图层</span><span data-lang="zhHant">圖層顏色：用指定的顏色顯示圖層</span></li><li><span data-lang="ja">別のレイヤーの形で切り抜くトラックマット</span><span data-lang="ko">다른 레이어의 모양대로 오려 내는 트랙 매트</span><span data-lang="en">Track matte: show a layer through another layer's shape</span><span data-lang="fr">Cache par piste : un calque visible à travers la forme d'un autre</span><span data-lang="zhHans">轨道遮罩：按另一个图层的形状显示图层</span><span data-lang="zhHant">軌道遮罩：按另一個圖層的形狀顯示圖層</span></li><li><span data-lang="ja">描いた形の中だけを見せるマスク</span><span data-lang="ko">그린 모양 안만 보여 주는 마스크</span><span data-lang="en">Masks: draw a shape and only what's inside shows</span><span data-lang="fr">Masques : tracez une forme, seul l'intérieur s'affiche</span><span data-lang="zhHans">蒙版：画出形状，只显示其中的画面</span><span data-lang="zhHant">遮罩：畫出形狀，只顯示其中的畫面</span></li><li><span data-lang="ja">よく使う組み合わせを一度に載せるエフェクトプリセット</span><span data-lang="ko">자주 쓰는 조합을 한 번에 얹는 이펙트 프리셋</span><span data-lang="en">Effect presets: apply the effects you use together at once</span><span data-lang="fr">Préréglages d'effets : vos combinaisons posées d'un coup</span><span data-lang="zhHans">效果预设：把常用组合一次套用</span><span data-lang="zhHant">效果預設集：把常用組合一次套用</span></li><li><span data-lang="ja">タイムシートを TDTS で書き出し</span><span data-lang="ko">타임시트를 TDTS로 내보내기</span><span data-lang="en">Export the timesheet as TDTS</span><span data-lang="fr">Exportez la feuille de temps en TDTS</span><span data-lang="zhHans">将摄影表导出为 TDTS</span><span data-lang="zhHant">將攝影表匯出為 TDTS</span></li></ul>
-    <p class="all"><a href="updates.html"><span data-lang="ja">すべての変更</span><span data-lang="ko">모든 변경 내역</span><span data-lang="en">All changes</span><span data-lang="fr">Tous les changements</span><span data-lang="zhHans">全部变化</span><span data-lang="zhHant">全部變更</span></a></p>
   </section>
 
   <section class="w about">
@@ -563,8 +567,87 @@ footer .copy{margin-left:auto}
     else addEventListener('load', go, { once: true });
   };
 
+  // The films stand in one place, one at a time, by their titles: the loop,
+  // the newest version's and the three minutes of the whole. None gives way
+  // to the next by itself. The last two are in the reader's language and
+  // megabytes long, so they are fetched only when asked: a title pressed
+  // plays its film at once, and an address that names one (#reel,
+  // #latest-update) opens it with the button that plays it.
   const hero = document.getElementById('hero');
-  whenNear(hero, (near) => (near && !still ? hero.play().catch(() => {}) : hero.pause()));
+  const stage = document.getElementById('stage');
+  const playButton = document.getElementById('play');
+  const filmTabs = [...document.querySelectorAll('[data-film-tab]')];
+  const films = [...document.querySelectorAll('[data-film]')];
+  const readers = () => codeOf(document.documentElement.lang);
+  const codeOf = (tag) => tag.replace('-', '');
+  let open = 'intro';
+  whenNear(hero, (near) => (near && !still && open === 'intro' ? hero.play().catch(() => {}) : hero.pause()));
+  // Its file in the language read now, from where the other one stood.
+  const inReadersLanguage = (film) => {
+    const lang = readers();
+    if (film.dataset.lang === lang) return;
+    const at = film.currentTime;
+    film.dataset.lang = lang;
+    film.src = `${film.dataset.at}${lang}.mp4`;
+    if (at) film.currentTime = at;
+  };
+  const playFilm = (film) => {
+    inReadersLanguage(film);
+    film.controls = true;
+    playButton.hidden = true;
+    film.play().catch(() => {});
+  };
+  const show = (name, asked) => {
+    open = name;
+    filmTabs.forEach((t) => {
+      const on = t.dataset.filmTab === name;
+      t.setAttribute('aria-selected', String(on));
+      t.tabIndex = on ? 0 : -1;
+      if (on) stage.setAttribute('aria-labelledby', t.id);
+    });
+    document.querySelectorAll('[data-note]').forEach((p) => p.classList.toggle('on', p.dataset.note === name));
+    hero.hidden = name !== 'intro';
+    for (const film of films) {
+      film.hidden = film.dataset.film !== name;
+      if (film.hidden) film.pause();
+    }
+    const film = films.find((f) => !f.hidden);
+    playButton.hidden = !film || !!film.dataset.lang;
+    if (film && asked) playFilm(film);
+    if (!film && (asked || !still)) hero.play().catch(() => {});
+    else hero.pause();
+  };
+  playButton.addEventListener('click', () => playFilm(films.find((f) => !f.hidden)));
+  filmTabs.forEach((t, i) => {
+    t.addEventListener('click', () => show(t.dataset.filmTab, true));
+    // An arrow walks the titles; Enter opens one, and fetches its film.
+    t.addEventListener('keydown', (e) => {
+      const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+      if (step) filmTabs[(i + step + filmTabs.length) % filmTabs.length].focus();
+    });
+  });
+  // A finger drawn across the picture turns to the title beside it. The foot
+  // of a film is its own controls', where a finger drags the time.
+  let from = null;
+  stage.addEventListener('touchstart', (e) => {
+    const [p] = e.touches;
+    const box = stage.getBoundingClientRect();
+    from = e.touches.length === 1 && (open === 'intro' || p.clientY < box.bottom - 64) ? p : null;
+  }, { passive: true });
+  stage.addEventListener('touchend', (e) => {
+    const [p] = e.changedTouches;
+    const dx = from ? p.clientX - from.clientX : 0;
+    const dy = from ? p.clientY - from.clientY : 0;
+    from = null;
+    if (Math.abs(dx) < 48 || Math.abs(dx) < 2 * Math.abs(dy)) return;
+    const to = filmTabs[filmTabs.findIndex((t) => t.dataset.filmTab === open) + (dx < 0 ? 1 : -1)];
+    if (to) show(to.dataset.filmTab, true);
+  }, { passive: true });
+  const named = () => filmTabs.find((t) => t.id !== 'intro' && location.hash === `#${t.id}`);
+  const openNamed = () => { const t = named(); if (t && open !== t.dataset.filmTab) show(t.dataset.filmTab, false); };
+  show(named()?.dataset.filmTab ?? 'intro', false);
+  addEventListener('hashchange', openNamed);
+  document.querySelectorAll('a[href="#reel"],a[href="#latest-update"]').forEach((a) => a.addEventListener('click', () => setTimeout(openNamed)));
 
   // The steps of the work: one tab at a time, its scenes on the one screen.
   const screen = document.getElementById('f-video');
@@ -604,13 +687,13 @@ footer .copy{margin-left:auto}
   });
   clips.forEach((c) => c.addEventListener('click', () => pick(c.dataset.clip, true)));
 
-  const tabs = [...document.querySelectorAll('[role="tab"]')];
+  const tabs = [...document.querySelectorAll('#features [role="tab"]')];
   const choose = (i) => {
     tabs.forEach((t, j) => {
       t.setAttribute('aria-selected', String(i === j));
       t.tabIndex = i === j ? 0 : -1;
     });
-    document.querySelectorAll('[role="tabpanel"]').forEach((p, j) => { p.hidden = i !== j; });
+    document.querySelectorAll('#features [role="tabpanel"]').forEach((p, j) => { p.hidden = i !== j; });
     document.querySelectorAll('#points > [data-tab]').forEach((p) => { p.hidden = Number(p.dataset.tab) !== i; });
     pick(document.querySelector(`#panel-${i} [data-clip]`).dataset.clip, false);
   };
@@ -626,32 +709,16 @@ footer .copy{margin-left:auto}
   });
   choose(0);
 
-  // The films — three minutes of the whole, and the newest version's own —
-  // in the reader's language, each fetched only when asked.
-  const films = [...document.querySelectorAll('[data-film]')].map((video) => ({
-    video,
-    play: video.parentElement.querySelector('button'),
-    at: (lang) => video.dataset.film + lang,
-  }));
-  const codeOf = (tag) => tag.replace('-', '');
-  let reelPosters = false;
-  const reelPoster = () => {
-    if (!reelPosters) return;
-    for (const f of films) if (!f.play.hidden) f.video.poster = `${f.at(codeOf(document.documentElement.lang))}.webp`;
+  // A film's first picture, in the reader's language, till it is played.
+  let filmPosters = false;
+  const posterFilms = () => {
+    if (filmPosters) for (const f of films) if (!f.dataset.lang) f.poster = `${f.dataset.at}${readers()}.webp`;
   };
-  const showReelPosters = () => {
-    reelPosters = true;
-    reelPoster();
+  const showFilmPosters = () => {
+    filmPosters = true;
+    posterFilms();
   };
-  for (const f of films) {
-    whenNear(f.video, (n) => n && showReelPosters());
-    f.play.addEventListener('click', () => {
-      f.video.src = `${f.at(codeOf(document.documentElement.lang))}.mp4`;
-      f.video.controls = true;
-      f.play.hidden = true;
-      f.video.play().catch(() => {});
-    });
-  }
+  whenNear(stage, (n) => n && showFilmPosters());
 
   // The switch only flips an attribute; every language is already in the
   // page, so there is nothing to fetch and nothing to fall out of step —
@@ -674,7 +741,13 @@ footer .copy{margin-left:auto}
     document.documentElement.lang = tagOf(lang);
     document.title = `Anicel — ${NAMES[lang]}`;
     buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.setLang === lang)));
-    reelPoster();
+    posterFilms();
+    // One already played goes on in the new language.
+    for (const f of films) {
+      const playing = !f.paused;
+      if (f.dataset.lang) inReadersLanguage(f);
+      if (playing) f.play().catch(() => {});
+    }
     try { localStorage.setItem('anicel-lang', lang); } catch (_) {}
   };
   buttons.forEach((b) => b.addEventListener('click', () => apply(b.dataset.setLang)));
@@ -686,14 +759,14 @@ footer .copy{margin-left:auto}
   whenIdle(() => {
     document.fonts.forEach((face) => { if (face.status === 'unloaded') face.load().catch(() => {}); });
     showPosters();
-    showReelPosters();
+    showFilmPosters();
     const warm = (src) => {
       const img = new Image();
       img.fetchPriority = 'low';
       img.src = src;
     };
     clips.forEach((c) => warm(`media/clips/${c.dataset.clip}.webp`));
-    buttons.forEach((b) => films.forEach((f) => warm(`${f.at(b.dataset.setLang)}.webp`)));
+    buttons.forEach((b) => films.forEach((f) => warm(`${f.dataset.at}${b.dataset.setLang}.webp`)));
     document.querySelectorAll('.store img').forEach((img) => warm(img.getAttribute('src')));
   });
 
