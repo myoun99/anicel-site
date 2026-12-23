@@ -56,7 +56,7 @@ When you pick a tool, the **Tool library** (its kinds) and **Tool settings** (it
 
 - **Expand** — widens the filled area to fill under the line.
 - **Gap Close** — treats a line with small breaks as closed.
-- **Fill Beyond Canvas** — when off, an area open to the edge of the paper is not filled.
+- **Fill Beyond Canvas** — when on, an area that crosses the canvas's edge is filled past it too. One that nothing closes outside the canvas is not filled.
 - **Continuous Fill** — press and drag to fill every area you pass through.
 - **Gradient** — when on, fills the area with a gradient.
 

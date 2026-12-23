@@ -56,7 +56,7 @@ Quand vous choisissez un outil, la **Bibliothèque d'outils** (ses types) et les
 
 - **Déplier** — élargit la zone remplie pour remplir sous le trait.
 - **Colmatage** — considère comme fermé un trait avec de petites coupures.
-- **Remplir au-delà du canevas** — désactivé, une zone ouverte sur le bord du papier n'est pas remplie.
+- **Remplir au-delà du canevas** — activé, une zone qui dépasse le bord du canevas est remplie au-delà aussi. Celle que rien ne ferme hors du canevas n'est pas remplie.
 - **Remplissage continu** — appuyez et faites glisser pour remplir toutes les zones traversées.
 - **Dégradé** — activé, remplit la zone avec un dégradé.
 
