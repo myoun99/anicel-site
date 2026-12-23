@@ -48,7 +48,17 @@
 | 自由变换 | <span data-k="tool-transform-free"></span> |
 | 裁剪工具 | <span data-k="tool-cut"></span> |
 | 套索裁剪 | <span data-k="tool-cut-lasso"></span> |
-| 图章 | <span data-k="tool-cut-stamp"></span> |
+
+### 画布 › 工具 › 工具修饰键
+
+| 操作 | 按键 |
+|---|---|
+| 约束（单向 · 45° · 比例） | <span data-k="tool-modifier-constrain"></span> |
+| 添加到选区 | <span data-k="tool-modifier-add-to-selection"></span> |
+| 从选区中减去 | <span data-k="tool-modifier-subtract-from-selection"></span> |
+| 以对角为基准缩放 | <span data-k="tool-modifier-far-corner"></span> |
+| 从中心绘制 | <span data-k="tool-modifier-from-centre"></span> |
+| 输入时抓取文本框 | <span data-k="tool-modifier-grab-text-box"></span> |
 
 ### 画布 › 混合模式
 

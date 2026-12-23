@@ -48,7 +48,17 @@ Choisissez le fichier de raccourcis de l'application que vous utilisiez avec **O
 | Transformation libre | <span data-k="tool-transform-free"></span> |
 | Outil découpe | <span data-k="tool-cut"></span> |
 | Découpe Lasso | <span data-k="tool-cut-lasso"></span> |
-| Tampon | <span data-k="tool-cut-stamp"></span> |
+
+### Canevas › Outils › Modificateurs d'outil
+
+| Action | Touche |
+|---|---|
+| Contraindre (un sens · 45° · proportions) | <span data-k="tool-modifier-constrain"></span> |
+| Ajouter à la sélection | <span data-k="tool-modifier-add-to-selection"></span> |
+| Soustraire de la sélection | <span data-k="tool-modifier-subtract-from-selection"></span> |
+| Redimensionner depuis le coin opposé | <span data-k="tool-modifier-far-corner"></span> |
+| Dessiner depuis le centre | <span data-k="tool-modifier-from-centre"></span> |
+| Saisir le cadre du texte pendant la saisie | <span data-k="tool-modifier-grab-text-box"></span> |
 
 ### Canevas › Modes de fusion
 

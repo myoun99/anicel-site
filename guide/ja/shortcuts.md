@@ -48,7 +48,17 @@
 | 自由変形 | <span data-k="tool-transform-free"></span> |
 | 切り抜きツール | <span data-k="tool-cut"></span> |
 | 投げ縄カット | <span data-k="tool-cut-lasso"></span> |
-| スタンプ | <span data-k="tool-cut-stamp"></span> |
+
+### カンバス › ツール › ツールの修飾キー
+
+| 操作 | キー |
+|---|---|
+| 制約（一方向 · 45° · 比率） | <span data-k="tool-modifier-constrain"></span> |
+| 選択範囲に追加 | <span data-k="tool-modifier-add-to-selection"></span> |
+| 選択範囲から削除 | <span data-k="tool-modifier-subtract-from-selection"></span> |
+| 対角を基準に拡大・縮小 | <span data-k="tool-modifier-far-corner"></span> |
+| 中心から描く | <span data-k="tool-modifier-from-centre"></span> |
+| 入力中にテキストの枠をつかむ | <span data-k="tool-modifier-grab-text-box"></span> |
 
 ### カンバス › 合成モード
 

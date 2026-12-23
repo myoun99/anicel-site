@@ -48,7 +48,17 @@
 | 자유 변형 | <span data-k="tool-transform-free"></span> |
 | 잘라내기 도구 | <span data-k="tool-cut"></span> |
 | 올가미 잘라내기 | <span data-k="tool-cut-lasso"></span> |
-| 스탬프 | <span data-k="tool-cut-stamp"></span> |
+
+### 캔버스 › 도구 › 도구 수정자
+
+| 동작 | 키 |
+|---|---|
+| 제약(한쪽으로 · 45° · 비율) | <span data-k="tool-modifier-constrain"></span> |
+| 선택에 더하기 | <span data-k="tool-modifier-add-to-selection"></span> |
+| 선택에서 빼기 | <span data-k="tool-modifier-subtract-from-selection"></span> |
+| 맞은편 꼭짓점 기준으로 크기 조절 | <span data-k="tool-modifier-far-corner"></span> |
+| 가운데에서 그리기 | <span data-k="tool-modifier-from-centre"></span> |
+| 입력 중 글상자 잡기 | <span data-k="tool-modifier-grab-text-box"></span> |
 
 ### 캔버스 › 합성 모드
 

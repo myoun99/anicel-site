@@ -28,7 +28,7 @@
 | 操作 | 按鍵 |
 |---|---|
 | 筆刷工具 | <span data-k="tool-brush"></span> |
-| 橡皮工具 | <span data-k="tool-eraser"></span> |
+| 橡皮擦工具 | <span data-k="tool-eraser"></span> |
 | 滴管工具 | <span data-k="tool-eyedropper"></span> |
 | 滴管（按住） | <span data-k="eyedropper-hold"></span> |
 | 填充工具 | <span data-k="tool-fill"></span> |
@@ -48,15 +48,25 @@
 | 自由變形 | <span data-k="tool-transform-free"></span> |
 | 裁切工具 | <span data-k="tool-cut"></span> |
 | 套索裁切 | <span data-k="tool-cut-lasso"></span> |
-| 印章 | <span data-k="tool-cut-stamp"></span> |
+
+### 畫布 › 工具 › 工具輔助鍵
+
+| 操作 | 按鍵 |
+|---|---|
+| 限制（單向 · 45° · 比例） | <span data-k="tool-modifier-constrain"></span> |
+| 新增到選取範圍 | <span data-k="tool-modifier-add-to-selection"></span> |
+| 從選取範圍中減去 | <span data-k="tool-modifier-subtract-from-selection"></span> |
+| 以對角為基準縮放 | <span data-k="tool-modifier-far-corner"></span> |
+| 從中心繪製 | <span data-k="tool-modifier-from-centre"></span> |
+| 輸入時抓取文字框 | <span data-k="tool-modifier-grab-text-box"></span> |
 
 ### 畫布 › 混合模式
 
 | 操作 | 按鍵 |
 |---|---|
 | 混合: 正常 | <span data-k="tool-blend-color"></span> |
-| 混合: 背後 | <span data-k="tool-blend-behind"></span> |
-| 混合: 擦除 | <span data-k="tool-blend-erase"></span> |
+| 混合: 下置 | <span data-k="tool-blend-behind"></span> |
+| 混合: 清除 | <span data-k="tool-blend-erase"></span> |
 | 混合: 變暗 | <span data-k="tool-blend-darken"></span> |
 | 混合: 色彩增值 | <span data-k="tool-blend-multiply"></span> |
 | 混合: 加深顏色 | <span data-k="tool-blend-colorBurn"></span> |
@@ -64,8 +74,8 @@
 | 混合: 減去 | <span data-k="tool-blend-subtract"></span> |
 | 混合: 變亮 | <span data-k="tool-blend-lighten"></span> |
 | 混合: 濾色 | <span data-k="tool-blend-screen"></span> |
-| 混合: 顏色減淡 | <span data-k="tool-blend-colorDodge"></span> |
-| 混合: 顏色減淡（發光） | <span data-k="tool-blend-glowDodge"></span> |
+| 混合: 加亮顏色 | <span data-k="tool-blend-colorDodge"></span> |
+| 混合: 加亮顏色（發光） | <span data-k="tool-blend-glowDodge"></span> |
 
 ### 畫布 › 選取範圍
 
@@ -150,7 +160,7 @@
 | 剪下 | <span data-k="edit-cut"></span> |
 | 複製 | <span data-k="edit-copy"></span> |
 | 貼上連結 | <span data-k="edit-paste-linked"></span> |
-| 貼上獨立 | <span data-k="edit-paste-independent"></span> |
+| 貼上為獨立 | <span data-k="edit-paste-independent"></span> |
 | 刪除 | <span data-k="edit-delete"></span> |
 | 合併 | <span data-k="edit-merge"></span> |
 | 編輯 | <span data-k="edit-instance"></span> |

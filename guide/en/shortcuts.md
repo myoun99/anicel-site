@@ -48,7 +48,17 @@ Pick the shortcut file of the app you used with **Open File**, or drop it onto t
 | Free Transform | <span data-k="tool-transform-free"></span> |
 | Cut Tool | <span data-k="tool-cut"></span> |
 | Lasso Cut | <span data-k="tool-cut-lasso"></span> |
-| Stamp | <span data-k="tool-cut-stamp"></span> |
+
+### Canvas › Tools › Tool modifiers
+
+| Action | Key |
+|---|---|
+| Constrain (one way · 45° · ratio) | <span data-k="tool-modifier-constrain"></span> |
+| Add to the selection | <span data-k="tool-modifier-add-to-selection"></span> |
+| Subtract from the selection | <span data-k="tool-modifier-subtract-from-selection"></span> |
+| Scale from the far corner | <span data-k="tool-modifier-far-corner"></span> |
+| Draw from the centre | <span data-k="tool-modifier-from-centre"></span> |
+| Grab the text box while typing | <span data-k="tool-modifier-grab-text-box"></span> |
 
 ### Canvas › Blend modes
 

@@ -6,20 +6,20 @@
   "tvpaint"
  ],
  "names": {
-  "ko": {
+  "en": {
    "anicel": "Anicel",
-   "clipStudio": "클립 스튜디오 기반",
-   "tvpaint": "TVPaint 기반"
+   "clipStudio": "Clip Studio based",
+   "tvpaint": "TVPaint based"
   },
   "ja": {
    "anicel": "Anicel",
    "clipStudio": "CLIP STUDIO ベース",
    "tvpaint": "TVPaint ベース"
   },
-  "en": {
+  "ko": {
    "anicel": "Anicel",
-   "clipStudio": "Clip Studio based",
-   "tvpaint": "TVPaint based"
+   "clipStudio": "클립 스튜디오 기반",
+   "tvpaint": "TVPaint 기반"
   },
   "fr": {
    "anicel": "Anicel",
@@ -38,9 +38,9 @@
   }
  },
  "or": {
-  "ko": "또는",
-  "ja": "または",
   "en": "or",
+  "ja": "または",
+  "ko": "또는",
   "fr": "ou",
   "zhHans": "或",
   "zhHant": "或"
@@ -343,20 +343,20 @@
   "canvas-line-hold": {
    "anicel": [
     [
-     "Z",
-     "Z"
+     "V",
+     "V"
     ]
    ],
    "clipStudio": [
     [
-     "Z",
-     "Z"
+     "V",
+     "V"
     ]
    ],
    "tvpaint": [
     [
-     "Z",
-     "Z"
+     "V",
+     "V"
     ]
    ]
   },
@@ -746,6 +746,120 @@
     ]
    ]
   },
+  "tool-modifier-constrain": {
+   "anicel": [
+    [
+     "Shift",
+     "⇧"
+    ]
+   ],
+   "clipStudio": [
+    [
+     "Shift",
+     "⇧"
+    ]
+   ],
+   "tvpaint": [
+    [
+     "Shift",
+     "⇧"
+    ]
+   ]
+  },
+  "tool-modifier-add-to-selection": {
+   "anicel": [
+    [
+     "Shift",
+     "⇧"
+    ]
+   ],
+   "clipStudio": [
+    [
+     "Shift",
+     "⇧"
+    ]
+   ],
+   "tvpaint": [
+    [
+     "Shift",
+     "⇧"
+    ]
+   ]
+  },
+  "tool-modifier-subtract-from-selection": {
+   "anicel": [
+    [
+     "Alt",
+     "⌥"
+    ]
+   ],
+   "clipStudio": [
+    [
+     "Alt",
+     "⌥"
+    ]
+   ]
+  },
+  "tool-modifier-far-corner": {
+   "anicel": [
+    [
+     "Alt",
+     "⌥"
+    ]
+   ],
+   "clipStudio": [
+    [
+     "Alt",
+     "⌥"
+    ]
+   ],
+   "tvpaint": [
+    [
+     "Alt",
+     "⌥"
+    ]
+   ]
+  },
+  "tool-modifier-from-centre": {
+   "anicel": [
+    [
+     "Alt",
+     "⌥"
+    ]
+   ],
+   "clipStudio": [
+    [
+     "Alt",
+     "⌥"
+    ]
+   ],
+   "tvpaint": [
+    [
+     "Alt",
+     "⌥"
+    ]
+   ]
+  },
+  "tool-modifier-grab-text-box": {
+   "anicel": [
+    [
+     "Ctrl",
+     "⌘"
+    ]
+   ],
+   "clipStudio": [
+    [
+     "Ctrl",
+     "⌘"
+    ]
+   ],
+   "tvpaint": [
+    [
+     "Ctrl",
+     "⌘"
+    ]
+   ]
+  },
   "tool-fill": {
    "clipStudio": [
     [
@@ -983,14 +1097,6 @@
     [
      "C",
      "C"
-    ]
-   ]
-  },
-  "tool-cut-stamp": {
-   "anicel": [
-    [
-     "V",
-     "V"
     ]
    ]
   },
