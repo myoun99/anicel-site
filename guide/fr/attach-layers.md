@@ -25,7 +25,7 @@ Un calque **attaché à un calque de base** : il suit le mouvement de la base ma
 - **L'exception — les calques attachés à un [calque storyboard](/fr/conte-layer)** : ils gardent leur propre transformation et leurs propres effets, et ne portent pas ceux du calque storyboard. Utilisez-les pour donner à certains dessins leur propre mouvement ou leurs propres effets pendant que vous travaillez le conte.
 - L'**étiquette de couleur** est héritée du calque de base.
 - Repliez le calque de base et ils se replient avec lui ; supprimez le calque de base et ils sont supprimés avec lui.
-- Ils ne vont pas sur la [feuille de temps](/fr/sheets) au départ. Pour en mettre un, appuyez sur la flèche de feuille de sa ligne.
+- Ils ne vont pas sur la [feuille de temps](/fr/sheets).
 
 ## Dossiers d'attaches
 

@@ -24,7 +24,7 @@ The timeline and the timesheet are fully in sync. You work with the timesheet li
 
 - Picture rows are read by their [color label](/en/layer-labels), not by their layer kind. A row labelled **Art** is a book: with one picture it is written between the cel columns as the row's name plus the picture's number (e.g. BOOK1); with more it gets a column of its own under ACTION, but is counted under no stage (nor in the cut envelope's counts).
 - The CAM section's moves and scene changes also go into the **memo column** as fixed text: the same lines as the conte sheet, without the times. The memo column has two sides; when the left fills up, it goes on from the top of the right.
-- Which rows go on the sheet is set with the sheet arrow on each layer row. → [Layers at a glance](/en/layers)
+- Which rows go on the sheet is set with the sheet button on each layer row. → [Layers at a glance](/en/layers)
 - You can switch between two views: **Notation Sheet** (shortened with words such as repeat and *tome* (止め, a hold)) / **Data Sheet** (one cell at a time, exactly as exported).
 
 **Sheet format**

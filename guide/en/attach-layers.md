@@ -25,7 +25,7 @@ A layer that **is attached to a base layer**: it follows the base's motion but k
 - **The exception — attach layers on a [storyboard layer](/en/conte-layer)**: they keep their own transform and effects, and don't wear the storyboard layer's. Use them to give some drawings their own motion or effects while you work on the conte.
 - The **color label** is inherited from the base layer.
 - Fold the base layer and they fold with it; delete the base layer and they are deleted with it.
-- They don't go on the [timesheet](/en/sheets) at first. To put one on, press the sheet arrow on its row.
+- They don't go on the [timesheet](/en/sheets).
 
 ## Attach folders
 
