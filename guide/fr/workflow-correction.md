@@ -16,11 +16,13 @@ Réglez-la sur celle des images reçues. Si vous avez reçu un fichier CLIP STUD
 
 Si vous avez un `.clip` ou un `.tvpp`, ouvrez directement ce fichier. Il s'ouvre comme nouveau projet, avec ses calques, son timing et sa taille de canevas : sautez les étapes 3 à 5 et passez à l'étape 6. Le fichier d'origine n'est pas modifié.
 
-![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **Projet** › **Ouvrir un fichier** › **Fichiers** → [Ouvrir et enregistrer](/fr/files?id=other-apps)
+<!-- step:program-file -->
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **Projet** › **Ouvrir un fichier** › **Fichiers** → [Fichiers TVPaint et CLIP STUDIO](/fr/files?id=other-apps)
+<!-- /step -->
 
 ### Ouvrir le dossier du plan
 
-Un plan arrive en général sous forme de dossier d'images.
+Un plan arrive en général sous forme de dossier d'images. Une feuille de temps numérique (**XDTS** · **TDTS**) qui s'y trouve est importée avec elles.
 
 <!-- step:material-folder -->
 ![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **Projet** › **Ouvrir un dossier** → [Panneau Médias et import](/fr/media-pool)
@@ -52,6 +54,14 @@ Faites glisser sur le nom de la ligne **A** vide, présente dès le départ, pou
 <!-- /step -->
 
 ## 5. Le timing
+
+### Avec une feuille de temps numérique
+
+![](img/sheet-timed.png)
+
+Les dessins, la durée du plan, les dialogues et la caméra sont déjà calés sur la feuille. → [Feuilles de temps numériques](/fr/media-pool?id=digital-sheet)
+
+### Sans feuille
 
 ![](img/material-timed.png)
 
@@ -92,5 +102,5 @@ Sélectionnez la ligne à corriger et attachez un calque de correction au-dessus
 Avec la correction choisie comme étiquette, seuls les dessins corrigés sortent en cellulos. Si vous n'avez pas modifié la feuille de temps, désactivez **Feuille de temps** dans **Types à exporter** ; exportez-la aussi si besoin.
 
 <!-- step:correction-export -->
-![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **Projet** › **Exporter** › **Cellulos** · **Étiquette** › **Layout** › **Mise en scène** · **Types à exporter** › **Feuille de temps** → [Export](/fr/export)
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **Projet** › **Exporter** › **Cellulos · Feuille de temps** · **Étiquette** › **Layout** › **Mise en scène** · **Types à exporter** › **Feuille de temps** → [Export](/fr/export)
 <!-- /step -->

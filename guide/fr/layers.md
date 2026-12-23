@@ -47,9 +47,10 @@ La gauche d'une ligne (l'en-tête) contient ces cases, de gauche à droite. Une 
 | **Étiquette de couleur** | L'étape (Storyboard · Animation clé · Intervalles …). → [Étiquettes de couleur et prises](/fr/layer-labels) |
 | **Prise** | T1–T9 |
 | **▸** | Ouvre les pistes (transformation · effets …). → [Effets et transformation](/fr/effects) |
-| **Bouton de feuille** | Si ce calque va sur la [feuille de temps](/fr/sheets) ou en sort (les lignes attachées n'en ont pas) |
-| **Icône du type · nom** | Sur une ligne animation, storyboard ou image (sauf un calque attaché), appuyez sur l'icône du type pour la faire passer à **Image**, **Animation** ou **Storyboard**. Un type que la ligne ne peut pas prendre est grisé (un seul storyboard par plan ; image seulement pour une ligne d'un bloc au plus). **Double-cliquez** sur le nom pour le changer. De petits boutons comme le lien 🔗, le graphique et le repli peuvent se trouver à côté du nom |
+| **Bouton de feuille** | Si ce calque va sur la [feuille de temps](/fr/sheets) ou en sort. Une ligne attachée a ici sa [flèche synchronisé / libre](/fr/attach-layers) |
+| **Icône du type · nom** | Sur une ligne animation, storyboard ou image (sauf un calque attaché synchronisé), appuyez sur l'icône du type pour la faire passer à **Image**, **Animation** ou **Storyboard**. Un type que la ligne ne peut pas prendre est grisé (un seul storyboard par plan ; image seulement pour une ligne d'un bloc au plus). **Double-cliquez** sur le nom pour le changer. De petits boutons comme le lien 🔗, le graphique et le repli peuvent se trouver à côté du nom |
 | **Écrêtage** | Masque d’écrêtage sur le calque inférieur (n'apparaît qu'à l'intérieur du dessin du calque en dessous) |
+| **Cache par piste** | Affiche ce calque à travers la forme de l'image d'un autre. Appuyez et choisissez le calque qui prête sa forme, ou tirez une ligne du bouton jusqu'à lui. **Découper par alpha** / **Découper par luminance** · **Inverser**. Le calque qui prête sa forme peut être masqué |
 | **FX** | Contourne / applique d'un coup tous les effets de ce calque |
 | **Pelure d'oignon** | La pelure d'oignon de ce calque. → [Pelure d'oignon](/fr/onion-skin) |
 | **Œil** | Masquer / afficher |

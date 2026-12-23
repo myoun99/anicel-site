@@ -7,6 +7,7 @@ Your work is printed on the paper forms as you go, so you work while seeing it *
 ## For all three
 
 - Turn pages on the strip at the bottom of the panel (previous · next, or drag the page number).
+- The timesheet and the conte sheet turn to the page the playhead is on, during playback too. The conte sheet washes that cell's cut name and time in a light color.
 - Turn on the brush button at the top of the sheet (**Allow Brush**) and draw straight on it, as on paper. The brush, eraser and shape tools draw; press with any other tool and the sheet moves.
 - Drag a picture from the [media panel](/en/media-pool) onto a cell of the sheet and it goes in as a photo. With Allow Brush on, grab a photo to move it and change its size and rotation.
 - Press the title, episode, cut and name fields at the head to edit them in place. The whole work's title, episode, company logo, cover picture and staff are set in **Settings** (⚙) → **Work settings**.
@@ -23,7 +24,7 @@ The timeline and the timesheet are fully in sync. You work with the timesheet li
 | **CAM** | Edit the camera and shooting directions | In the CAM column: the camera keys' names and moves (PAN · T.U · T.B), and the [direction](/en/camera-section) and [transition](/en/camera-section) rows |
 
 - Picture rows are read by their [color label](/en/layer-labels), not by their layer kind. A row labelled **Art** is a book: with one picture it is written between the cel columns as the row's name plus the picture's number (e.g. BOOK1); with more it gets a column of its own under ACTION, but is counted under no stage (nor in the cut envelope's counts).
-- The CAM section's moves and scene changes also go into the **memo column** as fixed text: the same lines as the conte sheet, without the times. The memo column has two sides; when the left fills up, it goes on from the top of the right.
+- The CAM section's moves and scene changes also go into the **memo column** as fixed text: the same lines as the conte sheet, without the times. The memo column has two sides; when the left fills up, it goes on from the top of the right. The memo is written in the first page's memo column; later pages have none.
 - Which rows go on the sheet is set with the sheet button on each layer row. → [Layers at a glance](/en/layers)
 - You can switch between two views: **Notation Sheet** (shortened with words such as repeat and *tome* (止め, a hold)) / **Data Sheet** (one cell at a time, exactly as exported).
 
@@ -63,5 +64,5 @@ The [Conte panel](/en/storyboard)'s timeline and the conte sheet are fully in sy
 
 ## Cut envelope
 
-- Shows each cut's envelope (cut information · staff). A cut's staff is set in the **Cut** pill → **Cut settings**.
+- Shows each cut's envelope (cut information · staff). A cut's staff is set in the **Cut** pill → **Cut staff**.
 - Pick the form in **Envelope format**.

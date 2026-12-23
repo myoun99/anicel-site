@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | 源代码 | [github.com/myoun99/anicel-fx-sdk](https://github.com/myoun99/anicel-fx-sdk)（MIT） |
-| 下载 | [anicel-fx-sdk-2.2.0.zip](https://github.com/myoun99/anicel-fx-sdk/archive/refs/tags/v2.2.0.zip) — 当前 Anicel 读取的版本 |
+| 下载 | [anicel-fx-sdk-2.4.0.zip](https://github.com/myoun99/anicel-fx-sdk/archive/refs/tags/v2.4.0.zip) — 当前 Anicel 读取的版本 |
 
 - **`anicel-fx`** 命令（`check`、`pack`）。它用与 Anicel 相同的源代码检查着色器，所以 Anicel 不接受的，它会用同样的话告诉你。
 - 七个示例 — Invert、Shadow、Box blur、Fill from a layer、Iris、Blink、Shared box blur。七个示例合起来调用了 Anicel 提供的所有函数，读取了所有种类的值。复制一个示例的文件夹开始编写。
@@ -35,4 +35,4 @@ anicel-fx pack anicel_fx/examples/shadow
 
 ## 规范版本
 
-这个 SDK 是规范 2。能读取规范 2 的 Anicel 可以运行所有规范 2 的插件。
+这个 SDK 是规范 2。调用 `anicel_spends` 的插件从 Anicel 1.0.1 起可以读取，不调用的从 1.0.0 起就可以。`anicel-fx check` 会告诉您从哪个 Anicel 起可以读取。

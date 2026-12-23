@@ -19,15 +19,15 @@
 | 画像・動画・音・PDF | [インポート画面](/ja/media-pool) |
 | `.abr`・`.sut`・`.sutg`・`.tvpx`・`.anibrush` | [ブラシ](/ja/brushes)ライブラリ |
 | `.ttf`・`.otf`・`.ttc` | フォント([テキストツール](/ja/tools)) |
-| ほかのアプリのショートカットファイル・`.anishortcut` | [ショートカット](/ja/shortcuts)のプリセット |
-| `.anipalette` | [色](/ja/color)のパレット |
+| ほかのアプリのショートカットファイル | [ショートカット](/ja/shortcuts)のプリセット |
+| `.anipreset` | 中身の種類どおり — [色](/ja/color)のパレット・[ショートカット](/ja/shortcuts)・会社の[用紙](/ja/sheets)・[エフェクト](/ja/effects)とレイヤーカラーのプリセット・[カラーラベル設定](/ja/layer-labels) |
 | `.anisettings` | [インポート画面](/ja/media-pool)(ファイルの設定が行として) |
 | `.anifx` | **FXプラグインをインストール** の画面([エフェクト](/ja/effects)) |
 
 - **フォルダを開く**:フォルダーの中のファイルをまとめて選んだのと同じように、インポート画面で開きます。
 - **最近使ったプロジェクト**:最近開いたファイル。移動して見つからないファイルは、**再接続** で新しい場所を教えます。
 - ファイルを[ビューア](/ja/screen)にドラッグ&ドロップすると、プロジェクトとしては開かずに、そのビューアに表示します。
-- iPad のファイルアプリや Mac の Finder で `.anicel` ファイルを開くと、Anicel で開きます。ウィンドウにドラッグ&ドロップしたのと同じです。
+- iPad のファイルアプリや Mac の Finder で `.anicel` ファイルを開くと、Anicel で開きます。ウィンドウにドラッグ&ドロップしたのと同じです。Microsoft Store から入れた Windows 版は、エクスプローラーでダブルクリックしても開きます。
 
 ### TVPaint・CLIP STUDIO のファイル :id=other-apps
 
@@ -42,7 +42,7 @@
 |---|---|---|
 | 保存 | <span data-k="file-save"></span> | 最初の保存のときだけ、場所と名前をたずねます |
 | 名前を付けて保存 → プロジェクト(.anicel) | <span data-k="file-save-as"></span> | 別のファイルに |
-| 名前を付けて保存 → PNG・JPG・BMP・TGA・TIFF … | | **いまのフレーム1枚** をカンバスサイズの画像で |
+| 名前を付けて保存 → PNG・JPG・PSD・BMP・TGA・TIFF … | | **いまのフレーム1枚** をカンバスサイズの画像で |
 
 複数枚・動画・セルで書き出すのは[書き出し](/ja/export)です。
 

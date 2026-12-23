@@ -6,7 +6,7 @@
 
 - 블록 하나가 그림 한 장입니다. 큰 숫자는 그림 이름, 블록 끝의 작은 숫자는 길이(프레임 수)입니다.
 - 패널 아래쪽 탭으로 **타임라인** 과 [콘티 패널](/ko/storyboard)을 오갑니다.
-- 룰러(맨 위 번호 줄) 왼쪽 끝의 버튼으로 세는 법을 고릅니다 — **프레임** · **초+코마** · **페이지**(장마다 번호를 다시 세고, 장이 바뀌는 자리에 p2 처럼 적음). 룰러를 더블클릭하면 **새 마커** 창(마커 위에서는 **마커 편집**, **삭제** 도 여기)이 열려 **텍스트** · **색** · **길이** 를 정하고, 꽂힌 마커는 끌어서 옮깁니다.
+- 룰러(맨 위 번호 줄) 왼쪽 끝의 버튼으로 세는 법을 고릅니다 — **프레임** · **초+코마** · **페이지**(장마다 번호를 다시 세고, 장이 바뀌는 자리에 p2 처럼 적음). 룰러의 칸을 우클릭하거나 더블클릭하고 **마커 추가/편집** 을 누르면 **새 마커** 창(마커를 더블클릭하면 **마커 편집**, **삭제** 도 여기)이 열려 **텍스트** · **색** · **길이** 를 정하고, 꽂힌 마커는 끌어서 옮깁니다.
 
 ## 위쪽 명령 줄
 
@@ -23,7 +23,7 @@
 
 - **처음 끌면 고릅니다**(하나 또는 여러 개, 여러 줄에 걸쳐서도).
 - **고른 곳을 다시 끌면 옮깁니다.** 여러 줄에 걸친 선택은 어느 줄에서 잡아도 함께 옮겨집니다.
-- 블록의 앞 가장자리를 뒤로 끌면 앞에 붙은 블록이 따라 늘어나고, 블록 끝을 넘기면 지나간 블록이 지워집니다. 여러 블록을 고른 채 앞 가장자리를 뒤로 끌면 끈 칸 수만큼 건너뛰며 솎아냅니다(1칸이면 1 · 3 · 5 · 7…, 2칸이면 1 · 4 · 7… 이 남음).
+- 블록의 앞 가장자리를 뒤로 끌면 앞에 붙은 블록이 따라 늘어나고, 블록 끝을 넘기면 지나간 블록이 지워집니다. 앞으로 끌면 앞의 블록을 덮으며 늘어나고, 다 덮인 블록은 지워집니다. 여러 블록을 고른 채 앞 가장자리를 뒤로 끌면 끈 칸 수만큼 건너뛰며 솎아냅니다(1칸이면 1 · 3 · 5 · 7…, 2칸이면 1 · 4 · 7… 이 남음).
 - 옮긴 그림이 그 줄의 같은 이름 그림 위에 놓이면 링크할지 묻습니다.
 - 블록을 **더블클릭** 하면 그 블록의 편집 창이 열립니다(아래 「편집」).
 
@@ -32,11 +32,11 @@
 | 동작 | 내용 |
 |---|---|
 | ＋ 새 컷 | 이름과 캔버스 크기를 정하는 창이 열리고, 지금 컷 뒤에 새 컷이 생깁니다. 크기는 지금 컷의 것이 먼저 들어 있고, 컷이 없는 자리에서는 기본값입니다 |
-| 컷 메모 편집 | 컷에 메모 |
 | 레이어 마크 | 컷 라벨 → [색 라벨과 테이크](/ko/layer-labels) |
-| 컷 설정 | 이 컷의 스태프 |
+| 컷 스태프 | 이 컷의 스태프 |
 | 캔버스 크기 | → [컷별 캔버스 크기](/ko/canvas-size) |
 | 겸용컷 만들기 · 겸용컷으로 변환 | → [겸용컷](/ko/linked-cuts) |
+| 컷을 새 프로젝트로 분리 (컷 전부 한 프로젝트 / 컷마다 한 프로젝트) | 고른 컷을 새 탭의 새 프로젝트에 복사합니다. 원래 프로젝트는 그대로입니다 |
 
 컷 이름은 [콘티 패널](/ko/storyboard)에서 컷 블록을 고르고 **편집**(또는 더블클릭)으로 바꿉니다. 컷 길이는 마지막 블록 뒤의 컷 끝 손잡이를 끌어 바꿉니다.
 
@@ -48,7 +48,7 @@
 |---|---|---|---|
 | ![](img/icon-timeline-toolbar-add-layer-button.png ':class=icon :no-zoom') | 새 레이어 | <span data-k="layer-add"></span> | 옆 ▾ 로 종류 고르기 → [레이어 한눈에](/ko/layers) |
 
-**레이어** 를 누르면 메뉴가 열립니다 — **레이어 이름 변경** · **어태치 해제**.
+**레이어** 를 누르면 메뉴가 열립니다 — **레이어 이름 변경** · **어태치 해제**. **레이어 컬러** 를 켜면 그 레이어의 검은 곳은 레이어 컬러로, 흰 곳은 서브 컬러로 보입니다(그린 그림은 그대로).
 
 ![](img/menu-layer.png ':size=184')
 
@@ -60,15 +60,13 @@
 |---|---|---|---|
 | ![](img/icon-new-frame-button.png ':class=icon :no-zoom') | 새 프레임 | <span data-k="frame-new-drawing"></span> | 고른 칸에 새 그림(레인에서는 새 키) |
 | ![](img/icon-blank-exposure-button.png ':class=icon :no-zoom') | 비우기 | <span data-k="frame-blank-exposure"></span> | 고른 칸을 빈 칸으로 |
-| ![](img/icon-auto-frame-toggle-button.png ':class=icon :no-zoom') | 프레임 자동 생성 | <span data-k="frame-auto-create"></span> | 켜 두면 빈 칸에 그리기만 해도 그림이 생김 |
 | ![](img/icon-toggle-mark-one-button.png ':class=icon :no-zoom') | 중간나누기 마크1 | <span data-k="frame-toggle-mark-one"></span> | → [애니메이션 레이어](/ko/animation-layers) |
 | ![](img/icon-toggle-mark-button.png ':class=icon :no-zoom') | 중간나누기 마크2 | <span data-k="frame-toggle-mark"></span> |  |
-| ![](img/icon-mark-every-button.png ':class=icon :no-zoom') | 중간나누기 마크 자동 추가 | <span data-k="frame-mark-every"></span> | n 코마마다 마크 |
 | ![](img/icon-push-blocks-button.png ':class=icon :no-zoom') | 밀기(칸 열기) | <span data-k="timeline-push-blocks"></span> | 고른 자리에 빈 칸을 열기 |
 | ![](img/icon-pull-blocks-button.png ':class=icon :no-zoom') | 당기기(칸 닫기) | <span data-k="timeline-pull-blocks"></span> | 고른 자리의 빈 칸을 닫기 |
 | ![](img/icon-set-comma-1-button.png ':class=icon :no-zoom') ![](img/icon-set-comma-2-button.png ':class=icon :no-zoom') ![](img/icon-set-comma-3-button.png ':class=icon :no-zoom') ![](img/icon-set-comma-4-button.png ':class=icon :no-zoom') ![](img/icon-set-comma-n-button.png ':class=icon :no-zoom') | 1 · 2 · 3 · 4 · N 코마 | <span data-k="timeline-comma-1 timeline-comma-2 timeline-comma-3 timeline-comma-4 timeline-comma-n"></span> | 고른 블록의 길이를 한꺼번에(뒤 블록은 당겨지거나 밀림) |
 
-**프레임** 을 누르면 **행 전체 선택**(그 줄의 블록 전부).
+**프레임** 을 누르면 목록이 열립니다 — **행 전체 선택**(그 줄의 블록 전부) · **이름 앞자리 0 제거** · **프레임 자동 생성**<span data-k="frame-auto-create" data-k-paren></span>: 켜 두면 빈 칸에 그리기만 해도 그림이 생김 · **중간나누기 마크 자동 추가**<span data-k="frame-mark-every" data-k-paren></span>: n 코마마다 마크.
 
 ## 공용 알약
 
@@ -84,7 +82,7 @@
 | ![](img/icon-shared-copy-button.png ':class=icon :no-zoom') | 복사 | <span data-k="edit-copy"></span> |  |
 | ![](img/icon-shared-paste-independent-button.png ':class=icon :no-zoom') | 독립 붙여넣기 | <span data-k="edit-paste-independent"></span> | 새 그림으로 붙이기 |
 | ![](img/icon-shared-paste-linked-button.png ':class=icon :no-zoom') | 링크 붙여넣기 | <span data-k="edit-paste-linked"></span> | 같은 그림으로 붙이기(한쪽을 고치면 둘 다 바뀜) |
-| ![](img/icon-shared-unlink-button.png ':class=icon :no-zoom') | 링크 독립 | <span data-k="edit-unlink"></span> | 링크된 그림을 따로 떼기 |
+| ![](img/icon-shared-unlink-button.png ':class=icon :no-zoom') | 링크 독립 | <span data-k="edit-unlink"></span> | 링크된 그림이나 키를 따로 떼기 |
 | ![](img/icon-shared-duplicate-button.png ':class=icon :no-zoom') | 복제 | <span data-k="edit-duplicate"></span> | 고른 레이어(콘티 패널에서는 컷)를 복제 |
 | ![](img/icon-shared-merge-button.png ':class=icon :no-zoom') | 병합 | <span data-k="edit-merge"></span> | 아래 |
 | ![](img/icon-shared-delete-button.png ':class=icon :no-zoom') | 삭제 | <span data-k="edit-delete"></span> | 고른 것을 지움(컷 > 레이어 > 칸 순으로 큰 것) |

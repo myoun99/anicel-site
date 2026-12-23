@@ -65,5 +65,5 @@ Baissez l'opacité des lignes du layout et des corrections pour voir au travers.
 Avec l'étiquette des clés, seules les clés sortent, sous les noms du layout (**A1 · A2 · A3**).
 
 <!-- step:key-export -->
-![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **Projet** › **Exporter** › **Cellulos** · **Étiquette** › **Animation clé** → [Export](/fr/export)
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **Projet** › **Exporter** › **Cellulos · Feuille de temps** · **Étiquette** › **Animation clé** → [Export](/fr/export)
 <!-- /step -->

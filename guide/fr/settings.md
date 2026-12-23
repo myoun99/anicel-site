@@ -8,7 +8,7 @@ Les deux premières lignes du menu **Paramètres** (⚙) s'appliquent **à ce pr
 
 - Le titre et l'épisode s'impriment en tête de la feuille de temps, de la feuille de conte et de l'enveloppe de plan.
 - L'**Image de couverture** se choisit parmi les images du [panneau Médias](/fr/media-pool).
-- **Équipe** : qui est responsable de chaque étape. Si cela diffère selon le plan, réglez-le dans la pilule **Plan** → **Réglages du plan**.
+- **Équipe** : qui est responsable de chaque étape. Si cela diffère selon le plan, réglez-le dans la pilule **Plan** → **Équipe du plan**. Le **▾** à côté de chaque nom propose ceux déjà utilisés dans le projet.
 
 ## Réglages du projet
 

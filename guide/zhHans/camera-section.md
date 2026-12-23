@@ -70,10 +70,11 @@
 
 | 项目 | 内容 |
 |---|---|
-| 指示（记号） | FIX · PAN · PAN UP · PAN DOWN · SL · Follow · T.U · T.B · Q T.U · Q T.B … |
+| 指示（记号） | FIX · PAN · SL · Follow · T.U · T.B · Q T.U · Q T.B … |
 | 名称 | 留空时为记号的名称 |
+| 强度 | 只有 Blur · DF · FOG · S.I 才有：弱 · 中 · 强。选择后，时间轴和摄影表上会写成“DF(強)” |
 | 起点名称（A） · 终点名称（B） | 写在摄影表上 A ⊢──⊣ B 处的内容（例如 PAN 的起点和终点位置） |
 
 - 用 **编辑指示记号** 添加或修改指示（名称 · 图标 · 颜色 · 画法）。
 - Direction 行上也可以画画。洋葱皮在这里也能用。
-- Direction 行之间可以互换顺序。在 [链接镜头](/zhHans/linked-cuts) 之间不链接。
+- Direction 行之间可以互换顺序。在 [链接镜头](/zhHans/linked-cuts) 之间也会链接 — 画稿和指示（包括起点和终点的名称）共用，时间由各镜头自己设定。

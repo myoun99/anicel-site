@@ -1,0 +1,48 @@
+- [簡介](/zhHant/)
+- [快速上手](/zhHant/start)
+- [常見問題](/zhHant/faq)
+- [介面與面板](/zhHant/screen)
+- **工作流程**
+  - [分鏡工作](/zhHant/workflow-conte)
+  - [設計稿工作](/zhHant/workflow-layout)
+  - [修正工作](/zhHant/workflow-correction)
+  - [原畫工作](/zhHant/workflow-key)
+- **功能說明**
+  - **繪畫**
+    - [工具](/zhHant/tools)
+    - [筆刷](/zhHant/brushes)
+    - [顏色](/zhHant/color)
+    - [畫布檢視](/zhHant/canvas-view)
+    - [觸控與筆](/zhHant/touch-pen)
+  - **圖層**
+    - [圖層一覽](/zhHant/layers)
+    - [動畫圖層](/zhHant/animation-layers)
+    - [分鏡圖層](/zhHant/conte-layer)
+    - [影像圖層](/zhHant/image-layers)
+    - [資料夾](/zhHant/folders)
+    - [調整圖層](/zhHant/adjustment-layers)
+    - [附屬圖層](/zhHant/attach-layers)
+    - [聲音（SE）圖層](/zhHant/sound-layers)
+    - [Camera · Direction · Transition](/zhHant/camera-section)
+    - [效果與變形](/zhHant/effects)
+    - [顏色標籤與鏡次](/zhHant/layer-labels)
+    - [圖層顏色](/zhHant/layer-color)
+    - [洋蔥皮](/zhHant/onion-skin)
+  - **時間軸與鏡頭**
+    - [時間軸](/zhHant/timeline)
+    - [分鏡面板](/zhHant/storyboard)
+    - [連結鏡頭](/zhHant/linked-cuts)
+    - [各鏡頭的畫布尺寸](/zhHant/canvas-size)
+    - [播放與錄音](/zhHant/playback)
+  - **檔案與匯出**
+    - [開啟與儲存](/zhHant/files)
+    - [媒體面板與匯入](/zhHant/media-pool)
+    - [攝影表 · 分鏡用紙 · 卡袋](/zhHant/sheets)
+    - [匯出](/zhHant/export)
+  - **設定**
+    - [專案設定](/zhHant/settings)
+    - [偏好設定](/zhHant/preferences)
+    - [快速鍵](/zhHant/shortcuts)
+    - [傳送意見回饋](/zhHant/feedback)
+- **開發者**
+  - [製作 FX 外掛程式](/zhHant/fx-plugins)

@@ -19,15 +19,15 @@
 | 图片 · 视频 · 声音 · PDF | [导入窗口](/zhHans/media-pool) |
 | `.abr` · `.sut` · `.sutg` · `.tvpx` · `.anibrush` | [画笔](/zhHans/brushes) 库 |
 | `.ttf` · `.otf` · `.ttc` | 字体（[文字工具](/zhHans/tools)） |
-| 其他应用的快捷键文件 · `.anishortcut` | [快捷键](/zhHans/shortcuts) 预设 |
-| `.anipalette` | [颜色](/zhHans/color) 的色板 |
+| 其他应用的快捷键文件 | [快捷键](/zhHans/shortcuts) 预设 |
+| `.anipreset` | 按里面的种类 — [颜色](/zhHans/color) 的色板 · [快捷键](/zhHans/shortcuts) · 公司[用纸](/zhHans/sheets) · [效果](/zhHans/effects) 和图层颜色预设 · [颜色标签设置](/zhHans/layer-labels) |
 | `.anisettings` | [导入窗口](/zhHans/media-pool)（文件里的设置作为行） |
 | `.anifx` | **安装 FX 插件** 窗口（[效果](/zhHans/effects)） |
 
 - **打开文件夹**：在导入窗口里打开文件夹里的文件，和一次选中它们一样。
 - **最近的项目**：最近打开过的文件。文件被移动而找不到时，用 **重新连接** 告诉应用它的新位置。
 - 把文件拖到 [查看器](/zhHans/screen) 上，会在那个查看器里显示，而不是作为项目打开。
-- 在 iPad 的“文件”应用或 Mac 的访达（Finder）里打开 `.anicel` 文件，会在 Anicel 里打开，和把它拖到窗口上一样。
+- 在 iPad 的“文件”应用或 Mac 的访达（Finder）里打开 `.anicel` 文件，会在 Anicel 里打开，和把它拖到窗口上一样。从 Microsoft Store 安装的 Windows 版，在资源管理器里双击文件也能打开。
 
 ### TVPaint 和 CLIP STUDIO 文件 :id=other-apps
 
@@ -42,7 +42,7 @@
 |---|---|---|
 | 保存 | <span data-k="file-save"></span> | 只有第一次会询问位置和名称 |
 | 另存为 → 项目(.anicel) | <span data-k="file-save-as"></span> | 存为另一个文件 |
-| 另存为 → PNG · JPG · BMP · TGA · TIFF … | | 把 **当前这一帧** 存为画布大小的图片 |
+| 另存为 → PNG · JPG · PSD · BMP · TGA · TIFF … | | 把 **当前这一帧** 存为画布大小的图片 |
 
 导出多张图片、视频或赛璐珞，请看 [导出](/zhHans/export)。
 

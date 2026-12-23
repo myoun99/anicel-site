@@ -36,5 +36,6 @@ La case à droite de l'étiquette est la **Prise** (T1–T9, T1 au départ). Aug
 
 - **Solo par couleur** : la case étiquette de couleur de la ligne du haut de l'en-tête → ne garde que les lignes de l'étape choisie (annulez avec **Effacer le filtre de repères**).
 - **Solo par prise** : la case prise de la ligne du haut de l'en-tête → ne garde que les lignes de la prise choisie (annulez avec **Effacer le solo de prise**).
-- **Export** : dans [Export](/fr/export) → **Cellulos**, choisissez les lignes à exporter par étiquette et par prise (Dernière / Prise n).
-- **Équipe** : dans **Paramètres** → **Réglages de l’œuvre**, et dans les **Réglages du plan** d'un plan, écrivez qui est responsable de chaque étape. → [Feuille de temps, feuille de conte, enveloppe de plan](/fr/sheets)
+- **Export** : dans [Export](/fr/export) → **Cellulos · Feuille de temps**, choisissez les lignes à exporter par étiquette et par prise (Dernière / Prise n).
+- **Équipe** : dans **Paramètres** → **Réglages de l’œuvre**, et dans l'**Équipe du plan** d'un plan, écrivez qui est responsable de chaque étape. → [Feuille de temps, feuille de conte, enveloppe de plan](/fr/sheets)
+- **Réglages des étiquettes de couleur** : le bouton de réglage en haut de la liste des étiquettes. Pour chaque projet, réglez l'**Abréviation** des étapes et des corrections (par langue) et le **Suffixe** que chaque correction ajoute au nom des fichiers. On peut en écrire plusieurs, séparés par des virgules : tous sont reconnus à l'import, et le premier est ajouté à l'export. Ces réglages s'échangent en fichier (`.anipreset`).

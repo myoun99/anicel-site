@@ -16,11 +16,13 @@
 
 `.clip` や `.tvpp` があれば、そのファイルをそのまま開きます。レイヤー・タイミング・カンバスサイズをそのまま持った新しいプロジェクトとして開くので、3〜5 は飛ばして 6 へ進みます。元のファイルは変わりません。
 
-![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **プロジェクト** › **ファイルを開く** › **ファイル** → [開く・保存](/ja/files?id=other-apps)
+<!-- step:program-file -->
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **プロジェクト** › **ファイルを開く** › **ファイル** → [TVPaint・CLIP STUDIO のファイル](/ja/files?id=other-apps)
+<!-- /step -->
 
 ### カットフォルダで開く
 
-カットはふつう、絵の入ったフォルダで届きます。
+カットはふつう、絵の入ったフォルダで届きます。デジタルタイムシート(**XDTS**・**TDTS**)が入っていれば、いっしょに読み込みます。
 
 <!-- step:material-folder -->
 ![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **プロジェクト** › **フォルダを開く** → [メディアパネルとインポート](/ja/media-pool)
@@ -52,6 +54,14 @@
 <!-- /step -->
 
 ## 5. タイミング
+
+### デジタルタイムシートがあるとき
+
+![](img/sheet-timed.png)
+
+絵の長さ・カットの長さ・セリフ・カメラが、もうシートどおりに置かれています。→ [デジタルタイムシート](/ja/media-pool?id=digital-sheet)
+
+### ないとき
 
 ![](img/material-timed.png)
 
@@ -92,5 +102,5 @@
 ラベルで修正を選ぶと、修正した絵だけがセルで出ます。タイムシートを直していなければ **書き出す種類** の **タイムシート** をオフにし、必要ならタイムシートも書き出します。
 
 <!-- step:correction-export -->
-![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **プロジェクト** › **書き出し** › **セル** · **ラベル** › **レイアウト** › **演出** · **書き出す種類** › **タイムシート** → [書き出し](/ja/export)
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **プロジェクト** › **書き出し** › **セル · タイムシート** · **ラベル** › **レイアウト** › **演出** · **書き出す種類** › **タイムシート** → [書き出し](/ja/export)
 <!-- /step -->

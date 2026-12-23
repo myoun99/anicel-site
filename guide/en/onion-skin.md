@@ -14,12 +14,12 @@ It works on animation, storyboard and direction layers.
 
 | | |
 |---|---|
-| ![](img/icon-rail-group-rail-R4.png ':class=icon :no-zoom') | The button on the right strip (shared with Tool size). What you set here is an app setting, the same for every project |
+| ![](img/icon-rail-group-rail-R4.png ':class=icon :no-zoom') | The button on the right strip. What you set here is an app setting, the same for every project |
 
 ![](img/panel-onion-skin.png ':class=panel')
 
-- The ● in the middle is the current drawing; the 8 on the left come **before**, the 8 on the right **after**.
-- **The height of a bar = its strength**. Drag it up or down (they start at 40% before, 30% after).
+- The ● in the middle is the current drawing; the 8 on the left come **before**, the 8 on the right **after**. Four each way are on at first, the farther the fainter.
+- **The height of a bar = its strength**. Drag it up or down (the nearest ones start at 40% before, 30% after).
 - Press the number under a bar to turn just that one off; press again to bring its strength back.
 
 | Buttons at the top | What they pick |

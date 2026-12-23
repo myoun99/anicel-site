@@ -4,4 +4,5 @@
 - [한국어](/ko/)
 - [English](/en/)
 - [Français](/fr/)
-- [中文](/zhHans/)
+- [简体中文](/zhHans/)
+- [繁體中文](/zhHant/)

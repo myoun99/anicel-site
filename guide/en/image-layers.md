@@ -12,7 +12,7 @@ A layer that lays **one picture over the whole cut**, such as a background (BG) 
 
 ## The file as it is vs. Rasterize
 
-Choose **Rasterize** when you import.
+Choose **Rasterize** when you import. It starts on for pictures and off for movies.
 
 | | Rasterize off (reference) | Rasterize on |
 |---|---|---|

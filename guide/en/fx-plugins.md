@@ -7,7 +7,7 @@ You can write effects of your own and add them to Anicel. A plugin is one comput
 | | |
 |---|---|
 | Source | [github.com/myoun99/anicel-fx-sdk](https://github.com/myoun99/anicel-fx-sdk) (MIT) |
-| Download | [anicel-fx-sdk-2.2.0.zip](https://github.com/myoun99/anicel-fx-sdk/archive/refs/tags/v2.2.0.zip) — the one today's Anicel reads |
+| Download | [anicel-fx-sdk-2.4.0.zip](https://github.com/myoun99/anicel-fx-sdk/archive/refs/tags/v2.4.0.zip) — the one today's Anicel reads |
 
 - The **`anicel-fx`** command (`check`, `pack`). It checks a shader with the same source Anicel checks with, so it refuses what Anicel refuses, in the same words.
 - Seven examples — Invert, Shadow, Box blur, Fill from a layer, Iris, Blink and Shared box blur. Between them they call every function Anicel gives and read every kind of value. Copy an example's folder to start your own.
@@ -35,4 +35,4 @@ That writes `shadow.anifx`.
 
 ## Spec version
 
-This SDK is spec 2. An Anicel that reads spec 2 runs every spec-2 plugin.
+This SDK is spec 2. A plugin that calls `anicel_spends` is read from Anicel 1.0.1 on, one that does not from 1.0.0 on. `anicel-fx check` tells you the first Anicel that reads yours.

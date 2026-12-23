@@ -36,5 +36,6 @@ The cell to the right of the label is the **Take** (T1–T9, T1 at first). Raise
 
 - **Solo color**: the color label cell on the rail's head row → keeps only the rows of the stage you pick (undo it with **Clear mark filter**).
 - **Solo take**: the take cell on the rail's head row → keeps only the rows on the take you pick (undo it with **Clear take solo**).
-- **Export**: in [Export](/en/export) → **Cels**, choose which rows to export by label and take (Latest / Take n).
-- **Staff**: in **Settings** → **Work settings**, and in a cut's **Cut settings**, write who is in charge of each stage. → [Timesheet, conte sheet, cut envelope](/en/sheets)
+- **Export**: in [Export](/en/export) → **Cels · Timesheet**, choose which rows to export by label and take (Latest / Take n).
+- **Staff**: in **Settings** → **Work settings**, and in a cut's **Cut staff**, write who is in charge of each stage. → [Timesheet, conte sheet, cut envelope](/en/sheets)
+- **Colour label settings**: the settings button at the top of the label list. For each project, set the **Short form** of the stages and corrections (per language) and the **Suffix** each correction puts on file names. Write several with commas between them: any of them is recognized on import, and the first is put on when exporting. They can be shared as a file (`.anipreset`).

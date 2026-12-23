@@ -18,6 +18,7 @@
 
 - Use the [Eyedropper](/en/tools?id=eyedropper) <span data-k="tool-eyedropper" data-k-paren></span>, or hold <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> while drawing and press the canvas.
 - The pen's side button and the right mouse button are the eyedropper by default too (to change that: [Preferences](/en/preferences) → **Input**).
+- In a window that picks a color, turn on the **Eyedropper** button at the top and press the canvas to take the color there, with the window still open.
 
 ## Changing the colors of drawings you already made
 
@@ -25,10 +26,11 @@ Use **Color Edit** in the timeline's Shared pill to change the drawings of the s
 
 | Item | What it does |
 |---|---|
-| Replace Color | Turns the drawing's colors into the current color (transparency stays — for changing line color) |
+| Replace Target Color | Turns only the color picked in the row's swatch into the current color (with a tolerance) |
+| Replace All Colors | Turns all the drawing's colors into the current color (transparency stays — for changing line color) |
 | Delete Color · Keep Color | Erases only the parts in the current color, or erases everything but the current color (with a tolerance) |
 | Clear Pixels | Empties the drawing |
 | Binarize | Removes semi-transparent edges — at or above the threshold becomes opaque, below it transparent (colors stay) |
 | Cut Pixels · Copy Pixels · Paste Pixels Above · Paste Pixels Below | Moving pixels drawing by drawing |
 
-On the Binarize · Delete Color · Keep Color rows, turn on **Preview** right of the value bar to see the result on the canvas before you run it. Only one preview is on at a time, and closing the menu turns it off.
+On the Binarize · Replace Target Color · Delete Color · Keep Color rows, turn on **Preview** right of the value bar to see the result on the canvas before you run it. Only one preview is on at a time, and closing the menu turns it off.

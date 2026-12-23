@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | 소스 | [github.com/myoun99/anicel-fx-sdk](https://github.com/myoun99/anicel-fx-sdk)(MIT) |
-| 내려받기 | [anicel-fx-sdk-2.2.0.zip](https://github.com/myoun99/anicel-fx-sdk/archive/refs/tags/v2.2.0.zip) — 지금 Anicel 이 읽는 판 |
+| 내려받기 | [anicel-fx-sdk-2.4.0.zip](https://github.com/myoun99/anicel-fx-sdk/archive/refs/tags/v2.4.0.zip) — 지금 Anicel 이 읽는 판 |
 
 - **`anicel-fx`** 명령(`check` · `pack`). Anicel 자신과 같은 소스로 셰이더를 검사하므로, Anicel 이 받지 않는 것을 같은 말로 알려 줍니다.
 - 예제 일곱 — Invert · Shadow · Box blur · Fill from a layer · Iris · Blink · Shared box blur. 일곱이 Anicel 이 주는 함수를 모두 부르고 값의 종류를 모두 읽습니다. 예제 폴더를 복사해서 시작합니다.
@@ -35,4 +35,4 @@ anicel-fx pack anicel_fx/examples/shadow
 
 ## 스펙 판
 
-이 SDK 는 스펙 2 입니다. 스펙 2 를 읽는 Anicel 은 스펙 2 플러그인을 모두 돌립니다.
+이 SDK 는 스펙 2 입니다. `anicel_spends` 를 부르는 플러그인은 Anicel 1.0.1 부터, 부르지 않는 플러그인은 1.0.0 부터 읽습니다. 어느 Anicel 부터 읽는지는 `anicel-fx check` 가 알려 줍니다.

@@ -7,7 +7,7 @@
 | | |
 |---|---|
 | ソース | [github.com/myoun99/anicel-fx-sdk](https://github.com/myoun99/anicel-fx-sdk)(MIT) |
-| ダウンロード | [anicel-fx-sdk-2.2.0.zip](https://github.com/myoun99/anicel-fx-sdk/archive/refs/tags/v2.2.0.zip) — 今の Anicel が読む版 |
+| ダウンロード | [anicel-fx-sdk-2.4.0.zip](https://github.com/myoun99/anicel-fx-sdk/archive/refs/tags/v2.4.0.zip) — 今の Anicel が読む版 |
 
 - **`anicel-fx`** コマンド(`check`・`pack`)。Anicel 自身と同じソースでシェーダーをチェックするので、Anicel が受け付けないものを同じ言葉で知らせます。
 - 例が七つ — Invert・Shadow・Box blur・Fill from a layer・Iris・Blink・Shared box blur。七つで Anicel が渡す関数をすべて呼び、値の種類をすべて読みます。例のフォルダーをコピーして始めます。
@@ -35,4 +35,4 @@ anicel-fx pack anicel_fx/examples/shadow
 
 ## 仕様の版
 
-この SDK は仕様 2 です。仕様 2 を読む Anicel は、仕様 2 のプラグインをすべて動かします。
+この SDK は仕様 2 です。`anicel_spends` を呼ぶプラグインは Anicel 1.0.1 から、呼ばないプラグインは 1.0.0 から読めます。どの Anicel から読めるかは `anicel-fx check` が教えます。

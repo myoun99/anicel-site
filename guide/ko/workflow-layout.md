@@ -69,5 +69,5 @@
 ## 9. 셀 출력
 
 <!-- step:cel-export -->
-![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **프로젝트** › **내보내기** › **셀** · **라벨** › **레이아웃** · **적용** › **용지** → [출력](/ko/export)
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **프로젝트** › **내보내기** › **셀 · 타임시트** · **라벨** › **레이아웃** · **적용** › **용지** → [출력](/ko/export)
 <!-- /step -->

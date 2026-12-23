@@ -46,7 +46,7 @@
 |---|
 | ![](img/tool-eyedropper-settings.png ':class=panel') |
 
-- 다른 도구를 쓰는 중에도 <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> 를 누르고 있으면 스포이트가 됩니다(선택 · 변형 도구 제외).
+- 다른 도구를 쓰는 중에도 <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> 를 누르고 있으면 스포이트가 됩니다.
 
 ## 채우기
 
@@ -95,12 +95,13 @@
 |---|---|
 | ![](img/tool-select-library.png ':class=panel') | ![](img/tool-select-settings.png ':class=panel') |
 
-| 누르기 시작할 때 | 모드 |
+| 키 | 모드 |
 |---|---|
-| <kbd class="k-pc">Shift</kbd><kbd class="k-mac">⇧</kbd> | 추가 |
-| <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> | 삭제 |
-| <kbd class="k-pc">Shift+Alt</kbd><kbd class="k-mac">⌥⇧</kbd> | 선택중(겹친 곳만) |
+| 누를 때 <kbd class="k-pc">Shift</kbd><kbd class="k-mac">⇧</kbd> | 추가 |
+| 끌기 시작한 뒤 <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd>(뗄 때까지) | 삭제 |
+| 둘 다 | 선택중(겹친 곳만) |
 
+- 끄는 동안의 키는 **설정**(⚙) → **키보드 단축키** 의 **도구 수정자** 에서 바꿉니다. <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> 처럼 캔버스(이동 · 스포이트)에서도 쓰는 키는, 누르기 전에 쥐면 캔버스의 것이고 끄는 도중에 누르면 도구의 것입니다.
 - 다각형은 첫 점을 누르거나 <span data-k="edit-confirm"></span> 로 닫습니다. 끌지 않고 한 번 누르면 선택이 풀립니다.
 - 선택은 다른 칸 · 다른 레이어로 옮겨 가도 남습니다.
 - 선택을 끝내면 선택 아래 알약에 **선택 해제** · **캔버스 안 선택 반전** · **캔버스 밖도 선택 반전** · **안티앨리어스** 버튼이 섭니다.
@@ -116,7 +117,7 @@
 | 일반 변형 | <span data-k="tool-transform-normal"></span> |
 | 자유 변형 | <span data-k="tool-transform-free"></span> |
 
-- 상자 안을 끌면 이동, 밖은 회전, 모서리는 크기(<kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> = 반대쪽 모서리 기준), 변 가운데는 한 방향 크기.
+- 상자 안을 끌면 이동, 밖은 회전, 모서리는 크기(끄는 도중 <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> = 반대쪽 모서리 기준), 변 가운데는 한 방향 크기.
 - 선택이 없으면 그림 전체가 변형됩니다.
 - 타임라인에서 **여러 칸 · 여러 레이어** 를 고른 채 변형하면 고른 범위의 모든 그림에 같은 변형이 들어갑니다(숨긴 레이어 · 빈 칸은 건너뜁니다).
 - 변형 도구를 들면 상자 아래 알약에 **안티앨리어스** · **좌우 반전** · **상하 반전** · ✓(**적용**) · ✕(**취소**) 버튼이 섭니다.

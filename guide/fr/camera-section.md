@@ -70,10 +70,11 @@ Une ligne où l'on écrit des indications caméra comme **PAN · FIX · T.U** so
 
 | Élément | Contenu |
 |---|---|
-| Indication (repère) | FIX · PAN · PAN UP · PAN DOWN · SL · Follow · T.U · T.B · Q T.U · Q T.B … |
+| Indication (repère) | FIX · PAN · SL · Follow · T.U · T.B · Q T.U · Q T.B … |
 | Nom | Vide, c'est le nom de l'indication |
+| Intensité | Seulement pour Blur · DF · FOG · S.I : Faible · Moyenne · Forte. Une fois choisie, la timeline et la feuille indiquent par exemple « DF(強) » |
 | Nom de début (A) · Nom de fin (B) | Ce qui s'écrit en A ⊢──⊣ B sur la feuille (par ex. les positions de début et de fin d'un PAN) |
 
 - Ajoutez ou changez des indications avec **Modifier les indications** (nom · icône · couleur · manière de la dessiner).
 - On peut aussi dessiner sur une ligne de direction. La pelure d'oignon y fonctionne aussi.
-- Les lignes de direction peuvent changer d'ordre entre elles. Elles ne sont pas liées entre [plans liés](/fr/linked-cuts).
+- Les lignes de direction peuvent changer d'ordre entre elles. Elles sont liées aussi entre [plans liés](/fr/linked-cuts) : les dessins et l'indication (noms de début et de fin compris) sont partagés, le timing est propre à chaque plan.

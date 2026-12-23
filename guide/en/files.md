@@ -19,15 +19,15 @@ You do this from the **Project** (folder icon) menu at the top left.
 | Pictures · movies · sound · PDF | The [import window](/en/media-pool) |
 | `.abr` · `.sut` · `.sutg` · `.tvpx` · `.anibrush` | The [brush](/en/brushes) library |
 | `.ttf` · `.otf` · `.ttc` | Fonts (the [Text tool](/en/tools)) |
-| Another app's shortcut file · `.anishortcut` | A [shortcut](/en/shortcuts) preset |
-| `.anipalette` | The palettes ([Color](/en/color)) |
+| Another app's shortcut file | A [shortcut](/en/shortcuts) preset |
+| `.anipreset` | Where its kind is kept — palettes ([Color](/en/color)), [shortcuts](/en/shortcuts), company [sheets](/en/sheets), [effect](/en/effects) and layer color presets, [colour label settings](/en/layer-labels) |
 | `.anisettings` | The [import window](/en/media-pool) (its settings as rows) |
 | `.anifx` | The **Install FX plugin** window ([effects](/en/effects)) |
 
 - **Open Folder**: opens the files in a folder in the import window, the same as picking them all at once.
 - **Recent projects**: files you opened recently. For a file that moved and can't be found, tell the app its new place with **Reconnect**.
 - Drop a file onto a [viewer](/en/screen) and it shows in that viewer instead of opening as a project.
-- Open a `.anicel` file from the Files app on an iPad or from the Finder on a Mac and it opens in Anicel, the same as dropping it onto the window.
+- Open a `.anicel` file from the Files app on an iPad or from the Finder on a Mac and it opens in Anicel, the same as dropping it onto the window. With the Windows app from the Microsoft Store, double-clicking the file in Explorer opens it too.
 
 ### TVPaint and CLIP STUDIO files :id=other-apps
 
@@ -42,7 +42,7 @@ You do this from the **Project** (folder icon) menu at the top left.
 |---|---|---|
 | Save | <span data-k="file-save"></span> | Asks for a place and name only the first time |
 | Save as → Project (.anicel) | <span data-k="file-save-as"></span> | To another file |
-| Save as → PNG · JPG · BMP · TGA · TIFF … | | **The current frame alone** as a picture the size of the canvas |
+| Save as → PNG · JPG · PSD · BMP · TGA · TIFF … | | **The current frame alone** as a picture the size of the canvas |
 
 Exporting many pictures, movies or cels is [Export](/en/export).
 

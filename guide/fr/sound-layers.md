@@ -17,10 +17,10 @@ Créez un bloc (**Image ＋**) et ouvrez sa fenêtre avec **Modifier** <span dat
 
 | Élément | Contenu |
 |---|---|
-| Nom | Le nom du locuteur, etc. Laissez-le vide et le cadre d'étiquette sur le canevas est masqué |
+| Nom | Le nom du locuteur, etc. Laissez-le vide et le cadre d'étiquette sur le canevas est masqué. Le **▾** à côté de la case propose les noms déjà utilisés dans le projet |
 | Type | **ON** (à l'écran) · **OFF** (hors écran) · **MONO** (monologue) |
 | Dialogue | Le texte écrit dans la colonne SE de la feuille |
-| Audio lié | Le fichier son que ce bloc joue. Pour chaque son, faites glisser sa bande de forme d'onde pour décaler son début dans le bloc, et réglez son niveau avec **Gain** |
+| Audio lié | Le fichier son que ce bloc joue. Pour chaque son, faites glisser ou tapez son **Décalage** pour placer son début dans le bloc, et réglez son niveau avec **Gain** |
 
 ## Apporter du son
 

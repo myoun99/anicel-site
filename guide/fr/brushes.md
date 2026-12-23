@@ -25,13 +25,13 @@ Elles se règlent sur la **pilule verticale au bord gauche** du canevas.
 
 ![](img/panel-tool-size.png ':size=328')
 
-Le panneau **Taille de l'outil** de la bande de droite est une étagère de 40 tailles d'usage courant (0.7–2000). Appuyez sur l'une d'elles pour prendre cette taille. La barre de taille s'aligne aussi sur ces valeurs quand vous la faites glisser.
+Le panneau **Taille de l'outil** de la bande de gauche est une étagère de 40 tailles d'usage courant (0.7–2000). Appuyez sur l'une d'elles pour prendre cette taille. La barre de taille s'aligne aussi sur ces valeurs quand vous la faites glisser.
 
 ## Réglages du pinceau
 
 ![](img/tool-brush-settings.png ':size=328')
 
-Le panneau **Réglages de l'outil** n'affiche que les réglages que vous avez choisis parmi les valeurs du pinceau courant. Le bouton clé à molette du panneau ouvre la fenêtre **Détails du pinceau**, qui contient toutes les valeurs ; le bouton œil de chaque réglage choisit s'il apparaît dans le panneau. Le trait d'aperçu en haut change quand vous changez les valeurs. Les champs qui ne concernent pas ce pinceau sont masqués.
+Le panneau **Réglages de l'outil** n'affiche que les réglages que vous avez choisis parmi les valeurs du pinceau courant. Le bouton **Détails du pinceau**, tout en bas, ouvre la fenêtre qui contient toutes les valeurs ; le bouton œil de chaque réglage choisit s'il apparaît dans le panneau. Le trait d'aperçu en haut change quand vous changez les valeurs. Les champs qui ne concernent pas ce pinceau sont masqués. À côté, **Rétablir les réglages initiaux du pinceau** remet le pinceau courant à ses valeurs de départ.
 
 | Groupe | Principaux éléments |
 |---|---|

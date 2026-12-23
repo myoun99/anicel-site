@@ -7,7 +7,7 @@ Vous pouvez écrire vos propres effets et les ajouter à Anicel. Un plug-in est 
 | | |
 |---|---|
 | Source | [github.com/myoun99/anicel-fx-sdk](https://github.com/myoun99/anicel-fx-sdk) (MIT) |
-| Téléchargement | [anicel-fx-sdk-2.2.0.zip](https://github.com/myoun99/anicel-fx-sdk/archive/refs/tags/v2.2.0.zip) — la version que lit l'Anicel actuel |
+| Téléchargement | [anicel-fx-sdk-2.4.0.zip](https://github.com/myoun99/anicel-fx-sdk/archive/refs/tags/v2.4.0.zip) — la version que lit l'Anicel actuel |
 
 - La commande **`anicel-fx`** (`check`, `pack`). Elle vérifie un shader avec le même code source qu'Anicel : elle refuse ce qu'Anicel refuse, avec les mêmes mots.
 - Sept exemples — Invert, Shadow, Box blur, Fill from a layer, Iris, Blink et Shared box blur. À eux sept, ils appellent toutes les fonctions qu'Anicel fournit et lisent toutes les sortes de valeurs. Copiez le dossier d'un exemple pour commencer.
@@ -35,4 +35,4 @@ Cela écrit `shadow.anifx`.
 
 ## Version de la spécification
 
-Ce SDK suit la spécification 2. Un Anicel qui lit la spécification 2 exécute tous les plug-ins de spécification 2.
+Ce SDK suit la spécification 2. Un plug-in qui appelle `anicel_spends` se lit à partir d'Anicel 1.0.1, les autres à partir de 1.0.0. `anicel-fx check` indique le premier Anicel qui lit le vôtre.

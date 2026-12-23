@@ -21,7 +21,7 @@ Ouvrez un `.tvpp` ou un `.clip` avec **Ouvrir un fichier** et il arrive comme no
 
 **Rien ne se dessine.**
 - Vérifiez que le calque courant accepte le dessin. On ne peut pas dessiner sur les dossiers, les calques de réglage, les lignes SE ou caméra, ni sur un **calque image de référence** qui garde un fichier tel quel (pixellisez une image de référence avec **Pixelliser** et vous pourrez dessiner dessus). → [Les calques en bref](/fr/layers)
-- Si la case est vide, activez **✦** (Création auto d'images) ou créez d'abord un dessin avec **Image ＋**.
+- Si la case est vide, activez **Création auto d'images** dans la liste **Image** ou créez d'abord un dessin avec **Image ＋**.
 
 **La pression du stylet ne marche pas (Windows).**
 Dans [Préférences](/fr/preferences) → **Saisie** → **Service tablette**, essayez de passer de **Standard** à **Wintab** ou l'inverse.

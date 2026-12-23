@@ -46,7 +46,7 @@ Quand vous choisissez un outil, la **Bibliothèque d'outils** (ses types) et les
 |---|
 | ![](img/tool-eyedropper-settings.png ':class=panel') |
 
-- Pendant l'utilisation d'un autre outil, maintenez <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> et il devient la pipette (sauf avec les outils sélection et transformation).
+- Pendant l'utilisation d'un autre outil, maintenez <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> et il devient la pipette.
 
 ## Remplissage
 
@@ -95,12 +95,13 @@ Quand vous choisissez un outil, la **Bibliothèque d'outils** (ses types) et les
 |---|---|
 | ![](img/tool-select-library.png ':class=panel') | ![](img/tool-select-settings.png ':class=panel') |
 
-| Au début de l'appui | Mode |
+| Touche | Mode |
 |---|---|
-| <kbd class="k-pc">Shift</kbd><kbd class="k-mac">⇧</kbd> | Ajouter à la sélection |
-| <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> | Soustraire de la sélection |
-| <kbd class="k-pc">Shift+Alt</kbd><kbd class="k-mac">⌥⇧</kbd> | Intersection avec la sélection (seulement la partie commune) |
+| En appuyant : <kbd class="k-pc">Shift</kbd><kbd class="k-mac">⇧</kbd> | Ajouter à la sélection |
+| Après le début du glissement : <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> (jusqu'au relâchement) | Soustraire de la sélection |
+| Les deux | Intersection avec la sélection (seulement la partie commune) |
 
+- Les touches utilisées en glissant se changent sous **Modificateurs d'outil** dans **Paramètres** (⚙) → **Raccourcis clavier**. Une touche qui sert aussi au canevas (déplacement, pipette), comme <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd>, est celle du canevas si elle est tenue avant l'appui, et celle de l'outil si elle est pressée pendant le glissement.
 - Fermez un polygone en appuyant sur son premier point ou sur <span data-k="edit-confirm"></span>. Un simple appui sans glisser efface la sélection.
 - La sélection reste quand vous passez à une autre case ou à un autre calque.
 - Une sélection terminée reçoit en dessous une pilule avec **Désélectionner** · **Inverser la sélection dans le canevas** · **Inverser la sélection au-delà du canevas** · **Anticrénelage**.
@@ -116,7 +117,7 @@ Quand vous choisissez un outil, la **Bibliothèque d'outils** (ses types) et les
 | Transformation normale | <span data-k="tool-transform-normal"></span> |
 | Transformation libre | <span data-k="tool-transform-free"></span> |
 
-- Faites glisser à l'intérieur de la boîte pour déplacer, à l'extérieur pour pivoter, un coin pour mettre à l'échelle (<kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> = depuis le coin opposé), le milieu d'un côté pour étirer dans un sens.
+- Faites glisser à l'intérieur de la boîte pour déplacer, à l'extérieur pour pivoter, un coin pour mettre à l'échelle (<kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> pendant le glissement = depuis le coin opposé), le milieu d'un côté pour étirer dans un sens.
 - Sans sélection, tout le dessin est transformé.
 - Transformez avec **plusieurs cases et calques** sélectionnés dans la timeline, et chaque dessin de cette plage reçoit la même transformation (les calques masqués et les cases vides sont ignorés).
 - Avec l'outil transformation, une pilule sous la boîte porte **Anticrénelage** · **Miroir horizontal** · **Miroir vertical** · ✓ (**Appliquer**) · ✕ (**Annuler**).

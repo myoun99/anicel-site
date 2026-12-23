@@ -16,11 +16,13 @@
 
 如果有 `.clip` 或 `.tvpp`，直接打开那个文件。它会作为新项目打开，图层、时间和画布尺寸都与文件相同，所以跳过第 3～5 步，直接到第 6 步。原文件不会改变。
 
-![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **项目** › **打开文件** › **文件** → [打开与保存](/zhHans/files?id=other-apps)
+<!-- step:program-file -->
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **项目** › **打开文件** › **文件** → [TVPaint 和 CLIP STUDIO 文件](/zhHans/files?id=other-apps)
+<!-- /step -->
 
 ### 打开镜头文件夹
 
-镜头通常以装有画稿的文件夹送来。
+镜头通常以装有画稿的文件夹送来。里面有数字摄影表（**XDTS** · **TDTS**）时会一起导入。
 
 <!-- step:material-folder -->
 ![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **项目** › **打开文件夹** → [媒体面板与导入](/zhHans/media-pool)
@@ -52,6 +54,14 @@
 <!-- /step -->
 
 ## 5. 时间
+
+### 有数字摄影表时
+
+![](img/sheet-timed.png)
+
+每张画的长度、镜头长度、台词和摄影机都已按摄影表排好。→ [数字摄影表](/zhHans/media-pool?id=digital-sheet)
+
+### 没有时
 
 ![](img/material-timed.png)
 
@@ -92,5 +102,5 @@
 标签选为修正后，只有修正过的画稿作为赛璐珞导出。没有改过摄影表时，在 **导出种类** 里关掉 **摄影表**，需要时也导出摄影表。
 
 <!-- step:correction-export -->
-![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **项目** › **导出** › **赛璐珞** · **标签** › **设计稿** › **演出** · **导出种类** › **摄影表** → [导出](/zhHans/export)
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **项目** › **导出** › **赛璐珞 · 摄影表** · **标签** › **设计稿** › **演出** · **导出种类** › **摄影表** → [导出](/zhHans/export)
 <!-- /step -->

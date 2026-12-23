@@ -19,6 +19,9 @@ Un calque **attaché à un calque de base** : il suit le mouvement de la base ma
 | Durée des blocs · repères | Non modifiables (ils changent quand vous modifiez le calque de base) | Libres |
 | À utiliser quand | Chaque dessin a son propre dessin d'ombre | L'ombre change moins souvent que le dessin principal, etc. |
 
+- Appuyez sur la flèche de la ligne pour passer de synchronisé à libre, ou l'inverse. Devenu libre, le calque part des blocs qu'il montrait ; il ne redevient synchronisé que si ses blocs sont ceux du calque de base.
+- Un calque attaché libre passe d'**Image** à **Animation** avec l'icône du type. Un calque synchronisé garde le type de son calque de base.
+
 ## Ce qui suit le calque de base
 
 - **Transformation · effets** : un calque attaché n'a ni transformation ni effets à lui ; il porte ceux du calque de base (position · échelle · rotation · opacité · effets). Si vous attachez un calque qui a déjà des effets, l'application vous prévient d'abord que ces effets vont disparaître.

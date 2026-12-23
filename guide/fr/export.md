@@ -10,9 +10,9 @@ Tout s'exporte depuis une seule fenêtre : **Projet** (icône de dossier) en hau
 |---|---|
 | **Séquence** | Une vidéo (MP4 · MOV · GIF) ou des images numérotées |
 | **Image** | L'image courante seule (PNG · JPG · PSD · BMP · TGA · TIFF · WEBP) |
-| **Cellulos** | Un dessin = un fichier, plus la feuille de temps et l'enveloppe de plan |
+| **Cellulos · Feuille de temps** | Un dessin = un fichier, plus la feuille de temps et l'enveloppe de plan |
 | **Feuille de conte** | La feuille de conte en PDF (vectoriel) ou en PNG · JPG |
-| **Script AE** | Les cellulos, plus un script (.jsx) qui les dispose dans After Effects |
+| **Script AE** | Les cellulos, plus un script (.jsx) qui les dispose dans After Effects. Les couleurs du calque y sont telles que l'application les montre. Un cellulo avec une ligne en couleur du calque, ou avec un calque attaché libre, sort en un fichier par ligne |
 
 ## Séquence (vidéos)
 
@@ -39,7 +39,7 @@ Exporte un dessin par fichier. La feuille de temps et l'enveloppe de plan s'expo
 | Élément | Contenu |
 |---|---|
 | Format des cellulos | PNG · JPG … |
-| Format de la feuille de temps | PNG · JPG · XDTS. Le XDTS sort en deux fichiers par plan, animation clé (colonne ACTION) et intervalles (colonne CELL) ; choisissez lesquels sortent avec **KEY** · **IB** sous **Cible** (les deux au départ) |
+| Format de la feuille de temps | PNG · JPG · XDTS · TDTS. Le XDTS sort en deux fichiers par plan, animation clé (colonne ACTION) et intervalles (colonne CELL) ; choisissez lesquels sortent avec **KEY** · **IB** sous **Cible** (les deux au départ). Le TDTS tient les deux en un seul fichier. **Nouvel onglet** place votre feuille dans celle du même plan d'un TDTS reçu, dans un nouvel onglet, et l'enregistre dans un nouveau fichier |
 | Format de l'enveloppe de plan | Image : PNG · JPG … / Papier : **Taille du plan** · **Feuille réelle** |
 | Format vidéo · Taille | Une vidéo par plan : MP4 · MOV · GIF (les mêmes codecs que l'onglet Séquence) / **Caméra** (au départ) · **Canevas** |
 | Taille des cellulos | **Caméra** · **Canevas** (au départ) |
@@ -47,7 +47,7 @@ Exporte un dessin par fichier. La feuille de temps et l'enveloppe de plan s'expo
 | Étiquette | Choix par [étiquette de couleur](/fr/layer-labels) et par prise (Dernière / Prise n) — par ex. seulement la dernière prise de l'animation clé |
 | Appliquer · Papier | Activé (au départ) : la ligne de [papier](/fr/layer-labels) de l'étape de l'étiquette est posée sous chaque cellulo — Papier-Animation clé pour Animation clé, Papier-Layout pour Layout, Papier-Directeur d'animation pour Directeur d'animation. Sans ligne de papier qui corresponde, rien n'est posé, et une ligne de papier ne sort jamais elle-même en cellulo |
 | Calques | **Base** (calques de base) · **Attaches** · **Feuille seule** (lignes mises sur la feuille de temps) · Personnalisé |
-| Nommage | Dossiers (Projet / Plan / Calque) · Préfixe · Chiffres · Suffixe |
+| Nommage | Dossiers (Projet / Plan / Calque) · Préfixe · Chiffres · Suffixe (saisi par vous, ou **Étiquette** — les lettres de chaque correction : le LO sort en `A1.png`, sa correction par la mise en scène en `A1e.png`) |
 | Portée | Choix des plans (activez-les et désactivez-les dans la grille des plans) |
 | Options · FX de calque | FX activés / Base seule / FX désactivés |
 

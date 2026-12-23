@@ -69,5 +69,5 @@
 ## 9. 导出赛璐珞
 
 <!-- step:cel-export -->
-![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **项目** › **导出** › **赛璐珞** · **标签** › **设计稿** · **应用** › **用纸** → [导出](/zhHans/export)
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **项目** › **导出** › **赛璐珞 · 摄影表** · **标签** › **设计稿** · **应用** › **用纸** → [导出](/zhHans/export)
 <!-- /step -->

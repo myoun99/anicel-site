@@ -14,7 +14,7 @@ The basic layer: you draw a drawing in each cell to make it move. **A** in a new
 ## Making drawings
 
 - Select a cell and press **＋** New Frame <span data-k="frame-new-drawing" data-k-paren></span> on the **Frame** pill: a new drawing in that cell. Press it in the middle of a block and the block splits in two there.
-- With **✦** (Auto-create Frames) on, just drawing in an empty cell makes a drawing.
+- With **Auto-create Frames** on in the **Frame** list, just drawing in an empty cell makes a drawing.
 - Drag the triangle at a block's end to change its length. Set the length of every selected block at once with **1 · 2 · 3 · 4 · N** commas <span data-k="timeline-comma-1 timeline-comma-2 timeline-comma-3 timeline-comma-4 timeline-comma-n" data-k-paren></span>. The blocks after it close up or move along by that much.
 - **Push Blocks / Pull Blocks** opens or closes empty cells at the selected place.
 - **×** (Clear) turns the selected cells into empty cells.
@@ -47,7 +47,7 @@ Faded blocks are worked out again on their own as the run changes. Edit the run 
 Marks that instruct the inbetweens (the drawings in between). There are two: ○ and ●.
 
 - **○ In-between Mark 1 · ● In-between Mark 2**: put on or take off the mark in the selected cells.
-- **Auto-add In-between Marks**: set an interval n and ○/●, and the selected blocks get a mark every n commas from their head.
+- **Auto-add In-between Marks** (in the **Frame** list): set an interval n and ○/●, and the selected blocks get a mark every n commas from their head.
 - **A drawing with no name** shows a mark instead of a name at the head of its block. Whether it shows as ○ or ● is chosen in [Preferences](/en/preferences) → **Display** → **Mark of an unnamed block** (the auto-add window also opens on this mark at first).
 
 ## What this layer can do

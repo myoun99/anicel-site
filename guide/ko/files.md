@@ -19,15 +19,15 @@
 | 이미지 · 동영상 · 소리 · PDF | [임포트 창](/ko/media-pool) |
 | `.abr` · `.sut` · `.sutg` · `.tvpx` · `.anibrush` | [브러시](/ko/brushes) 라이브러리 |
 | `.ttf` · `.otf` · `.ttc` | 글꼴([텍스트 도구](/ko/tools)) |
-| 다른 앱의 단축키 파일 · `.anishortcut` | [단축키](/ko/shortcuts) 프리셋 |
-| `.anipalette` | [색](/ko/color)의 팔레트 |
+| 다른 앱의 단축키 파일 | [단축키](/ko/shortcuts) 프리셋 |
+| `.anipreset` | 담긴 종류대로 — [색](/ko/color)의 팔레트 · [단축키](/ko/shortcuts) · 회사 [용지](/ko/sheets) · [이펙트](/ko/effects) · 레이어 컬러 프리셋 · [색 라벨 설정](/ko/layer-labels) |
 | `.anisettings` | [임포트 창](/ko/media-pool)(그 파일의 설정이 행으로) |
 | `.anifx` | **FX 플러그인 설치** 창([이펙트](/ko/effects)) |
 
 - **폴더 열기**: 폴더 안의 파일을 한꺼번에 고른 것과 같게 임포트 창으로 엽니다.
 - **최근 프로젝트**: 최근에 연 파일. 옮겨져서 못 찾는 파일은 **다시 연결** 로 새 위치를 알려 줍니다.
 - 파일을 [뷰어](/ko/screen)에 끌어다 놓으면 프로젝트로 열지 않고 그 뷰어에 띄웁니다.
-- iPad 의 파일 앱이나 Mac 의 Finder 에서 `.anicel` 파일을 열면 Anicel 에서 열립니다. 창에 끌어다 놓은 것과 같습니다.
+- iPad 의 파일 앱이나 Mac 의 Finder 에서 `.anicel` 파일을 열면 Anicel 에서 열립니다. 창에 끌어다 놓은 것과 같습니다. Microsoft Store 에서 받은 Windows 앱은 탐색기에서 더블클릭해도 열립니다.
 
 ### TVPaint · CLIP STUDIO 파일 :id=other-apps
 
@@ -42,7 +42,7 @@
 |---|---|---|
 | 저장 | <span data-k="file-save"></span> | 처음 저장할 때만 위치와 이름을 묻습니다 |
 | 다른 이름으로 저장 → 프로젝트(.anicel) | <span data-k="file-save-as"></span> | 다른 파일로 |
-| 다른 이름으로 저장 → PNG · JPG · BMP · TGA · TIFF … | | **지금 프레임 한 장** 을 캔버스 크기 그림으로 |
+| 다른 이름으로 저장 → PNG · JPG · PSD · BMP · TGA · TIFF … | | **지금 프레임 한 장** 을 캔버스 크기 그림으로 |
 
 여러 장 · 동영상 · 셀로 내보내는 것은 [출력](/ko/export)입니다.
 

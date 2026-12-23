@@ -25,10 +25,13 @@ This is where the panels start out.
 |---|---|---|
 | ![](img/icon-rail-group-rail-L1.png ':class=icon :no-zoom') | Left 1 | [Tool library](/en/tools) |
 | ![](img/icon-rail-group-rail-L2.png ':class=icon :no-zoom') | Left 2 | [Tool settings](/en/tools) |
+| ![](img/icon-rail-group-rail-L3.png ':class=icon :no-zoom') | Left 3 | [Tool size](/en/brushes?id=tool-size) |
+| ![](img/icon-rail-group-rail-L4.png ':class=icon :no-zoom') | Left 4 | [Effects](/en/effects) |
+| ![](img/icon-rail-group-rail-L5.png ':class=icon :no-zoom') | Left 5 | Shiage |
 | ![](img/icon-rail-group-rail-R1.png ':class=icon :no-zoom') | Right 1 | [Colour wheel · RGB · Palette](/en/color) |
-| ![](img/icon-rail-group-rail-R2.png ':class=icon :no-zoom') | Right 2 | [Timesheet · Conte Sheet · Cut envelope](/en/sheets) |
+| ![](img/icon-rail-group-rail-R2.png ':class=icon :no-zoom') | Right 2 | [Timesheet · Conte Sheet · Cut envelope](/en/sheets) · Stopwatch |
 | ![](img/icon-rail-group-rail-R3.png ':class=icon :no-zoom') | Right 3 | [Media](/en/media-pool) |
-| ![](img/icon-rail-group-rail-R4.png ':class=icon :no-zoom') | Right 4 | [Onion skin](/en/onion-skin) · Tool size |
+| ![](img/icon-rail-group-rail-R4.png ':class=icon :no-zoom') | Right 4 | [Onion skin](/en/onion-skin) |
 | ![](img/icon-rail-group-rail-R5.png ':class=icon :no-zoom') | Right 5 | Sub Viewer |
 |  | Center | Canvas · Viewer |
 |  | Bottom | [Timeline](/en/timeline) · [Conte](/en/storyboard) |

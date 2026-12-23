@@ -46,7 +46,7 @@
 |---|
 | ![](img/tool-eyedropper-settings.png ':class=panel') |
 
-- 使用其他工具时，按住 <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> 就会变成吸管（选择工具和变换工具除外）。
+- 使用其他工具时，按住 <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> 就会变成吸管。
 
 ## 填充
 
@@ -95,12 +95,13 @@
 |---|---|
 | ![](img/tool-select-library.png ':class=panel') | ![](img/tool-select-settings.png ':class=panel') |
 
-| 按下时按住 | 模式 |
+| 按键 | 模式 |
 |---|---|
-| <kbd class="k-pc">Shift</kbd><kbd class="k-mac">⇧</kbd> | 添加到选区 |
-| <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> | 从选区减去 |
-| <kbd class="k-pc">Shift+Alt</kbd><kbd class="k-mac">⌥⇧</kbd> | 与选区交叉（只保留重叠部分） |
+| 按下时按住 <kbd class="k-pc">Shift</kbd><kbd class="k-mac">⇧</kbd> | 添加到选区 |
+| 开始拖动后按住 <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd>（直到松开） | 从选区减去 |
+| 两者都按 | 与选区交叉（只保留重叠部分） |
 
+- 拖动时使用的按键可在 **设置**（⚙）→ **键盘快捷键** 的 **工具修饰键** 里更改。像 <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> 这样画布也会用到的键（移动 · 吸管），按下之前就按住时归画布，拖动途中按下时归工具。
 - 点多边形的第一个点或按 <span data-k="edit-confirm"></span> 来闭合多边形。不拖动只点一下会清除选区。
 - 移到其他单元格或图层时，选区会保留。
 - 选区完成后，选区下方的胶囊里有 **取消选择** · **在画布内反选** · **反选到画布之外** · **抗锯齿** 按钮。
@@ -116,7 +117,7 @@
 | 普通变换 | <span data-k="tool-transform-normal"></span> |
 | 自由变换 | <span data-k="tool-transform-free"></span> |
 
-- 在框内拖动是移动，框外拖动是旋转，拖角是缩放（<kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> = 以对角为基准），拖边的中点是单方向缩放。
+- 在框内拖动是移动，框外拖动是旋转，拖角是缩放（拖动途中按 <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> = 以对角为基准），拖边的中点是单方向缩放。
 - 没有选区时，整张画稿一起变换。
 - 在时间轴上选中 **多个单元格和图层** 再变换，范围内的每张画稿都会得到同样的变换（隐藏的图层和空单元格会跳过）。
 - 拿起变换工具时，框下方的胶囊里有 **抗锯齿** · **水平翻转** · **垂直翻转** · ✓（**应用**） · ✕（**取消**） 按钮。

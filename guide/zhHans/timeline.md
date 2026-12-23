@@ -6,7 +6,7 @@
 
 - 一个块就是一张画稿。大数字是画稿名称；块末端的小数字是它的长度（帧数）。
 - 面板底部的标签页在 **时间轴** 和 [分镜面板](/zhHans/storyboard) 之间切换。
-- 标尺（顶部的编号行）左端的按钮用来选择计数方式 — **帧数** · **秒+帧** · **页**（每页重新编号，换页处标出 p2）。双击标尺会打开 **新建标记** 窗口（在标记上则是 **编辑标记**，**删除** 也在这里），设置 **文本** · **颜色** · **长度**；放好的标记可以拖动移动。
+- 标尺（顶部的编号行）左端的按钮用来选择计数方式 — **帧数** · **秒+帧** · **页**（每页重新编号，换页处标出 p2）。右键单击或双击标尺上的一格，再按 **添加/编辑标记**，会打开 **新建标记** 窗口（双击标记则打开 **编辑标记**，**删除** 也在这里），设置 **文本** · **颜色** · **长度**；放好的标记可以拖动移动。
 
 ## 顶部的命令栏
 
@@ -23,7 +23,7 @@
 
 - **第一次拖动是选择**（一个或多个，也可以跨多行）。
 - **再拖动选中的部分就是移动。** 跨多行的选区会一起移动，抓哪一行都一样。
-- 把块的前端往后拖，紧贴在前面的块会跟着变长；拖过块的末尾，经过的块会被删除。选中多个块时把前端往后拖，会按拖动的格数隔块抽掉（1 格留下 1 · 3 · 5 · 7…，2 格留下 1 · 4 · 7…）。
+- 把块的前端往后拖，紧贴在前面的块会跟着变长；拖过块的末尾，经过的块会被删除。往前拖时，块会盖住前面的块而变长，被完全盖住的块会被删除。选中多个块时把前端往后拖，会按拖动的格数隔块抽掉（1 格留下 1 · 3 · 5 · 7…，2 格留下 1 · 4 · 7…）。
 - 移动的画稿落到同一行上同名的画稿上时，会询问是否链接。
 - **双击** 块会打开它的编辑窗口（见下面的“编辑”）。
 
@@ -32,11 +32,11 @@
 | 操作 | 内容 |
 |---|---|
 | ＋ 新建镜头 | 打开一个窗口来定新镜头的名称和画布尺寸，然后在当前镜头之后新建。尺寸先填好当前镜头的；没有镜头的位置使用默认值 |
-| 编辑镜头备注 | 给镜头写备注 |
 | 图层标记 | 镜头标签 → [颜色标签与镜次](/zhHans/layer-labels) |
-| 镜头设置 | 这个镜头的人员 |
+| 镜头人员 | 这个镜头的人员 |
 | 画布尺寸 | → [各镜头的画布尺寸](/zhHans/canvas-size) |
 | 创建链接镜头 · 转换为链接镜头 | → [链接镜头](/zhHans/linked-cuts) |
+| 将镜头分离为新项目（全部镜头一个项目 / 每个镜头一个项目） | 把所选镜头复制到新标签页的新项目里。原来的项目保持不变 |
 
 在 [分镜面板](/zhHans/storyboard) 上重命名镜头：选中它的镜头块，用 **编辑**（或双击）。拖动最后一个块后面的镜头结尾手柄，可以改变镜头长度。
 
@@ -48,7 +48,7 @@
 |---|---|---|---|
 | ![](img/icon-timeline-toolbar-add-layer-button.png ':class=icon :no-zoom') | 新建图层 | <span data-k="layer-add"></span> | 用旁边的 ▾ 选择种类 → [图层一览](/zhHans/layers) |
 
-按 **图层** 打开菜单 — **重命名图层** · **解除附属**。
+按 **图层** 打开菜单 — **重命名图层** · **解除附属**。开启 **图层颜色** 后，图层的黑色部分显示为图层颜色，白色部分显示为辅助颜色（画稿本身不变）。
 
 ![](img/menu-layer.png ':size=184')
 
@@ -60,15 +60,13 @@
 |---|---|---|---|
 | ![](img/icon-new-frame-button.png ':class=icon :no-zoom') | 新建帧 | <span data-k="frame-new-drawing"></span> | 在选中的单元格里新建一张画稿（在参数轨上则是新关键帧） |
 | ![](img/icon-blank-exposure-button.png ':class=icon :no-zoom') | 清空 | <span data-k="frame-blank-exposure"></span> | 把选中的单元格变成空单元格 |
-| ![](img/icon-auto-frame-toggle-button.png ':class=icon :no-zoom') | 自动创建帧 | <span data-k="frame-auto-create"></span> | 开启时，只要在空单元格里画就会生成画稿 |
 | ![](img/icon-toggle-mark-one-button.png ':class=icon :no-zoom') | 中间画标记1 | <span data-k="frame-toggle-mark-one"></span> | → [动画图层](/zhHans/animation-layers) |
 | ![](img/icon-toggle-mark-button.png ':class=icon :no-zoom') | 中间画标记2 | <span data-k="frame-toggle-mark"></span> |  |
-| ![](img/icon-mark-every-button.png ':class=icon :no-zoom') | 自动添加中间画标记 | <span data-k="frame-mark-every"></span> | 每 n 格加一个标记 |
 | ![](img/icon-push-blocks-button.png ':class=icon :no-zoom') | 推出（空出帧） | <span data-k="timeline-push-blocks"></span> | 在选中的位置空出空单元格 |
 | ![](img/icon-pull-blocks-button.png ':class=icon :no-zoom') | 拉回（收拢帧） | <span data-k="timeline-pull-blocks"></span> | 收拢选中位置的空单元格 |
 | ![](img/icon-set-comma-1-button.png ':class=icon :no-zoom') ![](img/icon-set-comma-2-button.png ':class=icon :no-zoom') ![](img/icon-set-comma-3-button.png ':class=icon :no-zoom') ![](img/icon-set-comma-4-button.png ':class=icon :no-zoom') ![](img/icon-set-comma-n-button.png ':class=icon :no-zoom') | 设为 1 · 2 · 3 · 4 · N 格 | <span data-k="timeline-comma-1 timeline-comma-2 timeline-comma-3 timeline-comma-4 timeline-comma-n"></span> | 一次设定选中块的长度（后面的块会相应收拢或后移） |
 
-按 **帧** 可以 **选择整行**（那一行上的所有块）。
+按 **帧** 会打开列表 — **选择整行**（那一行上的所有块） · **删除名称前导零** · **自动创建帧**<span data-k="frame-auto-create" data-k-paren></span>：开启时，只要在空单元格里画就会生成画稿 · **自动添加中间画标记**<span data-k="frame-mark-every" data-k-paren></span>：每 n 格加一个标记。
 
 ## 共用胶囊
 
@@ -84,7 +82,7 @@
 | ![](img/icon-shared-copy-button.png ':class=icon :no-zoom') | 复制 | <span data-k="edit-copy"></span> |  |
 | ![](img/icon-shared-paste-independent-button.png ':class=icon :no-zoom') | 粘贴独立 | <span data-k="edit-paste-independent"></span> | 作为新画稿粘贴 |
 | ![](img/icon-shared-paste-linked-button.png ':class=icon :no-zoom') | 粘贴链接 | <span data-k="edit-paste-linked"></span> | 作为同一张画稿粘贴（改一个，两个都变） |
-| ![](img/icon-shared-unlink-button.png ':class=icon :no-zoom') | 取消链接 | <span data-k="edit-unlink"></span> | 把链接的画稿分开 |
+| ![](img/icon-shared-unlink-button.png ':class=icon :no-zoom') | 取消链接 | <span data-k="edit-unlink"></span> | 把链接的画稿或关键帧分开 |
 | ![](img/icon-shared-duplicate-button.png ':class=icon :no-zoom') | 创建副本 | <span data-k="edit-duplicate"></span> | 复制选中的图层（在分镜面板上则是镜头） |
 | ![](img/icon-shared-merge-button.png ':class=icon :no-zoom') | 合并 | <span data-k="edit-merge"></span> | 见下 |
 | ![](img/icon-shared-delete-button.png ':class=icon :no-zoom') | 删除 | <span data-k="edit-delete"></span> | 删除所选内容（镜头 > 图层 > 单元格中较大的那一级） |

@@ -168,6 +168,7 @@
     html:lang(en) .sidebar-toggle::after { content: 'Contents'; }
     html:lang(fr) .sidebar-toggle::after { content: 'Sommaire'; }
     html:lang(zh-Hans) .sidebar-toggle::after { content: '目录'; }
+    html:lang(zh-Hant) .sidebar-toggle::after { content: '目錄'; }
     .sidebar { padding-top: 44px; }
     .content { padding-top: 64px; }
     .markdown-section h1,
@@ -178,7 +179,7 @@
 </head>
 <body>
 <!--
-  One folder per language (ja/, ko/, en/, fr/, zhHans/), the same file names
+  One folder per language (ja/, ko/, en/, fr/, zhHans/, zhHant/), the same file names
   in each — a folder is named by the app's own language name.
   A folder's left menu is its own _sidebar.md; the language buttons at the
   top are _navbar.md. Nothing is built: the browser renders the Markdown
@@ -189,13 +190,13 @@
   // Which language a page is in, read off its path — the one answer the
   // edit link and the search box both ask.
   function langOf(file) {
-    var m = /^(ja|ko|en|fr|zhHans)\//.exec(file || '');
+    var m = /^(ja|ko|en|fr|zhHans|zhHant)\//.exec(file || '');
     return m ? m[1] : 'ja';
   }
 
   var EDIT_LABEL = {
     ja: 'このページを編集', ko: '이 페이지 편집', en: 'Edit this page',
-    fr: 'Modifier cette page', zhHans: '编辑此页',
+    fr: 'Modifier cette page', zhHans: '编辑此页', zhHant: '編輯此頁',
   };
 
   // Every page ends with a link to its own file in GitHub's editor. Anyone
@@ -219,16 +220,17 @@
       try { saved = localStorage.getItem('anicel-guide-lang'); } catch (_) {}
       if (h && h !== '#/') return;
       var l = (navigator.language || '').toLowerCase();
-      // Every Chinese reads the Simplified folder, as the app does (F-157).
+      // As the app reads the OS's Chinese (AppLanguage.fromLocale, I-230).
       var pick = saved || (l.indexOf('ko') === 0 ? 'ko' : l.indexOf('ja') === 0 ? 'ja' :
-        l.indexOf('fr') === 0 ? 'fr' : l.indexOf('zh') === 0 ? 'zhHans' : 'en');
+        l.indexOf('fr') === 0 ? 'fr' : /^zh-(hant|tw|hk|mo)/.test(l) ? 'zhHant' :
+        l.indexOf('zh') === 0 ? 'zhHans' : 'en');
       location.replace('#/' + pick + '/');
     });
     hook.doneEach(function () {
-      var m = /^#\/(ja|ko|en|fr|zhHans)\//.exec(location.hash);
+      var m = /^#\/(ja|ko|en|fr|zhHans|zhHant)\//.exec(location.hash);
       if (!m) return;
       // The folder is the app's name; the page's lang is a language tag.
-      document.documentElement.lang = m[1] === 'zhHans' ? 'zh-Hans' : m[1];
+      document.documentElement.lang = { zhHans: 'zh-Hans', zhHant: 'zh-Hant' }[m[1]] || m[1];
       try { localStorage.setItem('anicel-guide-lang', m[1]); } catch (_) {}
     });
   }
@@ -379,6 +381,13 @@
     });
   }
 
+  // A picture the Traditional pages do not have yet is the English one.
+  window.addEventListener('error', function (e) {
+    var img = e.target;
+    if (!img || img.tagName !== 'IMG' || !/\/zhHant\/img\//.test(img.src)) return;
+    img.src = img.src.replace('/zhHant/img/', '/en/img/');
+  }, true);
+
   window.$docsify = {
     name: 'Anicel',
     nameLink: '../',
@@ -400,11 +409,11 @@
       namespace: 'anicel-guide',
       placeholder: {
         '/ja/': '検索', '/ko/': '검색', '/en/': 'Search',
-        '/fr/': 'Rechercher', '/zhHans/': '搜索',
+        '/fr/': 'Rechercher', '/zhHans/': '搜索', '/zhHant/': '搜尋',
       },
       noData: {
         '/ja/': '見つかりません', '/ko/': '결과 없음', '/en/': 'No results',
-        '/fr/': 'Aucun résultat', '/zhHans/': '未找到结果',
+        '/fr/': 'Aucun résultat', '/zhHans/': '未找到结果', '/zhHant/': '找不到結果',
       },
     },
     plugins: [editLink, openInReadersLanguage, keySpelling],

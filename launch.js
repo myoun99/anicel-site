@@ -7,7 +7,7 @@
 //                                      data-lang block each
 //   AnicelLaunch.fileUrl(build, name)  where a build's file is downloaded
 (function () {
-  const LANGS = ['ja', 'ko', 'en', 'fr', 'zhHans'];
+  const LANGS = ['ja', 'ko', 'en', 'fr', 'zhHans', 'zhHant'];
 
   const escape = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 

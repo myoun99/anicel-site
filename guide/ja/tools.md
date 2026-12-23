@@ -46,7 +46,7 @@
 |---|
 | ![](img/tool-eyedropper-settings.png ':class=panel') |
 
-- ほかのツールを使っている間も、<kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> を押している間はスポイトになります(選択・変形ツールを除く)。
+- ほかのツールを使っている間も、<kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> を押している間はスポイトになります。
 
 ## 塗りつぶし
 
@@ -95,12 +95,13 @@
 |---|---|
 | ![](img/tool-select-library.png ':class=panel') | ![](img/tool-select-settings.png ':class=panel') |
 
-| 押し始めに | モード |
+| キー | モード |
 |---|---|
-| <kbd class="k-pc">Shift</kbd><kbd class="k-mac">⇧</kbd> | 追加選択 |
-| <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> | 部分解除 |
-| <kbd class="k-pc">Shift+Alt</kbd><kbd class="k-mac">⌥⇧</kbd> | 選択中(重なったところだけ) |
+| 押すときに <kbd class="k-pc">Shift</kbd><kbd class="k-mac">⇧</kbd> | 追加選択 |
+| ドラッグを始めてから <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd>(離すまで) | 部分解除 |
+| 両方 | 選択中(重なったところだけ) |
 
+- ドラッグ中のキーは **設定**(⚙) → **キーボードショートカット** の **ツールの修飾キー** で変えられます。<kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> のようにカンバス(移動・スポイト)でも使うキーは、押す前から押さえているとカンバスのもの、ドラッグの途中で押すとツールのものになります。
 - 多角形は最初の点を押すか <span data-k="edit-confirm"></span> で閉じます。ドラッグせずに一度押すと、選択が解除されます。
 - 選択は別のコマ・別のレイヤーに移っても残ります。
 - 選択を終えると、選択の下のピルに **選択解除**・**カンバス内で選択範囲を反転**・**カンバス外も選択範囲を反転**・**アンチエイリアス** のボタンが出ます。
@@ -116,7 +117,7 @@
 | 通常変形 | <span data-k="tool-transform-normal"></span> |
 | 自由変形 | <span data-k="tool-transform-free"></span> |
 
-- ボックスの中をドラッグすると移動、外は回転、角はサイズ(<kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> = 反対側の角が基準)、辺の中央は一方向のサイズ。
+- ボックスの中をドラッグすると移動、外は回転、角はサイズ(ドラッグ中に <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> = 反対側の角が基準)、辺の中央は一方向のサイズ。
 - 選択がなければ、絵全体が変形されます。
 - タイムラインで **複数のコマ・複数のレイヤー** を選んだまま変形すると、選んだ範囲のすべての絵に同じ変形が入ります(非表示のレイヤー・空きコマは飛ばします)。
 - 変形ツールを持つと、ボックスの下のピルに **アンチエイリアス**・**左右反転**・**上下反転**・✓(**適用**)・✕(**キャンセル**)のボタンが出ます。

@@ -12,7 +12,7 @@ Un calque qui pose **une seule image sur tout le plan**, comme un décor (BG) ou
 
 ## Le fichier tel quel ou Pixelliser
 
-Choisissez **Pixelliser** à l'import.
+Choisissez **Pixelliser** à l'import. Au départ, c'est activé pour les images et désactivé pour les vidéos.
 
 | | Pixelliser désactivé (référence) | Pixelliser activé |
 |---|---|---|

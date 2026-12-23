@@ -6,7 +6,7 @@ Step by step: open a new project, draw a few drawings, play them and save.
 
 ## 1. A new project
 
-- When the app starts, a new project called **Untitled 1** opens. For another new project, use **Project** (folder icon) at the top left → **New project**. The very first time, a **Getting started** window comes up first, where you pick the language, appearance, screen scale and so on (you can change them later in Preferences).
+- When the app starts, a new project called **Untitled 1** opens. For another new project, use **Project** (folder icon) at the top left → **New project**. The very first time, a **Getting started** window comes up first, where you pick the language, appearance, interface scale, **1-finger drag** and so on, and try your pen on a sheet of paper (you can change them later in Preferences).
 - A new project already holds one cut, a drawing layer **A** and a drawing in its first cell, so you can start drawing right away.
 - The middle of the screen is the **Canvas**, the bottom is the **Timeline**, and the vertical strip on the left holds the **Tools**. The name of each part is in [Screen and panels](/en/screen).
 
@@ -25,7 +25,7 @@ Step by step: open a new project, draw a few drawings, play them and save.
 On the timeline, one row is one layer and across is time (frames). One colored **block** is one drawing.
 
 - On layer **A**'s row, press the cell for the new drawing, then press the **＋** of **Frame** at the top of the timeline: a new drawing appears in that cell.
-- With **✦** (Auto-create Frames) on, just drawing in an empty cell makes a drawing.
+- With **Auto-create Frames** on in the **Frame** list, just drawing in an empty cell makes a drawing.
 - To see the previous drawing through while you draw, turn on **Toggle Onion Skin** <span data-k="onion-skin-toggle" data-k-paren></span> near the top of the tool strip. → [Onion skin](/en/onion-skin)
 
 ## 4. Selecting, moving and renaming

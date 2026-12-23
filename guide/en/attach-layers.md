@@ -19,6 +19,9 @@ A layer that **is attached to a base layer**: it follows the base's motion but k
 | Block length · marks | Can't be edited (they change when you edit the base layer) | Free |
 | Use it when | Each drawing has its own shadow drawing | The shadow changes less often than the main drawing, and so on |
 
+- Press the arrow on the row to turn it from synced to free or back. Turned free, it starts with the blocks it was showing; it turns synced only when its blocks match the base layer's.
+- A free attach layer switches between **Image** and **Animation** with its kind icon. A synced one keeps the kind of its base layer.
+
 ## What follows the base layer
 
 - **Transform · effects**: an attach layer has no transform or effects of its own; it wears the base layer's (position · scale · rotation · opacity · effects). If you attach a layer that already has effects, you are told first that those effects will go.

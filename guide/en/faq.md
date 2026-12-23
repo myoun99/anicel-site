@@ -21,7 +21,7 @@ Open a `.tvpp` or `.clip` with **Open File** and it comes in as a new project. T
 
 **Nothing gets drawn.**
 - Check that the current layer is one that takes drawings. You can't draw on folders, adjustment layers, SE or camera rows, or on a **reference image layer** that holds a file as it is (rasterize a reference image with **Rasterize** and you can draw on it). → [Layers at a glance](/en/layers)
-- If the cell is empty, turn on **✦** (Auto-create Frames) or make a drawing first with **Frame ＋**.
+- If the cell is empty, turn on **Auto-create Frames** in the **Frame** list or make a drawing first with **Frame ＋**.
 
 **Pen pressure doesn't work (Windows).**
 In [Preferences](/en/preferences) → **Input** → **Tablet service**, try switching between **Standard** and **Wintab**.

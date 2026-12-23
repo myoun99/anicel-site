@@ -6,7 +6,7 @@ Le panneau des calques et du temps du plan courant. **Une ligne = un calque ; l'
 
 - Un bloc = un dessin. Le grand nombre est le nom du dessin ; le petit nombre au bout du bloc est sa durée (en images).
 - Les onglets en bas du panneau passent de la **Timeline** au [panneau Conte](/fr/storyboard).
-- Le bouton au bout gauche de la règle (la ligne numérotée du haut) choisit comment elle compte — **Images** · **Secondes+images** · **Pages** (la numérotation repart à chaque page, et le changement de page s'inscrit comme p2). Double-cliquez sur la règle pour ouvrir la fenêtre **Nouveau marqueur** (**Modifier le marqueur** sur un marqueur, avec **Supprimer** aussi) et régler son **Texte** · sa **Couleur** · sa **Durée** ; faites glisser un marqueur posé pour le déplacer.
+- Le bouton au bout gauche de la règle (la ligne numérotée du haut) choisit comment elle compte — **Images** · **Secondes+images** · **Pages** (la numérotation repart à chaque page, et le changement de page s'inscrit comme p2). Faites un clic droit ou un double-clic sur une case de la règle et appuyez sur **Ajouter / modifier un marqueur** pour ouvrir la fenêtre **Nouveau marqueur** (un double-clic sur un marqueur ouvre **Modifier le marqueur**, avec **Supprimer** aussi) et régler son **Texte** · sa **Couleur** · sa **Durée** ; faites glisser un marqueur posé pour le déplacer.
 
 ## La barre de commandes du haut
 
@@ -23,7 +23,7 @@ Les blocs, les cases, les calques, les clés et les blocs de plan du [panneau Co
 
 - **Le premier glissement sélectionne** (un ou plusieurs, sur plusieurs lignes aussi).
 - **Faites glisser de nouveau la sélection pour la déplacer.** Une sélection sur plusieurs lignes bouge d'un bloc, quelle que soit la ligne que vous saisissez.
-- Faites glisser vers l'arrière le bord avant d'un bloc : le bloc collé devant lui s'allonge avec lui ; au-delà de la fin du bloc, les blocs dépassés sont supprimés. Avec plusieurs blocs sélectionnés, tirer un bord avant vers l'arrière les éclaircit en sautant autant de blocs que d'images tirées (une image garde 1, 3, 5, 7… ; deux gardent 1, 4, 7…).
+- Faites glisser vers l'arrière le bord avant d'un bloc : le bloc collé devant lui s'allonge avec lui ; au-delà de la fin du bloc, les blocs dépassés sont supprimés. Dans l'autre sens, vers les images précédentes, le bloc s'allonge par-dessus ceux qui le précèdent ; un bloc entièrement recouvert est supprimé. Avec plusieurs blocs sélectionnés, tirer un bord avant vers l'arrière les éclaircit en sautant autant de blocs que d'images tirées (une image garde 1, 3, 5, 7… ; deux gardent 1, 4, 7…).
 - Si un dessin déplacé tombe sur un dessin du même nom sur sa ligne, l'application demande s'il faut les lier.
 - **Double-cliquez** sur un bloc pour ouvrir sa fenêtre de modification (voir « Modifier » ci-dessous).
 
@@ -32,11 +32,11 @@ Les blocs, les cases, les calques, les clés et les blocs de plan du [panneau Co
 | Action | Contenu |
 |---|---|
 | ＋ Nouveau plan | Ouvre une fenêtre pour le nom et la taille du canevas du nouveau plan, puis l'ajoute après le plan courant. La taille part de celle du plan courant ; là où il n'y a pas de plan, de la valeur par défaut |
-| Modifier la note du plan | Une note sur le plan |
 | Repère de calque | L'étiquette du plan → [Étiquettes de couleur et prises](/fr/layer-labels) |
-| Réglages du plan | L'équipe de ce plan |
+| Équipe du plan | L'équipe de ce plan |
 | Taille du canevas | → [Taille du canevas par plan](/fr/canvas-size) |
 | Créer un plan lié · Convertir en plan lié | → [Plans liés](/fr/linked-cuts) |
+| Séparer les plans dans un nouveau projet (tous en un) · Séparer les plans en nouveaux projets (un par plan) | Copie les plans sélectionnés dans un nouveau projet, dans un nouvel onglet. Le projet d'origine reste tel quel |
 
 Renommez un plan dans le [panneau Conte](/fr/storyboard) : sélectionnez son bloc de plan et utilisez **Modifier** (ou double-cliquez). Changez la durée d'un plan en faisant glisser la poignée de fin de plan après le dernier bloc.
 
@@ -48,7 +48,7 @@ Renommez un plan dans le [panneau Conte](/fr/storyboard) : sélectionnez son blo
 |---|---|---|---|
 | ![](img/icon-timeline-toolbar-add-layer-button.png ':class=icon :no-zoom') | Nouveau calque | <span data-k="layer-add"></span> | Choisissez le type avec le ▾ à côté → [Les calques en bref](/fr/layers) |
 
-Appuyez sur **Calque** pour son menu — **Renommer le calque** · **Détacher de la base**.
+Appuyez sur **Calque** pour son menu — **Renommer le calque** · **Détacher de la base**. **Couleur du calque** montre le noir du calque dans sa couleur et le blanc dans sa couleur secondaire, sans changer le dessin.
 
 ![](img/menu-layer.png ':size=240')
 
@@ -60,15 +60,13 @@ Appuyez sur **Calque** pour son menu — **Renommer le calque** · **Détacher d
 |---|---|---|---|
 | ![](img/icon-new-frame-button.png ':class=icon :no-zoom') | Nouvelle image | <span data-k="frame-new-drawing"></span> | Un nouveau dessin dans la case sélectionnée (une nouvelle clé sur une piste) |
 | ![](img/icon-blank-exposure-button.png ':class=icon :no-zoom') | Vider | <span data-k="frame-blank-exposure"></span> | Transforme les cases sélectionnées en cases vides |
-| ![](img/icon-auto-frame-toggle-button.png ':class=icon :no-zoom') | Création auto d'images | <span data-k="frame-auto-create"></span> | Activé, il suffit de dessiner dans une case vide pour créer un dessin |
 | ![](img/icon-toggle-mark-one-button.png ':class=icon :no-zoom') | Repère d'intervalle 1 | <span data-k="frame-toggle-mark-one"></span> | → [Calques d'animation](/fr/animation-layers) |
 | ![](img/icon-toggle-mark-button.png ':class=icon :no-zoom') | Repère d'intervalle 2 | <span data-k="frame-toggle-mark"></span> |  |
-| ![](img/icon-mark-every-button.png ':class=icon :no-zoom') | Ajout auto de repères d'intervalle | <span data-k="frame-mark-every"></span> | Un repère tous les n commas |
 | ![](img/icon-push-blocks-button.png ':class=icon :no-zoom') | Pousser (ouvrir des images) | <span data-k="timeline-push-blocks"></span> | Ouvre des cases vides à l'endroit sélectionné |
 | ![](img/icon-pull-blocks-button.png ':class=icon :no-zoom') | Tirer (fermer des images) | <span data-k="timeline-pull-blocks"></span> | Ferme les cases vides à l'endroit sélectionné |
 | ![](img/icon-set-comma-1-button.png ':class=icon :no-zoom') ![](img/icon-set-comma-2-button.png ':class=icon :no-zoom') ![](img/icon-set-comma-3-button.png ':class=icon :no-zoom') ![](img/icon-set-comma-4-button.png ':class=icon :no-zoom') ![](img/icon-set-comma-n-button.png ':class=icon :no-zoom') | Régler sur 1 · 2 · 3 · 4 · N commas | <span data-k="timeline-comma-1 timeline-comma-2 timeline-comma-3 timeline-comma-4 timeline-comma-n"></span> | Règle d'un coup la durée des blocs sélectionnés (les blocs suivants se resserrent ou se décalent) |
 
-Appuyez sur **Image** pour **Sélectionner toute la ligne** (tous les blocs de cette ligne).
+Appuyez sur **Image** pour ouvrir sa liste — **Sélectionner toute la ligne** (tous les blocs de cette ligne) · **Supprimer les zéros initiaux des noms** · **Création auto d'images**<span data-k="frame-auto-create" data-k-paren></span> : activé, il suffit de dessiner dans une case vide pour créer un dessin · **Ajout auto de repères d'intervalle**<span data-k="frame-mark-every" data-k-paren></span> : un repère tous les n commas.
 
 ## Pilule commune
 
@@ -84,7 +82,7 @@ Quoi que vous ayez sélectionné (blocs · calques · clés · plans), ce sont l
 | ![](img/icon-shared-copy-button.png ':class=icon :no-zoom') | Copier | <span data-k="edit-copy"></span> |  |
 | ![](img/icon-shared-paste-independent-button.png ':class=icon :no-zoom') | Coller indépendant | <span data-k="edit-paste-independent"></span> | Colle comme un nouveau dessin |
 | ![](img/icon-shared-paste-linked-button.png ':class=icon :no-zoom') | Coller lié | <span data-k="edit-paste-linked"></span> | Colle comme le même dessin (corrigez l'un et les deux changent) |
-| ![](img/icon-shared-unlink-button.png ':class=icon :no-zoom') | Rendre indépendant | <span data-k="edit-unlink"></span> | Sépare un dessin lié |
+| ![](img/icon-shared-unlink-button.png ':class=icon :no-zoom') | Rendre indépendant | <span data-k="edit-unlink"></span> | Sépare un dessin lié ou une clé liée |
 | ![](img/icon-shared-duplicate-button.png ':class=icon :no-zoom') | Dupliquer | <span data-k="edit-duplicate"></span> | Duplique le calque sélectionné (dans le panneau Conte, le plan) |
 | ![](img/icon-shared-merge-button.png ':class=icon :no-zoom') | Fusionner | <span data-k="edit-merge"></span> | Ci-dessous |
 | ![](img/icon-shared-delete-button.png ':class=icon :no-zoom') | Supprimer | <span data-k="edit-delete"></span> | Supprime ce que vous avez sélectionné (le plus grand de plan > calque > case) |

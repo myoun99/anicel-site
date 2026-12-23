@@ -69,5 +69,5 @@
 ## 9. セル書き出し
 
 <!-- step:cel-export -->
-![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **プロジェクト** › **書き出し** › **セル** · **ラベル** › **レイアウト** · **適用** › **用紙** → [書き出し](/ja/export)
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **プロジェクト** › **書き出し** › **セル · タイムシート** · **ラベル** › **レイアウト** · **適用** › **用紙** → [書き出し](/ja/export)
 <!-- /step -->

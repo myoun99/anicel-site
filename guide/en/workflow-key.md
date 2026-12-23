@@ -65,5 +65,5 @@ Lower the opacity of the layout's and the corrections' rows to see through them.
 With the key label picked, only the keys go out, under the layout's names (**A1 · A2 · A3**).
 
 <!-- step:key-export -->
-![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **Project** › **Export** › **Cels** · **Label** › **Key** → [Export](/en/export)
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **Project** › **Export** › **Cels · Timesheet** · **Label** › **Key** → [Export](/en/export)
 <!-- /step -->

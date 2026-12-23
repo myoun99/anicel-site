@@ -16,11 +16,12 @@ Cuts that use the same drawings together. Fix a drawing in one cut and the fix s
 
 ## Shared, and each cut's own
 
-- **Shared**: the drawings; the layers (adding · deleting · order · name · [color label](/en/layer-labels) · opacity · blend); folders and attaching (including folded folders and opened lanes); the FX set-up (kinds · order · on/off); the [canvas size](/en/canvas-size); the drawing guides; the cut's color label, sheet length and staff names
-- **Each cut's own**: the timing, the cut's length, whether a layer shows, the camera's and FX's keys and values, SE and direction
+- **Shared**: the drawings; the layers (adding · deleting · order · name · [color label](/en/layer-labels) · opacity · blend · sheet button · clipping · track matte · onion skin); folders and attaching (including folded folders and opened lanes); the FX set-up (kinds · order · on/off); the [canvas size](/en/canvas-size); the drawing guides; the cut's color label, sheet length and staff names
+- **Each cut's own**: the timing, the cut's length, whether a layer shows, the camera's and FX's keys and values
+- SE and transition belong to the track, not to a cut: they are the same rows whichever cut you look from.
 - Give keys names (the [Edit button](/en/timeline?id=edit)), and keys with the same name share their value across linked cuts.
 - Image layers are shared only when their drawing names match.
-- Layers pasted or duplicated into a linked cut go into the cuts linked with it too.
+- Layers imported, pasted or duplicated into a linked cut go into the cuts linked with it too, where they start with no timing.
 
 ## Spotting one, and unlinking
 

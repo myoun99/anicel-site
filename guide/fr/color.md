@@ -18,6 +18,7 @@
 
 - Utilisez la [Pipette](/fr/tools?id=pipette) <span data-k="tool-eyedropper" data-k-paren></span>, ou maintenez <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> pendant que vous dessinez et appuyez sur le canevas.
 - Le bouton latéral du stylet et le bouton droit de la souris sont aussi la pipette par défaut (pour changer cela : [Préférences](/fr/preferences) → **Saisie**).
+- Dans une fenêtre où l'on choisit une couleur, activez le bouton **Pipette** en haut et touchez le canevas pour prendre la couleur à cet endroit, sans fermer la fenêtre.
 
 ## Changer les couleurs de dessins déjà faits
 
@@ -25,10 +26,11 @@ Utilisez **Édition couleur** dans la pilule commune de la timeline pour changer
 
 | Élément | Effet |
 |---|---|
-| Remplacer la couleur | Change les couleurs du dessin en la couleur courante (la transparence reste — pour changer la couleur du trait) |
+| Remplacer la couleur cible | Change en la couleur courante la seule couleur choisie dans la case de la ligne (avec une tolérance) |
+| Remplacer toutes les couleurs | Change toutes les couleurs du dessin en la couleur courante (la transparence reste — pour changer la couleur du trait) |
 | Supprimer la couleur · Conserver la couleur | Efface seulement les parties de la couleur courante, ou efface tout sauf la couleur courante (avec une tolérance) |
 | Effacer les pixels | Vide le dessin |
 | Binariser | Retire les bords semi-transparents — au-dessus du seuil devient opaque, en dessous transparent (les couleurs restent) |
 | Couper les pixels · Copier les pixels · Coller les pixels dessus · Coller les pixels dessous | Déplacer des pixels dessin par dessin |
 
-Sur les lignes Binariser · Supprimer la couleur · Conserver la couleur, activez **Aperçu** à droite de la barre de valeur pour voir le résultat sur le canevas avant de l'exécuter. Un seul aperçu à la fois, et fermer le menu l'éteint.
+Sur les lignes Binariser · Remplacer la couleur cible · Supprimer la couleur · Conserver la couleur, activez **Aperçu** à droite de la barre de valeur pour voir le résultat sur le canevas avant de l'exécuter. Un seul aperçu à la fois, et fermer le menu l'éteint.

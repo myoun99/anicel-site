@@ -30,6 +30,11 @@
    "anicel": "Anicel",
    "clipStudio": "基于 CLIP STUDIO",
    "tvpaint": "基于 TVPaint"
+  },
+  "zhHant": {
+   "anicel": "Anicel",
+   "clipStudio": "基於 CLIP STUDIO",
+   "tvpaint": "基於 TVPaint"
   }
  },
  "or": {
@@ -37,7 +42,8 @@
   "ja": "または",
   "en": "or",
   "fr": "ou",
-  "zhHans": "或"
+  "zhHans": "或",
+  "zhHant": "或"
  },
  "keys": {
   "frame-previous": {

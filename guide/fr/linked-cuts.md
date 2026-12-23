@@ -16,11 +16,12 @@ Des plans qui utilisent ensemble les mêmes dessins. Corrigez un dessin dans un 
 
 ## Partagé, et propre à chaque plan
 
-- **Partagé** : les dessins ; les calques (ajout · suppression · ordre · nom · [étiquette de couleur](/fr/layer-labels) · opacité · fusion) ; les dossiers et les attaches (y compris les dossiers repliés et les pistes ouvertes) ; la configuration des FX (types · ordre · marche/arrêt) ; la [taille du canevas](/fr/canvas-size) ; les repères de dessin ; l'étiquette de couleur du plan, la longueur de feuille et les noms de l'équipe
-- **Propre à chaque plan** : le timing, la durée du plan, l'affichage ou non d'un calque, les clés et valeurs de la caméra et des FX, les SE et la direction
+- **Partagé** : les dessins ; les calques (ajout · suppression · ordre · nom · [étiquette de couleur](/fr/layer-labels) · opacité · fusion · bouton de feuille · écrêtage · cache par piste · pelure d'oignon) ; les dossiers et les attaches (y compris les dossiers repliés et les pistes ouvertes) ; la configuration des FX (types · ordre · marche/arrêt) ; la [taille du canevas](/fr/canvas-size) ; les repères de dessin ; l'étiquette de couleur du plan, la longueur de feuille et les noms de l'équipe
+- **Propre à chaque plan** : le timing, la durée du plan, l'affichage ou non d'un calque, les clés et valeurs de la caméra et des FX
+- Les SE et la transition appartiennent à la piste, pas à un plan : ce sont les mêmes lignes quel que soit le plan d'où on les regarde.
 - Donnez un nom aux clés (le [bouton Modifier](/fr/timeline?id=modifier)), et les clés de même nom partagent leur valeur entre plans liés.
 - Les calques image ne sont partagés que si leurs noms de dessin correspondent.
-- Les calques collés ou dupliqués dans un plan lié vont aussi dans les plans qui lui sont liés.
+- Les calques importés, collés ou dupliqués dans un plan lié vont aussi dans les plans qui lui sont liés, où ils commencent sans timing.
 
 ## Les repérer, et les délier
 

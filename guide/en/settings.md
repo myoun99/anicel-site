@@ -8,7 +8,7 @@ The top two rows of the **Settings** (⚙) menu apply **to this project only** (
 
 - The title and episode are printed at the head of the timesheet, conte sheet and cut envelope.
 - The **Cover picture** is picked from the pictures in the [media panel](/en/media-pool).
-- **Staff**: who is in charge of each stage. If it differs by cut, set it in the **Cut** pill → **Cut settings**.
+- **Staff**: who is in charge of each stage. If it differs by cut, set it in the **Cut** pill → **Cut staff**. The **▾** beside each name lists those already used in the project.
 
 ## Project settings
 

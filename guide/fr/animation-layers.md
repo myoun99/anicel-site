@@ -14,7 +14,7 @@ Le calque de base : vous dessinez un dessin dans chaque case pour faire bouger. 
 ## Faire des dessins
 
 - Sélectionnez une case et appuyez sur **＋** Nouvelle image <span data-k="frame-new-drawing" data-k-paren></span> dans la pilule **Image** : un nouveau dessin dans cette case. Appuyez au milieu d'un bloc et le bloc se coupe en deux à cet endroit.
-- Avec **✦** (Création auto d'images) activé, il suffit de dessiner dans une case vide pour créer un dessin.
+- Avec **Création auto d'images** activé dans la liste **Image**, il suffit de dessiner dans une case vide pour créer un dessin.
 - Faites glisser le triangle au bout d'un bloc pour changer sa durée. Réglez d'un coup la durée de tous les blocs sélectionnés avec **1 · 2 · 3 · 4 · N** commas <span data-k="timeline-comma-1 timeline-comma-2 timeline-comma-3 timeline-comma-4 timeline-comma-n" data-k-paren></span>. Les blocs suivants se resserrent ou se décalent d'autant.
 - **Pousser (ouvrir des images) / Tirer (fermer des images)** ouvre ou ferme des cases vides à l'endroit sélectionné.
 - **×** (Vider) transforme les cases sélectionnées en cases vides.
@@ -47,7 +47,7 @@ Les blocs estompés sont recalculés d'eux-mêmes quand la série change. Modifi
 Des marques qui donnent les consignes pour les intervalles (les dessins entre deux). Il y en a deux : ○ et ●.
 
 - **○ Repère d'intervalle 1 · ● Repère d'intervalle 2** : posent ou retirent le repère dans les cases sélectionnées.
-- **Ajout auto de repères d'intervalle** : réglez un intervalle n et ○/●, et les blocs sélectionnés reçoivent un repère tous les n commas depuis leur début.
+- **Ajout auto de repères d'intervalle** (liste **Image**) : réglez un intervalle n et ○/●, et les blocs sélectionnés reçoivent un repère tous les n commas depuis leur début.
 - **Un dessin sans nom** affiche un repère à la place d'un nom en tête de son bloc. Le choix entre ○ et ● se fait dans [Préférences](/fr/preferences) → **Display** → **Mark of an unnamed block** (la fenêtre d'ajout auto s'ouvre aussi sur ce repère au départ).
 
 ## Ce que ce calque peut faire

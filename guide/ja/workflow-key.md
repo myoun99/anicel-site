@@ -65,5 +65,5 @@
 ラベルで原画を選ぶと、原画だけがレイアウトと同じ名前(**A1・A2・A3**)で出ます。
 
 <!-- step:key-export -->
-![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **プロジェクト** › **書き出し** › **セル** · **ラベル** › **原画** → [書き出し](/ja/export)
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **プロジェクト** › **書き出し** › **セル · タイムシート** · **ラベル** › **原画** → [書き出し](/ja/export)
 <!-- /step -->

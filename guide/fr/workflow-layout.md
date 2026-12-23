@@ -69,5 +69,5 @@ Un dessin sans nom compte comme un repère d'intervalle et ne sort pas en cellul
 ## 9. Export des cellulos
 
 <!-- step:cel-export -->
-![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **Projet** › **Exporter** › **Cellulos** · **Étiquette** › **Layout** · **Appliquer** › **Papier** → [Export](/fr/export)
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **Projet** › **Exporter** › **Cellulos · Feuille de temps** · **Étiquette** › **Layout** · **Appliquer** › **Papier** → [Export](/fr/export)
 <!-- /step -->

@@ -17,10 +17,10 @@ Make a block (**Frame ＋**) and open its window with **Edit** <span data-k="edi
 
 | Item | Contents |
 |---|---|
-| Name | The speaker's name and so on. Leave it blank and the name tag box on the canvas is hidden |
+| Name | The speaker's name and so on. Leave it blank and the name tag box on the canvas is hidden. The **▾** beside the box lists the names already used in the project |
 | Type | **ON** (on screen) · **OFF** (off screen) · **MONO** (monologue) |
 | Dialogue | The text written in the SE column of the sheet |
-| Linked audio | The sound file this block plays. For each sound, drag its waveform strip to slide where it starts inside the block, and set its level with **Gain** |
+| Linked audio | The sound file this block plays. For each sound, drag or type its **Offset** to set where it starts inside the block, and set its level with **Gain** |
 
 ## Bringing in sound
 

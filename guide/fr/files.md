@@ -19,15 +19,15 @@ Tout se fait depuis le menu **Projet** (icône de dossier) en haut à gauche.
 | Images · vidéos · son · PDF | La [fenêtre d'import](/fr/media-pool) |
 | `.abr` · `.sut` · `.sutg` · `.tvpx` · `.anibrush` | La bibliothèque de [pinceaux](/fr/brushes) |
 | `.ttf` · `.otf` · `.ttc` | Polices (l'[outil texte](/fr/tools)) |
-| Le fichier de raccourcis d'une autre application · `.anishortcut` | Un préréglage de [raccourcis](/fr/shortcuts) |
-| `.anipalette` | Les palettes ([Couleur](/fr/color)) |
+| Le fichier de raccourcis d'une autre application | Un préréglage de [raccourcis](/fr/shortcuts) |
+| `.anipreset` | Selon son contenu — palettes ([Couleur](/fr/color)), [raccourcis](/fr/shortcuts), [feuilles](/fr/sheets) de société, préréglages d'[effets](/fr/effects) et de couleur du calque, [réglages des étiquettes](/fr/layer-labels) |
 | `.anisettings` | La [fenêtre d'import](/fr/media-pool) (ses réglages en lignes) |
 | `.anifx` | La fenêtre **Installer le plug-in FX** ([effets](/fr/effects)) |
 
 - **Ouvrir un dossier** : ouvre les fichiers d'un dossier dans la fenêtre d'import, comme si vous les aviez tous choisis d'un coup.
 - **Projets récents** : les fichiers ouverts récemment. Pour un fichier déplacé qui est introuvable, indiquez son nouvel emplacement avec **Reconnecter**.
 - Déposez un fichier sur une [visionneuse](/fr/screen) et il s'affiche dans cette visionneuse au lieu de s'ouvrir comme projet.
-- Ouvrez un fichier `.anicel` depuis l'app Fichiers sur iPad ou depuis le Finder sur Mac : il s'ouvre dans Anicel, comme si vous l'aviez déposé sur la fenêtre.
+- Ouvrez un fichier `.anicel` depuis l'app Fichiers sur iPad ou depuis le Finder sur Mac : il s'ouvre dans Anicel, comme si vous l'aviez déposé sur la fenêtre. Avec l'application Windows du Microsoft Store, un double-clic dans l'Explorateur l'ouvre aussi.
 
 ### Fichiers TVPaint et CLIP STUDIO :id=other-apps
 
@@ -42,7 +42,7 @@ Tout se fait depuis le menu **Projet** (icône de dossier) en haut à gauche.
 |---|---|---|
 | Enregistrer | <span data-k="file-save"></span> | Demande un emplacement et un nom seulement la première fois |
 | Enregistrer sous → Projet (.anicel) | <span data-k="file-save-as"></span> | Dans un autre fichier |
-| Enregistrer sous → PNG · JPG · BMP · TGA · TIFF … | | **L'image courante seule**, en image de la taille du canevas |
+| Enregistrer sous → PNG · JPG · PSD · BMP · TGA · TIFF … | | **L'image courante seule**, en image de la taille du canevas |
 
 Pour exporter beaucoup d'images, des vidéos ou des cellulos, voir [Export](/fr/export).
 

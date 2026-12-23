@@ -69,5 +69,5 @@ A drawing with no name counts as an in-between mark and does not go out as a cel
 ## 9. Cel export
 
 <!-- step:cel-export -->
-![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **Project** › **Export** › **Cels** · **Label** › **Layout** · **Apply** › **Paper** → [Export](/en/export)
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **Project** › **Export** › **Cels · Timesheet** · **Label** › **Layout** · **Apply** › **Paper** → [Export](/en/export)
 <!-- /step -->

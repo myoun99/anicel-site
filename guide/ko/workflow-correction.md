@@ -16,11 +16,13 @@
 
 `.clip` 이나 `.tvpp` 가 있으면 그 파일을 바로 엽니다. 레이어 · 타이밍 · 캔버스 크기를 그대로 가진 새 프로젝트로 열리므로, 3~5번은 건너뛰고 6번으로 갑니다. 원본 파일은 바뀌지 않습니다.
 
-![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **프로젝트** › **파일 열기** › **파일** → [열기와 저장](/ko/files?id=other-apps)
+<!-- step:program-file -->
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **프로젝트** › **파일 열기** › **파일** → [TVPaint · CLIP STUDIO 파일](/ko/files?id=other-apps)
+<!-- /step -->
 
 ### 컷 폴더로 열기
 
-컷은 보통 그림이 든 폴더로 옵니다.
+컷은 보통 그림이 든 폴더로 옵니다. 디지털 타임시트(**XDTS** · **TDTS**)가 들어 있으면 함께 불러옵니다.
 
 <!-- step:material-folder -->
 ![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **프로젝트** › **폴더 열기** → [미디어 패널과 임포트](/ko/media-pool)
@@ -52,6 +54,14 @@
 <!-- /step -->
 
 ## 5. 타이밍
+
+### 디지털 타임시트가 있으면
+
+![](img/sheet-timed.png)
+
+그림의 길이 · 컷 길이 · 대사 · 카메라가 이미 시트대로 놓여 있습니다. → [디지털 타임시트](/ko/media-pool?id=digital-sheet)
+
+### 없으면
 
 ![](img/material-timed.png)
 
@@ -92,5 +102,5 @@
 라벨을 수정으로 고르면 수정한 그림만 셀로 나갑니다. 타임시트를 고치지 않았으면 **내보낼 종류** 에서 **타임시트** 를 끄고, 필요하면 타임시트도 출력합니다.
 
 <!-- step:correction-export -->
-![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **프로젝트** › **내보내기** › **셀** · **라벨** › **레이아웃** › **연출** · **내보낼 종류** › **타임시트** → [출력](/ko/export)
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **프로젝트** › **내보내기** › **셀 · 타임시트** · **라벨** › **레이아웃** › **연출** · **내보낼 종류** › **타임시트** → [출력](/ko/export)
 <!-- /step -->

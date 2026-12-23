@@ -5,7 +5,8 @@
   // A code is the app's own name for a language (AppLanguage.name, the
   // guide's folder names too); <html lang> takes its BCP 47 tag, which
   // differs only for Chinese — the tag is what picks a Chinese face.
-  const tagOf = (lang) => (lang === 'zhHans' ? 'zh-Hans' : lang);
+  const TAGS = { zhHans: 'zh-Hans', zhHant: 'zh-Hant' };
+  const tagOf = (lang) => TAGS[lang] ?? lang;
   const apply = (lang) => {
     document.documentElement.lang = tagOf(lang);
     buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.setLang === lang)));
@@ -22,7 +23,8 @@
     else if (saved) apply(saved);
     else if (reader.startsWith('ko')) apply('ko');
     else if (reader.startsWith('fr')) apply('fr');
-    // Every Chinese reads 简体, as in the app (AppLanguage.languageCode, F-157).
+    // As the app reads the OS's Chinese (AppLanguage.fromLocale, I-230).
+    else if (/^zh-(hant|tw|hk|mo)/i.test(reader)) apply('zhHant');
     else if (reader.startsWith('zh')) apply('zhHans');
     else if (!reader.startsWith('ja')) apply('en');
   } catch (_) {}

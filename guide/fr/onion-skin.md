@@ -14,12 +14,12 @@ Elle fonctionne sur les calques d'animation, storyboard et direction.
 
 | | |
 |---|---|
-| ![](img/icon-rail-group-rail-R4.png ':class=icon :no-zoom') | Le bouton de la bande de droite (partagé avec Taille de l'outil). Ce que vous réglez ici est un réglage de l'application, le même pour tous les projets |
+| ![](img/icon-rail-group-rail-R4.png ':class=icon :no-zoom') | Le bouton de la bande de droite. Ce que vous réglez ici est un réglage de l'application, le même pour tous les projets |
 
 ![](img/panel-onion-skin.png ':class=panel')
 
-- Le ● du milieu est le dessin courant ; les 8 de gauche viennent **avant**, les 8 de droite **après**.
-- **La hauteur d'une barre = sa force**. Faites-la glisser vers le haut ou le bas (au départ 40 % avant, 30 % après).
+- Le ● du milieu est le dessin courant ; les 8 de gauche viennent **avant**, les 8 de droite **après**. Au départ, quatre de chaque côté sont actifs, de plus en plus pâles.
+- **La hauteur d'une barre = sa force**. Faites-la glisser vers le haut ou le bas (les plus proches partent de 40 % avant, 30 % après).
 - Appuyez sur le nombre sous une barre pour désactiver seulement celle-ci ; appuyez de nouveau pour retrouver sa force.
 
 | Boutons du haut | Ce qu'ils choisissent |

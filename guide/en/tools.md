@@ -46,7 +46,7 @@ When you pick a tool, the **Tool library** (its kinds) and **Tool settings** (it
 |---|
 | ![](img/tool-eyedropper-settings.png ':class=panel') |
 
-- While using another tool, hold <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> and it becomes the eyedropper (except in the select and transform tools).
+- While using another tool, hold <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> and it becomes the eyedropper.
 
 ## Fill
 
@@ -95,12 +95,13 @@ When you pick a tool, the **Tool library** (its kinds) and **Tool settings** (it
 |---|---|
 | ![](img/tool-select-library.png ':class=panel') | ![](img/tool-select-settings.png ':class=panel') |
 
-| At the start of a press | Mode |
+| Key | Mode |
 |---|---|
-| <kbd class="k-pc">Shift</kbd><kbd class="k-mac">⇧</kbd> | Add |
-| <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> | Subtract |
-| <kbd class="k-pc">Shift+Alt</kbd><kbd class="k-mac">⌥⇧</kbd> | Intersect (only the overlap) |
+| As you press: <kbd class="k-pc">Shift</kbd><kbd class="k-mac">⇧</kbd> | Add |
+| After the drag begins: <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> (until you let go) | Subtract |
+| Both | Intersect (only the overlap) |
 
+- The keys used while dragging are changed under **Tool modifiers** in **Settings** (⚙) → **Keyboard shortcuts**. A key the canvas uses too (to pan, or for the eyedropper), such as <kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd>, is the canvas's when held before you press, and the tool's when pressed during the drag.
 - Close a polygon by pressing its first point or <span data-k="edit-confirm"></span>. A single press without dragging clears the selection.
 - The selection stays when you move to another cell or layer.
 - A finished selection gets a pill below it with **Deselect** · **Invert Selection in Canvas** · **Invert Selection Beyond Canvas** · **Anti-alias**.
@@ -116,7 +117,7 @@ When you pick a tool, the **Tool library** (its kinds) and **Tool settings** (it
 | Normal Transform | <span data-k="tool-transform-normal"></span> |
 | Free Transform | <span data-k="tool-transform-free"></span> |
 
-- Drag inside the box to move, outside to rotate, a corner to scale (<kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> = from the opposite corner), the middle of a side to scale one way.
+- Drag inside the box to move, outside to rotate, a corner to scale (<kbd class="k-pc">Alt</kbd><kbd class="k-mac">⌥</kbd> during the drag = from the opposite corner), the middle of a side to scale one way.
 - With no selection, the whole drawing transforms.
 - Transform with **many cells and layers** selected on the timeline, and every drawing in that range gets the same transform (hidden layers and empty cells are skipped).
 - With the transform tool, a pill below the box holds **Anti-alias** · **Flip Horizontal** · **Flip Vertical** · ✓ (**Apply**) · ✕ (**Cancel**).

@@ -70,10 +70,11 @@ A row where you write camera instructions such as **PAN · FIX · T.U** as block
 
 | Item | Contents |
 |---|---|
-| Instruction (mark) | FIX · PAN · PAN UP · PAN DOWN · SL · Follow · T.U · T.B · Q T.U · Q T.B … |
+| Instruction (mark) | FIX · PAN · SL · Follow · T.U · T.B · Q T.U · Q T.B … |
 | Name | When blank, the instruction's name |
+| Strength | Only on Blur · DF · FOG · S.I: Weak · Medium · Strong. Once picked, the timeline and the sheet read like "DF(強)" |
 | Start name (A) · End name (B) | What is written at A ⊢──⊣ B on the sheet (e.g. a PAN's start and end positions) |
 
 - Add or change instructions with **Edit instructions** (name · icon · color · how it is drawn).
 - You can draw on a direction row too. Onion skin works there as well.
-- Direction rows can change order with each other. They are not linked across [linked cuts](/en/linked-cuts).
+- Direction rows can change order with each other. They are linked across [linked cuts](/en/linked-cuts) too: the drawings and the instruction (its start and end names included) are shared, the timing is each cut's own.

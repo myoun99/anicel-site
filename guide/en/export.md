@@ -10,9 +10,9 @@ Export everything from one window: **Project** (folder icon) at the top left →
 |---|---|
 | **Sequence** | A movie (MP4 · MOV · GIF) or numbered pictures |
 | **Image** | The current frame alone (PNG · JPG · PSD · BMP · TGA · TIFF · WEBP) |
-| **Cels** | One drawing = one file, plus the timesheet and cut envelope |
+| **Cels · Timesheet** | One drawing = one file, plus the timesheet and cut envelope |
 | **Conte Sheet** | The conte sheet as PDF (vector) or PNG · JPG |
-| **AE Script** | The cels, plus a script (.jsx) that lays them out in After Effects |
+| **AE Script** | The cels, plus a script (.jsx) that lays them out in After Effects. Layer colors come out as the app shows them. A cel with a row in a layer color, or with a free attach layer, is written as one file per row |
 
 ## Sequence (movies)
 
@@ -39,7 +39,7 @@ Exports one drawing as one file. The timesheet and cut envelope are exported her
 | Item | Contents |
 |---|---|
 | Cel format | PNG · JPG … |
-| Timesheet format | PNG · JPG · XDTS. XDTS comes out as two files a cut, key (the ACTION column) and inbetween (the CELL column); pick which go out with **KEY** · **IB** under **Target** (both at first) |
+| Timesheet format | PNG · JPG · XDTS · TDTS. XDTS comes out as two files a cut, key (the ACTION column) and inbetween (the CELL column); pick which go out with **KEY** · **IB** under **Target** (both at first). TDTS holds both in one file. **Tab in an existing file** puts your sheet into the same cut's sheet of a TDTS you were given, as a new tab, and saves it as a new file |
 | Cut envelope format | Image: PNG · JPG … / Paper: **Cut size** · **Real sheet** |
 | Video format · Size | One movie a cut: MP4 · MOV · GIF (the same codecs as the Sequence tab) / **Camera** (at first) · **Canvas** |
 | Cel size | **Camera** · **Canvas** (at first) |
@@ -47,7 +47,7 @@ Exports one drawing as one file. The timesheet and cut envelope are exported her
 | Label | Pick by [color label](/en/layer-labels) and take (Latest / Take n) — e.g. only the latest take of the key drawings |
 | Apply · Paper | On (at first): the [paper](/en/layer-labels) row of the label's stage is laid under every cel — Paper-Key for Key, Paper-Layout for Layout, Paper-Animation Director for Animation Director. With no such paper row nothing is laid, and a paper row never goes out as a cel itself |
 | Layers | **Base** (base layers) · **Attach** · **Sheet only** (rows put on the timesheet) · Custom |
-| Naming | Folders (Project / Cut / Layer) · Prefix · Digits · Suffix |
+| Naming | Folders (Project / Cut / Layer) · Prefix · Digits · Suffix (typed yourself, or **Process label** — each correction's own letters: LO is `A1.png`, the director's correction of LO `A1e.png`) |
 | Scope | Pick cuts (switch them on and off in the cut grid) |
 | Options · Layer FX | FX on / Basic only / FX off |
 

@@ -65,5 +65,5 @@
 标签选原画后，只导出原画，名称与设计稿相同（**A1 · A2 · A3**）。
 
 <!-- step:key-export -->
-![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **项目** › **导出** › **赛璐珞** · **标签** › **原画** → [导出](/zhHans/export)
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **项目** › **导出** › **赛璐珞 · 摄影表** · **标签** › **原画** → [导出](/zhHans/export)
 <!-- /step -->

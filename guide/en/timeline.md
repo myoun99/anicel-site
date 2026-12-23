@@ -6,7 +6,7 @@ The panel for the current cut's layers and time. **One row is one layer; across 
 
 - One block is one drawing. The big number is the drawing's name; the small number at the block's end is its length (in frames).
 - The tabs at the bottom of the panel switch between the **Timeline** and the [Conte panel](/en/storyboard).
-- The button at the left end of the ruler (the numbered row at the top) picks how it counts — **Frames** · **Seconds+frames** · **Pages** (the numbers restart on each page, and a page's turn reads like p2). Double-click the ruler to open the **New Marker** window (**Edit Marker** over a marker, with **Delete** there too) and set its **Text** · **Color** · **Length**; drag a placed marker to move it.
+- The button at the left end of the ruler (the numbered row at the top) picks how it counts — **Frames** · **Seconds+frames** · **Pages** (the numbers restart on each page, and a page's turn reads like p2). Right-click or double-click a cell of the ruler and press **Add / Edit Marker** to open the **New Marker** window (double-click a marker for **Edit Marker**, with **Delete** there too) and set its **Text** · **Color** · **Length**; drag a placed marker to move it.
 
 ## The command bar at the top
 
@@ -23,7 +23,7 @@ Blocks, cells, layers, keys and the cut blocks of the [Conte panel](/en/storyboa
 
 - **The first drag selects** (one or several, across several rows too).
 - **Drag the selection again to move it.** A selection across several rows moves together, whichever row you grab.
-- Drag a block's front edge backward and the block glued in front of it stretches along; past the block's end, the blocks it passes are deleted. With several blocks selected, dragging a front edge backward thins them out, skipping as many blocks as the frames you pulled (one frame keeps 1, 3, 5, 7…; two keep 1, 4, 7…).
+- Drag a block's front edge backward and the block glued in front of it stretches along; past the block's end, the blocks it passes are deleted. Drag it the other way, to earlier frames, and the block grows over the ones before it; a block it covers whole is deleted. With several blocks selected, dragging a front edge backward thins them out, skipping as many blocks as the frames you pulled (one frame keeps 1, 3, 5, 7…; two keep 1, 4, 7…).
 - If a moved drawing lands on a drawing of the same name on its row, you are asked whether to link them.
 - **Double-click** a block to open its edit window (see "Edit" below).
 
@@ -32,11 +32,11 @@ Blocks, cells, layers, keys and the cut blocks of the [Conte panel](/en/storyboa
 | Action | Contents |
 |---|---|
 | ＋ New cut | Opens a window for the new cut's name and canvas size, then adds the cut after the current one. The size starts at the current cut's; where there is no cut, at the default |
-| Edit cut note | A note on the cut |
 | Layer mark | The cut label → [Color labels and takes](/en/layer-labels) |
-| Cut settings | This cut's staff |
+| Cut staff | This cut's staff |
 | Canvas size | → [Canvas size per cut](/en/canvas-size) |
 | Create linked cut · Convert to linked cut | → [Linked cuts](/en/linked-cuts) |
+| Split cuts into a new project (all in one) · Split cuts into new projects (one per cut) | Copies the cuts you selected into a new project in a new tab. The original project stays as it is |
 
 Rename a cut on the [Conte panel](/en/storyboard): select its cut block and use **Edit** (or double-click). Change a cut's length by dragging the cut-end handle after the last block.
 
@@ -48,7 +48,7 @@ Rename a cut on the [Conte panel](/en/storyboard): select its cut block and use 
 |---|---|---|---|
 | ![](img/icon-timeline-toolbar-add-layer-button.png ':class=icon :no-zoom') | New Layer | <span data-k="layer-add"></span> | Pick the kind with the ▾ beside it → [Layers at a glance](/en/layers) |
 
-Press **Layer** for its menu — **Rename layer** · **Detach from base**.
+Press **Layer** for its menu — **Rename layer** · **Detach from base**. Turn on **Layer Color** and the black in the layer shows in its layer color, the white in its sub color, while the drawing stays as drawn.
 
 ![](img/menu-layer.png ':size=240')
 
@@ -60,15 +60,13 @@ Press **Layer** for its menu — **Rename layer** · **Detach from base**.
 |---|---|---|---|
 | ![](img/icon-new-frame-button.png ':class=icon :no-zoom') | New Frame | <span data-k="frame-new-drawing"></span> | A new drawing in the selected cell (a new key on a lane) |
 | ![](img/icon-blank-exposure-button.png ':class=icon :no-zoom') | Clear | <span data-k="frame-blank-exposure"></span> | Turns the selected cells into empty cells |
-| ![](img/icon-auto-frame-toggle-button.png ':class=icon :no-zoom') | Auto-create Frames | <span data-k="frame-auto-create"></span> | When on, just drawing in an empty cell makes a drawing |
 | ![](img/icon-toggle-mark-one-button.png ':class=icon :no-zoom') | In-between Mark 1 | <span data-k="frame-toggle-mark-one"></span> | → [Animation layers](/en/animation-layers) |
 | ![](img/icon-toggle-mark-button.png ':class=icon :no-zoom') | In-between Mark 2 | <span data-k="frame-toggle-mark"></span> |  |
-| ![](img/icon-mark-every-button.png ':class=icon :no-zoom') | Auto-add In-between Marks | <span data-k="frame-mark-every"></span> | A mark every n commas |
 | ![](img/icon-push-blocks-button.png ':class=icon :no-zoom') | Push Blocks | <span data-k="timeline-push-blocks"></span> | Opens empty cells at the selected place |
 | ![](img/icon-pull-blocks-button.png ':class=icon :no-zoom') | Pull Blocks | <span data-k="timeline-pull-blocks"></span> | Closes the empty cells at the selected place |
 | ![](img/icon-set-comma-1-button.png ':class=icon :no-zoom') ![](img/icon-set-comma-2-button.png ':class=icon :no-zoom') ![](img/icon-set-comma-3-button.png ':class=icon :no-zoom') ![](img/icon-set-comma-4-button.png ':class=icon :no-zoom') ![](img/icon-set-comma-n-button.png ':class=icon :no-zoom') | Set 1 · 2 · 3 · 4 · N Commas | <span data-k="timeline-comma-1 timeline-comma-2 timeline-comma-3 timeline-comma-4 timeline-comma-n"></span> | Sets the length of the selected blocks at once (the blocks after them close up or move along) |
 
-Press **Frame** for **Select whole row** (every block on that row).
+Press **Frame** to open its list — **Select whole row** (every block on that row) · **Strip Leading Zeros from Names** · **Auto-create Frames**<span data-k="frame-auto-create" data-k-paren></span>: when on, just drawing in an empty cell makes a drawing · **Auto-add In-between Marks**<span data-k="frame-mark-every" data-k-paren></span>: a mark every n commas.
 
 ## Shared pill
 
@@ -84,7 +82,7 @@ Whatever you selected (blocks · layers · keys · cuts), the same buttons answe
 | ![](img/icon-shared-copy-button.png ':class=icon :no-zoom') | Copy | <span data-k="edit-copy"></span> |  |
 | ![](img/icon-shared-paste-independent-button.png ':class=icon :no-zoom') | Paste independent | <span data-k="edit-paste-independent"></span> | Pastes as a new drawing |
 | ![](img/icon-shared-paste-linked-button.png ':class=icon :no-zoom') | Paste linked | <span data-k="edit-paste-linked"></span> | Pastes as the same drawing (fix one and both change) |
-| ![](img/icon-shared-unlink-button.png ':class=icon :no-zoom') | Make independent | <span data-k="edit-unlink"></span> | Pulls a linked drawing apart |
+| ![](img/icon-shared-unlink-button.png ':class=icon :no-zoom') | Make independent | <span data-k="edit-unlink"></span> | Pulls a linked drawing or key apart |
 | ![](img/icon-shared-duplicate-button.png ':class=icon :no-zoom') | Duplicate | <span data-k="edit-duplicate"></span> | Duplicates the selected layer (on the Conte panel, the cut) |
 | ![](img/icon-shared-merge-button.png ':class=icon :no-zoom') | Merge | <span data-k="edit-merge"></span> | Below |
 | ![](img/icon-shared-delete-button.png ':class=icon :no-zoom') | Delete | <span data-k="edit-delete"></span> | Deletes what you selected (the larger of cut > layer > cell) |

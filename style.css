@@ -28,6 +28,10 @@ html[lang="zh-Hans"] {
   --font: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei",
     "Noto Sans SC", "Segoe UI", Roboto, sans-serif;
 }
+html[lang="zh-Hant"] {
+  --font: -apple-system, BlinkMacSystemFont, "PingFang TC", "Microsoft JhengHei",
+    "Noto Sans TC", "Segoe UI", Roboto, sans-serif;
+}
 
 /* Korean breaks between words, not inside one; a word longer than its line
    (a file name, a link) may still break anywhere rather than overflow. */
@@ -53,7 +57,8 @@ html[lang="ja"] [data-lang]:not([data-lang="ja"]),
 html[lang="ko"] [data-lang]:not([data-lang="ko"]),
 html[lang="en"] [data-lang]:not([data-lang="en"]),
 html[lang="fr"] [data-lang]:not([data-lang="fr"]),
-html[lang="zh-Hans"] [data-lang]:not([data-lang="zhHans"]) { display: none; }
+html[lang="zh-Hans"] [data-lang]:not([data-lang="zhHans"]),
+html[lang="zh-Hant"] [data-lang]:not([data-lang="zhHant"]) { display: none; }
 
 a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: var(--text-muted); }
 a:hover { color: var(--mark); text-decoration-color: var(--mark); }
@@ -191,6 +196,8 @@ section p { margin: 0 0 1rem; }
   border-radius: 4px;
 }
 .pictures figcaption { font-size: 0.8rem; line-height: 1.5; color: var(--text-muted); }
+
+.film { display: block; width: 100%; aspect-ratio: 16 / 9; margin: 0 0 1.25rem; border: 1px solid var(--line); border-radius: 4px; background: #000; }
 
 .build-files { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
 .build-files b { font-weight: 600; }

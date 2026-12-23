@@ -65,5 +65,5 @@
 라벨을 원화로 고르면 원화만, 레이아웃과 같은 이름(**A1 · A2 · A3**)으로 나갑니다.
 
 <!-- step:key-export -->
-![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **프로젝트** › **내보내기** › **셀** · **라벨** › **원화** → [출력](/ko/export)
+![](img/icon-top-strip-project-button.png ':class=icon :no-zoom') **프로젝트** › **내보내기** › **셀 · 타임시트** · **라벨** › **원화** → [출력](/ko/export)
 <!-- /step -->
