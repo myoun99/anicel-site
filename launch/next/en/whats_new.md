@@ -24,7 +24,6 @@
 
 ## Fixed
 
-- The app now opens on Android devices with certain MediaTek chips too, such as the Galaxy Tab S10 Ultra. It used to close as soon as it started.
 - Pictures of different sizes brought in with a timesheet now all go into their own cels on it. Only those of the first size did, and the rest stood on rows of their own.
 - On Windows, when the graphics device stops and you press "Save and restart", the restarted app comes up in front. It hid behind other windows and looked as if it had closed.
 - A project with an effect plug-in that never finishes its work now opens without a long stall. It used to stall about a second for every frame under that effect.
