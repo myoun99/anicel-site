@@ -29,6 +29,8 @@
 - **"Convert to linked cut" shows everything it changes** — It used to list only the drawings and effects that would change. Now the layer settings, such as blend mode and opacity, and the keys are listed in the window too, before you convert.
 - **The Conte panel is lighter in works with many cuts** — With a great many cuts, the screen used to stall for a moment when you deleted cuts, undid that or zoomed. Now only the panels in sight are prepared, so it stalls less. The picture also stops less while the conte of a very long work plays.
 - **Select a range on the conte panel's "ACTION" row** — Delete, copy or cut the words of several cells at once, and paste them on others. Drag the words you selected to swap them with those of other cells. The cells' pictures and lengths stay as they are.
+- **The New Layer button asks which kind** — Pressing it used to make an animation layer at once, and the other kinds were behind the arrow beside it. It now opens a list of the layers you can add, and the arrow is gone. The shortcut still makes one at once.
+- **The playback buttons stand down the left of the panel** — They used to share the top row of the timeline and the Conte panel, and on a narrow screen only a few of the other buttons were in view. They are now at the left edge, and the top row shows more of the others. The playback speed and "Show X-sheet" are on the tab row at the bottom, to the left of "Collapse".
 
 ## Fixed
 
@@ -48,3 +50,6 @@
 - With a phone held upright, the preview now stands above in the import window and in "Fit the paper", and the list and settings below take the full width. They used to sit beside the preview and were too narrow.
 - Pasting camera keys while on the conte panel's transition row now puts them in their place in that cut. From the second cut on, they used to land past the cut's end.
 - With a phone or tablet held upright, the export window now has its preview above and its settings below, in sight together. On a phone, only the left of the preview used to show, and you had to scroll sideways to the settings.
+- When the computer is very busy, the app no longer says that the graphics device has stopped and asks you to restart. It took a slow answer for a stopped device.
+- When a narrow screen puts a scrollbar on the button row of the timeline or the Conte panel, the buttons can still be pressed all the way down. The scrollbar used to cover their lower part, and dragging the one on the right moved the row the wrong way.
+- The export window always starts with the whole range and the name of the cut or project. The range you had trimmed with "In" and "Out" and the file name you had typed used to stay for the next export, even in another project.

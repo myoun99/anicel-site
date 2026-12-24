@@ -29,6 +29,8 @@
 - **« Convertir en plan lié » montre tout ce qui change** — Avant, seuls les dessins et les effets remplacés étaient listés. Maintenant, les réglages de calque, comme le mode de fusion et l'opacité, et les clés figurent aussi dans la fenêtre, avant la conversion.
 - **Le panneau Conte est plus léger dans les œuvres aux nombreux plans** — Avec un très grand nombre de plans, l'écran se figeait un instant quand vous supprimiez des plans, annuliez ou zoomiez. Seules les cases visibles sont maintenant préparées, et il se fige moins. L'image s'arrête aussi moins pendant la lecture du conte d'une très longue œuvre.
 - **Sélectionnez une plage sur la ligne « ACTION » du panneau Conte** — Supprimez, copiez ou coupez d'un coup les textes de plusieurs cases, et collez-les sur d'autres. Faites glisser les textes sélectionnés pour les échanger avec ceux d'autres cases. Les dessins et la durée des cases ne changent pas.
+- **Le bouton Nouveau calque demande le type** — Il créait aussitôt un calque d'animation, et les autres types se trouvaient derrière la flèche à côté. Il ouvre maintenant la liste des calques à ajouter, et la flèche a disparu. Le raccourci en crée toujours un aussitôt.
+- **Les boutons de lecture se placent en colonne, à gauche du panneau** — Ils partageaient la ligne de boutons en haut de la timeline et du panneau Conte, et sur un écran étroit on ne voyait que quelques-uns des autres boutons. Ils sont maintenant au bord gauche, et la ligne du haut laisse voir davantage de boutons. La vitesse de lecture et « Afficher en feuille d'exposition » se trouvent sur la ligne d'onglets du bas, à gauche de « Réduire ».
 
 ## Corrections
 
@@ -48,3 +50,6 @@
 - Avec un téléphone tenu à la verticale, l'aperçu se place en haut dans la fenêtre d'importation et dans « Ajuster le papier », et la liste et les réglages occupent toute la largeur en dessous. Placés à côté de l'aperçu, ils étaient trop étroits.
 - Coller des clés de caméra depuis la ligne de transition du panneau Conte les place maintenant au bon endroit du plan. À partir du deuxième plan, elles se retrouvaient après la fin du plan.
 - Avec un téléphone ou une tablette à la verticale, la fenêtre d'export place l'aperçu en haut et les réglages en dessous, visibles ensemble. Sur un téléphone, seule la gauche de l'aperçu s'affichait, et il fallait faire défiler vers le côté pour voir les réglages.
+- Quand l'appareil est très occupé, l'application n'annonce plus que le périphérique graphique s'est arrêté et ne demande plus de redémarrer. Elle prenait une réponse lente pour un arrêt.
+- Quand un écran étroit fait apparaître une barre de défilement sur la ligne de boutons de la timeline ou du panneau Conte, les boutons répondent sur toute leur hauteur. La barre en couvrait le bas, et celle de droite déplaçait la ligne dans le mauvais sens.
+- La fenêtre d'export s'ouvre toujours sur la plage entière et le nom du plan ou du projet. La plage réduite avec « Entrée » et « Sortie » et le nom de fichier saisi restaient pour l'export suivant, même dans un autre projet.
