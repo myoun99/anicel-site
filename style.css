@@ -202,6 +202,7 @@ section p { margin: 0 0 1rem; }
 .build-files { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
 .build-files b { font-weight: 600; }
 .build-older { font-size: 0.9rem; color: var(--mark); }
+.build-followed { font-size: 0.9rem; }
 
 /* A phone has no room beside the notes: the builds run across the top. */
 @media (max-width: 44rem) {

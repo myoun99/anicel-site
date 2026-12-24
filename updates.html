@@ -122,6 +122,24 @@
     fr: 'Un fichier enregistré dans une version plus récente peut ne pas s’ouvrir dans une version plus ancienne.',
     zhHans: '用新版本保存的文件，在旧版本中可能无法打开。', zhHant: '用新版本儲存的檔案，在舊版本中可能無法開啟。',
   };
+  // Why a platform's file followed its version, by the name of that file:
+  // it is told while the version gives that file out, under its downloads.
+  // ⛔Not a line of the words, which are the app's own file.
+  const FOLLOWED = {
+    'Anicel-android-1.0.1-1115.apk': {
+      ja: 'MediaTek のチップを搭載した一部の Android タブレット（Galaxy Tab S10 Ultra など）で、起動してすぐに終了していた問題を直した Android 版を公開しました。該当する端末では、もう一度ダウンロードしてください。ほかの Android 端末では、変わるところはありません。',
+      ko: 'MediaTek 칩이 든 일부 Android 태블릿(Galaxy Tab S10 Ultra 등)에서 켜자마자 꺼지던 문제를 고친 Android 앱을 올렸습니다. 그런 기기에서는 다시 내려받아 주세요. 다른 Android 기기에서는 달라지는 것이 없습니다.',
+      en: 'The Android app here now opens on certain tablets with MediaTek chips, such as the Galaxy Tab S10 Ultra, where it closed as soon as it started. Please download it again on those devices. Nothing changes on other Android devices.',
+      fr: 'L’application Android proposée ici s’ouvre désormais sur certaines tablettes à puce MediaTek, comme la Galaxy Tab S10 Ultra, où elle se fermait dès le démarrage. Sur ces appareils, téléchargez-la à nouveau. Rien ne change sur les autres appareils Android.',
+      zhHans: '现已提供新的 Android 版，修正了在部分搭载 MediaTek（联发科）芯片的 Android 平板（如 Galaxy Tab S10 Ultra）上刚启动就关闭的问题。请在这类设备上重新下载。其他 Android 设备没有变化。',
+      zhHant: '現已提供新的 Android 版，修正了在部分搭載 MediaTek（聯發科）晶片的 Android 平板（如 Galaxy Tab S10 Ultra）上剛啟動就關閉的問題。請在這類裝置上重新下載。其他 Android 裝置沒有變化。',
+    },
+  };
+  const followedOf = (b) => Object.values(b.files)
+    .map((f) => FOLLOWED[f.split('/').pop()])
+    .filter(Boolean)
+    .map((said) => `<p class="build-followed">${inEach((l) => said[l])}</p>`)
+    .join('');
   // A version's short film, over its words (유저 2026-12-20, card a-version-
   // is-introduced-by-a-short-film): by the version and the language it is
   // told in — ⛔not a line of the words, which are the app's own file and are
@@ -169,7 +187,7 @@
       const links = FILES.filter(([platform]) => b.files[platform]).map(([platform, name]) =>
         `<a href="${fileUrl(b, b.files[platform])}">${name}</a>`).join('');
       const older = b === newest ? '' : `<p class="build-older">${inEach((l) => OLDER[l])}</p>`;
-      return `<p class="build-files"><b>${inEach((l) => DOWNLOAD[l])}</b>${links}</p>${older}`;
+      return `<p class="build-files"><b>${inEach((l) => DOWNLOAD[l])}</b>${links}</p>${followedOf(b)}${older}`;
     };
 
     // Each build's notes are fetched once, when it is first shown; a pick
