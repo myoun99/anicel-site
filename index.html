@@ -103,6 +103,8 @@ h1,h2,h3,h4,b,strong{font-weight:700}
 .news:hover{background:#1b3b37}
 .news:hover .go{text-decoration:underline;text-underline-offset:3px}
 @media (max-width:760px){.news .what{display:none}}
+/* French is longer than a narrow phone: its two parts stand one under the other there. */
+@media (max-width:480px){.news .w{flex-wrap:wrap;gap:0 14px;padding-top:6px;padding-bottom:6px;box-sizing:border-box}}
 header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 header .w{display:flex;align-items:center;gap:24px;height:60px}
 .brand{display:flex;align-items:center;gap:10px}
@@ -409,7 +411,7 @@ footer .copy{margin-left:auto}
       </div>
       <div class="film-notes">
         <p data-note="intro"><span data-lang="ja">フレーム一括変形・作業スペース・コンテ用紙をリアルタイムで・アタッチレイヤー・タイムシート自動記入・レイヤーエフェクト・サイズの違うカット</span><span data-lang="ko">프레임 일괄 변형 · 작업 공간 · 콘티 용지 실시간 · 어태치 레이어 · 타임시트 자동 기입 · 레이어 이펙트 · 크기 다른 컷</span><span data-lang="en">Transform frames at once · Workspace · Live conte sheet · Attached layers · Timesheet fills itself in · Layer effects · Cuts of different sizes</span><span data-lang="fr">Transformer des images d'un coup · Espace de travail · Feuille de conte en direct · Calques attachés · Feuille de temps remplie seule · Effets de calque · Plans de tailles différentes</span><span data-lang="zhHans">批量变换帧 · 工作区 · 分镜用纸实时更新 · 附属图层 · 摄影表自动填写 · 图层效果 · 不同尺寸的镜头</span><span data-lang="zhHant">批次變形影格 · 工作區 · 分鏡用紙即時更新 · 附屬圖層 · 攝影表自動填寫 · 圖層效果 · 不同尺寸的鏡頭</span></p>
-        <p data-note="new"><span data-lang="ja">XDTS・TDTS のインポート・レイヤーカラー・TDTS で書き出し</span><span data-lang="ko">XDTS · TDTS 임포트 · 레이어 컬러 · TDTS 로 내보내기</span><span data-lang="en">Import XDTS and TDTS timesheets · Layer color · Export as TDTS</span><span data-lang="fr">Import des feuilles XDTS et TDTS · Couleur du calque · Export en TDTS</span><span data-lang="zhHans">导入 XDTS · TDTS 摄影表 · 图层颜色 · 导出为 TDTS</span><span data-lang="zhHant">匯入 XDTS · TDTS 攝影表 · 圖層顏色 · 匯出為 TDTS</span> <a href="updates.html"><span data-lang="ja">すべての変更</span><span data-lang="ko">모든 변경 내역</span><span data-lang="en">All changes</span><span data-lang="fr">Tous les changements</span><span data-lang="zhHans">全部变化</span><span data-lang="zhHant">全部變更</span></a></p>
+        <p data-note="new"><span data-lang="ja">XDTS・TDTS のインポート・レイヤーカラー・トラックマット・マスク・エフェクトプリセット・TDTS で書き出し</span><span data-lang="ko">XDTS · TDTS 임포트 · 레이어 컬러 · 트랙 매트 · 마스크 · 이펙트 프리셋 · TDTS 로 내보내기</span><span data-lang="en">Import XDTS and TDTS timesheets · Layer color · Track matte · Masks · Effect presets · Export as TDTS</span><span data-lang="fr">Import des feuilles XDTS et TDTS · Couleur du calque · Cache par piste · Masques · Préréglages d'effets · Export en TDTS</span><span data-lang="zhHans">导入 XDTS · TDTS 摄影表 · 图层颜色 · 轨道遮罩 · 蒙版 · 效果预设 · 导出为 TDTS</span><span data-lang="zhHant">匯入 XDTS · TDTS 攝影表 · 圖層顏色 · 軌道遮罩 · 遮罩 · 效果預設集 · 匯出為 TDTS</span> <a href="updates.html"><span data-lang="ja">すべての変更</span><span data-lang="ko">모든 변경 내역</span><span data-lang="en">All changes</span><span data-lang="fr">Tous les changements</span><span data-lang="zhHans">全部变化</span><span data-lang="zhHant">全部變更</span></a></p>
         <p data-note="reel"><span data-lang="ja">紹介動画・13シーン</span><span data-lang="ko">소개 영상 · 13장면</span><span data-lang="en">Intro video · 13 scenes</span><span data-lang="fr">Vidéo de présentation · 13 scènes</span><span data-lang="zhHans">介绍视频 · 13 个场景</span><span data-lang="zhHant">介紹影片 · 13 個場景</span></p>
       </div>
     </div>
