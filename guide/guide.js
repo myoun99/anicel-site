@@ -30,9 +30,14 @@
   const save = (key, value) => { try { localStorage.setItem(`anicel-guide-${key}`, value); } catch (_) {} };
   const all = (selector, from = document) => [...from.querySelectorAll(selector)];
 
-  // The page a language was read in last is the one guide/ opens (index.html).
-  const lang = (/\/guide\/(\w+)\//.exec(location.pathname) || [])[1];
+  // The language read last is the one guide/ opens (index.html) for a reader
+  // who picked none; a pick is the whole site's (lang.js). ↩️Till 12-26 it was
+  // the guide's alone, so a reader who took the home to another language had
+  // the guide open in the one before.
+  const langOf = (path) => (/\/guide\/(\w+)\//.exec(path) || [])[1];
+  const lang = langOf(location.pathname);
   if (lang) save('lang', lang);
+  const pick = (link) => { try { localStorage.setItem('anicel-lang', langOf(link.pathname)); } catch (_) {} };
 
   // A key reads the way the reader's own computer spells it: ⌘ and ⇧ on a Mac
   // or an iPad (iPadOS reports itself as a Mac), Ctrl and Shift elsewhere. Both
@@ -56,6 +61,7 @@
   function sidebar() {
     const menu = document.querySelector('.sidebar');
     const languages = document.querySelector('.app-nav');
+    all('a', languages).forEach((a) => a.addEventListener('click', () => pick(a)));
     const place = () => (phone.matches ? menu.querySelector('.search').after(languages) : document.body.prepend(languages));
     place();
     phone.addEventListener('change', place);

@@ -23,10 +23,12 @@
       location.replace(old[1] + '/' + page + (old[3] ? '#' + old[3] : ''));
       return;
     }
-    // The bare address opens in the reader's own language when there is
-    // one, English otherwise; a language picked from the buttons is kept.
+    // The bare address opens in the language the site was read in (lang.js
+    // keeps it, and a pick in the guide is the same one: guide.js), else in
+    // the one the guide was last read in, else in the reader's own when there
+    // is one, English otherwise.
     var saved = null;
-    try { saved = localStorage.getItem('anicel-guide-lang'); } catch (_) {}
+    try { saved = localStorage.getItem('anicel-lang') || localStorage.getItem('anicel-guide-lang'); } catch (_) {}
     var l = (navigator.language || '').toLowerCase();
     // As the app reads the OS's Chinese (AppLanguage.fromLocale, I-230).
     var pick = saved || (l.indexOf('ko') === 0 ? 'ko' : l.indexOf('ja') === 0 ? 'ja' :
