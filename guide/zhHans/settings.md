@@ -4,7 +4,7 @@
 
 ## 作品设置
 
-![](img/work-settings.png ':size=460')
+![](img/work-settings.png ':half')
 
 - 标题和集数会印在摄影表、分镜用纸和卡袋的表头上。
 - **封面图** 从 [媒体面板](/zhHans/media-pool) 里的图片中选择。
@@ -12,7 +12,7 @@
 
 ## 项目设置
 
-![](img/menu-project-settings.png ':size=496')
+![](img/menu-project-settings.png ':half')
 
 每一行显示当前的值；点一下会打开修改它的窗口。
 

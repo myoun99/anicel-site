@@ -4,7 +4,7 @@ Des plans qui utilisent ensemble les mêmes dessins. Corrigez un dessin dans un 
 
 ## En créer un
 
-![](img/menu-cut.png ':size=820')
+![](img/menu-cut.png ':half')
 
 - Appuyez sur **Plan** en haut de la timeline → **Créer un plan lié** : crée juste après le plan courant un nouveau plan qui partage ses dessins. Son timing et ses clés caméra sont vides au départ ; il reprend les repères, l'étiquette de couleur du plan, la longueur de feuille et les noms de l'équipe. Sa fenêtre ne demande que le **Nom** ; la taille du canevas est fixée sur celle du plan courant.
 - Appuyez sur **Plan** en haut de la timeline → **Convertir en plan lié** : lie un plan existant au plan courant (l'origine).
@@ -25,7 +25,7 @@ Des plans qui utilisent ensemble les mêmes dessins. Corrigez un dessin dans un 
 
 ## Les repérer, et les délier
 
-![](img/linked-cut.png ':size=1188')
+![](img/linked-cut.png ':half')
 
 - Dans le panneau [Conte](/fr/storyboard), les plans liés ont 🔗 à côté du nom du plan. Appuyez dessus pour voir les plans auxquels il est lié (**Lié à**), et sortez un plan avec **Délier**.
 - Sélectionner un plan dans le panneau Conte et appuyer sur le bouton **Rendre indépendant** en haut le délie aussi. Les dessins restent tels quels, et à partir de là chaque plan change de son côté.

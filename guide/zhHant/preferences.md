@@ -4,20 +4,20 @@
 
 ## 輸入
 
-![](img/prefs-input.png ':size=720')
+![](img/prefs-input.png ':half')
 
 各項說明見 [觸控與筆](/zhHant/touch-pen)。
 
 ## 自動儲存
 
-![](img/prefs-autosave.png ':size=720')
+![](img/prefs-autosave.png ':half')
 
 - **一開始是關閉的。** → [開啟與儲存](/zhHant/files)
 - **應用程式容器**：應用程式在專案檔案之外儲存了多少內容。
 
 ## 音訊
 
-![](img/prefs-audio.png ':size=720')
+![](img/prefs-audio.png ':half')
 
 - **A/V 偏移**：讓畫面比聲音晚或早顯示（用來彌補無線耳機的延遲）。設定時用 **同步檢查器** 確認。
 - **降噪** 是給人聲用的 — 錄音效時請關閉。
@@ -25,13 +25,13 @@
 
 ## 語言
 
-![](img/prefs-language.png ':size=720')
+![](img/prefs-language.png ':half')
 
 **標註語言** 是印在攝影表等交付物上的語言。應用程式介面用中文，交出的表格照樣可以用日語。
 
 ## 顯示
 
-![](img/prefs-display.png ':size=720')
+![](img/prefs-display.png ':half')
 
 - **外觀**：深色 / 淺色。
 - **游標**：筆刷 / 鋼筆 / 十字。筆刷會顯示筆尖的形狀。
@@ -43,6 +43,6 @@
 
 ## 記憶體
 
-![](img/prefs-memory.png ':size=720')
+![](img/prefs-memory.png ':half')
 
 **應用程式配額** 是應用程式可以使用的記憶體上限。一開始會依裝置自動設定；旁邊的按鈕可以恢復到這個值。

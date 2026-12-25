@@ -9,7 +9,7 @@ You do this from the **Project** (folder icon) menu at the top left.
 
 ## Opening
 
-![](img/menu-project.png ':size=245')
+![](img/menu-project.png ':half')
 
 **Project** → **Open File** (or drop the file onto the window). Where it goes depends on what you open.
 

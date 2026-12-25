@@ -61,7 +61,7 @@
 
 ## 배치 바꾸기 (설정 → 패널)
 
-![](img/menu-window-panels.png ':size=496')
+![](img/menu-window-panels.png ':half')
 
 | 항목 | 하는 일 |
 |---|---|
@@ -79,13 +79,13 @@
 
 **프로젝트**(폴더 아이콘)
 
-![](img/menu-project.png ':size=245')
+![](img/menu-project.png ':half')
 
 새 프로젝트 · 파일 열기… · 폴더 열기 · 저장 · 다른 이름으로 저장 · 최근 프로젝트 · 내보내기 → [열기와 저장](/ko/files) · [출력](/ko/export)
 
 **설정**(⚙)
 
-![](img/menu-settings.png ':size=296')
+![](img/menu-settings.png ':half')
 
 | 항목 | 내용 |
 |---|---|

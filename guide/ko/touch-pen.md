@@ -2,7 +2,7 @@
 
 모두 [환경설정](/ko/preferences) → **입력** 에서 바꿉니다.
 
-![](img/prefs-input.png ':size=720')
+![](img/prefs-input.png ':half')
 
 ## 손가락 (캔버스)
 

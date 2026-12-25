@@ -61,7 +61,7 @@ This is where the panels start out.
 
 ## Changing the layout (Settings → Panels)
 
-![](img/menu-window-panels.png ':size=496')
+![](img/menu-window-panels.png ':half')
 
 | Item | What it does |
 |---|---|
@@ -79,13 +79,13 @@ This is where the panels start out.
 
 **Project** (folder icon)
 
-![](img/menu-project.png ':size=245')
+![](img/menu-project.png ':half')
 
 New project · Open File… · Open Folder · Save · Save as · Recent projects · Export → [Opening and saving](/en/files) · [Export](/en/export)
 
 **Settings** (⚙)
 
-![](img/menu-settings.png ':size=296')
+![](img/menu-settings.png ':half')
 
 | Item | Contents |
 |---|---|

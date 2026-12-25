@@ -4,7 +4,7 @@ The top two rows of the **Settings** (⚙) menu apply **to this project only** (
 
 ## Work settings
 
-![](img/work-settings.png ':size=460')
+![](img/work-settings.png ':half')
 
 - The title and episode are printed at the head of the timesheet, conte sheet and cut envelope.
 - The **Cover picture** is picked from the pictures in the [media panel](/en/media-pool).
@@ -12,7 +12,7 @@ The top two rows of the **Settings** (⚙) menu apply **to this project only** (
 
 ## Project settings
 
-![](img/menu-project-settings.png ':size=496')
+![](img/menu-project-settings.png ':half')
 
 Each row shows its value now; press it for the window that changes it.
 

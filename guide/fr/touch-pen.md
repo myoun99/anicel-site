@@ -2,7 +2,7 @@
 
 Tout cela se change dans [Préférences](/fr/preferences) → **Saisie**.
 
-![](img/prefs-input.png ':size=720')
+![](img/prefs-input.png ':half')
 
 ## Doigts (sur le canevas)
 

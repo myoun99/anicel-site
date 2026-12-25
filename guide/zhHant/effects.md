@@ -16,7 +16,7 @@
 
 ## 效果
 
-![](img/menu-effects.png ':size=192')
+![](img/menu-effects.png ':half')
 
 選取圖層，從時間軸的 **Fx** 按鈕新增效果。清單分為 **預設集** · **音訊** · **影片**，**影片** 依 After Effects 的分類（**模糊和銳利化** · **顏色校正** · **產生** · **去背** · **文字**）排列。在 [分鏡面板](/zhHant/storyboard) 上，分鏡列（及其附屬列）也從同一個按鈕新增 — 加在分鏡列上的效果，會出現在該軌道上所有帶分鏡的鏡頭裡。
 
@@ -57,7 +57,7 @@
 
 ## 關鍵影格編輯視窗
 
-![](img/key-edit.png ':size=400')
+![](img/key-edit.png ':half')
 
 選取關鍵影格後按 **編輯** <span data-k="edit-instance" data-k-paren></span>，或按兩下關鍵影格。
 

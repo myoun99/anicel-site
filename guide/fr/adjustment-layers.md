@@ -1,6 +1,6 @@
 # Calques de réglage
 
-![](img/adjustment-layer.png ':size=1188')
+![](img/adjustment-layer.png ':half')
 
 Un calque qui applique un effet (luminosité · teinte · flou …) à **tous les calques en dessous**. Il ne contient pas de dessin.
 

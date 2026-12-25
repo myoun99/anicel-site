@@ -1,6 +1,6 @@
 # Adjustment layers
 
-![](img/adjustment-layer.png ':size=1188')
+![](img/adjustment-layer.png ':half')
 
 A layer that puts an effect (brightness · hue · blur …) on **every layer below it**. It holds no drawing.
 

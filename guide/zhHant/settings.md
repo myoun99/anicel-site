@@ -4,7 +4,7 @@
 
 ## 作品設定
 
-![](img/work-settings.png ':size=460')
+![](img/work-settings.png ':half')
 
 - 標題和集數會印在攝影表、分鏡用紙和卡袋的表頭上。
 - **封面圖** 從 [媒體面板](/zhHant/media-pool) 裡的圖片中選擇。
@@ -12,7 +12,7 @@
 
 ## 專案設定
 
-![](img/menu-project-settings.png ':size=496')
+![](img/menu-project-settings.png ':half')
 
 每一列顯示目前的值；點一下會開啟修改它的視窗。
 

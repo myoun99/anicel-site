@@ -42,7 +42,7 @@
 
 ## 图层胶囊
 
-![](img/pill-layer.png ':size=98')
+![](img/pill-layer.png ':half')
 
 | | 操作 | 按键 | |
 |---|---|---|---|
@@ -50,11 +50,11 @@
 
 按 **图层** 打开菜单 — **重命名图层** · **解除附属**。开启 **图层颜色** 后，图层的黑色部分显示为图层颜色，白色部分显示为辅助颜色（画稿本身不变）。
 
-![](img/menu-layer.png ':size=184')
+![](img/menu-layer.png ':half')
 
 ## 帧胶囊
 
-![](img/pill-frame.png ':size=331')
+![](img/pill-frame.png ':half')
 
 | | 操作 | 按键 | |
 |---|---|---|---|
@@ -72,7 +72,7 @@
 
 无论选中的是什么（块 · 图层 · 关键帧 · 镜头），都由同一组按钮处理。
 
-![](img/pill-shared.png ':size=308')
+![](img/pill-shared.png ':half')
 
 | | 操作 | 按键 | |
 |---|---|---|---|

@@ -42,7 +42,7 @@ Rename a cut on the [Conte panel](/en/storyboard): select its cut block and use 
 
 ## Layer pill
 
-![](img/pill-layer.png ':size=110')
+![](img/pill-layer.png ':half')
 
 | | Action | Key | |
 |---|---|---|---|
@@ -50,11 +50,11 @@ Rename a cut on the [Conte panel](/en/storyboard): select its cut block and use 
 
 Press **Layer** for its menu — **Rename layer** · **Detach from base**. Turn on **Layer Color** and the black in the layer shows in its layer color, the white in its sub color, while the drawing stays as drawn.
 
-![](img/menu-layer.png ':size=240')
+![](img/menu-layer.png ':half')
 
 ## Frame pill
 
-![](img/pill-frame.png ':size=359')
+![](img/pill-frame.png ':half')
 
 | | Action | Key | |
 |---|---|---|---|
@@ -72,7 +72,7 @@ Press **Frame** to open its list — **Select whole row** (every block on that r
 
 Whatever you selected (blocks · layers · keys · cuts), the same buttons answer.
 
-![](img/pill-shared.png ':size=308')
+![](img/pill-shared.png ':half')
 
 | | Action | Key | |
 |---|---|---|---|

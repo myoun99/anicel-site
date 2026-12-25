@@ -4,20 +4,20 @@
 
 ## Input
 
-![](img/prefs-input.png ':size=720')
+![](img/prefs-input.png ':half')
 
 Each of them is in [Touch and pen](/en/touch-pen).
 
 ## Autosave
 
-![](img/prefs-autosave.png ':size=720')
+![](img/prefs-autosave.png ':half')
 
 - **It is off at first.** → [Opening and saving](/en/files)
 - **App container**: how much the app keeps outside the project files.
 
 ## Audio
 
-![](img/prefs-audio.png ':size=720')
+![](img/prefs-audio.png ':half')
 
 - **A/V offset**: shows the picture later or earlier than the sound (makes up for wireless earphones). Check it with the **Sync inspector** while you set it.
 - **Noise suppression** is for voice — turn it off when recording sound effects.
@@ -25,13 +25,13 @@ Each of them is in [Touch and pen](/en/touch-pen).
 
 ## Language
 
-![](img/prefs-language.png ':size=720')
+![](img/prefs-language.png ':half')
 
 The **Notation language** is the one printed on what you hand in, such as the timesheet. You can use the app in Korean and still turn in sheets in Japanese.
 
 ## Display
 
-![](img/prefs-display.png ':size=720')
+![](img/prefs-display.png ':half')
 
 - **Appearance**: Dark / Light.
 - **Cursor**: Brush / Pen / Crosshair. Brush shows the brush tip's shape.
@@ -43,6 +43,6 @@ Shows how each part of the app is running right now. When something runs on a fa
 
 ## Memory
 
-![](img/prefs-memory.png ':size=720')
+![](img/prefs-memory.png ':half')
 
 The **App allowance** is the ceiling on the memory the app may use. At first it is set automatically to suit the device; the button beside it returns to that value.

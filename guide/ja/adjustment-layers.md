@@ -1,6 +1,6 @@
 # 調整レイヤー
 
-![](img/adjustment-layer.png ':size=1188')
+![](img/adjustment-layer.png ':half')
 
 **自分より下にあるレイヤー全体** にエフェクト(明るさ・色相・ぼかし …)をかけるレイヤーです。絵は持ちません。
 

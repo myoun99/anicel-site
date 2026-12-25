@@ -1,6 +1,6 @@
 # Dossiers
 
-![](img/folder.png ':size=1188')
+![](img/folder.png ':half')
 
 Regroupez plusieurs calques pour les afficher et les masquer ensemble, et pour leur donner ensemble une opacité, une fusion, des effets et une transformation.
 

@@ -2,7 +2,7 @@
 
 ## 選擇筆刷
 
-![](img/tool-brush-library.png ':size=328')
+![](img/tool-brush-library.png ':half')
 
 選擇筆刷工具 <span data-k="tool-brush" data-k-paren></span> 或橡皮 <span data-k="tool-eraser" data-k-paren></span>，筆刷清單會出現在 **工具庫** 裡。
 
@@ -23,13 +23,13 @@
 
 ### 工具大小
 
-![](img/panel-tool-size.png ':size=328')
+![](img/panel-tool-size.png ':half')
 
 左側欄的 **工具大小** 面板裡放著 40 個常用的大小（0.7–2000）。點一下就用那個大小。拖曳大小滑桿時，也會貼齊到這些數值上。
 
 ## 筆刷設定
 
-![](img/tool-brush-settings.png ':size=328')
+![](img/tool-brush-settings.png ':half')
 
 **工具設定** 面板只顯示目前筆刷的數值裡您選取的設定。按最下方的 **筆刷詳細設定** 按鈕開啟視窗，裡面有所有數值；每項設定用眼睛按鈕決定是否顯示在面板上。改變數值時，頂部的預覽筆畫也會跟著變。與這支筆刷無關的項目會隱藏。旁邊的 **將筆刷恢復為初始設定** 會把目前筆刷恢復為初始值。
 

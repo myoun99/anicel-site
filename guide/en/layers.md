@@ -38,7 +38,7 @@ Make one from the **Layer** pill at the top of the timeline.
 
 ## The cells of a layer row
 
-![](img/layer-row.png ':size=465')
+![](img/layer-row.png ':half')
 
 The left of a row (the rail) has these cells, from the left. A cell that doesn't fit the kind stays empty.
 

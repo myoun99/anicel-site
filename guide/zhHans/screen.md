@@ -61,7 +61,7 @@
 
 ## 更改布局（设置 → 面板）
 
-![](img/menu-window-panels.png ':size=496')
+![](img/menu-window-panels.png ':half')
 
 | 项目 | 作用 |
 |---|---|
@@ -79,13 +79,13 @@
 
 **项目**（文件夹图标）
 
-![](img/menu-project.png ':size=245')
+![](img/menu-project.png ':half')
 
 新建项目 · 打开文件 · 打开文件夹 · 保存 · 另存为 · 最近的项目 · 导出 → [打开与保存](/zhHans/files) · [导出](/zhHans/export)
 
 **设置**（⚙）
 
-![](img/menu-settings.png ':size=296')
+![](img/menu-settings.png ':half')
 
 | 项目 | 内容 |
 |---|---|

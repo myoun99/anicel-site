@@ -42,7 +42,7 @@ Renommez un plan dans le [panneau Conte](/fr/storyboard) : sélectionnez son blo
 
 ## Pilule Calque
 
-![](img/pill-layer.png ':size=120')
+![](img/pill-layer.png ':half')
 
 | | Action | Touche | |
 |---|---|---|---|
@@ -50,11 +50,11 @@ Renommez un plan dans le [panneau Conte](/fr/storyboard) : sélectionnez son blo
 
 Appuyez sur **Calque** pour son menu — **Renommer le calque** · **Détacher de la base**. **Couleur du calque** montre le noir du calque dans sa couleur et le blanc dans sa couleur secondaire, sans changer le dessin.
 
-![](img/menu-layer.png ':size=240')
+![](img/menu-layer.png ':half')
 
 ## Pilule Image
 
-![](img/pill-frame.png ':size=359')
+![](img/pill-frame.png ':half')
 
 | | Action | Touche | |
 |---|---|---|---|
@@ -72,7 +72,7 @@ Appuyez sur **Image** pour ouvrir sa liste — **Sélectionner toute la ligne** 
 
 Quoi que vous ayez sélectionné (blocs · calques · clés · plans), ce sont les mêmes boutons qui répondent.
 
-![](img/pill-shared.png ':size=308')
+![](img/pill-shared.png ':half')
 
 | | Action | Touche | |
 |---|---|---|---|

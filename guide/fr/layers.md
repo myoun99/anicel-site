@@ -38,7 +38,7 @@ Créez-le depuis la pilule **Calque** en haut de la timeline.
 
 ## Les cases d'une ligne de calque
 
-![](img/layer-row.png ':size=465')
+![](img/layer-row.png ':half')
 
 La gauche d'une ligne (l'en-tête) contient ces cases, de gauche à droite. Une case qui ne convient pas au type reste vide.
 

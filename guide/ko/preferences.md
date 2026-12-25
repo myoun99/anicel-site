@@ -4,20 +4,20 @@
 
 ## 입력
 
-![](img/prefs-input.png ':size=720')
+![](img/prefs-input.png ':half')
 
 하나하나는 [터치와 펜](/ko/touch-pen)에 있습니다.
 
 ## 자동 저장
 
-![](img/prefs-autosave.png ':size=720')
+![](img/prefs-autosave.png ':half')
 
 - **처음에는 꺼져 있습니다.** → [열기와 저장](/ko/files)
 - **앱 컨테이너**: 프로젝트 파일 바깥에 앱이 두는 것들의 크기.
 
 ## 오디오
 
-![](img/prefs-audio.png ':size=720')
+![](img/prefs-audio.png ':half')
 
 - **A/V 오프셋**: 그림을 소리보다 늦게 · 빠르게(무선 이어폰 보정). 맞출 때는 **싱크 인스펙터** 로 확인합니다.
 - **잡음 제거** 는 목소리용 — 효과음을 녹음할 때는 끕니다.
@@ -25,13 +25,13 @@
 
 ## 언어
 
-![](img/prefs-language.png ':size=720')
+![](img/prefs-language.png ':half')
 
 **표기용 언어** 는 타임시트 같은 제출물에 찍히는 언어입니다. 화면은 한국어로 쓰면서 시트는 일본어로 낼 수 있습니다.
 
 ## 화면
 
-![](img/prefs-display.png ':size=720')
+![](img/prefs-display.png ':half')
 
 - **화면 모드**: 다크 / 라이트.
 - **커서**: 브러시 / 펜 / 십자. 브러시는 브러시 끝 모양을 보여 줍니다.
@@ -43,6 +43,6 @@
 
 ## 메모리
 
-![](img/prefs-memory.png ':size=720')
+![](img/prefs-memory.png ':half')
 
 **앱 허용치** 는 앱이 쓸 메모리의 상한입니다. 처음에는 기기에 맞춰 자동으로 정해지고, 옆 버튼으로 그 값에 돌아갑니다.

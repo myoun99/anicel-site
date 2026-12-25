@@ -16,7 +16,7 @@ Animation · storyboard · image · folder layers have it. On an SE layer it sit
 
 ## Effects
 
-![](img/menu-effects.png ':size=304')
+![](img/menu-effects.png ':half')
 
 Select a layer and add effects from the timeline's **Fx** button. The list is **Presets** · **Audio** · **Video**, and **Video** is sorted as After Effects sorts it (**Blur & Sharpen** · **Color Correction** · **Generate** · **Keying** · **Text**). On the [Conte panel](/en/storyboard), the Conte row (and its attach rows) takes them from the same button — put one on the Conte row and it appears in every cut of that track that has a conte.
 
@@ -57,7 +57,7 @@ Select a layer and add effects from the timeline's **Fx** button. The list is **
 
 ## Key edit window
 
-![](img/key-edit.png ':size=400')
+![](img/key-edit.png ':half')
 
 Select a key and press **Edit** <span data-k="edit-instance" data-k-paren></span>, or double-click the key.
 

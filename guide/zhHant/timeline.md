@@ -42,7 +42,7 @@
 
 ## 圖層膠囊
 
-![](img/pill-layer.png ':size=98')
+![](img/pill-layer.png ':half')
 
 | | 操作 | 按鍵 | |
 |---|---|---|---|
@@ -50,11 +50,11 @@
 
 按 **圖層** 開啟選單 — **重新命名圖層** · **解除附屬**。開啟 **圖層顏色** 後，圖層的黑色部分顯示為圖層顏色，白色部分顯示為輔助顏色（畫稿本身不變）。
 
-![](img/menu-layer.png ':size=184')
+![](img/menu-layer.png ':half')
 
 ## 影格膠囊
 
-![](img/pill-frame.png ':size=331')
+![](img/pill-frame.png ':half')
 
 | | 操作 | 按鍵 | |
 |---|---|---|---|
@@ -72,7 +72,7 @@
 
 無論選取的是什麼（區塊 · 圖層 · 關鍵影格 · 鏡頭），都由同一組按鈕處理。
 
-![](img/pill-shared.png ':size=308')
+![](img/pill-shared.png ':half')
 
 | | 操作 | 按鍵 | |
 |---|---|---|---|

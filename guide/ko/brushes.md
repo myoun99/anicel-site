@@ -2,7 +2,7 @@
 
 ## 브러시 고르기
 
-![](img/tool-brush-library.png ':size=328')
+![](img/tool-brush-library.png ':half')
 
 브러시 도구<span data-k="tool-brush" data-k-paren></span>나 지우개<span data-k="tool-eraser" data-k-paren></span>를 고르면 **도구 라이브러리** 에 브러시 목록이 뜹니다.
 
@@ -23,13 +23,13 @@
 
 ### 툴 사이즈
 
-![](img/panel-tool-size.png ':size=328')
+![](img/panel-tool-size.png ':half')
 
 왼쪽 띠의 **툴 사이즈** 패널은 자주 쓰는 크기 40개(0.7~2000)의 선반입니다. 누르면 그 크기가 됩니다. 크기 막대를 끌 때도 이 값들에 붙습니다.
 
 ## 브러시 설정
 
-![](img/tool-brush-settings.png ':size=328')
+![](img/tool-brush-settings.png ':half')
 
 **도구 설정** 패널에는 지금 브러시의 값 가운데 고른 설정만 보입니다. 맨 아래의 **브러시 상세** 버튼으로 창을 열면 모든 값이 있고, 설정마다 눈 버튼으로 패널에 보일지 고릅니다. 맨 위의 미리보기 획이 값을 바꾸는 대로 바뀝니다. 그 브러시에 해당하지 않는 칸은 보이지 않습니다. 옆의 **브러시를 초기 설정으로 초기화** 는 지금 브러시를 처음 값으로 되돌립니다.
 

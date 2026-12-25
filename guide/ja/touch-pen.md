@@ -2,7 +2,7 @@
 
 すべて[環境設定](/ja/preferences) → **入力** で変えます。
 
-![](img/prefs-input.png ':size=720')
+![](img/prefs-input.png ':half')
 
 ## 指(カンバス)
 

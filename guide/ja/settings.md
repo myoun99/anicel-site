@@ -4,7 +4,7 @@
 
 ## 作品設定
 
-![](img/work-settings.png ':size=460')
+![](img/work-settings.png ':half')
 
 - タイトル・話数は、タイムシート・コンテ用紙・カット袋の頭に記入されます。
 - **表紙の絵** は[メディアパネル](/ja/media-pool)の画像から選びます。
@@ -12,7 +12,7 @@
 
 ## プロジェクト設定
 
-![](img/menu-project-settings.png ':size=496')
+![](img/menu-project-settings.png ':half')
 
 行ごとに今の値が見え、押すとその値を変える画面が開きます。
 

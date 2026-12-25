@@ -1,6 +1,6 @@
 # 조정 레이어
 
-![](img/adjustment-layer.png ':size=1188')
+![](img/adjustment-layer.png ':half')
 
 **자기 아래에 있는 레이어 전체** 에 효과(밝기 · 색조 · 흐림 …)를 거는 레이어입니다. 그림은 갖지 않습니다.
 

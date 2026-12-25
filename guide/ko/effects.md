@@ -16,7 +16,7 @@
 
 ## 이펙트
 
-![](img/menu-effects.png ':size=248')
+![](img/menu-effects.png ':half')
 
 레이어를 고르고 타임라인의 **Fx** 버튼에서 추가합니다. 목록은 **프리셋** · **오디오** · **영상** 이고, **영상** 안은 After Effects 와 같은 분류(**흐림/선명** · **색상 교정** · **생성** · **키잉** · **텍스트**)입니다. [콘티 패널](/ko/storyboard)의 콘티 행(과 그 어태치 행)에서도 같은 버튼으로 추가합니다 — 콘티 행에 넣으면 그 트랙의 콘티가 있는 모든 컷에 생깁니다.
 
@@ -57,7 +57,7 @@
 
 ## 키 편집 창
 
-![](img/key-edit.png ':size=400')
+![](img/key-edit.png ':half')
 
 키를 고르고 **편집**<span data-k="edit-instance" data-k-paren></span> 또는 키를 더블클릭합니다.
 

@@ -241,10 +241,13 @@ class Page {
     return out;
   }
 
-  // ':class=icon :no-zoom' — what docsify let a picture's title say.
+  // ':class=icon :no-zoom' — what docsify let a picture's title say. ':half':
+  // drawn at two pixels to the app's one, it stands as large as in the app.
+  // ↩️The pages wrote that width as a number (':size=248'), and 46 of 162 were
+  // another picture's by 1.0.1 — the scenes draw a menu anew as it grows.
   picture(src, alt, title, at) {
     const said = Object.fromEntries(title.split(/\s+/).filter(Boolean).map((w) => {
-      const m = /^:(class|size|no-zoom)(?:=([\w.-]+))?$/.exec(w) ?? this.stop(at, `a picture told "${w}"`);
+      const m = /^:(class|half|no-zoom)(?:=([\w.-]+))?$/.exec(w) ?? this.stop(at, `a picture told "${w}"`);
       return [m[1], m[2] ?? true];
     }));
     let own = src;
@@ -254,7 +257,7 @@ class Page {
     if (!fs.existsSync(file)) return this.lost(at, `no picture ${src}`);
     const [width, height] = sizeOf(file);
     // Its size is said, so that nothing below moves when it comes in.
-    const size = said.size ? [Number(said.size), Math.round(height * said.size / width)] : [width, height];
+    const size = said.half ? [width / 2, height / 2] : [width, height];
     const attrs = [`src="${own}"`, `alt="${escape(alt)}"`, `width="${size[0]}"`, `height="${size[1]}"`];
     if (said.class) attrs.push(`class="${said.class}"`);
     if (said['no-zoom']) attrs.push('data-no-zoom');

@@ -2,7 +2,7 @@
 
 All of this is changed in [Preferences](/en/preferences) → **Input**.
 
-![](img/prefs-input.png ':size=720')
+![](img/prefs-input.png ':half')
 
 ## Fingers (on the canvas)
 

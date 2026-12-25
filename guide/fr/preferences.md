@@ -4,20 +4,20 @@
 
 ## Saisie
 
-![](img/prefs-input.png ':size=720')
+![](img/prefs-input.png ':half')
 
 Chaque élément est expliqué dans [Tactile et stylet](/fr/touch-pen).
 
 ## Sauvegarde auto
 
-![](img/prefs-autosave.png ':size=720')
+![](img/prefs-autosave.png ':half')
 
 - **Elle est désactivée au départ.** → [Ouvrir et enregistrer](/fr/files)
 - **Conteneur de l'application** : ce que l'application garde en dehors des fichiers de projet.
 
 ## Audio
 
-![](img/prefs-audio.png ':size=720')
+![](img/prefs-audio.png ':half')
 
 - **Décalage A/V** : affiche l'image plus tard ou plus tôt que le son (compense les écouteurs sans fil). Vérifiez avec l'**Inspecteur de synchro** pendant le réglage.
 - **Réduction de bruit** est faite pour la voix — désactivez-la pour enregistrer des bruitages.
@@ -25,13 +25,13 @@ Chaque élément est expliqué dans [Tactile et stylet](/fr/touch-pen).
 
 ## Langue
 
-![](img/prefs-language.png ':size=720')
+![](img/prefs-language.png ':half')
 
 La **Langue de notation** est celle qui s'imprime sur ce que vous rendez, comme la feuille de temps. Vous pouvez utiliser l'application en coréen et rendre quand même les feuilles en japonais.
 
 ## Affichage
 
-![](img/prefs-display.png ':size=720')
+![](img/prefs-display.png ':half')
 
 - **Apparence** : Sombre / Clair.
 - **Curseur** : Pinceau / Stylo / Réticule. Pinceau montre la forme de la pointe du pinceau.
@@ -43,6 +43,6 @@ Indique comment chaque partie de l'application tourne en ce moment. Quand quelqu
 
 ## Mémoire
 
-![](img/prefs-memory.png ':size=720')
+![](img/prefs-memory.png ':half')
 
 L'**Allocation de l'app** est le plafond de mémoire que l'application peut utiliser. Au départ, elle est réglée automatiquement selon l'appareil ; le bouton à côté revient à cette valeur.

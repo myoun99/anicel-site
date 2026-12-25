@@ -4,7 +4,7 @@ Cuts that use the same drawings together. Fix a drawing in one cut and the fix s
 
 ## Making one
 
-![](img/menu-cut.png ':size=820')
+![](img/menu-cut.png ':half')
 
 - Press **Cut** at the top of the timeline → **Create linked cut**: makes a new cut right after the current one that shares its drawings. Its timing and camera keys start empty; it takes over the guides, the cut's color label, the sheet length and the staff names. Its window asks only for the **Name**; the canvas size is fixed to the current cut's.
 - Press **Cut** at the top of the timeline → **Convert to linked cut**: links an existing cut with the current cut (the origin).
@@ -25,7 +25,7 @@ Cuts that use the same drawings together. Fix a drawing in one cut and the fix s
 
 ## Spotting one, and unlinking
 
-![](img/linked-cut.png ':size=1188')
+![](img/linked-cut.png ':half')
 
 - On the [Conte](/en/storyboard) panel, linked cuts have 🔗 beside the cut name. Press it to see the cuts it is linked with (**Linked with**), and take a cut out with **Unlink**.
 - Selecting a cut on the Conte panel and pressing the **Make independent** button at the top unlinks it too. The drawings stay as they are, and from then on each cut changes on its own.

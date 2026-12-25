@@ -61,7 +61,7 @@
 
 ## 變更配置（設定 → 面板）
 
-![](img/menu-window-panels.png ':size=496')
+![](img/menu-window-panels.png ':half')
 
 | 項目 | 作用 |
 |---|---|
@@ -79,13 +79,13 @@
 
 **專案**（資料夾圖示）
 
-![](img/menu-project.png ':size=245')
+![](img/menu-project.png ':half')
 
 新增專案 · 開啟檔案 · 開啟資料夾 · 儲存 · 另存新檔 · 最近的專案 · 匯出 → [開啟與儲存](/zhHant/files) · [匯出](/zhHant/export)
 
 **設定**（⚙）
 
-![](img/menu-settings.png ':size=296')
+![](img/menu-settings.png ':half')
 
 | 項目 | 內容 |
 |---|---|

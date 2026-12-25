@@ -61,7 +61,7 @@ Voici où se trouvent les panneaux au départ.
 
 ## Changer la disposition (Paramètres → Panneaux)
 
-![](img/menu-window-panels.png ':size=496')
+![](img/menu-window-panels.png ':half')
 
 | Élément | Effet |
 |---|---|
@@ -79,13 +79,13 @@ Voici où se trouvent les panneaux au départ.
 
 **Projet** (icône de dossier)
 
-![](img/menu-project.png ':size=301')
+![](img/menu-project.png ':half')
 
 Nouveau projet · Ouvrir un fichier · Ouvrir un dossier · Enregistrer · Enregistrer sous · Projets récents · Exporter → [Ouvrir et enregistrer](/fr/files) · [Export](/fr/export)
 
 **Paramètres** (⚙)
 
-![](img/menu-settings.png ':size=296')
+![](img/menu-settings.png ':half')
 
 | Élément | Contenu |
 |---|---|

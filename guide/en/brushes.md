@@ -2,7 +2,7 @@
 
 ## Picking a brush
 
-![](img/tool-brush-library.png ':size=328')
+![](img/tool-brush-library.png ':half')
 
 Pick the Brush tool <span data-k="tool-brush" data-k-paren></span> or the Eraser <span data-k="tool-eraser" data-k-paren></span> and the brush list appears in the **Tool library**.
 
@@ -23,13 +23,13 @@ Change them on the **vertical pill at the left edge** of the canvas.
 
 ### Tool size
 
-![](img/panel-tool-size.png ':size=328')
+![](img/panel-tool-size.png ':half')
 
 The **Tool size** panel on the left strip is a shelf of 40 sizes you use often (0.7–2000). Press one to get that size. The size bar also snaps to these values as you drag it.
 
 ## Brush settings
 
-![](img/tool-brush-settings.png ':size=328')
+![](img/tool-brush-settings.png ':half')
 
 The **Tool settings** panel shows only the settings you chose from the current brush's values. The **Brush Details** button at the bottom opens the window that holds every value; each setting's eye button picks whether the panel shows it. The preview stroke at the top changes as you change the values. Fields that don't apply to that brush are hidden. **Reset brush to its initial settings** beside it puts the current brush back.
 

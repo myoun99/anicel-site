@@ -1,6 +1,6 @@
 # Folders
 
-![](img/folder.png ':size=1188')
+![](img/folder.png ':half')
 
 Group several layers to show and hide them together, and to give them opacity, blend, effects and transform together.
 

@@ -4,7 +4,7 @@
 
 ## 작품 설정
 
-![](img/work-settings.png ':size=460')
+![](img/work-settings.png ':half')
 
 - 제목 · 화수는 타임시트 · 콘티 용지 · 컷 봉투의 머리에 찍힙니다.
 - **표지 그림** 은 [미디어 패널](/ko/media-pool)의 그림에서 고릅니다.
@@ -12,7 +12,7 @@
 
 ## 프로젝트 설정
 
-![](img/menu-project-settings.png ':size=496')
+![](img/menu-project-settings.png ':half')
 
 줄마다 지금 값이 보이고, 누르면 그 값을 바꾸는 창이 열립니다.
 

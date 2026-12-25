@@ -4,20 +4,20 @@
 
 ## 输入
 
-![](img/prefs-input.png ':size=720')
+![](img/prefs-input.png ':half')
 
 各项说明见 [触摸与笔](/zhHans/touch-pen)。
 
 ## 自动保存
 
-![](img/prefs-autosave.png ':size=720')
+![](img/prefs-autosave.png ':half')
 
 - **一开始是关闭的。** → [打开与保存](/zhHans/files)
 - **应用容器**：应用在项目文件之外保存了多少内容。
 
 ## 音频
 
-![](img/prefs-audio.png ':size=720')
+![](img/prefs-audio.png ':half')
 
 - **A/V 偏移**：让画面比声音晚或早显示（用来弥补无线耳机的延迟）。设置时用 **同步检查器** 确认。
 - **降噪** 是给人声用的 — 录音效时请关闭。
@@ -25,13 +25,13 @@
 
 ## 语言
 
-![](img/prefs-language.png ':size=720')
+![](img/prefs-language.png ':half')
 
 **标注语言** 是印在摄影表等交付物上的语言。应用界面用中文，交出的表格照样可以用日语。
 
 ## 显示
 
-![](img/prefs-display.png ':size=720')
+![](img/prefs-display.png ':half')
 
 - **外观**：深色 / 浅色。
 - **光标**：画笔 / 钢笔 / 十字。画笔会显示笔尖的形状。
@@ -43,6 +43,6 @@
 
 ## 内存
 
-![](img/prefs-memory.png ':size=720')
+![](img/prefs-memory.png ':half')
 
 **应用配额** 是应用可以使用的内存上限。一开始会按设备自动设定；旁边的按钮可以恢复到这个值。

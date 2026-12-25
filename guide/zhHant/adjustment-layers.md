@@ -1,6 +1,6 @@
 # 調整圖層
 
-![](img/adjustment-layer.png ':size=1188')
+![](img/adjustment-layer.png ':half')
 
 對 **它下面的所有圖層** 加效果（亮度 · 色相 · 模糊 …）的圖層。它本身不含畫稿。
 

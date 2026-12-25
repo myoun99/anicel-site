@@ -2,7 +2,7 @@
 
 以下全部在 [偏好設定](/zhHant/preferences) → **輸入** 裡變更。
 
-![](img/prefs-input.png ':size=720')
+![](img/prefs-input.png ':half')
 
 ## 手指（在畫布上）
 

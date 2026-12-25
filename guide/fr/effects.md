@@ -16,7 +16,7 @@ Les calques animation · storyboard · image · dossier l'ont. Sur un calque SE,
 
 ## Effets
 
-![](img/menu-effects.png ':size=304')
+![](img/menu-effects.png ':half')
 
 Sélectionnez un calque et ajoutez des effets depuis le bouton **Fx** de la timeline. La liste tient en **Préréglages** · **Audio** · **Vidéo**, et **Vidéo** suit le classement d'After Effects (**Flou & Netteté** · **Correction colorimétrique** · **Générer** · **Incrustations** · **Texte**). Dans le [panneau Conte](/fr/storyboard), la ligne Conte (et ses lignes d'attaches) les prend depuis le même bouton — posez-en un sur la ligne Conte et il apparaît dans chaque plan de cette piste qui a un conte.
 
@@ -57,7 +57,7 @@ Sélectionnez un calque et ajoutez des effets depuis le bouton **Fx** de la time
 
 ## Fenêtre de modification de clé
 
-![](img/key-edit.png ':size=400')
+![](img/key-edit.png ':half')
 
 Sélectionnez une clé et appuyez sur **Modifier** <span data-k="edit-instance" data-k-paren></span>, ou double-cliquez sur la clé.
 

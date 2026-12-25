@@ -2,7 +2,7 @@
 
 以下全部在 [偏好设置](/zhHans/preferences) → **输入** 里更改。
 
-![](img/prefs-input.png ':size=720')
+![](img/prefs-input.png ':half')
 
 ## 手指（在画布上）
 

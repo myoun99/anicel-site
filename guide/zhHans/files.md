@@ -9,7 +9,7 @@
 
 ## 打开
 
-![](img/menu-project.png ':size=245')
+![](img/menu-project.png ':half')
 
 **项目** → **打开文件**（或把文件拖到窗口上）。打开到哪里取决于打开的是什么。
 

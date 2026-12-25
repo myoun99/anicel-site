@@ -16,7 +16,7 @@
 
 ## 效果
 
-![](img/menu-effects.png ':size=192')
+![](img/menu-effects.png ':half')
 
 选中图层，从时间轴的 **Fx** 按钮添加效果。列表分为 **预设** · **音频** · **视频**，**视频** 按 After Effects 的分类（**模糊和锐化** · **颜色校正** · **生成** · **抠像** · **文本**）排列。在 [分镜面板](/zhHans/storyboard) 上，分镜行（及其附属行）也从同一个按钮添加 — 加在分镜行上的效果，会出现在该轨道上所有带分镜的镜头里。
 
@@ -57,7 +57,7 @@
 
 ## 关键帧编辑窗口
 
-![](img/key-edit.png ':size=400')
+![](img/key-edit.png ':half')
 
 选中关键帧后按 **编辑** <span data-k="edit-instance" data-k-paren></span>，或双击关键帧。
 

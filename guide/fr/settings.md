@@ -4,7 +4,7 @@ Les deux premières lignes du menu **Paramètres** (⚙) s'appliquent **à ce pr
 
 ## Réglages de l’œuvre
 
-![](img/work-settings.png ':size=460')
+![](img/work-settings.png ':half')
 
 - Le titre et l'épisode s'impriment en tête de la feuille de temps, de la feuille de conte et de l'enveloppe de plan.
 - L'**Image de couverture** se choisit parmi les images du [panneau Médias](/fr/media-pool).
@@ -12,7 +12,7 @@ Les deux premières lignes du menu **Paramètres** (⚙) s'appliquent **à ce pr
 
 ## Réglages du projet
 
-![](img/menu-project-settings.png ':size=496')
+![](img/menu-project-settings.png ':half')
 
 Chaque ligne affiche sa valeur actuelle ; appuyez dessus pour la fenêtre qui la change.
 

@@ -2,7 +2,7 @@
 
 ## ブラシを選ぶ
 
-![](img/tool-brush-library.png ':size=328')
+![](img/tool-brush-library.png ':half')
 
 ブラシツール<span data-k="tool-brush" data-k-paren></span>か消しゴム<span data-k="tool-eraser" data-k-paren></span>を選ぶと、**ツールライブラリ** にブラシの一覧が出ます。
 
@@ -23,13 +23,13 @@
 
 ### ツールサイズ
 
-![](img/panel-tool-size.png ':size=328')
+![](img/panel-tool-size.png ':half')
 
 左のバーの **ツールサイズ** パネルは、よく使うサイズ40個(0.7〜2000)の棚です。押すとそのサイズになります。サイズのバーをドラッグするときも、これらの値に吸い付きます。
 
 ## ブラシの設定
 
-![](img/tool-brush-settings.png ':size=328')
+![](img/tool-brush-settings.png ':half')
 
 **ツール設定** パネルには、いまのブラシの値のうち選んだ設定だけが出ます。一番下の **ブラシ詳細** ボタンで画面を開くとすべての値があり、設定ごとに目のボタンでパネルに出すかを選びます。いちばん上のプレビューのストロークが、値を変えるたびに変わります。そのブラシに関係しない欄は表示されません。隣の **ブラシを初期設定に戻す** は、いまのブラシを最初の値に戻します。
 

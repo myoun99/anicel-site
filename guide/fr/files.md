@@ -9,7 +9,7 @@ Tout se fait depuis le menu **Projet** (icône de dossier) en haut à gauche.
 
 ## Ouvrir
 
-![](img/menu-project.png ':size=301')
+![](img/menu-project.png ':half')
 
 **Projet** → **Ouvrir un fichier** (ou déposez le fichier sur la fenêtre). L'endroit où il s'ouvre dépend de ce que vous ouvrez.
 

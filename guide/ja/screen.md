@@ -61,7 +61,7 @@
 
 ## 配置を変える (設定 → パネル)
 
-![](img/menu-window-panels.png ':size=496')
+![](img/menu-window-panels.png ':half')
 
 | 項目 | すること |
 |---|---|
@@ -79,13 +79,13 @@
 
 **プロジェクト**(フォルダーのアイコン)
 
-![](img/menu-project.png ':size=245')
+![](img/menu-project.png ':half')
 
 新規プロジェクト・ファイルを開く…・フォルダを開く・保存・名前を付けて保存・最近使ったプロジェクト・書き出し → [開く・保存](/ja/files)・[書き出し](/ja/export)
 
 **設定**(⚙)
 
-![](img/menu-settings.png ':size=296')
+![](img/menu-settings.png ':half')
 
 | 項目 | 内容 |
 |---|---|

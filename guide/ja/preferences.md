@@ -4,20 +4,20 @@
 
 ## 入力
 
-![](img/prefs-input.png ':size=720')
+![](img/prefs-input.png ':half')
 
 一つずつは[タッチとペン](/ja/touch-pen)にあります。
 
 ## 自動保存
 
-![](img/prefs-autosave.png ':size=720')
+![](img/prefs-autosave.png ':half')
 
 - **最初はオフになっています。** → [開く・保存](/ja/files)
 - **アプリコンテナ**:プロジェクトファイルの外にアプリが置くものの大きさ。
 
 ## オーディオ
 
-![](img/prefs-audio.png ':size=720')
+![](img/prefs-audio.png ':half')
 
 - **A/Vオフセット**:絵を音より遅く・早く(ワイヤレスイヤホンの補正)。合わせるときは **同期インスペクタ** で確かめます。
 - **ノイズ抑制** は声用 — 効果音を録音するときはオフにします。
@@ -25,13 +25,13 @@
 
 ## 言語
 
-![](img/prefs-language.png ':size=720')
+![](img/prefs-language.png ':half')
 
 **表記言語** はタイムシートなど提出物に印字される言語です。画面は韓国語で使いながら、シートは日本語で出すことができます。
 
 ## 表示
 
-![](img/prefs-display.png ':size=720')
+![](img/prefs-display.png ':half')
 
 - **カラーモード**:ダーク / ライト。
 - **カーソル**:ブラシ / ペン / 十字。ブラシはブラシの先端の形を表示します。
@@ -43,6 +43,6 @@
 
 ## メモリ
 
-![](img/prefs-memory.png ':size=720')
+![](img/prefs-memory.png ':half')
 
 **アプリの割り当て** はアプリが使うメモリの上限です。最初は機器に合わせて自動で決まり、横のボタンでその値に戻ります。
