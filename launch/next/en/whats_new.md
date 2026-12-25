@@ -19,6 +19,10 @@ We heard that the pressure curve belongs with the brush's settings and was hard 
 - **Set the pressure curve in "Tool settings"** — Its button used to stand beside the size and opacity bars. It is now at the end of the "Size" and "Opacity" rows in "Tool settings". What is off is dimmed, and can be adjusted once you turn it on. "Blend mode" can be chosen in "Tool settings" too. If a brush does not show it, turn on its eye in "Brush Details".
   ![The button at the end of the "Size" row, pressed](pressure-curve.png)
 
+We heard that you would like the brush's size bar in other places too, and made it stand where you put it.
+
+- **Put the brush bar where you want it** — It used to stand only at the middle of the canvas's left side or on the top strip. Now drag it by the dots at its end to anywhere along the four sides of the canvas, or to a free spot on the top strip. Near the middle of a side it snaps to the middle. To hide it, turn off "Brush bar" in "Settings" › "Panels".
+
 We heard that strokes look shaky even with the stabilizer off, and changed how the pen's position is read.
 
 - **The pen's position is read more finely (Windows)** — It used to be read in whole screen pixels. Now it is read finer than a pixel, as the tablet reports it.
@@ -59,9 +63,13 @@ We heard that the line trails the pen a little, and made a new way for it to rea
 - **"Fill Beyond Canvas" fills what nothing closes, too** — An area that nothing closed outside the canvas used to be refused with a notice. Now it is filled up to the pasteboard's edge.
 - **You are told what a paste had no place for** — When you copy several rows and paste them low down, or paste keys of a row this cut does not have, whatever has nowhere to go is left out. It used to happen without a word. Now you are told how many were not pasted.
 - **"Convert to linked cut" shows everything it changes** — It used to list only the drawings and effects that would change. Now the layer settings, such as blend mode and opacity, and the keys are listed in the window too, before you convert.
+- **You can save even when a picture cannot be read** — A single damaged or unreadable picture used to stop the whole save. Now you are told which picture it is, and choose whether to read it again, save without it, or cancel. A picture left out is tried again at the next save. Autosave leaves it out and tells you afterwards.
 - **The Conte panel is lighter in works with many cuts** — With a great many cuts, the screen used to stall for a moment when you deleted cuts, undid that or zoomed. Now only the panels in sight are prepared, so it stalls less. The picture also stops less while the conte of a very long work plays.
 - **Select a range on the conte panel's "ACTION" row** — Delete, copy or cut the words of several cells at once, and paste them on others. Drag the words you selected to swap them with those of other cells. The cells' pictures and lengths stay as they are.
 - **Drawings of rows that are off are listed too** — In the export window's "Cels · Timesheet" tab, a row that was off showed its drawings only once you had turned it on. They are now there from the start, turned off, so you can see what a row holds before turning it on, or turn on a single drawing.
+- **Drag a panel by its button** — You used to have to catch the thin band above the button. Now drag a button on a side strip, or a panel's tab, just as it is. Let go inside the button and it is pressed, as before.
+- **Buttons that are on stand out** — Only the icon's color used to change. On the left, right and top strips, a button that is on is now a circle filled with the accent color.
+- **Bars with only a few values are simpler** — Bars with few values to choose from, such as "Expand" and "Gap Close" of "Fill", no longer have the ＋ － buttons and the pencil. Drag the bar or turn the mouse wheel.
 - **The New Layer button asks which kind** — Pressing it used to make an animation layer at once, and the other kinds were behind the arrow beside it. It now opens a list of the layers you can add, and the arrow is gone. The shortcut still makes one at once.
   ![The list it opens](add-layer.png)
 - **The playback buttons stand down the left of the panel** — They used to share the top row of the timeline and the Conte panel, and on a narrow screen only a few of the other buttons were in view. They are now at the left edge, and the top row shows more of the others. The playback speed and "Show X-sheet" are on the tab row at the bottom, to the left of "Collapse".
@@ -73,8 +81,10 @@ We heard that the line trails the pen a little, and made a new way for it to rea
 - A drawing you move or copy while a save is running is no longer lost. If that save was writing the whole file anew, the drawing could be lost, and no save after it went through.
 - In a project kept in a synced folder, the screen no longer stops for two to five seconds as you draw or flip through frames. It could as a save began, and a little after one, while the sync app was reading the project file.
 - Changing a setting, a brush or a panel no longer waits for the disk. On a slow disk, the screen could stop for a moment.
+- With autosave on, the window that asks where to save a project you have not saved yet no longer comes up between one stroke and the next. It used to get in the way, and the next stroke was not drawn.
 - A picture copied from another project and pasted now stays as it is after you close that project. Once you had closed it and looked through many other pictures, the pasted one could look empty or fail to save.
 - Pictures of different sizes brought in with a timesheet now all go into their own cels on it. Only those of the first size did, and the rest stood on rows of their own.
+- Once a file that had gone missing is back, "Refresh from file" takes it off the media files not found. It used to stay listed there until you opened the project again.
 - On Windows, shortcuts keep working when you switch the keyboard language. One set on a key that changes with the language, such as "=" and "^", could stop working after the switch.
 - On Windows, when the graphics device stops and you press "Save and restart", the restarted app comes up in front. It hid behind other windows and looked as if it had closed.
 - On Windows, a line drawn while the app stands still for a moment stays as you drew it. It could come out straightened or tangled.
@@ -86,6 +96,7 @@ We heard that the line trails the pen a little, and made a new way for it to rea
 - After you delete every cut that has a conte, a new conte starts with its default name and in sight. It used to take the deleted one's name, and to stay hidden if that one was.
 - On an Android device whose first language is Traditional Chinese and that has a second language, the app now starts in Traditional Chinese. It used to start in the second language.
 - In the import window, you can drag the edge between the list and the picture to change the width of the list. The edge could not be grabbed before.
+- When you drag a panel's tab to the empty part of a tab row, the mark now shows where it will land: at the end. It used to be shown at the front, though the tab landed at the end.
 - With a phone held upright and "Interface scale" at 100%, all the tabs of Preferences are in sight. The last one was past the window's right edge, where a finger could not open it. The result of an export, which showed one letter there, can now be read in full.
 - With a phone held upright, the preview now stands above in the import window and in "Fit the paper", and the list and settings below take the full width. They used to sit beside the preview and were too narrow.
 - When you copy the camera row together with other rows and paste while on the conte panel's transition row, the camera keys now go to their place in that cut. From the second cut on, they used to land past the cut's end.
