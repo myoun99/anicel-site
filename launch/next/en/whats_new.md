@@ -14,10 +14,6 @@ We heard that strokes look shaky even with the stabilizer off, and changed how t
 
 - **The pen's position is read more finely (Windows)** — It used to be read in whole screen pixels. Now it is read finer than a pixel, as the tablet reports it.
 
-We heard that the app closes as soon as it starts on some tablets, and found and fixed the cause.
-
-- **The app opens on Android devices with MediaTek chips too** — On certain devices, such as the Galaxy Tab S10 Ultra, it used to close as soon as it started.
-
 ## New
 
 - **Glow** — Makes the bright parts of a picture shine and spread into what is around them. Add "Glow" from the "Effects" menu › "Video" › "Stylize". Set how bright a part has to be to shine ("Glow Threshold"), how far it spreads ("Glow Radius") and how strong it is ("Glow Intensity"), or tint it in two colors with "A & B Colors". It is made to match the Glow in After Effects, and carries over as it is when you export with the AE script.

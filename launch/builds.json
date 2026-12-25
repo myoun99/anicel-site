@@ -1,5 +1,14 @@
 [
  {
+  "n": 1115,
+  "date": "2026-12-24",
+  "of": "1.0.1",
+  "only": "Android",
+  "files": {
+   "android": "Anicel-android-1.0.1-1115.apk"
+  }
+ },
+ {
   "n": 1114,
   "date": "2026-12-24",
   "version": "1.0.1",

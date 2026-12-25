@@ -14,10 +14,6 @@ On nous a signalé des traits tremblants même sans stabilisateur : nous avons r
 
 - **La position du stylet est lue plus finement (Windows)** — Elle était lue au pixel d'écran près. Elle est maintenant lue plus finement qu'un pixel, telle que la tablette la transmet.
 
-On nous a signalé que l'application se ferme dès le démarrage sur certaines tablettes : nous en avons trouvé la cause et l'avons corrigée.
-
-- **L'application s'ouvre aussi sur les appareils Android à puce MediaTek** — Sur certains, comme la Galaxy Tab S10 Ultra, elle se fermait dès le démarrage.
-
 ## Nouveau
 
 - **Lueur diffuse** — Fait briller les parties claires d'une image et les laisse rayonner autour d'elles. Ajoutez « Lueur diffuse » depuis le menu « Effets » › « Vidéo » › « Esthétiques ». Réglez à partir de quelle clarté elle apparaît (« Seuil »), jusqu'où elle s'étend (« Rayon ») et sa force (« Intensité »), ou teintez-la de deux couleurs avec « A et B ». Elle est faite pour correspondre à la Lueur diffuse d'After Effects et se transmet telle quelle à l'export avec le script AE.
