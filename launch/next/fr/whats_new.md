@@ -12,7 +12,7 @@ On nous a demandé un bouton de réduction sur chaque panneau : les panneaux ont
 
 On nous a dit que la courbe de pression avait sa place dans les réglages du pinceau et qu'elle était difficile à régler : nous avons revu son emplacement et son apparence.
 
-- **La courbe de pression se règle dans « Réglages de l'outil »** — Son bouton se trouvait à côté des barres de taille et d'opacité. Il est maintenant au bout des lignes « Taille » et « Opacité » des « Réglages de l'outil ». Ce qui est désactivé est estompé et se règle une fois activé. Le « Mode de fusion » se choisit aussi dans « Réglages de l'outil ».
+- **La courbe de pression se règle dans « Réglages de l'outil »** — Son bouton se trouvait à côté des barres de taille et d'opacité. Il est maintenant au bout des lignes « Taille » et « Opacité » des « Réglages de l'outil ». Ce qui est désactivé est estompé et se règle une fois activé. Le « Mode de fusion » se choisit aussi dans « Réglages de l'outil ». S'il n'apparaît pas pour un pinceau, activez son œil dans « Détails du pinceau ».
 
 On nous a signalé des traits tremblants même sans stabilisateur : nous avons revu la lecture de la position du stylet.
 
@@ -74,4 +74,6 @@ On nous a dit que le trait suivait le stylet avec un léger retard : nous lui av
 - Quand un écran étroit fait apparaître une barre de défilement sur la ligne de boutons de la timeline ou du panneau Conte, les boutons répondent sur toute leur hauteur. La barre en couvrait le bas, et celle de droite déplaçait la ligne dans le mauvais sens.
 - La fenêtre d'export s'ouvre toujours sur la plage entière et le nom du plan ou du projet. La plage réduite avec « Entrée » et « Sortie » et le nom de fichier saisi restaient pour l'export suivant, même dans un autre projet.
 - Sur Android, la durée et la cadence d'une vidéo sont lues correctement. Une vidéo pouvait finir par une image vide de trop, et une cadence de 23,976 ou 29,97 i/s être lue comme 24 ou 30.
+- Une vidéo dont les images ne sont pas espacées régulièrement, comme un enregistrement d'écran, est maintenant importée en entier. Des images manquaient, ou la fin était coupée.
+- Quand le son d'une vidéo commence après ses images, il s'entend maintenant au bon moment. Il s'entendait d'autant trop tôt.
 - Un export va jusqu'au bout même si une image n'a pas pu être dessinée. Il s'arrêtait là dès que la carte graphique échouait sur une seule image. Vous choisissez maintenant de la redessiner ou de continuer sans elle, et les plans et images laissés de côté sont indiqués à la fin.

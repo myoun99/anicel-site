@@ -12,7 +12,7 @@ We heard that every panel should have a minimize button of its own, and gave the
 
 We heard that the pressure curve belongs with the brush's settings and was hard to set, and changed where it is and how it looks.
 
-- **Set the pressure curve in "Tool settings"** — Its button used to stand beside the size and opacity bars. It is now at the end of the "Size" and "Opacity" rows in "Tool settings". What is off is dimmed, and can be adjusted once you turn it on. "Blend mode" can be chosen in "Tool settings" too.
+- **Set the pressure curve in "Tool settings"** — Its button used to stand beside the size and opacity bars. It is now at the end of the "Size" and "Opacity" rows in "Tool settings". What is off is dimmed, and can be adjusted once you turn it on. "Blend mode" can be chosen in "Tool settings" too. If a brush does not show it, turn on its eye in "Brush Details".
 
 We heard that strokes look shaky even with the stabilizer off, and changed how the pen's position is read.
 
@@ -74,4 +74,6 @@ We heard that the line trails the pen a little, and made a new way for it to rea
 - When a narrow screen puts a scrollbar on the button row of the timeline or the Conte panel, the buttons can still be pressed all the way down. The scrollbar used to cover their lower part, and dragging the one on the right moved the row the wrong way.
 - The export window always starts with the whole range and the name of the cut or project. The range you had trimmed with "In" and "Out" and the file name you had typed used to stay for the next export, even in another project.
 - On Android, a movie's length and frame rate are read right. A movie could end on one empty frame too many, and one of 23.976 or 29.97 fps could be read as 24 or 30.
+- A movie whose pictures come at uneven intervals, such as a screen recording, now comes in whole. Pictures used to go missing, or its end was cut off.
+- When a movie's sound starts later than its pictures, the sound is now heard when it should be. It used to be heard that much too early.
 - An export goes on to the end even past a frame that could not be drawn. It used to stop there when the graphics card failed on a single frame. You now choose to draw it again or to go on without it, and the cuts and frames left out are listed at the end.
