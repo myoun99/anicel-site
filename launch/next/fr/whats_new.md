@@ -18,6 +18,10 @@ On nous a signalé des traits tremblants même sans stabilisateur : nous avons r
 
 - **La position du stylet est lue plus finement (Windows)** — Elle était lue au pixel d'écran près. Elle est maintenant lue plus finement qu'un pixel, telle que la tablette la transmet.
 
+On nous a dit que le trait suivait le stylet avec un léger retard : nous lui avons fait un nouveau chemin jusqu'à l'écran.
+
+- **Le trait suit le stylet de plus près (Windows)** — Le trait que vous dessinez va maintenant tout droit à l'écran, sans passer par la fenêtre de l'application.
+
 ## Nouveau
 
 - **Lueur diffuse** — Fait briller les parties claires d'une image et les laisse rayonner autour d'elles. Ajoutez « Lueur diffuse » depuis le menu « Effets » › « Vidéo » › « Esthétiques ». Réglez à partir de quelle clarté elle apparaît (« Seuil »), jusqu'où elle s'étend (« Rayon ») et sa force (« Intensité »), ou teintez-la de deux couleurs avec « A et B ». Elle est faite pour correspondre à la Lueur diffuse d'After Effects et se transmet telle quelle à l'export avec le script AE.
