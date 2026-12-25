@@ -34,6 +34,8 @@
 
 ## Corrections
 
+- Dans un projet placé dans un dossier synchronisé, l'écran ne se fige plus deux à cinq secondes quand vous dessinez ou feuilletez les images. Cela pouvait arriver un peu après un enregistrement, pendant que l'application de synchronisation lisait le fichier du projet.
+- Changer un réglage, un pinceau ou un panneau n'attend plus le disque. Avec un disque lent, l'écran pouvait se figer un instant.
 - Un dessin copié d'un autre projet et collé reste tel quel après la fermeture de ce projet. Une fois celui-ci fermé et beaucoup d'autres dessins affichés, le dessin collé pouvait paraître vide ou ne pas s'enregistrer.
 - Des dessins de tailles différentes importés avec une feuille de temps vont tous dans leurs cellulos. Seuls ceux de la première taille y allaient ; les autres restaient sur des lignes à part.
 - Sous Windows, les raccourcis fonctionnent toujours quand vous changez la langue du clavier. Un raccourci défini sur une touche qui varie selon la langue, comme « = » et « ^ », pouvait ne plus répondre après le changement.

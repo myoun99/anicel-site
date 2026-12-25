@@ -34,6 +34,8 @@
 
 ## Fixed
 
+- In a project kept in a synced folder, the screen no longer stops for two to five seconds as you draw or flip through frames. It could a little after a save, while the sync app was reading the project file.
+- Changing a setting, a brush or a panel no longer waits for the disk. On a slow disk, the screen could stop for a moment.
 - A picture copied from another project and pasted now stays as it is after you close that project. Once you had closed it and looked through many other pictures, the pasted one could look empty or fail to save.
 - Pictures of different sizes brought in with a timesheet now all go into their own cels on it. Only those of the first size did, and the rest stood on rows of their own.
 - On Windows, shortcuts keep working when you switch the keyboard language. One set on a key that changes with the language, such as "=" and "^", could stop working after the switch.
