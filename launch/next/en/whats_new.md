@@ -10,6 +10,10 @@ We heard that every panel should have a minimize button of its own, and gave the
 
 - **Fold panels to a single line** — The panels on the left and right now have the timeline's "Collapse" button on their tab row too. Press it and only the tabs stay; press a tab on the folded line to open the panels again. What you fold stays folded the next time you start the app.
 
+We heard that the pressure curve belongs with the brush's settings and was hard to set, and changed where it is and how it looks.
+
+- **Set the pressure curve in "Tool settings"** — Its button used to stand beside the size and opacity bars. It is now at the end of the "Size" and "Opacity" rows in "Tool settings". What is off is dimmed, and can be adjusted once you turn it on. "Blend mode" can be chosen in "Tool settings" too.
+
 We heard that strokes look shaky even with the stabilizer off, and changed how the pen's position is read.
 
 - **The pen's position is read more finely (Windows)** — It used to be read in whole screen pixels. Now it is read finer than a pixel, as the tablet reports it.

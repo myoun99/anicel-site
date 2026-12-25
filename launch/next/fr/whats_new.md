@@ -10,6 +10,10 @@ On nous a demandé un bouton de réduction sur chaque panneau : les panneaux ont
 
 - **Réduisez les panneaux à une seule ligne** — Les panneaux de gauche et de droite ont maintenant, eux aussi, le bouton « Réduire » de la timeline sur leur ligne d'onglets. Il ne laisse que les onglets ; appuyez sur un onglet de la ligne réduite pour rouvrir les panneaux. Ce que vous réduisez le reste au prochain démarrage.
 
+On nous a dit que la courbe de pression avait sa place dans les réglages du pinceau et qu'elle était difficile à régler : nous avons revu son emplacement et son apparence.
+
+- **La courbe de pression se règle dans « Réglages de l'outil »** — Son bouton se trouvait à côté des barres de taille et d'opacité. Il est maintenant au bout des lignes « Taille » et « Opacité » des « Réglages de l'outil ». Ce qui est désactivé est estompé et se règle une fois activé. Le « Mode de fusion » se choisit aussi dans « Réglages de l'outil ».
+
 On nous a signalé des traits tremblants même sans stabilisateur : nous avons revu la lecture de la position du stylet.
 
 - **La position du stylet est lue plus finement (Windows)** — Elle était lue au pixel d'écran près. Elle est maintenant lue plus finement qu'un pixel, telle que la tablette la transmet.
