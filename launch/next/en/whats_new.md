@@ -5,14 +5,19 @@
 We heard that you would like the on-screen scroll bars gone, and made a setting that hides them.
 
 - **You can hide the canvas's scroll bars** — Turn off "Canvas scroll bars" at the bottom of "Preferences" › "Display". The scroll bars go from the canvas, the viewer, the timesheet and the like, and you can draw where they were. Those of the timeline and the conte stay.
+  ![On](scrollbars-shown.png)
+  ![Off](scrollbars-hidden.png)
 
 We heard that every panel should have a minimize button of its own, and gave the panels one that folds them.
 
 - **Fold panels to a single line** — The panels on the left and right now have the timeline's "Collapse" button on their tab row too. Press it and only the tabs stay; press a tab on the folded line to open the panels again. What you fold stays folded the next time you start the app.
+  ![Open](panel-open.png)
+  ![The upper panel folded](panel-folded.png)
 
 We heard that the pressure curve belongs with the brush's settings and was hard to set, and changed where it is and how it looks.
 
 - **Set the pressure curve in "Tool settings"** — Its button used to stand beside the size and opacity bars. It is now at the end of the "Size" and "Opacity" rows in "Tool settings". What is off is dimmed, and can be adjusted once you turn it on. "Blend mode" can be chosen in "Tool settings" too. If a brush does not show it, turn on its eye in "Brush Details".
+  ![The button at the end of the "Size" row, pressed](pressure-curve.png)
 
 We heard that strokes look shaky even with the stabilizer off, and changed how the pen's position is read.
 
@@ -25,10 +30,21 @@ We heard that the line trails the pen a little, and made a new way for it to rea
 ## New
 
 - **Glow** — Makes the bright parts of a picture shine and spread into what is around them. Add "Glow" from the "Effects" menu › "Video" › "Stylize". Set how bright a part has to be to shine ("Glow Threshold"), how far it spreads ("Glow Radius") and how strong it is ("Glow Intensity"), or tint it in two colors with "A & B Colors". It is made to match the Glow in After Effects, and carries over as it is when you export with the AE script.
+  ![Before](glow-before.png)
+  ![With "Glow"](glow.png)
 - **Nearly 50 new effects** — "Minimax" and "Simple Choker" thicken or thin lines; "Linear Wipe", "Radial Wipe", "Iris Wipe" and "Venetian Blinds" wipe a picture away or in, little by little; and "Drop Shadow", "Mosaic", "Emboss" and "Noise" are here too. "Gradient Ramp", "4-Color Gradient", "Checkerboard", "Grid" and "Circle" draw patterns, "Luma Key" keys by brightness, and "Unmult" lifts a picture off black or white. Correct colors with "Levels", "Exposure", "Color Balance", "Tritone", "Invert", "Black & White" and more, and bend the picture with "Corner Pin", "Bulge", "Ripple", "Wave Warp", "Polar Coordinates", "Optics Compensation" and more. The waves of "Ripple" and "Wave Warp" move without any keys. They are in the "Effects" menu › "Video", grouped as in After Effects, and their values carry over as they are when you export with the AE script.
+  ![Before](effect-none.png)
+  ![Minimax](effect-minimax.png)
+  ![Drop Shadow](effect-drop-shadow.png)
+  ![Wave Warp](effect-wave-warp.png)
+  ![Mosaic](effect-mosaic.png)
+  ![Venetian Blinds](effect-venetian-blinds.png)
 - **Folders come in as bundles** — Each folder you open stands in the import window as one bundle, and the pictures, sounds and timesheets in it go into the cut whose number is in the folder's name. If there is no such cut, one is made at the size of the cels. For each bundle you can correct the cut number, or send it to a folder in the current cut, a new project or the media pool instead. You can also make an "Empty bundle" and drag rows into it. On Windows, macOS and Linux you can open several folders at once.
+  ![Two cut folders, opened](import-bundles.png)
 - **The camera's moves are written on the canvas** — Between every two keys you now read "PAN", "T.U" and the like, along the path the top left corner of the camera takes, the corner a key's name stands at. An arrowhead stands wherever the path reaches a key, so you can see which way it goes. Pictures you export with the camera work show the same.
+  ![A camera going right](camera-path.png)
 - **"Burn-In" prints the cut's name and the time over the picture** — Open the "Cut" row in the Conte panel and "Burn-In" is at the bottom. Turn on its fx and three lines appear at the top right of the picture: the cut's name with its conte panel's number, the time in the cut, and the time in the whole film. They are in playback and in video export too. On the canvas you can drag all three together, change their size, "Text Colour" and "Box Colour", and set keys.
+  ![The three lines at the top right](burn-in.png)
 
 ## Improved
 
@@ -46,7 +62,9 @@ We heard that the line trails the pen a little, and made a new way for it to rea
 - **The Conte panel is lighter in works with many cuts** — With a great many cuts, the screen used to stall for a moment when you deleted cuts, undid that or zoomed. Now only the panels in sight are prepared, so it stalls less. The picture also stops less while the conte of a very long work plays.
 - **Select a range on the conte panel's "ACTION" row** — Delete, copy or cut the words of several cells at once, and paste them on others. Drag the words you selected to swap them with those of other cells. The cells' pictures and lengths stay as they are.
 - **The New Layer button asks which kind** — Pressing it used to make an animation layer at once, and the other kinds were behind the arrow beside it. It now opens a list of the layers you can add, and the arrow is gone. The shortcut still makes one at once.
+  ![The list it opens](add-layer.png)
 - **The playback buttons stand down the left of the panel** — They used to share the top row of the timeline and the Conte panel, and on a narrow screen only a few of the other buttons were in view. They are now at the left edge, and the top row shows more of the others. The playback speed and "Show X-sheet" are on the tab row at the bottom, to the left of "Collapse".
+  ![The left end of the timeline](playback-buttons.png)
 - **Scribble writes only in the box you are typing in (iPad)** — It used to look for handwriting each time Apple Pencil touched the canvas or a button too. Now tap a box to open it, then write in it by hand.
 
 ## Fixed
@@ -58,6 +76,7 @@ We heard that the line trails the pen a little, and made a new way for it to rea
 - Pictures of different sizes brought in with a timesheet now all go into their own cels on it. Only those of the first size did, and the rest stood on rows of their own.
 - On Windows, shortcuts keep working when you switch the keyboard language. One set on a key that changes with the language, such as "=" and "^", could stop working after the switch.
 - On Windows, when the graphics device stops and you press "Save and restart", the restarted app comes up in front. It hid behind other windows and looked as if it had closed.
+- On Windows, a line drawn while the app stands still for a moment stays as you drew it. It could come out straightened or tangled.
 - A project with an effect plug-in that never finishes its work now opens without a long stall. It used to stall about a second for every frame under that effect.
 - When you use "Convert to linked cut" on cuts made apart, the transform, camera and effect keys of the same name now take the same value. Each cut kept its own, and editing one suddenly changed the other.
 - On iPhone and iPad, a curve drawn quickly with a finger is round from its very start. It used to start as a straight line.
