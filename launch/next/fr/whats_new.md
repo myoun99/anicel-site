@@ -83,10 +83,13 @@ On nous a dit qu'il était gênant de ne voir les boutons sous une sélection qu
   ![Le bord gauche de la timeline](playback-buttons.png)
 - **Griffonner n'écrit que dans le champ en cours de saisie (iPad)** — Une écriture manuscrite était recherchée à chaque contact de l'Apple Pencil, même sur le canevas et les boutons. Maintenant, touchez un champ pour l'ouvrir, puis écrivez-y à la main.
 - **Enregistrer de très grands dessins demande bien moins de mémoire** — Avec un très grand dessin, par exemple rempli au-delà des bords du papier, l'enregistrement prenait en plus plusieurs fois la taille du dessin en mémoire. Sur une tablette qui en a peu, l'application pouvait se fermer à ce moment-là. L'ouverture d'un tel projet demande aussi un peu moins de mémoire.
+- **À la fermeture, trois boutons : « Enregistrer », « Ne pas enregistrer » et « Annuler »** — « Enregistrer sous » s'y trouvait aussi, et on ne voyait pas d'emblée quel bouton fermait sans enregistrer.
+- **Importer un PSD aux nombreux calques demande moitié moins de mémoire, voire moins** — Quand un PSD était importé calque par calque, tous les calques étaient décompressés d'un coup. Ils le sont maintenant un par un. L'export en PSD consomme aussi moins de mémoire.
 
 ## Corrections
 
 - Un dessin déplacé ou copié pendant un enregistrement n'est plus perdu. Si le fichier entier était en train d'être réécrit, le dessin pouvait être perdu et plus aucun enregistrement n'aboutissait.
+- Quand le fichier d'un projet a disparu et que l'enregistrement échoue à la fermeture, la fenêtre reste ouverte. Elle se fermait alors que rien n'avait été enregistré.
 - L'écran ne se fige plus avec un projet placé dans un dossier synchronisé. Il pouvait se figer deux à cinq secondes quand vous dessiniez ou feuilletiez les images, au début d'un enregistrement ou un peu après, pendant que l'application de synchronisation lisait le fichier du projet.
 - Changer un réglage, un pinceau ou un panneau n'attend plus le disque. Avec un disque lent, l'écran pouvait se figer un instant.
 - Quand vient le moment de la sauvegarde auto dans un projet jamais enregistré, « Jamais enregistré » s'affiche au bas du canevas au lieu d'une fenêtre. Touchez-le pour choisir où enregistrer. La fenêtre s'ouvrait pendant que vous dessiniez, et le trait suivant ne se traçait pas.

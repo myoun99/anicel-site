@@ -83,10 +83,13 @@ We heard that it was a bother that the buttons under a selection showed only wit
   ![The left end of the timeline](playback-buttons.png)
 - **Scribble writes only in the box you are typing in (iPad)** — It used to look for handwriting each time Apple Pencil touched the canvas or a button too. Now tap a box to open it, then write in it by hand.
 - **Saving very large drawings takes far less memory** — With a very large drawing, such as one filled beyond the edges of the paper, saving the project used to take several times the drawing's own size in extra memory. On a tablet with little memory, the app could close at that moment. Opening such a project takes a little less memory too.
+- **Closing asks with three buttons: "Save", "Don't save" and "Cancel"** — "Save as" used to stand among them, and it was not clear at a glance which button closed without saving.
+- **Bringing in a PSD with many layers takes half the memory or less** — When a PSD was opened out into layers, every layer used to be unpacked at once. Now they are unpacked one at a time. Exporting a PSD takes less memory too.
 
 ## Fixed
 
 - A drawing you move or copy while a save is running is no longer lost. If that save was writing the whole file anew, the drawing could be lost, and no save after it went through.
+- When a project's file has gone missing and saving on the way out fails, the window stays open. It used to close even though nothing had been saved.
 - In a project kept in a synced folder, the screen no longer stops for two to five seconds as you draw or flip through frames. It could as a save began, and a little after one, while the sync app was reading the project file.
 - Changing a setting, a brush or a panel no longer waits for the disk. On a slow disk, the screen could stop for a moment.
 - When autosave is due in a project you have never saved, "Never saved" now appears at the bottom of the canvas instead of a window. Tap it to choose where to save. The window used to come up while you were drawing, and the next stroke was not drawn.
