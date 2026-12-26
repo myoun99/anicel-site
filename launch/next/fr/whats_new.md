@@ -34,6 +34,7 @@ On nous a dit que le trait suivait le stylet avec un léger retard : nous lui av
 On nous a dit qu'il était gênant de ne voir les boutons sous une sélection qu'avec l'outil « Sélection » : ils restent maintenant tant que quelque chose est sélectionné.
 
 - **Les boutons sous une sélection restent avec tous les outils** — Ils n'apparaissaient qu'avec l'outil « Sélection ». Ils restent maintenant quand vous passez au pinceau ou à la gomme : vous pouvez désélectionner ou inverser la sélection sans rechanger d'outil. Avec l'outil « Transformation », ses propres boutons prennent leur place.
+  ![Après être passé au pinceau](selection-pill.png)
 
 ## Nouveau
 

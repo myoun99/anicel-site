@@ -34,6 +34,7 @@ We heard that the line trails the pen a little, and made a new way for it to rea
 We heard that it was a bother that the buttons under a selection showed only with the "Select" tool, and made them stay for as long as something is selected.
 
 - **The buttons under a selection stay with every tool** — They used to show only with the "Select" tool. Now they stay when you change to the brush or the eraser, so you can deselect or invert the selection without changing tools again. With the "Transform" tool, its own buttons take their place.
+  ![After changing to the brush](selection-pill.png)
 
 ## New
 
