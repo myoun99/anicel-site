@@ -88,7 +88,7 @@ We heard that it was a bother that the buttons under a selection showed only wit
 - A drawing you move or copy while a save is running is no longer lost. If that save was writing the whole file anew, the drawing could be lost, and no save after it went through.
 - In a project kept in a synced folder, the screen no longer stops for two to five seconds as you draw or flip through frames. It could as a save began, and a little after one, while the sync app was reading the project file.
 - Changing a setting, a brush or a panel no longer waits for the disk. On a slow disk, the screen could stop for a moment.
-- With autosave on, the window that asks where to save a project you have not saved yet no longer comes up between one stroke and the next. It used to get in the way, and the next stroke was not drawn.
+- When autosave is due in a project you have never saved, "Never saved" now appears at the bottom of the canvas instead of a window. Tap it to choose where to save. The window used to come up while you were drawing, and the next stroke was not drawn.
 - A picture copied from another project and pasted now stays as it is after you close that project. Once you had closed it and looked through many other pictures, the pasted one could look empty or fail to save.
 - Pictures of different sizes brought in with a timesheet now all go into their own cels on it. Only those of the first size did, and the rest stood on rows of their own.
 - Once a file that had gone missing is back, "Refresh from file" takes it off the media files not found. It used to stay listed there until you opened the project again.
