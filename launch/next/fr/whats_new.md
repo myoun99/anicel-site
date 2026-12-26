@@ -98,9 +98,11 @@ On nous a dit qu'il était gênant de ne voir les boutons sous une sélection qu
 - Un trait tracé juste après être passé à une autre image ou à un autre plan n'est plus oublié à l'enregistrement. Si vous enregistriez avant que l'écran ait suivi, le trait pouvait manquer dans le fichier, sans aucun avertissement.
 - Dessiner rapidement juste après être passé à une autre image n'interrompt plus le trait.
 - Un trait commencé à l'instant où vous passez à l'image suivante ne disparaît plus. Il est tracé sur la nouvelle image dès son premier point.
+- Juste après un changement d'image, un trait, une annulation et un autre trait enchaînés rapidement s'exécutent dans l'ordre. L'annulation pouvait se perdre, et le premier trait restait.
 - Sur la ligne d'un calque, la case de feuille d'exposition et le bouton de repli répondent maintenant jusqu'à leurs bords haut et bas. Avant, appuyer près du bord sélectionnait la ligne.
 - Sur un téléphone tenu à la verticale, vous pouvez maintenant fermer un projet quand plusieurs sont ouverts. Chaque ligne de la liste des projets a son bouton de fermeture.
 - L'écran ne saccade plus quand vous importez un PSD fusionné. Un PSD dont des dessins sont cachés par un masque donne aussi un fichier de projet plus petit qu'avant.
+- L'écran ne se fige plus un instant quand vous importez calque par calque un PSD qui en contient beaucoup.
 - Quand le fichier d'un projet a disparu et que l'enregistrement échoue à la fermeture, la fenêtre reste ouverte. Elle se fermait alors que rien n'avait été enregistré.
 - L'écran ne se fige plus avec un projet placé dans un dossier synchronisé. Il pouvait se figer deux à cinq secondes quand vous dessiniez ou feuilletiez les images, au début d'un enregistrement ou un peu après, pendant que l'application de synchronisation lisait le fichier du projet.
 - Changer un réglage, un pinceau ou un panneau n'attend plus le disque. Avec un disque lent, l'écran pouvait se figer un instant.
@@ -110,6 +112,7 @@ On nous a dit qu'il était gênant de ne voir les boutons sous une sélection qu
 - Quand un fichier disparu est de retour, « Actualiser depuis le fichier » le retire des fichiers multimédias introuvables. Il y restait jusqu'à la réouverture du projet.
 - Sous Windows, les raccourcis fonctionnent toujours quand vous changez la langue du clavier. Un raccourci défini sur une touche qui varie selon la langue, comme « = » et « ^ », pouvait ne plus répondre après le changement.
 - Sous Windows, quand le périphérique graphique s'arrête et que vous appuyez sur « Enregistrer et redémarrer », l'application relancée s'affiche au premier plan. Elle restait cachée derrière les autres fenêtres, comme si elle s'était fermée.
+- Sous Windows, l'application ne se fige plus quand la fenêtre de choix de fichier tarde à s'ouvrir. Avec un dossier réseau lent à répondre, toute l'application pouvait rester bloquée plusieurs dizaines de secondes.
 - Sous Windows, un trait tracé pendant que l'application se fige un instant garde sa forme. Il pouvait ressortir redressé ou emmêlé.
 - Un projet dont un plug-in d'effet ne termine jamais son calcul s'ouvre sans long blocage. L'application se figeait environ une seconde pour chaque image portant cet effet.
 - Quand vous utilisez « Convertir en plan lié » sur des plans faits séparément, les clés de transformation, de caméra et d'effet de même nom prennent la même valeur. Chaque plan gardait la sienne, et modifier l'une changeait soudain l'autre.
