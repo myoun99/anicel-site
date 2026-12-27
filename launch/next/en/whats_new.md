@@ -73,6 +73,7 @@ We heard that it was a bother that the buttons under a selection showed only wit
 - **You can save even when a picture cannot be read** — A single damaged or unreadable picture used to stop the whole save. Now you are told which picture it is, and choose whether to read it again, save without it, or cancel. A picture left out is tried again at the next save. Autosave leaves it out and tells you afterwards.
 - **You are told when a drawing's data has changed since it was saved** — A failing disk or a copy that went wrong can alter a drawing inside the project file. It used to be shown altered, with nothing said. Now the canvas says "Altered drawing"; press it to keep the drawing as it is, restore it from history or reset it.
 - **The Conte panel is lighter in works with many cuts** — With a great many cuts, the screen used to stall for a moment when you deleted cuts, undid that or zoomed. Now only the panels in sight are prepared, so it stalls less. The picture also stops less while the conte of a very long work plays.
+- **The timeline stutters less as you scroll it sideways** — In a cut with many rows and frames, scrolling the timeline sideways used to be jerky. Less is now worked out again at each step, so it moves more smoothly than before.
 - **Select a range on the conte panel's "ACTION" row** — Delete, copy or cut the words of several cells at once, and paste them on others. Drag the words you selected to swap them with those of other cells. The cells' pictures and lengths stay as they are.
 - **Tap a cut number or a time on the conte sheet to go to that cut** — You used to have to tap its picture.
 - **Drawings of rows that are off are listed too** — In the export window's "Cels · Timesheet" tab, a row that was off showed its drawings only once you had turned it on. They are now there from the start, turned off, so you can see what a row holds before turning it on, or turn on a single drawing.
@@ -104,6 +105,7 @@ We heard that it was a bother that the buttons under a selection showed only wit
 - Drawing quickly right after moving to another frame no longer cuts a stroke short.
 - A stroke drawn the moment you step to the next frame no longer disappears. It is drawn on the new frame from its first point.
 - Right after stepping to another frame, a stroke, an undo and another stroke made in quick succession now happen in the order you made them. The undo could be lost, and the first stroke stayed.
+- In a heavy cut, pressing play the moment you step to the next frame now plays from the frame you stepped to. It sometimes played from the frame before it.
 - On a layer's row, the timesheet cell and the fold button now respond right up to their top and bottom edges. Pressing near an edge used to select the row instead.
 - On a phone held upright, a project can now be closed when two or more are open. Each line of the project list has its own close button.
 - The screen no longer catches when you import a merged PSD. A PSD with pictures hidden by a mask also makes a smaller project file than before.
@@ -142,6 +144,7 @@ We heard that it was a bother that the buttons under a selection showed only wit
 - An export goes on to the end even past a frame that could not be drawn. It used to stop there when the graphics card failed on a single frame. You now choose to draw it again or to go on without it, and the cuts and frames left out are listed at the end.
 - "Queue" and "Presets" in the export window now open when pressed on smaller laptop and tablet screens too. Folded for want of room, they used to stay shut when pressed.
 - When you delete a cut, or duplicate one and undo it, its pictures leave the memory too. Pictures of cuts that were gone used to stay, and memory use grew.
+- When you come back to a cut after making, duplicating or deleting one, you are still on the layer you were working on, also when you come back by undoing. You used to be moved to the top layer.
 - A "Gaussian Blur" exported with the AE script now blurs in After Effects in nearly the same colors as in the app. Where two colors met, they used to mix differently. It arrives in After Effects as "Fast Box Blur".
 - In the import window, press a row's on/off button and drag quickly up or down, and every row you pass now switches, even when the list is long. The list used to scroll, and only the row you pressed first was switched.
 - When the camera is wider than the canvas, an "Image" exported with "Camera view" on now keeps the background you chose around the canvas. That margin used to be covered in half-transparent black.
