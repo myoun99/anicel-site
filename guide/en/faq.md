@@ -17,6 +17,9 @@ Yes. Pick the project file on Drive or Dropbox in the **Open** window and it ope
 **Can I open TVPaint and CLIP STUDIO files?**
 Open a `.tvpp` or `.clip` with **Open File** and it comes in as a new project. The original doesn't change. → [Opening and saving](/en/files)
 
+**I deleted the original layer and the layer I pasted linked went blank (1.0.1).**
+This is a known problem, fixed in the next version. Do not save: **Undo** right away and the drawings come back. Before you delete or cut the original, take the link off first with the link mark beside the layer's name → **Unlink**. Deleting the pasted copy instead is safe.
+
 ## Drawing
 
 **Nothing gets drawn.**

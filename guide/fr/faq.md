@@ -17,6 +17,9 @@ Oui. Choisissez le fichier du projet sur Drive ou Dropbox dans la fenêtre d'ouv
 **Puis-je ouvrir des fichiers TVPaint et CLIP STUDIO ?**
 Ouvrez un `.tvpp` ou un `.clip` avec **Ouvrir un fichier** et il arrive comme nouveau projet. L'original ne change pas. → [Ouvrir et enregistrer](/fr/files)
 
+**J'ai supprimé le calque d'origine et le calque collé lié est devenu vide (1.0.1).**
+C'est un problème connu, corrigé dans la prochaine version. N'enregistrez pas : faites tout de suite **Annuler** et les dessins reviennent. Avant de supprimer ou de couper l'original, retirez d'abord le lien avec la marque de lien à côté du nom du calque → **Délier**. Supprimer plutôt la copie collée ne pose pas de problème.
+
 ## Dessin
 
 **Rien ne se dessine.**
