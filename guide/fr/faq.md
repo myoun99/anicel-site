@@ -18,7 +18,7 @@ Oui. Choisissez le fichier du projet sur Drive ou Dropbox dans la fenêtre d'ouv
 Ouvrez un `.tvpp` ou un `.clip` avec **Ouvrir un fichier** et il arrive comme nouveau projet. L'original ne change pas. → [Ouvrir et enregistrer](/fr/files)
 
 **J'ai supprimé le calque d'origine et le calque collé lié est devenu vide (1.0.1).**
-C'est un problème connu, corrigé dans la prochaine version. N'enregistrez pas : faites tout de suite **Annuler** et les dessins reviennent. Avant de supprimer ou de couper l'original, retirez d'abord le lien avec la marque de lien à côté du nom du calque → **Délier**. Supprimer plutôt la copie collée ne pose pas de problème.
+C'est un problème connu, corrigé dans la prochaine version. N'enregistrez pas : faites tout de suite **Annuler** et les dessins reviennent. Avant de supprimer ou de couper l'original, retirez d'abord le lien avec la marque de lien à côté du nom de **ce calque d'origine** → **Délier** (depuis une copie collée, les autres copies resteraient liées). Les calques de plans liés se délient par plan entier → [Plans liés](/fr/linked-cuts). Supprimer plutôt la copie collée ne pose pas de problème.
 
 **J'ai déplacé des dessins sur deux calques liés à la fois et l'un d'eux a disparu (1.0.1).**
 C'est un problème connu, corrigé dans la prochaine version. N'enregistrez pas : faites tout de suite **Annuler** et le dessin revient. Quand un plan contient à la fois un calque d'origine et sa copie liée, faites glisser, collez et créez de nouvelles images sur **un seul des deux calques à la fois**, jamais sur les deux ensemble. Évitez surtout de faire glisser les deux ensemble pour échanger leurs dessins avec un calque attaché synchronisé : **Annuler** peut ne pas ramener ce dessin.
