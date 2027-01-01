@@ -29,6 +29,9 @@ This is a known problem, fixed in the next version. Do not save: **Undo** right 
 **I changed a layer's kind in a linked cut and the other cut lost its drawings (1.0.1).**
 This is a known problem, fixed in the next version. Do not save: **Undo** right away and the drawings come back. If you changed it to a storyboard layer, press Undo **twice** to bring the drawings back. It happens when, in a linked cut, you change a layer that has no drawing or only one into a storyboard or an image layer. **Unlink** the cut first and the change is safe. → [Linked cuts](/en/linked-cuts)
 
+**I picked a file in the Media panel, pressed Delete, and a block on the timeline was deleted (1.0.1).**
+This is a known problem, fixed in the next version. **Undo** brings the block back. To delete a file, use **Delete media** in its **⋮** menu instead of the Delete key. → [Media panel and import](/en/media-pool)
+
 ## Drawing
 
 **Nothing gets drawn.**

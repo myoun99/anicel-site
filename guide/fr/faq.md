@@ -29,6 +29,9 @@ C'est un problème connu, corrigé dans la prochaine version. N'enregistrez pas 
 **J'ai changé le type d'un calque dans un plan lié et l'autre plan a perdu ses dessins (1.0.1).**
 C'est un problème connu, corrigé dans la prochaine version. N'enregistrez pas : faites tout de suite **Annuler** et les dessins reviennent. Si vous l'avez changé en calque storyboard, faites Annuler **deux fois** pour retrouver les dessins. Cela arrive quand, dans un plan lié, vous changez en storyboard ou en image un calque qui n'a aucun dessin ou un seul. Utilisez d'abord **Délier**, puis changez le type : rien n'est perdu. → [Plans liés](/fr/linked-cuts)
 
+**J'ai choisi un fichier dans le panneau Médias, appuyé sur Suppr, et un bloc de la timeline a été supprimé (1.0.1).**
+C'est un problème connu, corrigé dans la prochaine version. **Annuler** fait revenir le bloc. Pour supprimer un fichier, utilisez **Supprimer le média** dans son menu **⋮** plutôt que la touche Suppr. → [Panneau Médias et import](/fr/media-pool)
+
 ## Dessin
 
 **Rien ne se dessine.**
