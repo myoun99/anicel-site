@@ -20,8 +20,8 @@ Ouvrez un `.tvpp` ou un `.clip` avec **Ouvrir un fichier** et il arrive comme no
 **J'ai supprimé le calque d'origine et le calque collé lié est devenu vide (1.0.1).**
 C'est un problème connu, corrigé dans la prochaine version. N'enregistrez pas : faites tout de suite **Annuler** et les dessins reviennent. Avant de supprimer ou de couper l'original, retirez d'abord le lien avec la marque de lien à côté du nom de **ce calque d'origine** → **Délier** (depuis une copie collée, les autres copies resteraient liées). Les calques de plans liés se délient par plan entier → [Plans liés](/fr/linked-cuts). Supprimer plutôt la copie collée ne pose pas de problème.
 
-**J'ai déplacé des dessins sur deux calques liés à la fois et l'un d'eux a disparu (1.0.1).**
-C'est un problème connu, corrigé dans la prochaine version. N'enregistrez pas : faites tout de suite **Annuler** et le dessin revient. Quand un plan contient à la fois un calque d'origine et sa copie liée, faites glisser, collez et créez de nouvelles images sur **un seul des deux calques à la fois**, jamais sur les deux ensemble. Évitez surtout de faire glisser les deux ensemble pour échanger leurs dessins avec un calque attaché synchronisé : **Annuler** peut ne pas ramener ce dessin.
+**Un dessin a disparu de deux calques liés placés dans le même plan (1.0.1).**
+C'est un problème connu, corrigé dans la prochaine version. N'enregistrez pas : faites tout de suite **Annuler** et le dessin revient. Cela arrive quand un plan contient à la fois un calque d'origine et sa copie liée, et que vous déplacez un bloc de l'un à l'autre, ou que vous faites glisser, collez ou créez de nouvelles images sur les deux à la fois. Avant de les modifier ainsi, retirez le lien avec la marque de lien à côté du nom du calque d'origine → **Délier**. Évitez surtout de faire glisser les deux ensemble pour échanger leurs dessins avec un calque attaché synchronisé : **Annuler** peut ne pas ramener ce dessin.
 
 ## Dessin
 

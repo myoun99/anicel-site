@@ -20,8 +20,8 @@ Open a `.tvpp` or `.clip` with **Open File** and it comes in as a new project. T
 **I deleted the original layer and the layer I pasted linked went blank (1.0.1).**
 This is a known problem, fixed in the next version. Do not save: **Undo** right away and the drawings come back. Before you delete or cut the original, take the link off first with the link mark beside **that original** layer's name → **Unlink** (pressed on a pasted copy, it leaves the other copies linked). Layers of linked cuts are unlinked a whole cut at a time → [Linked cuts](/en/linked-cuts). Deleting the pasted copy instead is safe.
 
-**I moved drawings onto two linked layers at once and one of them disappeared (1.0.1).**
-This is a known problem, fixed in the next version. Do not save: **Undo** right away and the drawing comes back. While a cut holds both an original layer and its linked copy, drag, paste and make new frames on **one of the two layers at a time**, not across both. Take special care not to drag both together to trade drawings with a synced attached layer: **Undo** may not bring that drawing back.
+**A drawing disappeared from two linked layers standing in the same cut (1.0.1).**
+This is a known problem, fixed in the next version. Do not save: **Undo** right away and the drawing comes back. It happens when a cut holds both an original layer and its linked copy, and you move a block from one to the other, or drag, paste or make new frames across both at once. Before editing them that way, take the link off with the link mark beside the original layer's name → **Unlink**. Take special care not to drag both together to trade drawings with a synced attached layer: **Undo** may not bring that drawing back.
 
 ## Drawing
 
