@@ -23,6 +23,9 @@ This is a known problem, fixed in the next version. Do not save: **Undo** right 
 **A drawing disappeared from two linked layers standing in the same cut (1.0.1).**
 This is a known problem, fixed in the next version. Do not save: **Undo** right away and the drawing comes back. It happens when a cut holds both an original layer and its linked copy, and you move a block from one to the other, or drag, paste or make new frames across both at once. Before editing them that way, take the link off with the link mark beside the original layer's name → **Unlink**. Take special care not to drag both together to trade drawings with a synced attached layer: **Undo** may not bring that drawing back.
 
+**I deleted a panel on the Conte panel and the linked cut lost its drawing too (1.0.1).**
+This is a known problem, fixed in the next version. Do not save: **Undo** right away and the drawing comes back. It happens when, on the Conte panel, you delete, cut or cover a storyboard cell of a linked cut that is not the cut you are working in. Pick that cut in the **Cut** row first, then edit, and nothing is lost. → [Linked cuts](/en/linked-cuts)
+
 ## Drawing
 
 **Nothing gets drawn.**

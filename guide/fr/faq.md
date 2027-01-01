@@ -23,6 +23,9 @@ C'est un problème connu, corrigé dans la prochaine version. N'enregistrez pas 
 **Un dessin a disparu de deux calques liés placés dans le même plan (1.0.1).**
 C'est un problème connu, corrigé dans la prochaine version. N'enregistrez pas : faites tout de suite **Annuler** et le dessin revient. Cela arrive quand un plan contient à la fois un calque d'origine et sa copie liée, et que vous déplacez un bloc de l'un à l'autre, ou que vous faites glisser, collez ou créez de nouvelles images sur les deux à la fois. Avant de les modifier ainsi, retirez le lien avec la marque de lien à côté du nom du calque d'origine → **Délier**. Évitez surtout de faire glisser les deux ensemble pour échanger leurs dessins avec un calque attaché synchronisé : **Annuler** peut ne pas ramener ce dessin.
 
+**J'ai supprimé une case dans le panneau Conte et le plan lié a perdu son dessin aussi (1.0.1).**
+C'est un problème connu, corrigé dans la prochaine version. N'enregistrez pas : faites tout de suite **Annuler** et le dessin revient. Cela arrive quand, dans le panneau Conte, vous supprimez, coupez ou recouvrez une case de storyboard d'un plan lié qui n'est pas le plan sur lequel vous travaillez. Choisissez d'abord ce plan dans la ligne **Cut**, puis modifiez : rien n'est perdu. → [Plans liés](/fr/linked-cuts)
+
 ## Dessin
 
 **Rien ne se dessine.**
