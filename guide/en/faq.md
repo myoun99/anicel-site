@@ -37,6 +37,9 @@ This is a known problem, fixed in the next version. **Undo** brings the block ba
 
 ## Drawing
 
+**I pressed another button or key in the middle of a line and the line disappeared (1.0.1).**
+This is a known problem, fixed in the next version. If, before you lift the pen, you move to another layer (the **↑**, **↓**, **W** and **S** keys too), hide the layer you are drawing on, delete the block you are drawing on, add a frame or press the play button, the line you were drawing disappears, and **Undo** does not bring it back. Finish the line and lift the pen first, and nothing is lost. If your hand keeps touching the screen, turn on [Preferences](/en/preferences) → **Input** → **Canvas touch** → **Ignore all touch**. Moving the view with your fingers is turned off with it. → [Touch and pen](/en/touch-pen)
+
 **Nothing gets drawn.**
 - Check that the current layer is one that takes drawings. You can't draw on folders, adjustment layers, SE or camera rows, or on a **reference image layer** that holds a file as it is (rasterize a reference image with **Rasterize** and you can draw on it). → [Layers at a glance](/en/layers)
 - If the cell is empty, turn on **Auto-create Frames** in the **Frame** list or make a drawing first with **Frame ＋**.

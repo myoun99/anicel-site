@@ -37,6 +37,9 @@ C'est un problème connu, corrigé dans la prochaine version. **Annuler** fait r
 
 ## Dessin
 
+**J'ai appuyé sur un autre bouton ou une touche au milieu d'un trait et le trait a disparu (1.0.1).**
+C'est un problème connu, corrigé dans la prochaine version. Si, avant de lever le stylet, vous passez à un autre calque (les touches **↑**, **↓**, **W** et **S** aussi), masquez le calque sur lequel vous dessinez, supprimez le bloc sur lequel vous dessinez, ajoutez une image ou appuyez sur le bouton de lecture, le trait en cours disparaît et **Annuler** ne le fait pas revenir. Terminez le trait et levez d'abord le stylet : rien n'est perdu. Si votre main touche souvent l'écran, activez [Préférences](/fr/preferences) → **Saisie** → **Toucher sur le canevas** → **Ignorer tout le tactile**. Le déplacement de la vue avec les doigts est alors désactivé aussi. → [Tactile et stylet](/fr/touch-pen)
+
 **Rien ne se dessine.**
 - Vérifiez que le calque courant accepte le dessin. On ne peut pas dessiner sur les dossiers, les calques de réglage, les lignes SE ou caméra, ni sur un **calque image de référence** qui garde un fichier tel quel (pixellisez une image de référence avec **Pixelliser** et vous pourrez dessiner dessus). → [Les calques en bref](/fr/layers)
 - Si la case est vide, activez **Création auto d'images** dans la liste **Image** ou créez d'abord un dessin avec **Image ＋**.
