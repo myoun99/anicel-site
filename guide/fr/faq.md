@@ -26,6 +26,9 @@ C'est un problème connu, corrigé dans la prochaine version. N'enregistrez pas 
 **J'ai supprimé une case dans le panneau Conte et le plan lié a perdu son dessin aussi (1.0.1).**
 C'est un problème connu, corrigé dans la prochaine version. N'enregistrez pas : faites tout de suite **Annuler** et le dessin revient. Cela arrive quand, dans le panneau Conte, vous supprimez, coupez ou recouvrez une case de storyboard d'un plan lié qui n'est pas le plan sur lequel vous travaillez. Choisissez d'abord ce plan dans la ligne **Cut**, puis modifiez : rien n'est perdu. → [Plans liés](/fr/linked-cuts)
 
+**J'ai changé le type d'un calque dans un plan lié et l'autre plan a perdu ses dessins (1.0.1).**
+C'est un problème connu, corrigé dans la prochaine version. N'enregistrez pas : faites tout de suite **Annuler** et les dessins reviennent. Si vous l'avez changé en calque storyboard, faites Annuler **deux fois** pour retrouver les dessins. Cela arrive quand, dans un plan lié, vous changez en storyboard ou en image un calque qui n'a aucun dessin ou un seul. Utilisez d'abord **Délier**, puis changez le type : rien n'est perdu. → [Plans liés](/fr/linked-cuts)
+
 ## Dessin
 
 **Rien ne se dessine.**

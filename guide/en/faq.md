@@ -26,6 +26,9 @@ This is a known problem, fixed in the next version. Do not save: **Undo** right 
 **I deleted a panel on the Conte panel and the linked cut lost its drawing too (1.0.1).**
 This is a known problem, fixed in the next version. Do not save: **Undo** right away and the drawing comes back. It happens when, on the Conte panel, you delete, cut or cover a storyboard cell of a linked cut that is not the cut you are working in. Pick that cut in the **Cut** row first, then edit, and nothing is lost. → [Linked cuts](/en/linked-cuts)
 
+**I changed a layer's kind in a linked cut and the other cut lost its drawings (1.0.1).**
+This is a known problem, fixed in the next version. Do not save: **Undo** right away and the drawings come back. If you changed it to a storyboard layer, press Undo **twice** to bring the drawings back. It happens when, in a linked cut, you change a layer that has no drawing or only one into a storyboard or an image layer. **Unlink** the cut first and the change is safe. → [Linked cuts](/en/linked-cuts)
+
 ## Drawing
 
 **Nothing gets drawn.**
